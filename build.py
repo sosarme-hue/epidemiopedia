@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist")
 SITE = "https://epidemiopedia.com/"
 TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
-V = "3"
+V = "4"
 NAME = "Epidemiopedia"
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
@@ -48,23 +48,23 @@ SECTIONS = {
         ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: epidemic, pandemic and endemic, what a doubled risk means, studies that contradict each other, quarantine, the yearly flu jab, positive screening tests, the return of measles and 'Disease X'.", "q"),
     ],
 }
-EXTRA = {"es": [("blog", "Blog"), ("examenes", "Exámenes"), ("congresos", "Congresos")], "en": [("blog", "Blog"), ("exams", "Exams"), ("congresses", "Congresses")]}
+EXTRA = {"es": [("historia", "Historia"), ("blog", "Blog"), ("examenes", "Exámenes"), ("congresos", "Congresos")], "en": [("history", "History"), ("blog", "Blog"), ("exams", "Exams"), ("congresses", "Congresses")]}
 PROJECT = {
     "es": [("quien-esta-detras", "Quién está detrás"), ("enfoque-editorial", "Enfoque editorial"), ("fuentes", "Fuentes"), ("aviso-legal", "Aviso legal"), ("privacidad", "Privacidad"), ("cookies", "Cookies")],
     "en": [("about", "About"), ("editorial-approach", "Editorial approach"), ("sources", "Sources"), ("legal-notice", "Legal notice"), ("privacy", "Privacy"), ("cookies", "Cookies")],
 }
 MEGA = {
-    "es": [("Entender", ["conceptos-y-metodos", "calculadoras", "guias-y-recursos", "preguntas-frecuentes"]),
+    "es": [("Entender", ["historia", "conceptos-y-metodos", "calculadoras", "guias-y-recursos", "preguntas-frecuentes"]),
            ("Enfermedades y brotes", ["enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "novedades", "ia-en-epidemiologia"]),
            ("Prevenir y aprender", ["vacunas", "prevencion-y-salud-publica", "personajes", "blog", "examenes", "congresos"])],
-    "en": [("Understand", ["methods", "calculators", "guidelines", "faq"]),
+    "en": [("Understand", ["history", "methods", "calculators", "guidelines", "faq"]),
            ("Diseases and outbreaks", ["diseases", "outbreaks", "surveillance", "advances", "ai-in-epidemiology"]),
            ("Prevent and learn", ["vaccines", "prevention", "people", "blog", "exams", "congresses"])],
 }
 TOPNAV = {"es": ["conceptos-y-metodos", "enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "vacunas", "calculadoras"],
           "en": ["methods", "diseases", "outbreaks", "surveillance", "vaccines", "calculators"]}
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
-        "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/"}
+        "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "historia/": "history/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
     PAIR[a + "/"] = b + "/"
 
@@ -755,8 +755,7 @@ def main():
                 article_page(lang, sec, it, items, search, allitems)
         if any(allsec.values()):
             topics_page(lang, allsec, search)
-        if lang == "es":
-            globals()["ALLSEC_ES"] = allsec
+        globals()["ALLSEC_ES" if lang == "es" else "ALLSEC_EN"] = allsec
         build_extra.build(lang, globals(), allsec, search)
         if lang == "es":
             SEARCH_ES = list(search)

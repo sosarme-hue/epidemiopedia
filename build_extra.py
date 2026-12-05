@@ -25,6 +25,7 @@ def build(lang, g, allsec, search):
             g["simple_page"](lang, slug, search)
     congresos(lang, g, search)
     blog(lang, g, search)
+    cronologia(lang, g, search)
     es_ = lang == "es"
     sp = "buscar/index.html" if es_ else "en/search/index.html"
     body = ('<header class="phead wrap"><span class="eyebrow">' + ("Buscador" if es_ else "Search") + '</span><h1>' + ("Buscar en Epidemiopedia" if es_ else "Search Epidemiopedia") + '</h1>'
@@ -65,16 +66,16 @@ HOME = {
         lead="Cómo se mide la salud de una población, por qué aparecen los brotes, cómo se vigilan y cómo se previenen. Métodos explicados con ejemplos, enfermedades vistas desde los datos, la historia de las grandes epidemias y calculadoras para practicar.",
         ph="Busca: incidencia, sarampión, odds ratio, John Snow…", go="Buscar",
         stats=[("@N@", "temas en español e inglés"), ("@E@", "enfermedades"), ("8", "calculadoras")],
-        img_cap="Mapa de John Snow de los casos de cólera alrededor de la bomba de Broad Street (Londres, 1854). Dominio público.",
-        img_alt="Mapa de John Snow con los casos de cólera de 1854 alrededor de la bomba de agua de Broad Street",
-        sec_e="Explora", sec_h="Once puertas a la epidemiología", n="temas",
+        img_cap="Diagrama de Florence Nightingale sobre las causas de muerte del ejército británico en la guerra de Crimea (1858): en azul, las muertes por enfermedades evitables. Dominio público.",
+        img_alt="Diagrama de áreas polares de Florence Nightingale con las causas de mortalidad del ejército británico en Oriente",
+        sec_e="Explora", sec_h="Doce puertas a la epidemiología", n="temas",
         ideas_e="Lo que conviene no olvidar", ideas_h="Cinco ideas que recorren toda la web",
         ideas=[("Correlación no es causalidad", "conceptos-y-metodos", 26),
                ("Un riesgo relativo sin riesgo absoluto no informa", "conceptos-y-metodos", 13),
                ("Un positivo con baja prevalencia suele ser falso", "conceptos-y-metodos", 28),
                ("La prevención poblacional casi nunca se ve en el individuo", "prevencion-y-salud-publica", 2),
                ("Cada cifra lleva su año, su fuente y su denominador", "conceptos-y-metodos", 7)],
-        hist_e="Historia", hist_h="Brotes que cambiaron la salud pública", hist_a="Todos los brotes y pandemias →",
+        hist_e="Historia de la epidemiología", hist_h="De Hipócrates a la COVID-19", hist_a="Ver la cronología completa →", sb_a="Todos los brotes y pandemias →",
         calc_e="Practica", calc_h="Calculadoras", calc_p="Tabla 2×2, valores predictivos, tasas estandarizadas, tamaño muestral y un simulador de epidemias, con la explicación de cada fórmula.", calc_a="Abrir las calculadoras →",
         ppl_e="Personajes", ppl_h="Las personas detrás de los datos", ppl_a="Ver todos los personajes →",
         exam_e="Formación", exam_h="Pon a prueba lo que sabes",
@@ -93,16 +94,16 @@ HOME = {
         lead="How a population's health is measured, why outbreaks happen, how they are tracked and how they are prevented. Methods explained with worked examples, diseases seen through the data, the history of the great epidemics and calculators to practise with.",
         ph="Search: incidence, measles, odds ratio, John Snow…", go="Search",
         stats=[("@N@", "topics in Spanish and English"), ("@E@", "diseases"), ("8", "calculators")],
-        img_cap="John Snow's map of cholera cases around the Broad Street pump (London, 1854). Public domain.",
-        img_alt="John Snow's map of the 1854 cholera cases around the Broad Street water pump",
-        sec_e="Explore", sec_h="Eleven doors into epidemiology", n="topics",
+        img_cap="Florence Nightingale's diagram of the causes of death in the British army in the Crimean War (1858): in blue, deaths from preventable disease. Public domain.",
+        img_alt="Florence Nightingale's polar area diagram of the causes of mortality in the British army in the East",
+        sec_e="Explore", sec_h="Twelve doors into epidemiology", n="topics",
         ideas_e="Worth remembering", ideas_h="Five ideas that run through the site",
         ideas=[("Correlation is not causation", "conceptos-y-metodos", 26),
                ("A relative risk without the absolute risk tells you little", "conceptos-y-metodos", 13),
                ("A positive test at low prevalence is often a false positive", "conceptos-y-metodos", 28),
                ("Population prevention is rarely visible in the individual", "prevencion-y-salud-publica", 2),
                ("Every figure needs its year, its source and its denominator", "conceptos-y-metodos", 7)],
-        hist_e="History", hist_h="Outbreaks that changed public health", hist_a="All outbreaks and pandemics →",
+        hist_e="History of epidemiology", hist_h="From Hippocrates to COVID-19", hist_a="See the full timeline →", sb_a="All outbreaks and pandemics →",
         calc_e="Practise", calc_h="Calculators", calc_p="2×2 table, predictive values, standardised rates, sample size and an epidemic simulator, with each formula explained.", calc_a="Open the calculators →",
         ppl_e="People", ppl_h="The people behind the numbers", ppl_a="See all the people →",
         exam_e="Learning", exam_h="Test what you know",
@@ -115,7 +116,7 @@ HOME = {
         author_a="About →", ed_a="Editorial approach →"),
 }
 HIST = [5, 9, 13, 11, 18]   # brotes destacados en la portada (nº de ficha)
-PPL = [6, 8, 12, 7]        # Snow, Nightingale, Doll y Hill, Farr
+PPL = [1, 4, 5, 6, 8, 9, 12, 15]   # Hipócrates, Jenner, Semmelweis, Snow, Nightingale, Koch, Doll y Hill, Rosling
 
 
 def home(lang, g, allsec):
@@ -141,10 +142,12 @@ def home(lang, g, allsec):
 
     nall = sum(len(v) for v in allsec.values()); ndis = len(allsec.get("enfermedades" if es else "diseases", []))
     stats = "".join(f'<span><strong>{a.replace("@N@", str(nall)).replace("@E@", str(ndis))}</strong>{esc_(b)}</span>' for a, b in h["stats"])
-    img = "assets/snow-cholera-map-1854.jpg"
+    HK = "concep-que-es-la-epidemiologia"   # diagrama de Nightingale (1858)
+    img = "assets/img/" + HK + ".jpg"
     fig = ""
-    if os.path.exists(os.path.join(ROOT, img)):
-        fig = (f'<figure class="pic" style="margin:0"><img src="{r}{img}" alt="{esc_(h["img_alt"])}" width="960" height="901" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line)">'
+    if g["has_img"](HK):
+        c = g["IMG"].get(HK, {})
+        fig = (f'<figure class="pic" style="margin:0"><img src="{r}{img}" alt="{esc_(h["img_alt"])}" width="{c.get("w", 1200)}" height="{c.get("h", 656)}" style="width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#fff">'
                f'<figcaption style="font-size:13px;color:var(--mute);margin-top:6px">{esc_(h["img_cap"])}</figcaption></figure>')
     hero = f"""<section class="hero wrap"><div><span class="eyebrow">{esc_(h['eyebrow'])}</span><h1>{h['h1']}</h1><p class="lead">{esc_(h['lead'])}</p>
 <form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h['ph'])}" aria-label="{esc_(h['go'])}" autocomplete="off"><button type="submit">{esc_(h['go'])}</button></form>
@@ -164,11 +167,13 @@ def home(lang, g, allsec):
             sec, it = item(ses, n)
             if it:
                 sub = it.get("vida") or it.get("grupo", "")
-                out.append(f'<a class="card" href="{sec}/{it["slug"]}/"><span class="tag">{esc_(sub)}</span><h3>{esc_(it["title"])}</h3><p>{esc_(it["desc"])}</p></a>')
+                ci = g["card_img"](it.get("img"), r) if ses == "personajes" else ""
+                out.append(f'<a class="card{" person" if ses == "personajes" else ""}" href="{sec}/{it["slug"]}/">{ci}<span class="tag">{esc_(sub)}</span><h3>{esc_(it["title"])}</h3><p>{esc_(it["desc"])}</p></a>')
         return "".join(out)
     sb = "brotes-y-pandemias" if es else "outbreaks"; sp = "personajes" if es else "people"; sc = "calculadoras" if es else "calculators"; sn = "novedades" if es else "advances"
-    hist = mini("brotes-y-pandemias", HIST)
-    hist = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["hist_e"])}</span><h2>{esc_(h["hist_h"])}</h2></div><div class="grid">{hist}</div><p><a href="{sb}/">{esc_(h["hist_a"])}</a></p></section>' if hist else ""
+    hist = timeline_html(lang, g, [x for x in _hitos(lang, g) if x["home"]], r, "")
+    hhref = "historia" if es else "history"
+    hist = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["hist_e"])}</span><h2>{esc_(h["hist_h"])}</h2></div>{hist}<p style="margin-top:14px"><a class="btn primary" href="{hhref}/">{esc_(h["hist_a"])}</a> <a class="btn" href="{sb}/">{esc_(h["sb_a"])}</a></p></section>'
     ppl = mini("personajes", PPL)
     ppl = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["ppl_e"])}</span><h2>{esc_(h["ppl_h"])}</h2></div><div class="grid">{ppl}</div><p><a href="{sp}/">{esc_(h["ppl_a"])}</a></p></section>' if ppl else ""
     nov = mini("novedades", [1, 2, 3, 4])
@@ -345,3 +350,59 @@ def blog(lang, g, search):
     rss = f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{title}</title><link>{site}{lp}blog/</link><description>{esc(desc)}</description><language>{lang}</language>{items}</channel></rss>'
     os.makedirs(os.path.join(g["OUT"], path), exist_ok=True)
     open(os.path.join(g["OUT"], path, "feed.xml"), "w", encoding="utf-8").write(rss)
+
+
+# ---------- Historia: cronología / History: timeline ----------
+def _hitos(lang, g):
+    import cronologia as C
+    es = lang == "es"
+    S_EN = dict((a[0], b[0]) for a, b in zip(g["SECTIONS"]["es"], g["SECTIONS"]["en"]))
+    ALL = g["ALLSEC_ES"]
+    out = []
+    for (yr, era, te, de, tn, dn, ref, home_) in C.HITOS:
+        url = img = None
+        if ref:
+            ses, slug = ref.split("/")
+            it = next((i for i in ALL.get(ses, []) if i["slug"] == slug), None)
+            if it:
+                img = it.get("img")
+                if es:
+                    url = f"{ses}/{slug}/"
+                else:
+                    sen = S_EN[ses]
+                    en = next((i for i in g["ALLSEC_EN"].get(sen, []) if i["num"] == it["num"]), None) if g.get("ALLSEC_EN") else None
+                    url = f"{sen}/{en['slug']}/" if en else None
+        out.append(dict(yr=yr, era=era, t=te if es else tn, d=de if es else dn, url=url, img=img, home=home_))
+    return out
+
+
+def timeline_html(lang, g, items, r, base=None):
+    base = r if base is None else base
+    esc_ = g["esc"]
+    li = []
+    for h in items:
+        th = f'<img src="{g["isrc"](h["img"], r)}" alt="" loading="lazy" decoding="async">' if h["img"] and g["has_img"](h["img"]) else ""
+        tit = f'<a href="{base}{h["url"]}">{esc_(h["t"])}</a>' if h["url"] else esc_(h["t"])
+        li.append(f'<li><span class="yr">{esc_(h["yr"])}</span><div><h3>{tit}</h3><p>{esc_(h["d"])}</p></div>{("<span class=\"th\">" + th + "</span>") if th else ""}</li>')
+    return '<ol class="tl">' + "".join(li) + "</ol>"
+
+
+def cronologia(lang, g, search):
+    import cronologia as C
+    es = lang == "es"
+    path = "historia/" if es else "en/history/"
+    r = g["prefix"](path)
+    items = _hitos(lang, g)
+    title = "Historia de la epidemiología: cronología" if es else "History of epidemiology: a timeline"
+    desc = ("De Hipócrates y la peste negra a la COVID-19 y el Acuerdo de la OMS sobre Pandemias: los hitos de la epidemiología y la salud pública en orden, con enlaces a cada historia."
+            if es else "From Hippocrates and the Black Death to COVID-19 and the WHO Pandemic Agreement: the milestones of epidemiology and public health in order, with links to each story.")
+    lead = ("Veinticinco siglos de epidemiología en " + str(len(items)) + " hitos: cómo aprendimos a contar las muertes, a comparar grupos, a encontrar la fuente de un brote, a vacunar y a vigilar. Cada hito enlaza con su ficha."
+            if es else "Twenty-five centuries of epidemiology in " + str(len(items)) + " milestones: how we learned to count deaths, compare groups, find the source of an outbreak, vaccinate and watch for threats. Each milestone links to its article.")
+    body = f'<header class="phead wrap"><span class="eyebrow">{"Historia" if es else "History"}</span><h1>{g["esc"](title)}</h1><p class="lead">{g["esc"](lead)}</p></header>'
+    nav = "".join(f'<a href="#era-{k}">{g["esc"](v[0 if es else 1])}</a>' for k, v in C.ERAS.items())
+    body += f'<nav class="wrap tlnav" aria-label="{"Épocas" if es else "Periods"}">{nav}</nav>'
+    for k, v in C.ERAS.items():
+        sub = [h for h in items if h["era"] == k]
+        body += f'<section class="wrap section" id="era-{k}"><h2>{g["esc"](v[0 if es else 1])}</h2>{timeline_html(lang, g, sub, r, "../")}</section>'
+    g["write"](path + "index.html", g["page"](lang, path + "index.html", title, desc, body))
+    search.append({"t": title, "d": desc, "u": path[3:] if not es else path, "k": "Historia" if es else "History", "h": " · ".join(h["t"] for h in items)[:400], "n": " ".join(h["d"] for h in items)[:2000]})
