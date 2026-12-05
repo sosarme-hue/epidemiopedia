@@ -710,3 +710,6 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .tlnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .tlnav a{border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:14px;text-decoration:none;background:var(--card,#fff)}
 @media (max-width:760px){.tl li{grid-template-columns:1fr;gap:4px}.tl .th{order:-1}.tl .th img{width:100%;height:150px}}
+@media (min-width:901px) and (max-width:1560px){.menu a.mtop,.mbtn{padding:8px 7px;font-size:14.5px}}
+@media (min-width:901px) and (max-width:1160px){.menu a.mtop,.mbtn{padding:6px 5px;font-size:13.5px}header.top .brand{font-size:19px}}
+@media (min-width:901px) and (max-width:1040px){header.top .brand .sym+*,header.top .brand{letter-spacing:-.01em}.menu a.mtop[href$="calculadoras/"],.menu a.mtop[href$="calculators/"]{display:none}}

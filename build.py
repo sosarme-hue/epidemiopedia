@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist")
 SITE = "https://epidemiopedia.com/"
 TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
-V = "4"
+V = "5"
 NAME = "Epidemiopedia"
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
@@ -61,8 +61,8 @@ MEGA = {
            ("Diseases and outbreaks", ["diseases", "outbreaks", "surveillance", "advances", "ai-in-epidemiology"]),
            ("Prevent and learn", ["vaccines", "prevention", "people", "blog", "exams", "congresses"])],
 }
-TOPNAV = {"es": ["conceptos-y-metodos", "enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "vacunas", "calculadoras"],
-          "en": ["methods", "diseases", "outbreaks", "surveillance", "vaccines", "calculators"]}
+TOPNAV = {"es": ["conceptos-y-metodos", "enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "vacunas", "calculadoras", "historia", "personajes"],
+          "en": ["methods", "diseases", "outbreaks", "surveillance", "vaccines", "calculators", "history", "people"]}
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "historia/": "history/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
@@ -130,6 +130,7 @@ def avail(lang):
             a.add("congresos" if lang == "es" else "congresses")
         if os.path.exists(os.path.join(SRC, "examenes.ok")):
             a.add("examenes" if lang == "es" else "exams")
+        a.add("historia" if lang == "es" else "history")
         AVAIL[lang] = a
     return AVAIL[lang]
 
