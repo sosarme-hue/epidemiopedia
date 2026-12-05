@@ -7,7 +7,7 @@ campo: Epidemiology, physiology, maternal and child health
 aporte: Pioneered the historical cohort study and the modern case-control study
 premio: —
 img: person-lane-claypon
-img_alt: Portrait of Janet Lane-Claypon
+img_alt: Photograph of Janet Lane-Claypon in 1907, cropped from a Lister Institute group portrait
 grupo: Pioneers
 rel: conceptos-y-metodos/estudios-de-cohortes, conceptos-y-metodos/estudios-de-casos-y-controles, enfermedades/cancer-de-mama, conceptos-y-metodos/confusion-y-modificacion-del-efecto, personajes/richard-doll-y-austin-bradford-hill
 ---

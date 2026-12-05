@@ -7,7 +7,7 @@ campo: Mathematical epidemiology, biochemistry, medicine
 aporte: Formulated the mathematical theory of epidemics, with the epidemic threshold and the SIR model as a special case
 premio: Kermack, Fellow of the Royal Society (1944)
 img: person-kermack-mckendrick
-img_alt: Image of Kermack and McKendrick
+img_alt: Photographic portrait of Anderson Gray McKendrick around 1940
 grupo: Pioneers
 rel: conceptos-y-metodos/modelos-epidemiologicos, calculadoras/simulador-sir-de-una-epidemia, conceptos-y-metodos/numero-reproductivo-basico-y-efectivo, conceptos-y-metodos/inmunidad-de-grupo, personajes/ronald-ross, brotes-y-pandemias/pandemia-de-covid-19
 ---

@@ -7,7 +7,7 @@ campo: Epidemiology, public health
 aporte: Turned epidemiology into a quantitative academic discipline and popularised birth-cohort analysis
 premio: —
 img: person-frost
-img_alt: Portrait of Wade Hampton Frost
+img_alt: Photograph of Wade Hampton Frost in 1921, when he was appointed professor of epidemiology
 grupo: Pioneers
 rel: conceptos-y-metodos/estudios-de-cohortes, enfermedades/tuberculosis, brotes-y-pandemias/gripe-de-1918, conceptos-y-metodos/modelos-epidemiologicos, vigilancia-y-control/estudio-de-contactos, personajes/john-snow
 ---

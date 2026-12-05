@@ -7,7 +7,7 @@ campo: Surgery, vaccination, nursing care, international public health
 aporte: Led the Royal Philanthropic Vaccine Expedition, which spread smallpox vaccination across the Americas and the Philippines
 premio: —
 img: person-balmis
-img_alt: Illustration of the Royal Philanthropic Vaccine Expedition
+img_alt: Statue of Doctor Francisco Javier de Balmis in a square in Alicante
 grupo: Pioneers
 rel: personajes/edward-jenner, brotes-y-pandemias/viruela-en-america, brotes-y-pandemias/erradicacion-de-la-viruela, vacunas/como-funciona-una-vacuna, prevencion-y-salud-publica/salud-global
 ---

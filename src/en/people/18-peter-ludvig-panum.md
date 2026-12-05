@@ -7,7 +7,7 @@ campo: Field epidemiology, physiology
 aporte: Described the transmission, incubation and lasting immunity of measles during the 1846 Faroe Islands epidemic
 premio: —
 img: person-panum
-img_alt: Portrait of Peter Ludvig Panum
+img_alt: Portrait photograph of the Danish physician Peter Ludvig Panum
 grupo: Pioneers
 rel: enfermedades/sarampion, conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial, conceptos-y-metodos/inmunidad-de-grupo, vigilancia-y-control/investigacion-de-un-brote-paso-a-paso, vacunas/vacuna-triple-virica
 ---

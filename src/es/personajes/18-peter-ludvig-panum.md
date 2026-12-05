@@ -7,7 +7,7 @@ campo: Epidemiología de campo, fisiología
 aporte: Describió la transmisión, la incubación y la inmunidad duradera del sarampión en la epidemia de las islas Feroe de 1846
 premio: —
 img: person-panum
-img_alt: Retrato de Peter Ludvig Panum
+img_alt: Fotografía de retrato del médico danés Peter Ludvig Panum
 grupo: Pioneros
 rel: enfermedades/sarampion, conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial, conceptos-y-metodos/inmunidad-de-grupo, vigilancia-y-control/investigacion-de-un-brote-paso-a-paso, vacunas/vacuna-triple-virica
 ---

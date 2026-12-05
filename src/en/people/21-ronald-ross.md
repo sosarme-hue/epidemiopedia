@@ -7,7 +7,7 @@ campo: Tropical medicine, parasitology, mathematical epidemiology
 aporte: Showed that mosquitoes transmit malaria and built the first mathematical model of its control
 premio: Nobel Prize in Physiology or Medicine (1902)
 img: person-ronald-ross
-img_alt: Portrait of Ronald Ross
+img_alt: Photograph of Ronald Ross at the time of his discovery about malaria transmission
 grupo: Pioneers
 rel: enfermedades/malaria, conceptos-y-metodos/modelos-epidemiologicos, conceptos-y-metodos/numero-reproductivo-basico-y-efectivo, conceptos-y-metodos/cadena-de-transmision, novedades/nuevas-vacunas-contra-la-malaria, personajes/kermack-y-mckendrick
 ---

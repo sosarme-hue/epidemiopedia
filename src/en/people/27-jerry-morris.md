@@ -7,7 +7,7 @@ campo: Epidemiology, social medicine, physical activity
 aporte: Showed the link between physical activity and coronary heart disease and set out the uses of epidemiology
 premio: IOC Olympic Prize for sport science (1996)
 img: person-jerry-morris
-img_alt: Portrait of Jerry Morris
+img_alt: Portrait of the epidemiologist Jerry Morris
 grupo: Pioneers
 rel: enfermedades/sedentarismo, enfermedades/cardiopatia-isquemica, conceptos-y-metodos/estudios-de-cohortes, prevencion-y-salud-publica/desigualdades-sociales-en-salud, personajes/geoffrey-rose
 ---

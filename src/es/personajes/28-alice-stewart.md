@@ -7,7 +7,7 @@ campo: Epidemiología, medicina social, salud laboral
 aporte: Descubrió que la radiación diagnóstica en el útero aumenta el riesgo de cáncer en la infancia
 premio: Right Livelihood Award (1986)
 img: person-alice-stewart
-img_alt: Retrato de Alice Stewart
+img_alt: Fotografía de la doctora Alice Stewart en un congreso europeo de IPPNW en Coventry
 grupo: Pioneros
 rel: enfermedades/cancer-infantil, enfermedades/leucemias-y-linfomas, conceptos-y-metodos/estudios-de-casos-y-controles, conceptos-y-metodos/sesgos-en-epidemiologia, prevencion-y-salud-publica/salud-laboral
 ---

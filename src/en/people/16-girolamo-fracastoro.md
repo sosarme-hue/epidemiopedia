@@ -7,7 +7,7 @@ campo: Medicine, theory of contagion, poetry, astronomy
 aporte: Put forward the first systematic theory of contagion and described the three routes by which infectious diseases spread
 premio: —
 img: person-fracastoro
-img_alt: Portrait of Girolamo Fracastoro
+img_alt: Oil portrait of Girolamo Fracastoro, attributed to Titian, bearded and dressed in dark clothing
 grupo: Pioneers
 rel: enfermedades/sifilis, conceptos-y-metodos/cadena-de-transmision, brotes-y-pandemias/la-peste-negra, vigilancia-y-control/aislamiento-y-cuarentena, personajes/robert-koch
 ---

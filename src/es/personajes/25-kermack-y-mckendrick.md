@@ -7,7 +7,7 @@ campo: Epidemiología matemática, bioquímica, medicina
 aporte: Formularon la teoría matemática de las epidemias, con el umbral epidémico y el modelo SIR como caso particular
 premio: Kermack, miembro de la Royal Society (1944)
 img: person-kermack-mckendrick
-img_alt: Imagen de Kermack y McKendrick
+img_alt: Retrato fotográfico de Anderson Gray McKendrick hacia 1940
 grupo: Pioneros
 rel: conceptos-y-metodos/modelos-epidemiologicos, calculadoras/simulador-sir-de-una-epidemia, conceptos-y-metodos/numero-reproductivo-basico-y-efectivo, conceptos-y-metodos/inmunidad-de-grupo, personajes/ronald-ross, brotes-y-pandemias/pandemia-de-covid-19
 ---

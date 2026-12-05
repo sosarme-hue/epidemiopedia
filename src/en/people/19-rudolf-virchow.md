@@ -7,7 +7,7 @@ campo: Pathology, social medicine, public health, anthropology, politics
 aporte: Founded cellular pathology and argued that a population's health depends on its social conditions
 premio: —
 img: person-virchow
-img_alt: Portrait of Rudolf Virchow
+img_alt: Photographic portrait of Rudolf Virchow, seated
 grupo: Pioneers
 rel: prevencion-y-salud-publica/desigualdades-sociales-en-salud, conceptos-y-metodos/determinantes-de-la-salud, prevencion-y-salud-publica/salud-en-todas-las-politicas, vigilancia-y-control/una-sola-salud, personajes/robert-koch
 ---

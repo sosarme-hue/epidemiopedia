@@ -7,7 +7,7 @@ campo: Patología, medicina social, salud pública, antropología, política
 aporte: Fundó la patología celular y defendió que la salud de la población depende de sus condiciones sociales
 premio: —
 img: person-virchow
-img_alt: Retrato de Rudolf Virchow
+img_alt: Retrato fotográfico de Rudolf Virchow sentado
 grupo: Pioneros
 rel: prevencion-y-salud-publica/desigualdades-sociales-en-salud, conceptos-y-metodos/determinantes-de-la-salud, prevencion-y-salud-publica/salud-en-todas-las-politicas, vigilancia-y-control/una-sola-salud, personajes/robert-koch
 ---

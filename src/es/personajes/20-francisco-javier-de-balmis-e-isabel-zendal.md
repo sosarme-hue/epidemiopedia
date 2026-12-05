@@ -7,7 +7,7 @@ campo: Cirugía, vacunación, cuidados de enfermería, salud pública internacio
 aporte: Dirigieron la Real Expedición Filantrópica de la Vacuna, que difundió la vacuna antivariólica por América y Filipinas
 premio: —
 img: person-balmis
-img_alt: Ilustración de la Real Expedición Filantrópica de la Vacuna
+img_alt: Estatua del doctor Francisco Javier de Balmis en una plaza de Alicante
 grupo: Pioneros
 rel: personajes/edward-jenner, brotes-y-pandemias/viruela-en-america, brotes-y-pandemias/erradicacion-de-la-viruela, vacunas/como-funciona-una-vacuna, prevencion-y-salud-publica/salud-global
 ---

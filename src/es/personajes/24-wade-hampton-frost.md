@@ -7,7 +7,7 @@ campo: Epidemiología, salud pública
 aporte: Convirtió la epidemiología en una disciplina académica cuantitativa y popularizó el análisis por cohortes de nacimiento
 premio: —
 img: person-frost
-img_alt: Retrato de Wade Hampton Frost
+img_alt: Fotografía de Wade Hampton Frost en 1921, cuando fue nombrado profesor de epidemiología
 grupo: Pioneros
 rel: conceptos-y-metodos/estudios-de-cohortes, enfermedades/tuberculosis, brotes-y-pandemias/gripe-de-1918, conceptos-y-metodos/modelos-epidemiologicos, vigilancia-y-control/estudio-de-contactos, personajes/john-snow
 ---

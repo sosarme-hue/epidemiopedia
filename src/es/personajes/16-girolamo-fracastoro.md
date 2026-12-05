@@ -7,7 +7,7 @@ campo: Medicina, teoría del contagio, poesía, astronomía
 aporte: Formuló la primera teoría sistemática del contagio y describió las tres vías de transmisión de las enfermedades infecciosas
 premio: —
 img: person-fracastoro
-img_alt: Retrato de Girolamo Fracastoro
+img_alt: Retrato al óleo de Girolamo Fracastoro, atribuido a Tiziano, con barba y vestido oscuro
 grupo: Pioneros
 rel: enfermedades/sifilis, conceptos-y-metodos/cadena-de-transmision, brotes-y-pandemias/la-peste-negra, vigilancia-y-control/aislamiento-y-cuarentena, personajes/robert-koch
 ---

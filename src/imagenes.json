@@ -2847,5 +2847,125 @@
   "w": 1200,
   "h": 900,
   "remoto": true
+ },
+ "person-fracastoro": {
+  "artist": "Attributed to Titian",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Titian_Girolamo_Fracastoro.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1280,
+  "h": 1460,
+  "remoto": true
+ },
+ "person-pierre-louis": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pierre-Charles_Alexandre_Louis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 975,
+  "h": 1260,
+  "remoto": true
+ },
+ "person-panum": {
+  "artist": "Johann Martin Graack (1816–1899)",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Peter_Panum.jpg",
+  "source": "Wikimedia Commons",
+  "w": 608,
+  "h": 1012,
+  "remoto": true
+ },
+ "person-virchow": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_R.L.K._Virchow_Wellcome_L0000164.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1102,
+  "h": 1628,
+  "remoto": true
+ },
+ "person-balmis": {
+  "artist": "Varondán",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_Francisco_Javier_Balmis_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1280,
+  "h": 2196,
+  "remoto": true
+ },
+ "person-ronald-ross": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_Ronald_Ross_-_portrait_Wellcome_L0011947.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1178,
+  "h": 1616,
+  "remoto": true
+ },
+ "person-goldberger": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Goldberger_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1110,
+  "h": 1671,
+  "remoto": true
+ },
+ "person-lane-claypon": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Janet_Lane-Claypon_1907.jpg",
+  "source": "Wikimedia Commons",
+  "w": 302,
+  "h": 361,
+  "remoto": true
+ },
+ "person-frost": {
+  "artist": "Claude Moore Health Sciences Library, University of Virginia",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wade_Hampton_Frost.png",
+  "source": "Wikimedia Commons",
+  "w": 268,
+  "h": 378,
+  "remoto": true
+ },
+ "person-kermack-mckendrick": {
+  "artist": "Unknown",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anderson_Gray_McKendrick.jpg",
+  "source": "Wikimedia Commons",
+  "w": 363,
+  "h": 492,
+  "remoto": true
+ },
+ "person-jerry-morris": {
+  "artist": "Mecurls",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Jerry_Morris_.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1280,
+  "h": 1920,
+  "remoto": true
+ },
+ "person-alice-stewart": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dr_Alice_Stewart_at_Fifth_IPPNW_European_Congress,_Coventry_Wellcome_L0075316.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1280,
+  "h": 1699,
+  "remoto": true
  }
 }

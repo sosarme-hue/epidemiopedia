@@ -7,7 +7,7 @@ campo: Epidemiology, public health, nutrition
 aporte: Showed that pellagra is caused by a dietary deficiency linked to poverty, not by a microbe
 premio: —
 img: person-goldberger
-img_alt: Portrait of Joseph Goldberger
+img_alt: Photographic portrait of the epidemiologist Joseph Goldberger
 grupo: Pioneers
 rel: prevencion-y-salud-publica/desigualdades-sociales-en-salud, conceptos-y-metodos/determinantes-de-la-salud, conceptos-y-metodos/correlacion-no-es-causalidad, prevencion-y-salud-publica/seguridad-alimentaria, personajes/james-lind
 ---

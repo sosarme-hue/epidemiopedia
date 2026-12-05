@@ -7,7 +7,7 @@ campo: Epidemiología, fisiología, salud maternoinfantil
 aporte: Fue pionera del estudio de cohortes histórico y del estudio de casos y controles moderno
 premio: —
 img: person-lane-claypon
-img_alt: Retrato de Janet Lane-Claypon
+img_alt: Fotografía de Janet Lane-Claypon en 1907, recortada de un retrato de grupo del Instituto Lister
 grupo: Pioneros
 rel: conceptos-y-metodos/estudios-de-cohortes, conceptos-y-metodos/estudios-de-casos-y-controles, enfermedades/cancer-de-mama, conceptos-y-metodos/confusion-y-modificacion-del-efecto, personajes/richard-doll-y-austin-bradford-hill
 ---

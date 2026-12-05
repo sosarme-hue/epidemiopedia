@@ -184,7 +184,7 @@ def home(lang, g, allsec):
     hpic = f'<img class="hpbig" src="{g["isrc"](himg, r)}" alt="" loading="lazy">' if g["has_img"](himg) else ""
     hist = (f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(HX[0])}</span></div><div class="hpgrid">'
             f'<a class="hpcard" href="{hhref}/">{hpic}<h3>{esc_(HX[1])}</h3><p>{esc_(HX[2])}</p><span class="more">{esc_(HX[3])}</span></a>'
-            f'<a class="hpcard" href="{sp}/">{("<span class=\"faces\">" + faces + "</span>") if faces else ""}<h3>{esc_(HX[4])}</h3><p>{esc_(HX[5])}</p><span class="more">{esc_(HX[6])}</span></a>'
+            f'<a class="hpcard" href="{hhref}/#personajes">{("<span class=\"faces\">" + faces + "</span>") if faces else ""}<h3>{esc_(HX[4])}</h3><p>{esc_(HX[5])}</p><span class="more">{esc_(HX[6])}</span></a>'
             '</div></section>')
     ppl = ""
     nov = mini("novedades", [1, 2, 3, 4])
@@ -411,9 +411,20 @@ def cronologia(lang, g, search):
             if es else "Twenty-five centuries of epidemiology in " + str(len(items)) + " milestones: how we learned to count deaths, compare groups, find the source of an outbreak, vaccinate and watch for threats. Each milestone links to its article.")
     body = f'<header class="phead wrap"><span class="eyebrow">{"Historia" if es else "History"}</span><h1>{g["esc"](title)}</h1><p class="lead">{g["esc"](lead)}</p></header>'
     nav = "".join(f'<a href="#era-{k}">{g["esc"](v[0 if es else 1])}</a>' for k, v in C.ERAS.items())
+    nav += f'<a href="#personajes">{"Personajes" if es else "People"}</a>'
     body += f'<nav class="wrap tlnav" aria-label="{"Épocas" if es else "Periods"}">{nav}</nav>'
     for k, v in C.ERAS.items():
         sub = [h for h in items if h["era"] == k]
         body += f'<section class="wrap section" id="era-{k}"><h2>{g["esc"](v[0 if es else 1])}</h2>{timeline_html(lang, g, sub, r, "../")}</section>'
+    ps = "personajes" if es else "people"
+    pitems = (g["ALLSEC_ES"] if es else g["ALLSEC_EN"]).get(ps, [])
+    if pitems:
+        cards = "".join(f'<a class="card person" href="../{ps}/{it["slug"]}/">{g["card_img"](it.get("img"), r)}'
+                        + (f'<span class="tag">{g["esc"](it["vida"])}</span>' if it.get("vida") else "")
+                        + f'<h3>{g["esc"](it["title"])}</h3><p>{g["esc"](it["desc"])}</p><span class="more">{g["T"][lang]["read"]}</span></a>' for it in pitems)
+        ph = "Personajes de la epidemiología" if es else "People of epidemiology"
+        pl = (f"{len(pitems)} personas que cambiaron la forma de entender y prevenir la enfermedad, de Hipócrates a Hans Rosling." if es
+              else f"{len(pitems)} people who changed how we understand and prevent disease, from Hippocrates to Hans Rosling.")
+        body += f'<section class="wrap section" id="personajes"><h2>{g["esc"](ph)}</h2><p class="lead">{g["esc"](pl)}</p><div class="grid">{cards}</div></section>'
     g["write"](path + "index.html", g["page"](lang, path + "index.html", title, desc, body))
     search.append({"t": title, "d": desc, "u": path[3:] if not es else path, "k": "Historia" if es else "History", "h": " · ".join(h["t"] for h in items)[:400], "n": " ".join(h["d"] for h in items)[:2000]})

@@ -7,7 +7,7 @@ campo: Clinical medicine, pathological anatomy, clinical epidemiology
 aporte: Introduced the numerical method for evaluating treatments by comparing groups of patients
 premio: —
 img: person-pierre-louis
-img_alt: Portrait of Pierre Charles Alexandre Louis
+img_alt: Portrait of the French physician Pierre Charles Alexandre Louis
 grupo: Pioneers
 rel: conceptos-y-metodos/ensayos-clinicos-aleatorizados, conceptos-y-metodos/confusion-y-modificacion-del-efecto, conceptos-y-metodos/sesgos-en-epidemiologia, enfermedades/fiebre-tifoidea, personajes/william-farr
 ---

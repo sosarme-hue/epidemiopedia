@@ -7,7 +7,7 @@ campo: Epidemiología, medicina social, actividad física
 aporte: Demostró la relación entre la actividad física y la cardiopatía isquémica y definió los usos de la epidemiología
 premio: Premio Olímpico del COI de ciencias del deporte (1996)
 img: person-jerry-morris
-img_alt: Retrato de Jerry Morris
+img_alt: Retrato del epidemiólogo Jerry Morris
 grupo: Pioneros
 rel: enfermedades/sedentarismo, enfermedades/cardiopatia-isquemica, conceptos-y-metodos/estudios-de-cohortes, prevencion-y-salud-publica/desigualdades-sociales-en-salud, personajes/geoffrey-rose
 ---

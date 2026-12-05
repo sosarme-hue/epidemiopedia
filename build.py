@@ -61,8 +61,8 @@ MEGA = {
            ("Diseases and outbreaks", ["diseases", "outbreaks", "surveillance", "advances", "ai-in-epidemiology"]),
            ("Prevent and learn", ["vaccines", "prevention", "people", "blog", "exams", "congresses"])],
 }
-TOPNAV = {"es": ["conceptos-y-metodos", "enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "vacunas", "calculadoras", "historia", "personajes"],
-          "en": ["methods", "diseases", "outbreaks", "surveillance", "vaccines", "calculators", "history", "people"]}
+TOPNAV = {"es": ["conceptos-y-metodos", "enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "vacunas", "calculadoras", "historia", "ia-en-epidemiologia"],
+          "en": ["methods", "diseases", "outbreaks", "surveillance", "vaccines", "calculators", "history", "ai-in-epidemiology"]}
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "historia/": "history/"}
 for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):

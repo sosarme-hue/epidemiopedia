@@ -7,7 +7,7 @@ campo: Epidemiología, salud pública, nutrición
 aporte: Demostró que la pelagra se debe a una carencia en la dieta ligada a la pobreza, no a un microbio
 premio: —
 img: person-goldberger
-img_alt: Retrato de Joseph Goldberger
+img_alt: Retrato fotográfico del epidemiólogo Joseph Goldberger
 grupo: Pioneros
 rel: prevencion-y-salud-publica/desigualdades-sociales-en-salud, conceptos-y-metodos/determinantes-de-la-salud, conceptos-y-metodos/correlacion-no-es-causalidad, prevencion-y-salud-publica/seguridad-alimentaria, personajes/james-lind
 ---

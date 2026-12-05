@@ -7,7 +7,7 @@ campo: Epidemiology, social medicine, occupational health
 aporte: Discovered that diagnostic radiation in the womb increases the risk of cancer in childhood
 premio: Right Livelihood Award (1986)
 img: person-alice-stewart
-img_alt: Portrait of Alice Stewart
+img_alt: Photograph of Dr Alice Stewart at a European IPPNW congress in Coventry
 grupo: Pioneers
 rel: enfermedades/cancer-infantil, enfermedades/leucemias-y-linfomas, conceptos-y-metodos/estudios-de-casos-y-controles, conceptos-y-metodos/sesgos-en-epidemiologia, prevencion-y-salud-publica/salud-laboral
 ---
