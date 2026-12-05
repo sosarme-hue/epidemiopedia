@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI risk prediction models · Epidemiopedia</title>
+<meta name="description" content="Algorithms that estimate who is most likely to deteriorate, be admitted or die. How they are built and validated, what discrimination, calibration and net benefit mean, what prospective studies have shown and why so many models fail outside the hospital where they were born.">
+<link rel="canonical" href="https://epidemiopedia.com/en/ai-in-epidemiology/ai-risk-prediction-models/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/ai-risk-prediction-models/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">
+<meta property="og:title" content="AI risk prediction models · Epidemiopedia"><meta property="og:description" content="Algorithms that estimate who is most likely to deteriorate, be admitted or die. How they are built and validated, what discrimination, calibration and net benefit mean, what prospective studies have shown and why so many models fail outside the hospital where they were born."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/ai-in-epidemiology/ai-risk-prediction-models/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/ai-in-epidemiology/ai-risk-prediction-models/#page", "url": "https://epidemiopedia.com/en/ai-in-epidemiology/ai-risk-prediction-models/", "name": "AI risk prediction models", "description": "Algorithms that estimate who is most likely to deteriorate, be admitted or die. How they are built and validated, what discrimination, calibration and net benefit mean, what prospective studies have shown and why so many models fail outside the hospital where they were born.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "AI risk prediction models", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li><li><a href="../../../en/ai-in-epidemiology/">AI</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/ai-in-epidemiology/">AI</a></nav><span class="eyebrow">AI</span><h1>AI risk prediction models</h1><p class="lead">Algorithms that estimate who is most likely to deteriorate, be admitted or die. How they are built and validated, what discrimination, calibration and net benefit mean, what prospective studies have shown and why so many models fail outside the hospital where they were born.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-and-how-it-works">What it is and how it works</a></li><li><a href="#real-studies-and-applications">Real studies and applications</a></li><li><a href="#advantages-over-classical-methods">Advantages over classical methods</a></li><li><a href="#limitations-biases-and-common-errors">Limitations, biases and common errors</a></li><li><a href="#how-to-critically-read-a-prediction-model">How to critically read a prediction model</a></li><li><a href="#the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</a></li><li><a href="#what-we-still-do-not-know">What we still do not know</a></li><li><a href="#exam-questions">Exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> A model that combines several characteristics of a person (age, vital signs, blood tests, past diagnoses) to estimate the <strong>probability of a future event</strong> (admission, deterioration, death) or of a disease that is already present. AI makes it possible to use many more variables and to update them in real time from the health record.</li>
+<li><strong>What it is for in epidemiology:</strong> Stratifying populations, prioritising resources, triggering early warnings and choosing whom to offer a preventive intervention.</li>
+<li><strong>Real-world example:</strong> Kaiser Permanente's Advance Alert Monitor (California), which warns of deterioration in hospital inpatients, was associated with <strong>lower 30-day mortality</strong> (adjusted relative risk 0.84) in a staggered roll-out study across 19 hospitals (<em>NEJM</em>, 2020).</li>
+<li><strong>Limitations:</strong> Most published models are never validated outside their own centre, many are poorly calibrated, and a good AUC does not guarantee that using them improves health.</li>
+</ul></aside>
+<h2 id="what-it-is-and-how-it-works">What it is and how it works</h2>
+<p>Prediction models are not new: the Apgar score, SCORE2 for cardiovascular risk and the Charlson index are all prediction models. What AI adds is <strong>scale and automation</strong>: models that read hundreds of variables from the electronic health record every hour and raise an alert without anyone having to calculate anything.</p>
+<p>There are two broad types:</p>
+<ul>
+<li><strong>Diagnostic:</strong> probability of having a disease <strong>now</strong> (for example, <a href="../../diseases/sepsis/">sepsis</a> in the emergency department).</li>
+<li><strong>Prognostic:</strong> probability of a <strong>future</strong> event (30-day readmission, heart attack within ten years, admission with <a href="../../diseases/influenza/">influenza</a> this winter).</li>
+</ul>
+<h3 id="the-life-cycle-of-a-model">The life cycle of a model</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Question</th>
+<th>Typical design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Development</td>
+<td>Which variables and which algorithm?</td>
+<td>Retrospective cohort, internal validation (cross-validation or bootstrap)</td>
+</tr>
+<tr>
+<td>External validation</td>
+<td>Does it work in another place or period?</td>
+<td>Independent cohort, ideally by another team</td>
+</tr>
+<tr>
+<td>Impact study</td>
+<td>Does using it change decisions and outcomes?</td>
+<td>Randomised (cluster) trial or staggered implementation</td>
+</tr>
+<tr>
+<td>Implementation and monitoring</td>
+<td>Does it keep working?</td>
+<td>Continuous monitoring, recalibration</td>
+</tr>
+</tbody>
+</table></div>
+<p>The vast majority of published models never get beyond the first row.</p>
+<h3 id="how-to-tell-whether-a-model-is-good">How to tell whether a model is good</h3>
+<ol>
+<li><strong>Discrimination</strong>: the ability to rank people so that those who have the event have a higher predicted risk. It is measured with the <strong>C statistic</strong> or area under the ROC curve (AUC): 0.5 is chance; 1 is perfection.</li>
+<li><strong>Calibration</strong>: agreement between predicted and observed risk. If the model says 20%, do about 20 in 100 people have the event? It is assessed with <strong>calibration-in-the-large</strong> (mean predicted versus observed risk), the <strong>calibration slope</strong> (ideal = 1) and the calibration plot. Van Calster and colleagues called it "the Achilles heel" of predictive analytics in 2019.</li>
+<li><strong>Clinical usefulness</strong>: is deciding with the model better than treating everyone or no one? It is measured with <strong>net benefit</strong> and <strong>decision curves</strong> (Vickers and Elkin, 2006).</li>
+</ol>
+<h3 id="worked-example-net-benefit">Worked example: net benefit</h3>
+<p>Formula: <strong>Net benefit = TP/n − (FP/n) × [pt / (1 − pt)]</strong>, where <em>pt</em> is the probability threshold above which we would act.</p>
+<p><strong>Example</strong> (made-up data): 1,000 older people; 100 (10%) will be admitted with pneumonia this winter. A follow-up programme will be offered to anyone with predicted risk ≥ 20% (<em>pt</em> = 0.20, so <em>pt</em>/(1 − <em>pt</em>) = 0.25).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>TP</th>
+<th>FP</th>
+<th>Calculation</th>
+<th>Net benefit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Follow up no one</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td><strong>0</strong></td>
+</tr>
+<tr>
+<td>Follow up everyone</td>
+<td>100</td>
+<td>900</td>
+<td>0.100 − 0.900 × 0.25</td>
+<td><strong>−0.125</strong></td>
+</tr>
+<tr>
+<td>Use the model (flags 200)</td>
+<td>70</td>
+<td>130</td>
+<td>0.070 − 0.130 × 0.25</td>
+<td><strong>0.0375</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The model wins: it is equivalent to identifying <strong>37.5 real admissions per 1,000 people with no false positives</strong>. If at another threshold the model's net benefit fell below that of "everyone" or "no one", it would not be worth using. The sensitivity and specificity in this example (70% and 86%) can be checked with the <a href="../../calculators/sensitivity-specificity-and-predictive-value-calculator/">sensitivity, specificity and predictive values calculator</a>.</p>
+<h2 id="real-studies-and-applications">Real studies and applications</h2>
+<h3 id="advance-alert-monitor-kaiser-permanente-nejm-2020">Advance Alert Monitor (Kaiser Permanente, <em>NEJM</em> 2020)</h3>
+<p>An automated model that scores adult inpatients every hour using health record data and predicts deterioration over the next 12 hours; alerts are first reviewed by a remote team of nurses. Escobar and colleagues analysed <strong>43,949 hospitalisations</strong> in 19 hospitals with staggered implementation. In hospitals with the system, <strong>30-day mortality after an alert was 15.8% versus 20.4%</strong> (adjusted relative risk 0.84; 95% CI 0.78-0.90). It was not a randomised trial, but it was a prospective evaluation of <strong>health outcomes</strong>, which is almost never done. The model also came with a response protocol: <strong>the algorithm alone does not save lives; the pathway it triggers does</strong>.</p>
+<h3 id="composer-uc-san-diego-npj-digital-medicine-2024">COMPOSER (UC San Diego, <em>npj Digital Medicine</em> 2024)</h3>
+<p>A deep learning model that monitors more than 150 variables to anticipate sepsis in the emergency department. In a <strong>before-and-after</strong> study in two emergency departments with 6,217 septic patients, its introduction was associated with a <strong>1.9% absolute reduction in in-hospital sepsis mortality</strong> (17% relative) and better compliance with recommended care. Several authors declared commercial interests in the tool, and the before-and-after design is vulnerable to secular trends.</p>
+<h3 id="the-counter-example-pneumonia-and-asthma">The counter-example: pneumonia and asthma</h3>
+<p>In the 1990s models were trained to decide which patients with <a href="../../diseases/pneumonia/">pneumonia</a> could be treated at home. One learned that having <a href="../../diseases/asthma/">asthma</a> <strong>lowered</strong> the risk of death. The reason was real but misleading: patients with asthma were admitted straight to intensive care and, thanks to that, died less often. Caruana and colleagues used it in 2015 as an example of why it matters to be able to <strong>read</strong> what a model has learned: applied blindly, it would have sent the highest-risk patients home. The model predicted well on the data, but <strong>the prediction reflected the treatment received, not the intrinsic risk</strong>.</p>
+<h3 id="external-validation-the-sepsis-case">External validation: the sepsis case</h3>
+<p>The failure of Epic's sepsis model when validated elsewhere, discussed in <a href="../../advances/artificial-intelligence-in-epidemiology/">artificial intelligence in epidemiology</a>, shows that <a href="../../methods/internal-and-external-validity/">external validity</a> cannot be assumed: it must be demonstrated.</p>
+<h2 id="advantages-over-classical-methods">Advantages over classical methods</h2>
+<ul>
+<li><strong>Continuous updating</strong>: they calculate risk every hour, not once on admission.</li>
+<li><strong>More information</strong>: trends in vital signs, text from notes, images.</li>
+<li><strong>Automation</strong>: they do not depend on someone filling in a score.</li>
+<li>With large databases, <strong>somewhat better discrimination</strong> for some problems, although the gain over a good regression is often small (see <a href="../../ai-in-epidemiology/machine-learning-versus-classical-statistics/">machine learning versus classical statistics</a>).</li>
+</ul>
+<h2 id="limitations-biases-and-common-errors">Limitations, biases and common errors</h2>
+<ul>
+<li><strong>Overfitting and no external validation</strong>: the review of COVID-19 models by Wynants and colleagues (<em>BMJ</em>, 2020) found a high risk of bias in almost all of them.</li>
+<li><strong>Data leakage</strong>: using variables that exist only because the doctor already suspected the diagnosis (ordering a blood culture "predicts" sepsis).</li>
+<li><strong>Dataset shift</strong>: changes in population, codes or equipment degrade the model (Finlayson and colleagues, <em>NEJM</em>, 2021).</li>
+<li><strong>Self-fulfilling prophecy</strong>: once deployed, the model changes decisions and therefore the very outcomes against which it would be evaluated.</li>
+<li><strong>Alert fatigue</strong>: with low prevalence, the positive predictive value is low and staff end up ignoring the alarms.</li>
+<li><strong>Bias and inequity</strong>: if a group is under-represented or its outcome is measured less well, the model performs worse for it (see <a href="../../ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">bias, fairness and validation of algorithms</a> and <a href="../../prevention/health-inequalities/">social inequalities in health</a>).</li>
+<li><strong>Predicting is not explaining</strong>: the most heavily weighted variables are not necessarily causes or targets for intervention (see <a href="../../ai-in-epidemiology/causal-inference-and-machine-learning/">causal inference and machine learning</a>).</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: a predicted risk is a probability for a group of similar people, not an individual destiny. As with the <a href="../../methods/number-needed-to-treat/">number needed to treat</a>, what matters is how many people benefit for each person acted upon.</p>
+<h2 id="how-to-critically-read-a-prediction-model">How to critically read a prediction model</h2>
+<p>Following the domains of <strong>PROBAST+AI</strong> (<em>BMJ</em>, 2025):</p>
+<ol>
+<li><strong>Participants and data</strong>: where do they come from, what period, do they resemble my population?</li>
+<li><strong>Predictors</strong>: will they be available when the model is used, and measured in the same way?</li>
+<li><strong>Outcome</strong>: defined objectively and independently of the predictors?</li>
+<li><strong>Analysis</strong>: enough events, correct handling of missing data, no data leakage?</li>
+<li>Are <strong>discrimination and calibration</strong> reported, with 95% CIs?</li>
+<li>Is there <strong>external validation</strong> and <strong>subgroup analysis</strong>?</li>
+<li>Is <strong>clinical usefulness</strong> (net benefit) assessed and, better still, <strong>impact on outcomes</strong>?</li>
+<li>Does it follow <strong>TRIPOD+AI</strong> (see <a href="../../ai-in-epidemiology/reporting-guidelines-for-ai-studies/">reporting guidelines for AI studies</a>)?</li>
+</ol>
+<h2 id="the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</h2>
+<p>In Spain, the National Health System has long used <strong>population stratification</strong> tools such as the <strong>Adjusted Morbidity Groups (GMA)</strong>, which classify the population by disease burden to guide care for chronic conditions; they are statistical models, not AI, but they raise the same questions of calibration and equity. In the UK, QRISK3 plays a similar role for cardiovascular risk in primary care. A prediction model with a clinical purpose is a <strong>medical device</strong> (Regulation (EU) 2017/745, overseen by the AEMPS in Spain; the MHRA in the UK) and, as an AI system, <strong>high risk</strong> under the EU AI Act, with obligations on data quality, documentation, human oversight and post-market monitoring (see <a href="../../ai-in-epidemiology/regulation-and-ethics-of-ai-in-health/">regulation and ethics of AI in health</a>).</p>
+<h2 id="what-we-still-do-not-know">What we still do not know</h2>
+<ul>
+<li>How many deployed models <strong>improve outcomes</strong> in randomised trials, not just in before-and-after studies. A scoping review of randomised trials of AI in clinical practice (Han and colleagues, <em>Lancet Digital Health</em>, 2024) called for these trials to measure <strong>patient-relevant outcomes</strong>.</li>
+<li>How to <strong>recalibrate and monitor</strong> models routinely, and who is responsible for doing so.</li>
+<li>How to stop models trained in well-resourced hospitals from failing in primary care or in other countries.</li>
+</ul>
+<h2 id="exam-questions">Exam questions</h2>
+<ol>
+<li><strong>A model has an AUC of 0.85 but predicts a mean risk of 30% in a population where the event occurs in 10%. What is wrong?</strong> Calibration-in-the-large: it discriminates well but overestimates risk. It needs recalibration before use.</li>
+<li><strong>What does a decision curve compare?</strong> The net benefit of using the model against treating everyone and treating no one, across a range of probability thresholds.</li>
+<li><strong>Why did a pneumonia model learn that asthma was protective?</strong> Because patients with asthma received more intensive care and died less often: the model captured the effect of treatment, not intrinsic risk. It is a problem of confounding by indication.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Escobar GJ, Liu VX, Schuler A, Lawson B, Greene JD, Kipnis P. Automated identification of adults at risk for in-hospital clinical deterioration. <em>N Engl J Med</em>. 2020;383:1951-1960.</li>
+<li>Boussina A, Shashikumar SP, Malhotra A, et al. Impact of a deep learning sepsis prediction model on quality of care and survival. <em>npj Digit Med</em>. 2024;7:14.</li>
+<li>Caruana R, Lou Y, Gehrke J, Koch P, Sturm M, Elhadad N. Intelligible models for healthcare: predicting pneumonia risk and hospital 30-day readmission. <em>Proceedings of the 21st ACM SIGKDD Conference</em>. 2015:1721-1730.</li>
+<li>Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. <em>BMC Med</em>. 2019;17:230.</li>
+<li>Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. <em>Med Decis Making</em>. 2006;26:565-574.</li>
+<li>Finlayson SG, Subbaswamy A, Singh K, et al. The clinician and dataset shift in artificial intelligence. <em>N Engl J Med</em>. 2021;385:283-286.</li>
+<li>Wynants L, Van Calster B, Collins GS, et al. Prediction models for diagnosis and prognosis of covid-19: systematic review and critical appraisal. <em>BMJ</em>. 2020;369:m1328.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Moons KGM, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. <em>BMJ</em>. 2025;388:e082505.</li>
+<li>Han R, Acosta JN, Shakeri Z, Ioannidis JPA, Topol EJ, Rajpurkar P. Randomised controlled trials evaluating artificial intelligence in clinical practice: a scoping review. <em>Lancet Digit Health</em>. 2024;6:e367-e373.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">Bias, fairness and validation of algorithms</a></li><li><a href="../../../en/ai-in-epidemiology/reporting-guidelines-for-ai-studies/">Reporting guidelines for AI studies</a></li><li><a href="../../../en/methods/internal-and-external-validity/">Internal and external validity</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/diseases/sepsis/">Sepsis</a></li></ul></div><div class="box"><h4>In this section: AI</h4><ul><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/ai-in-epidemiology/natural-language-processing-and-health-records/">Natural language processing and health records</a></li><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li><a href="../../../en/ai-in-epidemiology/what-ai-means-for-epidemiology/">What AI means for epidemiology</a></li><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">AI for surveillance and outbreak detection</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/">AI in epidemic modelling and forecasting</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a></li><li class="all"><a href="../../../en/ai-in-epidemiology/"><b>See all 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/ai-in-epidemiology/">AI</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=4" defer></script>
+<script src="../../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

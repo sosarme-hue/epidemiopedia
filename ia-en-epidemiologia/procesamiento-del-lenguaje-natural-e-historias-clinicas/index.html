@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Procesamiento del lenguaje natural e historias clínicas · Epidemiopedia</title>
+<meta name="description" content="Buena parte de lo que sabemos de cada paciente está escrito en texto libre. Cómo el procesamiento del lenguaje natural convierte esas notas en datos para la epidemiología, qué han demostrado los estudios y qué errores hay que vigilar.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/natural-language-processing-and-health-records/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">
+<meta property="og:title" content="Procesamiento del lenguaje natural e historias clínicas · Epidemiopedia"><meta property="og:description" content="Buena parte de lo que sabemos de cada paciente está escrito en texto libre. Cómo el procesamiento del lenguaje natural convierte esas notas en datos para la epidemiología, qué han demostrado los estudios y qué errores hay que vigilar."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/", "name": "Procesamiento del lenguaje natural e historias clínicas", "description": "Buena parte de lo que sabemos de cada paciente está escrito en texto libre. Cómo el procesamiento del lenguaje natural convierte esas notas en datos para la epidemiología, qué han demostrado los estudios y qué errores hay que vigilar.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Procesamiento del lenguaje natural e historias clínicas", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/natural-language-processing-and-health-records/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>Procesamiento del lenguaje natural e historias clínicas</h1><p class="lead">Buena parte de lo que sabemos de cada paciente está escrito en texto libre. Cómo el procesamiento del lenguaje natural convierte esas notas en datos para la epidemiología, qué han demostrado los estudios y qué errores hay que vigilar.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-que-usa-pln">Cómo leer críticamente un estudio que usa PLN</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> El procesamiento del lenguaje natural (PLN) es la rama de la inteligencia artificial que permite a un ordenador «leer» texto escrito por personas, como las notas de evolución, los informes de alta o los certificados de defunción, y convertirlo en variables estructuradas.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Para identificar casos de una enfermedad que no están bien codificados, extraer factores de riesgo (tabaco, alcohol, situación social), codificar causas de muerte o diagnósticos y alimentar la vigilancia con datos más completos.</li>
+<li><strong>Ejemplo real:</strong> Una revisión sistemática (Ford y colaboradores, <em>JAMIA</em>, 2016) encontró que añadir el texto libre a los códigos diagnósticos mejoraba la detección de casos en la mayoría de los estudios analizados, sobre todo la sensibilidad.</li>
+<li><strong>Límites:</strong> El texto clínico está lleno de abreviaturas, negaciones («no fiebre») y copias de notas anteriores; un sistema que funciona en un hospital puede fallar en otro, y el uso de estos datos exige protección de la privacidad.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<p>Cuando un epidemiólogo usa la historia clínica electrónica para un estudio, casi siempre trabaja con los <strong>datos estructurados</strong>: códigos CIE-10, resultados de laboratorio, prescripciones, fechas. Pero gran parte de la información está en el <strong>texto libre</strong>: «exfumador desde hace 5 años», «vive sola, sin apoyo familiar», «se descarta tuberculosis». Los códigos solo recogen lo que alguien decidió codificar, y lo hacen con errores conocidos: infracodificación de enfermedades leves, códigos «de facturación» y diferencias entre centros. Eso introduce un <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgo de clasificación</a> que el PLN puede reducir.</p>
+<p>El PLN aplicado a la clínica ha pasado por tres generaciones:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Generación</th>
+<th>Cómo funciona</th>
+<th>Ventajas</th>
+<th>Inconvenientes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Reglas y diccionarios</strong> (años 90 a 2010)</td>
+<td>Listas de términos, expresiones regulares y reglas para negación (algoritmo NegEx)</td>
+<td>Transparente, fácil de auditar</td>
+<td>Frágil ante sinónimos, erratas y abreviaturas; mucho trabajo manual</td>
+</tr>
+<tr>
+<td><strong>Aprendizaje automático clásico</strong></td>
+<td>Un modelo aprende a clasificar frases a partir de ejemplos anotados por expertos</td>
+<td>Más flexible</td>
+<td>Necesita cientos o miles de textos anotados</td>
+</tr>
+<tr>
+<td><strong>Modelos de lenguaje</strong> (BERT desde 2018, <a href="../grandes-modelos-de-lenguaje-en-la-investigacion/">grandes modelos de lenguaje</a> desde 2022)</td>
+<td>Modelos preentrenados con enormes cantidades de texto que se adaptan a la tarea con pocos ejemplos</td>
+<td>Entienden contexto, sinónimos y negaciones mejor</td>
+<td>Opacos, caros de ejecutar, pueden inventar información</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="un-ejemplo-concreto-ejemplo-didactico-datos-inventados">Un ejemplo concreto (ejemplo didáctico, datos inventados)</h3>
+<p>Queremos estimar la prevalencia de tabaquismo activo en 10.000 pacientes de un centro de salud. El campo estructurado «fumador» solo está relleno en 6.000 historias. Un sistema de PLN lee las notas y clasifica a cada paciente como fumador, exfumador o no fumador.</p>
+<p>Para saber si podemos fiarnos, se toma una <strong>muestra de 300 historias revisada a mano</strong> (el patrón de referencia) y se construye la tabla 2×2 habitual:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Fumador según revisión manual</th>
+<th>No fumador según revisión manual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>PLN dice fumador</strong></td>
+<td>54 (a)</td>
+<td>6 (b)</td>
+</tr>
+<tr>
+<td><strong>PLN dice no fumador</strong></td>
+<td>6 (c)</td>
+<td>234 (d)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sensibilidad = a/(a+c) = 54/60 = <strong>90 %</strong></li>
+<li>Especificidad = d/(b+d) = 234/240 = <strong>97,5 %</strong></li>
+<li>Valor predictivo positivo = a/(a+b) = 54/60 = <strong>90 %</strong></li>
+</ul>
+<p>Es exactamente la lógica de <a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">sensibilidad y especificidad</a> y de los <a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">valores predictivos</a>: un algoritmo de PLN es, para el epidemiólogo, <strong>un instrumento de medida</strong> que hay que validar como cualquier otro. Puedes hacer las cuentas con la <a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">calculadora de sensibilidad, especificidad y valores predictivos</a>.</p>
+<p><strong>Cuidado con la interpretación</strong>: si el PLN se usa para buscar una enfermedad <strong>rara</strong>, su valor predictivo positivo puede caer mucho aunque la especificidad sea alta, igual que ocurre con una prueba de cribado en población de baja prevalencia.</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="identificacion-de-casos-y-fenotipos">Identificación de casos y fenotipos</h3>
+<ul>
+<li><strong>Revisión de Ford y colaboradores</strong> (<em>JAMIA</em>, 2016): analizó 67 estudios que usaron el texto de la historia clínica para identificar casos. En la gran mayoría, combinar texto y códigos mejoró la detección frente a usar solo códigos, sobre todo en sensibilidad. Los autores advirtieron de que pocos estudios validaban el método fuera del centro donde se desarrolló.</li>
+<li><strong>Red eMERGE</strong> (Estados Unidos): consorcio de biobancos que desde 2007 desarrolla «algoritmos de fenotipado» que combinan códigos, fármacos y PLN para definir casos de enfermedades (diabetes tipo 2, cataratas, hipotiroidismo) de forma reproducible entre hospitales.</li>
+</ul>
+<h3 id="plataformas-hospitalarias-cogstack-y-medcat">Plataformas hospitalarias: CogStack y MedCAT</h3>
+<p>En el King's College Hospital y el South London and Maudsley (Londres) se desarrolló <strong>CogStack</strong>, una plataforma que indexa millones de documentos clínicos, y <strong>MedCAT</strong> (Kraljevic y colaboradores, <em>Artificial Intelligence in Medicine</em>, 2021), una herramienta que reconoce conceptos médicos en el texto y los vincula a terminologías como SNOMED CT. Se usó, por ejemplo, para describir pacientes hospitalizados por <a href="../../enfermedades/covid-19/">COVID-19</a> durante la primera ola con variables que no estaban codificadas. En salud mental, el registro CRIS del South London and Maudsley usa PLN para detectar en las notas autolesiones, síntomas o consumo de sustancias, información clave para estudiar el <a href="../../enfermedades/suicidio/">suicidio</a> y la <a href="../../enfermedades/depresion-y-salud-mental/">salud mental</a> en la población.</p>
+<h3 id="codificacion-de-causas-de-muerte-y-diagnosticos">Codificación de causas de muerte y diagnósticos</h3>
+<p>Las <a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">estadísticas de mortalidad</a> dependen de traducir el texto que el médico escribe en el certificado de defunción a códigos CIE-10. Se usan desde hace años sistemas automáticos, y las competiciones CLEF eHealth (2016-2018) evaluaron métodos de PLN para codificar certificados en varias lenguas.</p>
+<h3 id="pln-en-castellano">PLN en castellano</h3>
+<p>El castellano clínico tiene recursos propios. En el marco del Plan de Impulso de las Tecnologías del Lenguaje, el Barcelona Supercomputing Center organizó tareas compartidas con textos clínicos en castellano, como <strong>MEDDOCAN</strong> (2019, anonimización de documentos clínicos), <strong>CodiEsp</strong> (2020, codificación automática con CIE-10) y <strong>CANTEMIST</strong> (2020, morfología tumoral, útil para <a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">registros de cáncer</a>), y publicó modelos de lenguaje biomédicos en castellano. En 2025 el Gobierno presentó <strong>ALIA</strong>, una familia de modelos de lenguaje públicos y abiertos en castellano y lenguas cooficiales entrenados en el MareNostrum 5.</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li><strong>Más sensibilidad</strong> para encontrar casos que nunca se codificaron.</li>
+<li><strong>Variables que no existen en campos estructurados</strong>: situación social, consumo de alcohol, gravedad de un síntoma, motivo de no vacunarse (útil para estudiar la <a href="../../vacunas/reticencia-vacunal/">reticencia vacunal</a>).</li>
+<li><strong>Rapidez</strong> en la <a href="../ia-en-la-vigilancia-y-la-deteccion-de-brotes/">vigilancia</a>: los informes de urgencias o de microbiología pueden procesarse casi en tiempo real.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Negación y temporalidad</strong>: «descartada neumonía», «antecedente de cáncer de mama en la madre» o «fumó hasta 2010» engañan a los sistemas sencillos.</li>
+<li><strong>Copiar y pegar</strong>: las notas se arrastran de una visita a otra; el mismo dato aparece repetido y puede inflar la prevalencia o fechar mal un diagnóstico.</li>
+<li><strong>Desplazamiento de los datos</strong>: cambian las plantillas, el programa informático, la terminología o la forma de escribir de los profesionales, y el rendimiento cae sin que nadie lo note.</li>
+<li><strong>Falta de validación externa</strong>: el modelo se entrena y se evalúa en el mismo hospital; en otro centro, con otras abreviaturas, funciona peor (problema de <a href="../../conceptos-y-metodos/validez-interna-y-externa/">validez externa</a>).</li>
+<li><strong>Sesgo de documentación</strong>: se escribe más sobre unos pacientes que sobre otros (quien acude más, quien tiene más enfermedades, quien habla el idioma del profesional). Lo que no está escrito no se puede extraer, y eso puede agravar <a href="../../prevencion-y-salud-publica/desigualdades-sociales-en-salud/">desigualdades</a>. Más en <a href="../sesgos-equidad-y-validacion-de-algoritmos/">sesgos, equidad y validación de algoritmos</a>.</li>
+<li><strong>Fuga de datos</strong>: si la nota que se usa para «predecir» un diagnóstico ya contiene el diagnóstico (por ejemplo, el informe de alta), el rendimiento se sobreestima.</li>
+<li><strong>Privacidad</strong>: el texto libre contiene nombres y datos muy sensibles; la anonimización automática nunca es perfecta.</li>
+</ul>
+<h2 id="como-leer-criticamente-un-estudio-que-usa-pln">Cómo leer críticamente un estudio que usa PLN</h2>
+<ol>
+<li>¿Qué <strong>patrón de referencia</strong> se usó (revisión manual por dos personas, con acuerdo medido) y en cuántos documentos?</li>
+<li>¿Se dan <strong>sensibilidad, especificidad y valores predictivos</strong>, con su <a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">intervalo de confianza</a>, y no solo una «exactitud» global?</li>
+<li>¿Se validó en <strong>otro centro o en otro periodo</strong> distinto del de desarrollo?</li>
+<li>¿Cómo se manejaron la <strong>negación</strong>, la incertidumbre y la información del familiar?</li>
+<li>¿Se analizó si el rendimiento era <strong>igual en subgrupos</strong> (edad, sexo, idioma, nivel socioeconómico)?</li>
+<li>¿Se publica el código o el algoritmo para que otros puedan reproducirlo?</li>
+<li>Si se usa un modelo comercial o un gran modelo de lenguaje, ¿se indica <strong>la versión y la fecha</strong>, y dónde se procesaron los datos?</li>
+</ol>
+<p>Las guías <strong>TRIPOD+AI</strong> (2024) y <strong>TRIPOD-LLM</strong> (2025) recogen estos puntos; se explican en <a href="../guias-para-publicar-estudios-con-ia/">guías para publicar estudios con IA</a>.</p>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<ul>
+<li><strong>Espacio Europeo de Datos Sanitarios</strong> (Reglamento (UE) 2025/327): regula el uso secundario de los datos de salud electrónicos para investigación, salud pública y estadística mediante organismos de acceso y entornos seguros de tratamiento. Su aplicación es escalonada durante los próximos años.</li>
+<li><strong>Reglamento europeo de IA</strong> (Reglamento (UE) 2024/1689): un sistema de PLN que forma parte de un producto sanitario o que influye en decisiones clínicas puede ser de <strong>alto riesgo</strong>; los usos puramente de investigación tienen un tratamiento distinto. Ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>.</li>
+<li><strong>Protección de datos</strong>: el Reglamento General de Protección de Datos y la Ley Orgánica 3/2018 (disposición adicional decimoséptima) permiten la investigación con datos seudonimizados con garantías.</li>
+<li>En España, bases como <strong>SIDIAP</strong> (atención primaria de Cataluña) y <strong>BIFAP</strong> (AEMPS) se usan desde hace años en farmacoepidemiología; el aprovechamiento sistemático del texto libre en ellas está todavía en desarrollo.</li>
+</ul>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Si los grandes modelos de lenguaje mantienen su rendimiento <strong>en castellano clínico real</strong>, con abreviaturas locales, y no solo en textos de ejemplo.</li>
+<li>Cómo <strong>vigilar el rendimiento</strong> de los algoritmos una vez implantados, igual que se vigila un sistema de <a href="../../vigilancia-y-control/vigilancia-epidemiologica/">vigilancia epidemiológica</a>.</li>
+<li>Si las variables extraídas por PLN cambian realmente las estimaciones de <a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">incidencia y prevalencia</a> o las asociaciones que usamos para decidir.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<p><strong>1. Un algoritmo de PLN identifica casos de insuficiencia cardiaca con una especificidad del 98 %. ¿Basta este dato para usarlo en un estudio de prevalencia?</strong>
+No. Hace falta conocer también la sensibilidad y, sobre todo, el valor predictivo positivo en la población concreta: con una prevalencia baja, incluso un 2 % de falsos positivos puede suponer una parte importante de los «casos».</p>
+<p><strong>2. ¿Qué error se comete si el texto usado para predecir un diagnóstico incluye el informe de alta donde ya figura ese diagnóstico?</strong>
+Fuga de datos (<em>data leakage</em>): el modelo «ve» la respuesta y su rendimiento se sobreestima; en la práctica real fallará.</p>
+<p><strong>3. ¿Por qué un algoritmo validado en un hospital puede funcionar peor en otro?</strong>
+Por falta de validez externa y desplazamiento de los datos: cambian las plantillas, las abreviaturas, la población atendida y la forma de documentar.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Ford E, Carroll JA, Smith HE, Scott D, Cassell JA. Extracting information from the text of electronic medical records to improve case detection: a systematic review. <em>J Am Med Inform Assoc</em>. 2016;23(5):1007-1015.</li>
+<li>Kraljevic Z, Searle T, Shek A, et al. Multi-domain clinical natural language processing with MedCAT: the Medical Concept Annotation Toolkit. <em>Artif Intell Med</em>. 2021;117:102083.</li>
+<li>Miranda-Escalada A, Gonzalez-Agirre A, Armengol-Estapé J, Krallinger M. Overview of automatic clinical coding: annotations, guidelines, and solutions for non-English clinical cases at CodiEsp track of CLEF eHealth 2020. <em>CLEF Working Notes</em>. 2020.</li>
+<li>Gallifant J, Afshar M, Ameen S, et al. The TRIPOD-LLM reporting guideline for studies using large language models. <em>Nat Med</em>. 2025;31(1):60-69.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Reglamento (UE) 2025/327 del Parlamento Europeo y del Consejo, de 11 de febrero de 2025, relativo al Espacio Europeo de Datos de Salud. <em>Diario Oficial de la Unión Europea</em>. 2025.</li>
+<li>Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, de inteligencia artificial. <em>Diario Oficial de la Unión Europea</em>. 2024.</li>
+<li>Barcelona Supercomputing Center. <a href="https://www.bsc.es/" rel="noopener">ALIA, la primera infraestructura pública, abierta y multilingüe de IA en Europa</a>. 2025.</li>
+<li>Organización Mundial de la Salud. <em>Ethics and governance of artificial intelligence for health: guidance on large multi-modal models</em>. Ginebra: OMS; 2024.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li><a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">Sensibilidad y especificidad</a></li><li><a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">Sesgos en epidemiología</a></li><li><a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">Registros de cáncer y de mortalidad</a></li><li><a href="../../ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/">Sesgos, equidad y validación de algoritmos</a></li><li><a href="../../guias-y-recursos/fuentes-de-datos-abiertos-de-salud/">Fuentes de datos abiertos de salud</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li><li><a href="../../ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

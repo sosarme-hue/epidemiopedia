@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sesgos, equidad y validación de algoritmos · Epidemiopedia</title>
+<meta name="description" content="Un algoritmo hereda los sesgos de sus datos y puede fallar en un hospital distinto del que lo vio nacer. De dónde vienen los sesgos algorítmicos, cómo se mide la equidad, por qué la validación externa es imprescindible y qué enseñan los casos de Obermeyer o el modelo de sepsis de Epic.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/">
+<meta property="og:title" content="Sesgos, equidad y validación de algoritmos · Epidemiopedia"><meta property="og:description" content="Un algoritmo hereda los sesgos de sus datos y puede fallar en un hospital distinto del que lo vio nacer. De dónde vienen los sesgos algorítmicos, cómo se mide la equidad, por qué la validación externa es imprescindible y qué enseñan los casos de Obermeyer o el modelo de sepsis de Epic."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/", "name": "Sesgos, equidad y validación de algoritmos", "description": "Un algoritmo hereda los sesgos de sus datos y puede fallar en un hospital distinto del que lo vio nacer. De dónde vienen los sesgos algorítmicos, cómo se mide la equidad, por qué la validación externa es imprescindible y qué enseñan los casos de Obermeyer o el modelo de sepsis de Epic.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Sesgos, equidad y validación de algoritmos", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>Sesgos, equidad y validación de algoritmos</h1><p class="lead">Un algoritmo hereda los sesgos de sus datos y puede fallar en un hospital distinto del que lo vio nacer. De dónde vienen los sesgos algorítmicos, cómo se mide la equidad, por qué la validación externa es imprescindible y qué enseñan los casos de Obermeyer o el modelo de sepsis de Epic.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-que-usa-ia">Cómo leer críticamente un estudio que usa IA</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> El estudio de los errores sistemáticos de los algoritmos (sesgos), de si esos errores recaen más sobre unos grupos que sobre otros (equidad) y de si el modelo sigue funcionando fuera de los datos con los que se construyó (validación).</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Para decidir si un modelo predictivo o un sistema de IA se puede usar en una población concreta sin empeorar las desigualdades. Son los viejos conceptos de <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgo</a> y <a href="../../conceptos-y-metodos/validez-interna-y-externa/">validez externa</a> aplicados a herramientas nuevas.</li>
+<li><strong>Ejemplo real:</strong> Un algoritmo usado en Estados Unidos para unos 200 millones de personas infravaloraba la necesidad de atención de los pacientes negros porque predecía el <strong>gasto sanitario</strong>, no la enfermedad (Obermeyer y cols., <em>Science</em>, 2019).</li>
+<li><strong>Límites:</strong> No existe una definición única de equidad: varias métricas razonables son matemáticamente incompatibles entre sí, y quitar la variable «raza» o «sexo» no elimina el sesgo.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<h3 id="de-donde-vienen-los-sesgos-de-un-algoritmo">De dónde vienen los sesgos de un algoritmo</h3>
+<p>Un algoritmo no tiene prejuicios propios: aprende las regularidades de sus datos, incluidas las injustas. Para un epidemiólogo, los sesgos algorítmicos son variantes de los de siempre:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Origen</th>
+<th>Qué ocurre</th>
+<th>Equivalente clásico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Datos de entrenamiento poco representativos</strong></td>
+<td>Hay pocas mujeres, personas mayores o de piel oscura; el modelo aprende peor sus patrones</td>
+<td>Sesgo de selección</td>
+</tr>
+<tr>
+<td><strong>Etiqueta o variable sustituta</strong></td>
+<td>Se predice algo medible (gasto, diagnóstico registrado) en lugar de lo que importa (enfermedad)</td>
+<td>Sesgo de medición o de clasificación</td>
+</tr>
+<tr>
+<td><strong>Etiquetas que ya reflejan desigualdad</strong></td>
+<td>Si un grupo se diagnostica menos, el modelo aprende que enferma menos</td>
+<td>Sesgo de detección</td>
+</tr>
+<tr>
+<td><strong>Diferente calidad de los datos</strong></td>
+<td>Historias más incompletas en personas con menos acceso a la sanidad</td>
+<td>Error de medida diferencial</td>
+</tr>
+<tr>
+<td><strong>Despliegue</strong></td>
+<td>El modelo se usa en otra población, otra época u otro hospital</td>
+<td>Falta de validez externa</td>
+</tr>
+<tr>
+<td><strong>Uso humano</strong></td>
+<td>Los profesionales confían más o menos en la máquina según el paciente</td>
+<td>Sesgo de automatización</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="que-significa-que-un-algoritmo-sea-equitativo">Qué significa que un algoritmo sea «equitativo»</h3>
+<p>Hay varias definiciones formales de equidad (<em>fairness</em>), y cada una protege algo distinto:</p>
+<ul>
+<li><strong>Paridad de resultados</strong>: el algoritmo marca como positivas a la misma proporción de personas en cada grupo.</li>
+<li><strong>Igualdad de oportunidades</strong>: la <strong>sensibilidad</strong> es la misma en todos los grupos (ningún grupo pierde más casos).</li>
+<li><strong>Igualdad de errores</strong> (<em>equalised odds</em>): sensibilidad y especificidad iguales en todos los grupos.</li>
+<li><strong>Calibración por grupos</strong>: una puntuación de riesgo del 20 % significa un 20 % de riesgo real en cada grupo.</li>
+</ul>
+<p><strong>Ejemplo</strong> (inventado): un algoritmo tiene sensibilidad del 80 % y especificidad del 90 % en dos grupos de 1.000 personas. En el grupo A la prevalencia es del 10 %: detecta 80 de 100 enfermos y da 90 falsos positivos entre 900 sanos; VPP = 80 / 170 ≈ 47 %. En el grupo B la prevalencia es del 30 %: detecta 240 de 300 y da 70 falsos positivos entre 700 sanos; VPP = 240 / 310 ≈ 77 %. El algoritmo cumple la igualdad de errores, pero un positivo <strong>no significa lo mismo</strong> en los dos grupos. Cuando la prevalencia difiere, es imposible cumplir a la vez igualdad de errores y calibración, salvo con un modelo perfecto (Kleinberg y cols., 2016; Chouldechova, 2017). Elegir qué métrica priorizar es una <strong>decisión ética y de salud pública</strong>, no técnica (ver <a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">valores predictivos y teorema de Bayes</a>).</p>
+<h3 id="como-se-valida-un-modelo">Cómo se valida un modelo</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Nivel</th>
+<th>Qué se hace</th>
+<th>Qué demuestra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Validación interna</strong></td>
+<td>Validación cruzada o <em>bootstrap</em> en los mismos datos</td>
+<td>Que el modelo no está muy sobreajustado</td>
+</tr>
+<tr>
+<td><strong>Validación temporal</strong></td>
+<td>Se prueba con pacientes posteriores del mismo centro</td>
+<td>Que resiste cambios en el tiempo</td>
+</tr>
+<tr>
+<td><strong>Validación externa</strong></td>
+<td>Se prueba en otros centros, regiones o países</td>
+<td>Que es transportable</td>
+</tr>
+<tr>
+<td><strong>Evaluación de impacto</strong></td>
+<td>Ensayo o estudio prospectivo con el modelo en uso</td>
+<td>Que mejora decisiones y resultados de salud</td>
+</tr>
+<tr>
+<td><strong>Vigilancia tras la implantación</strong></td>
+<td>Auditorías periódicas de rendimiento y equidad</td>
+<td>Que no se degrada con el tiempo</td>
+</tr>
+</tbody>
+</table></div>
+<p>En cada nivel deben informarse la <strong>discriminación</strong> (área bajo la curva ROC o estadístico C), la <strong>calibración</strong> (si las probabilidades predichas coinciden con las observadas) y la <strong>utilidad clínica</strong> (por ejemplo, el beneficio neto), siempre por subgrupos (Collins y cols., <em>BMJ</em>, 2024). La calibración es el «talón de Aquiles» de los modelos predictivos: un modelo puede ordenar bien a los pacientes y aun así sobrestimar sistemáticamente su riesgo (ver <a href="../modelos-predictivos-de-riesgo-con-ia/">modelos predictivos de riesgo con IA</a>).</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<ul>
+<li><strong>El gasto como sustituto de la enfermedad</strong> (Obermeyer y cols., <em>Science</em>, 2019): con la misma puntuación de riesgo, los pacientes negros estaban más enfermos que los blancos, porque históricamente se gastaba menos en ellos. Al cambiar la variable a predecir por indicadores de salud, la proporción de pacientes negros seleccionados para el programa de atención aumentaba de forma sustancial. Es un ejemplo de manual de cómo las <a href="../../prevencion-y-salud-publica/desigualdades-sociales-en-salud/">desigualdades sociales en salud</a> entran en el algoritmo a través de la variable resultado.</li>
+<li><strong>Infradiagnóstico en radiografías de tórax</strong> (Seyyed-Kalantari y cols., <em>Nat Med</em>, 2021): clasificadores entrenados con tres grandes bancos públicos de radiografías etiquetaban como sanas con más frecuencia a pacientes de grupos desfavorecidos (mujeres, pacientes negros e hispanos, con seguro público), y el problema era mayor en la intersección de varios grupos.</li>
+<li><strong>La IA reconoce la raza en las imágenes</strong> (Gichoya y cols., <em>Lancet Digit Health</em>, 2022): los modelos predecían la raza autodeclarada a partir de radiografías con gran exactitud, aunque los radiólogos no saben hacerlo. Eliminar la variable no basta: el modelo puede reconstruirla.</li>
+<li><strong>Modelo de sepsis de Epic</strong> (Wong y cols., <em>JAMA Intern Med</em>, 2021): en la validación externa en Michigan, su discriminación fue muy inferior a la anunciada por el fabricante y no detectó unos dos tercios de los casos de <a href="../../enfermedades/sepsis/">sepsis</a>, mientras generaba muchas alertas.</li>
+<li><strong>Modelos de COVID-19</strong>: una revisión sistemática viva (Wynants y cols., <em>BMJ</em>, 2020 y actualizaciones) encontró cientos de modelos de diagnóstico y pronóstico de <a href="../../enfermedades/covid-19/">COVID-19</a>, casi todos con alto riesgo de sesgo: muestras pequeñas, sobreajuste y escasa validación externa.</li>
+<li><strong>Un precedente sin IA</strong>: los pulsioxímetros sobrestiman la saturación de oxígeno en personas de piel oscura, y la hipoxemia oculta era unas tres veces más frecuente en pacientes negros que en blancos (Sjoding y cols., <em>NEJM</em>, 2020). Cualquier dispositivo o algoritmo debe evaluarse por subgrupos.</li>
+</ul>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<p>La IA no inventó el sesgo: las escalas clínicas tradicionales y el juicio humano también son desiguales. Lo nuevo es que un algoritmo se puede <strong>auditar de forma sistemática</strong>: se puede medir su rendimiento en cada grupo, simular el efecto de cambiar el umbral y corregirlo. Bien usadas, las métricas de equidad obligan a hacer explícitas decisiones que antes quedaban ocultas.</p>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Sobreajuste</strong>: el modelo memoriza el ruido de los datos de entrenamiento y rinde mal en datos nuevos; es más probable con muchas variables y pocos eventos.</li>
+<li><strong>Fuga de datos</strong> (<em>data leakage</em>): información del resultado se cuela en los predictores (por ejemplo, una prueba pedida porque ya se sospechaba el diagnóstico) o el mismo paciente aparece en los datos de entrenamiento y de prueba.</li>
+<li><strong>Confundir validación interna con externa</strong>: dividir al azar una base de datos de un hospital no demuestra que el modelo funcione en otro.</li>
+<li><strong>Desplazamiento de los datos</strong> (<em>dataset shift</em>): cambian la población, los códigos diagnósticos, los aparatos o las prácticas clínicas, y el modelo se degrada sin avisar. Le ocurrió a Google Flu Trends con la <a href="../../enfermedades/gripe/">gripe</a>.</li>
+<li><strong>Métricas globales que ocultan subgrupos</strong>: un área bajo la curva de 0,85 puede esconder un rendimiento pobre en mujeres o en personas mayores.</li>
+<li><strong>Quitar la variable sensible</strong>: no elimina el sesgo si otras variables (código postal, tipo de seguro) actúan como sustitutos.</li>
+<li><strong>Tamaño muestral insuficiente</strong>: para desarrollar y validar un modelo hacen falta suficientes eventos en cada subgrupo (ver <a href="../../calculadoras/calculadora-de-tamano-muestral/">calculadora de tamaño muestral</a>).</li>
+</ul>
+<h2 id="como-leer-criticamente-un-estudio-que-usa-ia">Cómo leer críticamente un estudio que usa IA</h2>
+<ol>
+<li>¿De dónde salen los datos, a quién representan y a quién dejan fuera?</li>
+<li>¿Qué se predice exactamente? ¿Es la variable que importa o un sustituto?</li>
+<li>¿Se separaron pacientes (no solo registros) entre entrenamiento y prueba? ¿Hay riesgo de fuga de datos?</li>
+<li>¿Hay <strong>validación externa</strong> en otra población o época?</li>
+<li>¿Se informan discriminación <strong>y calibración</strong>, también por sexo, edad, etnia y nivel socioeconómico?</li>
+<li>¿Se justificó el tamaño muestral?</li>
+<li>¿Se evaluó el riesgo de sesgo con <strong>PROBAST+AI</strong> y se siguió <strong>TRIPOD+AI</strong> (ver <a href="../guias-para-publicar-estudios-con-ia/">guías para publicar estudios con IA</a>)?</li>
+<li>¿Hay un plan de vigilancia tras la implantación?</li>
+</ol>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<p>El <strong>Reglamento europeo de IA</strong> (Reglamento (UE) 2024/1689) exige a los sistemas de alto riesgo, entre ellos la mayoría de los sanitarios, una <strong>gobernanza de datos</strong> que examine los posibles sesgos de los conjuntos de entrenamiento, validación y prueba, y permite tratar categorías especiales de datos con el fin estricto de detectarlos y corregirlos; también obliga a la vigilancia tras la comercialización. El <strong>Espacio Europeo de Datos Sanitarios</strong> (Reglamento (UE) 2025/327) facilitará, desde 2029, el uso secundario de datos de salud de varios países para entrenar y validar algoritmos con poblaciones más diversas (ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>).</p>
+<p>En el plano científico, la iniciativa internacional <strong>STANDING Together</strong> publicó en 2024 recomendaciones para documentar la diversidad de los conjuntos de datos sanitarios, y la herramienta <strong>PROBAST+AI</strong> (<em>BMJ</em>, 2025) incorpora preguntas específicas sobre equidad. En España, las bases de datos de atención primaria y los registros autonómicos permiten validar modelos en población local, pero recogen mal variables como la etnia o la clase social, lo que limita las auditorías de equidad.</p>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Qué métrica de equidad es preferible en cada uso sanitario, y quién debe decidirlo.</li>
+<li>Cómo vigilar de forma rutinaria el rendimiento de los algoritmos ya implantados, como se hace con los medicamentos.</li>
+<li>Cómo validar modelos que se actualizan continuamente.</li>
+<li>Si los métodos para «corregir» el sesgo mejoran los resultados de salud reales o solo las métricas.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<ol>
+<li><strong>Un modelo de riesgo cardiovascular tiene un área bajo la curva de 0,82 en validación cruzada. ¿Está listo para usarse en otro país?</strong> No: la validación cruzada es interna. Hace falta validación externa, con calibración, en la población de destino, y probablemente una recalibración.</li>
+<li><strong>¿Por qué el algoritmo estudiado por Obermeyer discriminaba a los pacientes negros si no usaba la raza como variable?</strong> Porque predecía el gasto sanitario, que era menor en ellos por desigualdades de acceso; la variable sustituta llevaba el sesgo.</li>
+<li><strong>Un algoritmo tiene la misma sensibilidad y especificidad en dos grupos con distinta prevalencia. ¿Tendrá el mismo VPP?</strong> No. El VPP será menor en el grupo con menor prevalencia.</li>
+</ol>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Obermeyer Z, Powers B, Vogeli C, Mullainathan S. Dissecting racial bias in an algorithm used to manage the health of populations. <em>Science</em>. 2019;366:447-453.</li>
+<li>Seyyed-Kalantari L, Zhang H, McDermott MBA, Chen IY, Ghassemi M. Underdiagnosis bias of artificial intelligence algorithms applied to chest radiographs in under-served patient populations. <em>Nat Med</em>. 2021;27:2176-2182.</li>
+<li>Gichoya JW, Banerjee I, Bhimireddy AR, et al. AI recognition of patient race in medical imaging: a modelling study. <em>Lancet Digit Health</em>. 2022;4:e406-e414.</li>
+<li>Wong A, Otles E, Donnelly JP, et al. External validation of a widely implemented proprietary sepsis prediction model in hospitalized patients. <em>JAMA Intern Med</em>. 2021;181:1065-1070.</li>
+<li>Wynants L, Van Calster B, Collins GS, et al. Prediction models for diagnosis and prognosis of covid-19: systematic review and critical appraisal. <em>BMJ</em>. 2020;369:m1328.</li>
+<li>Sjoding MW, Dickson RP, Iwashyna TJ, Gay SE, Valley TS. Racial bias in pulse oximetry measurement. <em>N Engl J Med</em>. 2020;383:2477-2478.</li>
+<li>Collins GS, Dhiman P, Ma J, et al. Evaluation of clinical prediction models (part 1): from development to external validation. <em>BMJ</em>. 2024;384:e074819.</li>
+<li>Moons KGM, Damen JAA, Kaul T, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. <em>BMJ</em>. 2025;388:e082505.</li>
+<li>STANDING Together collaboration. Tackling algorithmic bias and promoting transparency in health datasets: the STANDING Together consensus recommendations. 2024.</li>
+<li>Kleinberg J, Mullainathan S, Raghavan M. Inherent trade-offs in the fair determination of risk scores. arXiv. 2016.</li>
+<li>Reglamento (UE) 2024/1689 de inteligencia artificial (artículo 10, datos y gobernanza de datos). <em>Diario Oficial de la Unión Europea</em>.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">Sesgos en epidemiología</a></li><li><a href="../../conceptos-y-metodos/validez-interna-y-externa/">Validez interna y externa</a></li><li><a href="../../prevencion-y-salud-publica/desigualdades-sociales-en-salud/">Desigualdades sociales en salud</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/guias-para-publicar-estudios-con-ia/">Guías para publicar estudios con IA</a></li><li><a href="../../ia-en-epidemiologia/regulacion-y-etica-de-la-ia-en-salud/">Regulación y ética de la IA en salud</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/guias-para-publicar-estudios-con-ia/">Guías para publicar estudios con IA</a></li><li><a href="../../ia-en-epidemiologia/regulacion-y-etica-de-la-ia-en-salud/">Regulación y ética de la IA en salud</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

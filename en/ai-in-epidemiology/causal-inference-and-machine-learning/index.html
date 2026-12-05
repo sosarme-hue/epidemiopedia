@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Causal inference and machine learning · Epidemiopedia</title>
+<meta name="description" content="Predicting is not the same as knowing what would happen if we intervened. How machine learning and causal inference are combined (target trial, propensity scores, TMLE, double machine learning, causal forests), with a worked example and the traps to avoid.">
+<link rel="canonical" href="https://epidemiopedia.com/en/ai-in-epidemiology/causal-inference-and-machine-learning/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/causal-inference-and-machine-learning/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">
+<meta property="og:title" content="Causal inference and machine learning · Epidemiopedia"><meta property="og:description" content="Predicting is not the same as knowing what would happen if we intervened. How machine learning and causal inference are combined (target trial, propensity scores, TMLE, double machine learning, causal forests), with a worked example and the traps to avoid."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/ai-in-epidemiology/causal-inference-and-machine-learning/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/ai-in-epidemiology/causal-inference-and-machine-learning/#page", "url": "https://epidemiopedia.com/en/ai-in-epidemiology/causal-inference-and-machine-learning/", "name": "Causal inference and machine learning", "description": "Predicting is not the same as knowing what would happen if we intervened. How machine learning and causal inference are combined (target trial, propensity scores, TMLE, double machine learning, causal forests), with a worked example and the traps to avoid.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Causal inference and machine learning", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li><li><a href="../../../en/ai-in-epidemiology/">AI</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/ai-in-epidemiology/">AI</a></nav><span class="eyebrow">AI</span><h1>Causal inference and machine learning</h1><p class="lead">Predicting is not the same as knowing what would happen if we intervened. How machine learning and causal inference are combined (target trial, propensity scores, TMLE, double machine learning, causal forests), with a worked example and the traps to avoid.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-and-how-it-works">What it is and how it works</a></li><li><a href="#real-studies-and-applications">Real studies and applications</a></li><li><a href="#advantages-over-classical-methods">Advantages over classical methods</a></li><li><a href="#limitations-biases-and-common-errors">Limitations, biases and common errors</a></li><li><a href="#how-to-critically-read-a-causal-study-using-machine-learning">How to critically read a causal study using machine learning</a></li><li><a href="#the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</a></li><li><a href="#what-we-still-do-not-know">What we still do not know</a></li><li><a href="#exam-questions">Exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> Using machine learning algorithms <strong>within an explicit causal framework</strong> (a well-defined question, a causal diagram, a target trial) to estimate what would happen if we intervened: vaccinating, treating, changing a policy. The algorithm helps adjust for many confounders or look for different effects in subgroups; <strong>it does not decide what is a cause</strong>.</li>
+<li><strong>What it is for in epidemiology:</strong> Estimating the effects of interventions with massive observational data (health records, registries), using methods such as propensity scores fitted with machine learning, targeted maximum likelihood estimation (TMLE), double machine learning and causal forests.</li>
+<li><strong>Real-world example:</strong> In Israel, a study that emulated a trial with almost 600,000 matched pairs of vaccinated and unvaccinated people estimated that the BNT162b2 vaccine was 92% effective against documented SARS-CoV-2 infection (<em>NEJM</em>, 2021), consistent with the randomised trial.</li>
+<li><strong>Limitations:</strong> No algorithm corrects <strong>unmeasured confounding</strong>; flexible methods can give misleading confidence intervals if misused, and "personalised" effects are usually exploratory.</li>
+</ul></aside>
+<h2 id="what-it-is-and-how-it-works">What it is and how it works</h2>
+<h3 id="three-different-tasks">Three different tasks</h3>
+<p>In 2019 Miguel Hernán and colleagues proposed classifying data science tasks in health into three:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Question</th>
+<th>Example</th>
+<th>What is needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Description</strong></td>
+<td>What is there?</td>
+<td>Influenza incidence by age</td>
+<td>Good data and measures of frequency</td>
+</tr>
+<tr>
+<td><strong>Prediction</strong></td>
+<td>What will happen?</td>
+<td>Each person's risk of admission</td>
+<td>Stable associations; validation</td>
+</tr>
+<tr>
+<td><strong>Counterfactual prediction</strong> (causal)</td>
+<td>What would happen if…?</td>
+<td>Admissions averted if everyone were vaccinated</td>
+<td>Expert knowledge of causes, as well as data</td>
+</tr>
+</tbody>
+</table></div>
+<p>Machine learning excels at the second task. The third needs something data alone cannot provide: <strong>assumptions about the causal structure</strong> (which variables are confounders, which mediators, which colliders). An algorithm that predicts admission very well may use variables that are consequences of treatment or markers of <a href="../../methods/confounding-and-effect-modification/">confounding</a>, which is why <strong>its "important variables" are not targets for intervention</strong>. Remember the model that learned asthma protected against death from pneumonia (see <a href="../../ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a>).</p>
+<h3 id="the-framework-the-target-trial">The framework: the target trial</h3>
+<p>In 2016 Hernán and Robins proposed starting any causal analysis of observational data (from <a href="../../methods/cohort-studies/">cohorts</a>, for example) by describing the <strong>target trial</strong>: the ideal <a href="../../methods/randomised-controlled-trials/">randomised trial</a> we would like to run (eligibility criteria, strategies compared, assignment, start of follow-up, outcome, causal contrast) and then <strong>emulating</strong> it with the data available. This avoids classic errors such as immortal time bias. In 2025 the <strong>TARGET</strong> guideline (<em>BMJ</em> and <em>JAMA</em>) was published for reporting such studies.</p>
+<p>Only within that framework does machine learning come in, as a tool to estimate the pieces of the analysis.</p>
+<h3 id="where-machine-learning-helps">Where machine learning helps</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What it does</th>
+<th>Role of machine learning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Propensity score</strong></td>
+<td>Probability of receiving the exposure given the confounders; used for matching or weighting</td>
+<td>Estimating that probability without assuming linear relationships</td>
+</tr>
+<tr>
+<td><strong>TMLE</strong> (van der Laan and Rubin, 2006)</td>
+<td>Combines an outcome model and an exposure model and corrects the first with the second</td>
+<td>Both models are fitted with <em>Super Learner</em>, a combination of algorithms</td>
+</tr>
+<tr>
+<td><strong>Double machine learning</strong> (Chernozhukov and colleagues, 2018)</td>
+<td>Removes from exposure and outcome what the confounders explain and estimates the effect from what is left</td>
+<td>Both fits can use any algorithm, with sample splitting</td>
+</tr>
+<tr>
+<td><strong>Causal forests</strong> (Wager and Athey, 2018)</td>
+<td>Look for how the effect varies between people (heterogeneous effects)</td>
+<td>Trees adapted to estimate differences in effect, not in risk</td>
+</tr>
+</tbody>
+</table></div>
+<p>TMLE and double machine learning are <strong>"doubly robust"</strong>: the effect is correct if at least one of the two models (exposure or outcome) is correctly specified, and they allow valid confidence intervals even when flexible algorithms are used.</p>
+<h3 id="worked-example-weighting-to-compare-like-with-like">Worked example: weighting to compare like with like</h3>
+<p><strong>Example</strong> (made-up data): we want to know whether influenza vaccine reduces admissions in older people. There are 2,000 people: 1,000 robust and 1,000 frail. Robust people get vaccinated more often (80%) than frail people (20%).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Vaccinated</th>
+<th>Risk of admission</th>
+<th>Unvaccinated</th>
+<th>Risk of admission</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Robust</td>
+<td>800</td>
+<td>2% (16)</td>
+<td>200</td>
+<td>4% (8)</td>
+</tr>
+<tr>
+<td>Frail</td>
+<td>200</td>
+<td>10% (20)</td>
+<td>800</td>
+<td>20% (160)</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>Crude analysis:</strong> vaccinated 36/1,000 = 3.6%; unvaccinated 168/1,000 = 16.8%. <a href="../../methods/relative-risk/">Relative risk</a> = 3.6/16.8 = <strong>0.21</strong>: the vaccine would appear to prevent 79% of admissions.</li>
+<li><strong>Within each stratum</strong>, the RR is 2/4 = 0.5 and 10/20 = 0.5. Frailty confounds: frail people are vaccinated less and fall ill more.</li>
+<li><strong>Inverse probability weighting:</strong> the probability of vaccination is 0.8 in robust people and 0.2 in frail people. Each vaccinated robust person counts 1/0.8 = 1.25; each vaccinated frail person, 1/0.2 = 5. So the vaccinated "represent" 800 × 1.25 = 1,000 robust and 200 × 5 = 1,000 frail people. Weighted risk with vaccine = (1,000 × 0.02 + 1,000 × 0.10) / 2,000 = <strong>6%</strong>. Likewise for the unvaccinated (weights 1/0.2 = 5 and 1/0.8 = 1.25): (1,000 × 0.04 + 1,000 × 0.20) / 2,000 = <strong>12%</strong>.</li>
+<li><strong>Adjusted RR = 6/12 = 0.5</strong>: the vaccine halves admissions; it does not prevent 79% of them.</li>
+</ol>
+<p>With two strata a table is enough. With 300 potential confounders from the health record (diagnoses, drugs, visits, blood tests), the propensity has to be <strong>estimated with a model</strong>, and that is where machine learning is useful. But if frailty <strong>is not recorded</strong>, no algorithm will adjust for it.</p>
+<h2 id="real-studies-and-applications">Real studies and applications</h2>
+<h3 id="vaccine-effectiveness-with-massive-data-israel-2021">Vaccine effectiveness with massive data (Israel, 2021)</h3>
+<p>Dagan and colleagues used data from the Clalit health service to emulate a trial of the BNT162b2 COVID-19 vaccine: <strong>596,618 vaccinated people matched to the same number of unvaccinated people</strong> on many characteristics. Estimated <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">effectiveness</a> from 7 days after the second dose was <strong>92% against documented infection, 94% against symptomatic illness and 87% against hospitalisation</strong> (<em>NEJM</em>, 2021), consistent with the randomised trial. It did not use complex algorithms, but it shows the framework into which machine learning fits: a well-defined question, matching on many variables and comparison with a trial.</p>
+<h3 id="heterogeneous-effects-who-benefits-most">Heterogeneous effects: who benefits most?</h3>
+<p>Several groups have applied causal machine learning methods to completed trials to look for who benefits most from an intervention. For example, Duan and colleagues (2019) used causal forests on the SPRINT trial of intensive <a href="../../diseases/high-blood-pressure/">blood pressure</a> control to predict individual benefit. Such results are <strong>hypothesis-generating</strong>: searching for subgroups in many places multiplies false findings, and almost none has been confirmed in a new trial.</p>
+<h3 id="the-picture-in-2024">The picture in 2024</h3>
+<p>The review by Feuerriegel and colleagues (<em>Nature Medicine</em>, 2024) on causal machine learning in medicine concludes that these methods are promising for personalising treatment, but that using them requires <strong>explicit causal assumptions</strong>, checks of positivity and careful validation, and that there are still few applications with proven impact.</p>
+<h2 id="advantages-over-classical-methods">Advantages over classical methods</h2>
+<ul>
+<li><strong>Less risk of misspecifying</strong> the relationship between confounders and exposure or outcome (see <a href="../../ai-in-epidemiology/machine-learning-versus-classical-statistics/">machine learning versus classical statistics</a>).</li>
+<li>Handling <strong>many confounders</strong> (hundreds of health record variables).</li>
+<li><strong>Double robustness</strong> (TMLE, double machine learning) with valid confidence intervals.</li>
+<li>Tools to explore <strong>heterogeneous effects</strong> in a more disciplined way than traditional subgroup analysis.</li>
+</ul>
+<h2 id="limitations-biases-and-common-errors">Limitations, biases and common errors</h2>
+<ul>
+<li><strong>Unmeasured confounding:</strong> the central problem of observational epidemiology is still there. Algorithms adjust better for what has been measured, nothing more.</li>
+<li><strong>Adjusting for the wrong things:</strong> putting in every available variable includes mediators and colliders and introduces <a href="../../methods/bias-in-epidemiology/">bias</a>. Variable selection should be guided by a causal diagram, not by predictive power.</li>
+<li><strong>Lack of positivity:</strong> if in some group nobody (or everybody) receives the exposure, there is no one to compare with; extreme weights give it away.</li>
+<li><strong>Design biases</strong> the algorithm cannot see: immortal time, misaligned start of follow-up, prevalent users.</li>
+<li><strong>Invalid inference</strong> if flexible algorithms are used without sample splitting or correction.</li>
+<li><strong>Confusing explainability with causality:</strong> SHAP values and other "explainable AI" methods describe the model, not the world.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: a study headlined "machine learning identifies the causes of…" has almost always found <strong>predictors</strong>. To talk about causes we need a design and assumptions that <a href="../../methods/correlation-is-not-causation/">correlation</a> does not provide, as the <a href="../../methods/causation-and-the-bradford-hill-criteria/">Bradford Hill criteria</a> remind us.</p>
+<h2 id="how-to-critically-read-a-causal-study-using-machine-learning">How to critically read a causal study using machine learning</h2>
+<ol>
+<li>Is there a <strong>precise causal question</strong> (intervention, comparator, population, outcome, time horizon)?</li>
+<li>Is the <strong>target trial</strong> described, and how is it emulated? Does it follow the <strong>TARGET</strong> guideline?</li>
+<li>Is there a <strong>causal diagram</strong> justifying the confounders chosen?</li>
+<li>Is <strong>positivity</strong> checked (distribution of the propensity score, extreme weights)?</li>
+<li>Is an estimator with <strong>valid inference</strong> used (TMLE, double machine learning with sample splitting)?</li>
+<li>Are there <strong>sensitivity analyses</strong> for unmeasured confounding (for example, the E-value)?</li>
+<li>Are results compared with <strong>existing trials</strong> or negative controls?</li>
+<li>If heterogeneous effects are sought, are they <strong>validated</strong> in other data?</li>
+</ol>
+<h2 id="the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</h2>
+<p>Population primary care databases such as <strong>BIFAP</strong> (AEMPS) and <strong>SIDIAP</strong> (Catalonia) are increasingly used to emulate trials in pharmacoepidemiology, as are UK databases such as CPRD and OpenSAFELY. The European <strong>DARWIN EU</strong> network, coordinated by the European Medicines Agency since 2022, generates real-world evidence from health records in several countries using a common data model. The <strong>European Health Data Space</strong> (Regulation (EU) 2025/327) will widen this access for research and public health purposes, with data protection safeguards.</p>
+<h2 id="what-we-still-do-not-know">What we still do not know</h2>
+<ul>
+<li>When causal machine learning methods <strong>actually change conclusions</strong> compared with a good regression guided by a causal diagram.</li>
+<li>How to validate <strong>individualised effects</strong>, which by definition are never observed.</li>
+<li>How to combine trial and real-world data to estimate effects in populations not included in trials.</li>
+</ul>
+<h2 id="exam-questions">Exam questions</h2>
+<ol>
+<li><strong>Why should the most important variables in a predictive model not be used as targets for intervention?</strong> Because predictive importance reflects association, which may be due to confounding, reverse causation or treatment effects; it does not show what would happen if the variable were changed.</li>
+<li><strong>What does it mean for an estimator to be doubly robust?</strong> That the estimated effect is consistent if at least one of the two models (exposure or outcome) is correctly specified.</li>
+<li><strong>In an observational study, can machine learning correct confounding by a variable that was not recorded?</strong> No. It can only adjust better for measured confounders; unmeasured ones require sensitivity analyses or other designs.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (revised version, 2024).</li>
+<li>Hernán MA, Robins JM. Using big data to emulate a target trial when a randomized trial is not available. <em>Am J Epidemiol</em>. 2016;183:758-764.</li>
+<li>Hernán MA, Hsu J, Healy B. A second chance to get causal inference right: a classification of data science tasks. <em>Chance</em>. 2019;32:42-49.</li>
+<li>Cashin AG, Hansford HJ, et al. Transparent reporting of observational studies emulating a target trial: the TARGET statement. <em>BMJ</em>. 2025;390:e087179 (also published in <em>JAMA</em>, 2025).</li>
+<li>van der Laan MJ, Rubin D. Targeted maximum likelihood learning. <em>Int J Biostat</em>. 2006;2(1).</li>
+<li>Chernozhukov V, Chetverikov D, Demirer M, et al. Double/debiased machine learning for treatment and structural parameters. <em>Econom J</em>. 2018;21:C1-C68.</li>
+<li>Wager S, Athey S. Estimation and inference of heterogeneous treatment effects using random forests. <em>J Am Stat Assoc</em>. 2018;113:1228-1242.</li>
+<li>Dagan N, Barda N, Kepten E, et al. BNT162b2 mRNA Covid-19 vaccine in a nationwide mass vaccination setting. <em>N Engl J Med</em>. 2021;384:1412-1423.</li>
+<li>Duan T, Rajpurkar P, Laird D, Ng AY, Basu S. Clinical value of predicting individual treatment effects for intensive blood pressure therapy. <em>Circ Cardiovasc Qual Outcomes</em>. 2019;12:e005010.</li>
+<li>Feuerriegel S, Frauen D, Melnychuk V, et al. Causal machine learning for predicting treatment outcomes. <em>Nat Med</em>. 2024;30:958-968.</li>
+<li>Regulation (EU) 2025/327 of the European Parliament and of the Council on the European Health Data Space. <em>Official Journal of the European Union</em>. 2025.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/methods/confounding-and-effect-modification/">Confounding and effect modification</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/randomised-controlled-trials/">Randomised controlled trials</a></li><li><a href="../../../en/vaccines/vaccine-efficacy-and-effectiveness/">Vaccine efficacy and effectiveness</a></li></ul></div><div class="box"><h4>In this section: AI</h4><ul><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/natural-language-processing-and-health-records/">Natural language processing and health records</a></li><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li><a href="../../../en/ai-in-epidemiology/what-ai-means-for-epidemiology/">What AI means for epidemiology</a></li><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">AI for surveillance and outbreak detection</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/">AI in epidemic modelling and forecasting</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a></li><li class="all"><a href="../../../en/ai-in-epidemiology/"><b>See all 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/ai-in-epidemiology/">AI</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=4" defer></script>
+<script src="../../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

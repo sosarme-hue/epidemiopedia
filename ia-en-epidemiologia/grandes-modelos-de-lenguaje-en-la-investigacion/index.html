@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grandes modelos de lenguaje en la investigación · Epidemiopedia</title>
+<meta name="description" content="ChatGPT y sus parientes ya escriben código, resumen artículos y criban referencias para revisiones sistemáticas. Qué hacen bien, qué inventan, qué dicen los estudios y las revistas, y cómo usarlos en epidemiología sin perder el rigor.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/large-language-models-in-research/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">
+<meta property="og:title" content="Grandes modelos de lenguaje en la investigación · Epidemiopedia"><meta property="og:description" content="ChatGPT y sus parientes ya escriben código, resumen artículos y criban referencias para revisiones sistemáticas. Qué hacen bien, qué inventan, qué dicen los estudios y las revistas, y cómo usarlos en epidemiología sin perder el rigor."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/", "name": "Grandes modelos de lenguaje en la investigación", "description": "ChatGPT y sus parientes ya escriben código, resumen artículos y criban referencias para revisiones sistemáticas. Qué hacen bien, qué inventan, qué dicen los estudios y las revistas, y cómo usarlos en epidemiología sin perder el rigor.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Grandes modelos de lenguaje en la investigación", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/large-language-models-in-research/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>Grandes modelos de lenguaje en la investigación</h1><p class="lead">ChatGPT y sus parientes ya escriben código, resumen artículos y criban referencias para revisiones sistemáticas. Qué hacen bien, qué inventan, qué dicen los estudios y las revistas, y cómo usarlos en epidemiología sin perder el rigor.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-que-usa-un-llm">Cómo leer críticamente un estudio que usa un LLM</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> Un gran modelo de lenguaje (en inglés, <em>large language model</em> o LLM) es un programa entrenado con enormes cantidades de texto para predecir la palabra siguiente; de ahí sale su capacidad de redactar, resumir, traducir, clasificar y escribir código. ChatGPT, Claude, Gemini o Llama son ejemplos.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Como asistente en tareas laboriosas: cribar títulos y resúmenes en revisiones sistemáticas, extraer datos de artículos o de informes, escribir y depurar código de análisis, codificar respuestas abiertas de encuestas o preparar borradores.</li>
+<li><strong>Ejemplo real:</strong> En un estudio publicado en <em>Scientific Reports</em> (2023), el 55 % de las referencias bibliográficas generadas por GPT-3.5 y el 18 % de las de GPT-4 eran inventadas. Por eso nunca se debe aceptar una cita sin comprobarla.</li>
+<li><strong>Límites:</strong> Inventan con aplomo («alucinaciones»), cambian de versión sin aviso, no son reproducibles por defecto y no deben recibir datos personales de pacientes fuera de entornos autorizados. La responsabilidad del trabajo sigue siendo del investigador.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<p>Un gran modelo de lenguaje es una red neuronal de tipo <strong>transformador</strong> (la arquitectura se describió en 2017) con miles de millones de parámetros. Se entrena en dos fases:</p>
+<ol>
+<li><strong>Preentrenamiento</strong>: lee una cantidad gigantesca de texto (páginas web, libros, artículos, código) y aprende a predecir la siguiente palabra (o fragmento de palabra, llamado <em>token</em>). Para hacerlo bien, el modelo acaba capturando gramática, hechos, razonamientos frecuentes y estilos.</li>
+<li><strong>Ajuste</strong>: se le enseña a seguir instrucciones y a responder de forma útil y prudente, con ejemplos escritos por personas y con la valoración humana de sus respuestas.</li>
+</ol>
+<p>La idea clave para un epidemiólogo: <strong>el modelo produce el texto más plausible, no el más verdadero</strong>. Cuando conoce bien un tema, plausible y verdadero coinciden. Cuando no, rellena el hueco con algo que suena bien: una cifra, un autor o un DOI inexistentes.</p>
+<h3 id="en-que-se-diferencia-de-otras-herramientas">En qué se diferencia de otras herramientas</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Herramienta</th>
+<th>Qué hace</th>
+<th>Riesgo principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buscador bibliográfico (PubMed)</td>
+<td>Encuentra documentos que existen</td>
+<td>Perder artículos por una mala estrategia</td>
+</tr>
+<tr>
+<td>Programa estadístico (R, Stata)</td>
+<td>Calcula exactamente lo que se le pide</td>
+<td>Pedirle el análisis equivocado</td>
+</tr>
+<tr>
+<td><a href="../procesamiento-del-lenguaje-natural-e-historias-clinicas/">PLN clásico</a></td>
+<td>Extrae conceptos definidos de antemano</td>
+<td>Baja sensibilidad ante textos nuevos</td>
+</tr>
+<tr>
+<td><strong>Gran modelo de lenguaje</strong></td>
+<td>Genera texto nuevo a partir de una instrucción</td>
+<td><strong>Inventar</strong> datos o citas; resultados que cambian entre ejecuciones</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="un-ejemplo-concreto-ejemplo-didactico">Un ejemplo concreto (ejemplo didáctico)</h3>
+<p>Una residente prepara una revisión sobre <a href="../../vacunas/vacunas-frente-al-vrs/">vacunas frente al VRS</a> en mayores y obtiene 4.000 referencias. Pide a un LLM que clasifique cada título y resumen como «incluir» o «excluir» según sus criterios. Para saber si puede fiarse, compara las decisiones del modelo con las de dos revisores humanos en 500 referencias. Si de 40 artículos relevantes el modelo solo marca 34, su <strong>sensibilidad es del 85 %</strong> (34/40): perdería uno de cada siete estudios, algo inaceptable en una <a href="../../conceptos-y-metodos/revisiones-sistematicas-y-metaanalisis/">revisión sistemática</a>. Puede usarse como <strong>segundo revisor</strong> o para priorizar, pero no como único filtro.</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="conocimiento-medico-aprobar-examenes-no-es-hacer-ciencia">Conocimiento médico: aprobar exámenes no es hacer ciencia</h3>
+<ul>
+<li><strong>Med-PaLM</strong> (Singhal y colaboradores, <em>Nature</em>, 2023) alcanzó un 67,6 % en preguntas tipo examen de licencia médica de Estados Unidos (MedQA), por encima del umbral de aprobado; versiones posteriores y modelos generales más recientes superaron ampliamente esa cifra.</li>
+<li>Estos resultados miden <strong>conocimiento en preguntas de opción múltiple</strong>, no la capacidad de diseñar un estudio, valorar un <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgo</a> o interpretar datos reales.</li>
+</ul>
+<h3 id="referencias-inventadas">Referencias inventadas</h3>
+<ul>
+<li><strong>Walters y Wilder</strong> (<em>Scientific Reports</em>, 2023) pidieron revisiones breves sobre 42 temas: de 636 citas, eran inventadas el <strong>55 % con GPT-3.5 y el 18 % con GPT-4</strong>; además, muchas de las citas reales tenían errores sustanciales (43 % y 24 %).</li>
+<li>Los modelos con acceso a buscadores reducen el problema, pero no lo eliminan: pueden citar un artículo real para una afirmación que el artículo no contiene.</li>
+</ul>
+<h3 id="revisiones-sistematicas">Revisiones sistemáticas</h3>
+<p>Se ha probado el uso de LLM para el cribado de referencias, la extracción de datos y la valoración del riesgo de sesgo, con resultados muy variables según la tarea y el tema. En <strong>noviembre de 2025</strong>, Cochrane, la Campbell Collaboration, JBI y la Collaboration for Environmental Evidence publicaron una <strong>declaración conjunta sobre el uso de IA en la síntesis de la evidencia</strong>, basada en las recomendaciones <strong>RAISE</strong>: se permite usar IA si se demuestra que no compromete el rigor, con supervisión humana, y hay que declarar la herramienta, la versión, la fecha y en qué fases se usó. Encaja con los principios de <a href="../../guias-y-recursos/prisma/">PRISMA</a> y <a href="../../conceptos-y-metodos/piramide-de-la-evidencia-y-grade/">GRADE</a>: todo lo que influye en el resultado debe ser transparente.</p>
+<h3 id="cuanta-ciencia-se-escribe-ya-con-llm">Cuánta ciencia se escribe ya con LLM</h3>
+<p>Kobak y colaboradores (<em>Science Advances</em>, 2025) analizaron más de 15 millones de resúmenes de PubMed y detectaron un aumento brusco de palabras típicas de estos modelos (como <em>delves</em>, «profundiza»). Estimaron que <strong>al menos el 13,5 % de los resúmenes de 2024</strong> se procesaron con un LLM, con cifras mucho mayores en algunos países y revistas.</p>
+<h3 id="extraccion-de-informacion-en-salud-publica">Extracción de información en salud pública</h3>
+<p>Los LLM se están probando para clasificar noticias de brotes en sistemas de inteligencia epidémica (ver <a href="../ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a>), para extraer variables de informes clínicos y para codificar respuestas abiertas de encuestas. En casi todos los casos los mejores resultados se obtienen con <strong>supervisión humana</strong> y validación frente a un patrón de referencia.</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li><strong>Ahorro de tiempo</strong> en tareas repetitivas: primer cribado, borradores de código, traducción de protocolos.</li>
+<li><strong>Barrera técnica menor</strong>: un epidemiólogo sin formación en programación puede obtener un primer esqueleto de un análisis en R o Python y entenderlo línea a línea.</li>
+<li><strong>Flexibilidad</strong>: la misma herramienta sirve para clasificar textos, resumir y reformular sin entrenar un modelo nuevo.</li>
+<li><strong>Accesibilidad lingüística</strong>: facilita leer literatura en otros idiomas o redactar en inglés.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Alucinaciones</strong>: cifras, estudios, autores y DOI inexistentes; también errores sutiles en artículos reales.</li>
+<li><strong>Errores de cálculo y de método</strong>: pueden proponer un análisis inadecuado (por ejemplo, ignorar la <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión</a> o confundir <a href="../../conceptos-y-metodos/odds-ratio/">odds ratio</a> con <a href="../../conceptos-y-metodos/riesgo-relativo/">riesgo relativo</a>) y defenderlo con seguridad.</li>
+<li><strong>Falta de reproducibilidad</strong>: la misma pregunta da respuestas distintas; el proveedor actualiza el modelo y el resultado cambia. Hay que guardar instrucciones, versión, fecha y salidas.</li>
+<li><strong>Contaminación de las evaluaciones</strong>: si las preguntas de un examen o un conjunto de datos estaban en el texto de entrenamiento, el rendimiento se sobreestima (una forma de fuga de datos).</li>
+<li><strong>Sesgos</strong>: reflejan los sesgos de los textos con los que se entrenaron, con más información sobre países ricos y en inglés.</li>
+<li><strong>Privacidad</strong>: pegar datos de pacientes en un servicio comercial puede vulnerar el Reglamento General de Protección de Datos. Solo deben usarse entornos aprobados por la institución.</li>
+<li><strong>Autoría y responsabilidad</strong>: según el ICMJE y el COPE, una IA <strong>no puede ser autora</strong> de un artículo; los autores responden de todo el contenido y deben declarar su uso.</li>
+</ul>
+<h2 id="como-leer-criticamente-un-estudio-que-usa-un-llm">Cómo leer críticamente un estudio que usa un LLM</h2>
+<ol>
+<li>¿Se indica <strong>qué modelo, qué versión y en qué fecha</strong> se usó?</li>
+<li>¿Se publican las <strong>instrucciones</strong> (<em>prompts</em>) completas?</li>
+<li>¿Se comparó con un <strong>patrón de referencia humano</strong>, con sensibilidad, especificidad o acuerdo (kappa)?</li>
+<li>¿Se repitió la tarea varias veces para medir la <strong>variabilidad</strong> de las respuestas?</li>
+<li>¿Los datos de evaluación podían estar <strong>en el entrenamiento</strong> del modelo?</li>
+<li>¿Se revisó por personas cada dato que entra en el análisis final?</li>
+<li>¿Dónde se procesaron los datos y con qué garantías de <strong>protección de datos</strong>?</li>
+<li>¿Sigue la guía <strong>TRIPOD-LLM</strong> (<em>Nature Medicine</em>, 2025)? Ver <a href="../guias-para-publicar-estudios-con-ia/">guías para publicar estudios con IA</a>.</li>
+</ol>
+<p class="disclaim alarm"><strong>Importante</strong>: un gran modelo de lenguaje no es una fuente. Es un asistente cuyas afirmaciones deben verificarse en la fuente primaria, igual que se verifica una cifra leída en prensa.</p>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<ul>
+<li><strong>Reglamento europeo de IA</strong> (2024/1689): los modelos de uso general están sujetos a obligaciones de transparencia desde agosto de 2025; la investigación científica tiene excepciones, pero un uso clínico o de salud pública con decisiones sobre personas puede ser de alto riesgo. Ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>.</li>
+<li><strong>OMS</strong>: orientaciones sobre ética y gobernanza de los grandes modelos multimodales en salud (enero de 2024), con recomendaciones para gobiernos, desarrolladores y usuarios.</li>
+<li><strong>España</strong>: en enero de 2025 se presentó <strong>ALIA</strong>, infraestructura pública de modelos de lenguaje abiertos en castellano y lenguas cooficiales coordinada por el Barcelona Supercomputing Center; su uso en investigación sanitaria está empezando.</li>
+<li>Muchas universidades y centros de investigación españoles han publicado guías internas sobre el uso de IA generativa en docencia e investigación; conviene consultar la de la propia institución.</li>
+</ul>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Si el cribado y la extracción de datos con LLM mantienen una sensibilidad suficiente <strong>en temas distintos</strong> de los ya estudiados.</li>
+<li>Cómo garantizar la <strong>reproducibilidad</strong> cuando los modelos comerciales cambian o desaparecen.</li>
+<li>Qué efecto tendrá la escritura masiva con LLM en la <strong>calidad de la literatura</strong> y en la revisión por pares.</li>
+<li>Cómo usar modelos abiertos instalados localmente para trabajar con datos sanitarios sin sacarlos de la institución.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<p><strong>1. ¿Por qué un LLM puede inventar una referencia bibliográfica?</strong>
+Porque genera el texto más probable según lo aprendido, no consulta una base de datos; si la cita «suena» plausible, la produce aunque no exista.</p>
+<p><strong>2. Un LLM criba referencias para una revisión con especificidad del 95 % y sensibilidad del 80 %. ¿Puede sustituir a los revisores humanos?</strong>
+No: perdería uno de cada cinco estudios relevantes. Puede servir de segundo revisor o para priorizar la lectura, con verificación humana.</p>
+<p><strong>3. ¿Puede figurar ChatGPT como autor de un artículo?</strong>
+No. Según el ICMJE y el COPE, la autoría exige responsabilidad sobre el trabajo, algo que una herramienta no puede asumir; su uso debe declararse en los métodos o los agradecimientos.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Walters WH, Wilder EI. Fabrication and errors in the bibliographic citations generated by ChatGPT. <em>Sci Rep</em>. 2023;13:14045.</li>
+<li>Singhal K, Azizi S, Tu T, et al. Large language models encode clinical knowledge. <em>Nature</em>. 2023;620:172-180.</li>
+<li>Kobak D, González-Márquez R, Horvát EÁ, Lause J. Delving into LLM-assisted writing in biomedical publications through excess vocabulary. <em>Sci Adv</em>. 2025;11(27):eadt3813.</li>
+<li>Cochrane, Campbell Collaboration, JBI, Collaboration for Environmental Evidence. Position statement on artificial intelligence (AI) use in evidence synthesis. <em>Cochrane Database Syst Rev</em>. Noviembre de 2025.</li>
+<li>Gallifant J, Afshar M, Ameen S, et al. The TRIPOD-LLM reporting guideline for studies using large language models. <em>Nat Med</em>. 2025;31(1):60-69.</li>
+<li>Organización Mundial de la Salud. <em>Ethics and governance of artificial intelligence for health: guidance on large multi-modal models</em>. Ginebra: OMS; 2024.</li>
+<li>International Committee of Medical Journal Editors. <em>Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals</em>. Actualización vigente. icmje.org</li>
+<li>Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, de inteligencia artificial. <em>Diario Oficial de la Unión Europea</em>. 2024.</li>
+<li>Vaswani A, Shazeer N, Parmar N, et al. Attention is all you need. <em>Advances in Neural Information Processing Systems</em>. 2017;30.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../conceptos-y-metodos/revisiones-sistematicas-y-metaanalisis/">Revisiones sistemáticas y metaanálisis</a></li><li><a href="../../guias-y-recursos/prisma/">PRISMA</a></li><li><a href="../../ia-en-epidemiologia/guias-para-publicar-estudios-con-ia/">Guías para publicar estudios con IA</a></li><li><a href="../../ia-en-epidemiologia/regulacion-y-etica-de-la-ia-en-salud/">Regulación y ética de la IA en salud</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li><li><a href="../../ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

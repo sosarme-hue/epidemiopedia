@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA en la vigilancia y la detección de brotes · Epidemiopedia</title>
+<meta name="description" content="De HealthMap a EIOS y BEACON: cómo se usan los algoritmos para leer millones de noticias, informes y datos sindrómicos en busca de la primera señal de un brote, qué han logrado de verdad y por qué la última palabra sigue siendo de un epidemiólogo.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">
+<meta property="og:title" content="IA en la vigilancia y la detección de brotes · Epidemiopedia"><meta property="og:description" content="De HealthMap a EIOS y BEACON: cómo se usan los algoritmos para leer millones de noticias, informes y datos sindrómicos en busca de la primera señal de un brote, qué han logrado de verdad y por qué la última palabra sigue siendo de un epidemiólogo."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/", "name": "IA en la vigilancia y la detección de brotes", "description": "De HealthMap a EIOS y BEACON: cómo se usan los algoritmos para leer millones de noticias, informes y datos sindrómicos en busca de la primera señal de un brote, qué han logrado de verdad y por qué la última palabra sigue siendo de un epidemiólogo.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "IA en la vigilancia y la detección de brotes", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>IA en la vigilancia y la detección de brotes</h1><p class="lead">De HealthMap a EIOS y BEACON: cómo se usan los algoritmos para leer millones de noticias, informes y datos sindrómicos en busca de la primera señal de un brote, qué han logrado de verdad y por qué la última palabra sigue siendo de un epidemiólogo.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-de-vigilancia-con-ia">Cómo leer críticamente un estudio de vigilancia con IA</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> El uso de técnicas de inteligencia artificial (clasificación automática de textos, traducción, detección de anomalías y, cada vez más, grandes modelos de lenguaje) para encontrar antes las señales de un brote entre enormes volúmenes de información.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Sobre todo en la <strong>vigilancia basada en eventos</strong>: rastrear noticias, redes sociales, comunicados oficiales y foros profesionales en decenas de idiomas, eliminar duplicados y ordenar lo que debe revisar un epidemiólogo. También en la detección de aumentos inusuales en datos sindrómicos, de laboratorio o de aguas residuales.</li>
+<li><strong>Ejemplo real:</strong> El 14 de marzo de 2014, HealthMap recogió noticias de una «fiebre hemorrágica misteriosa» en Guinea, nueve días antes de que la OMS anunciara el brote de ébola. La OMS usa su plataforma <strong>EIOS</strong>, cuya versión 2.0 (octubre de 2025) incorpora herramientas de IA.</li>
+<li><strong>Límites:</strong> Las máquinas detectan señales, no brotes: generan muchos falsos positivos, dependen de lo que se publica (y en qué idioma) y necesitan verificación humana y contacto con las autoridades del país.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<p>La <a href="../../vigilancia-y-control/vigilancia-epidemiologica/">vigilancia epidemiológica</a> tiene dos grandes vías:</p>
+<ul>
+<li><strong>Vigilancia basada en indicadores</strong>: datos estructurados que llegan de forma regular, como las <a href="../../vigilancia-y-control/enfermedades-de-declaracion-obligatoria/">enfermedades de declaración obligatoria</a>, la <a href="../../vigilancia-y-control/vigilancia-sindromica-y-centinela/">vigilancia sindrómica y centinela</a> o la <a href="../../vigilancia-y-control/vigilancia-de-aguas-residuales/">vigilancia de aguas residuales</a>.</li>
+<li><strong>Vigilancia basada en eventos</strong> (inteligencia epidémica): información no estructurada sobre sucesos que pueden suponer un riesgo, como una noticia local de muertes inexplicadas, un aviso en un foro veterinario o un comunicado de un ministerio.</li>
+</ul>
+<p>La IA ayuda en ambas, pero de forma distinta:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tarea</th>
+<th>Técnica</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recoger y traducir noticias de todo el mundo</td>
+<td>Rastreo web, traducción automática</td>
+<td>MedISys (Comisión Europea), GPHIN (Canadá)</td>
+</tr>
+<tr>
+<td>Decidir si un texto habla de un brote y de qué enfermedad</td>
+<td>Clasificación de textos, reconocimiento de entidades</td>
+<td>HealthMap, EIOS</td>
+</tr>
+<tr>
+<td>Agrupar noticias del mismo evento y quitar duplicados</td>
+<td>Agrupamiento (<em>clustering</em>)</td>
+<td>EIOS</td>
+</tr>
+<tr>
+<td>Resumir y redactar un primer informe</td>
+<td>Grandes modelos de lenguaje</td>
+<td>BEACON (2025)</td>
+</tr>
+<tr>
+<td>Detectar un aumento inusual en series temporales</td>
+<td>Estadística clásica (algoritmos de Farrington, CUSUM) y aprendizaje automático</td>
+<td>Vigilancia sindrómica, aguas residuales</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="el-embudo-de-la-inteligencia-epidemica-ejemplo-didactico-datos-inventados">El embudo de la inteligencia epidémica (ejemplo didáctico, datos inventados)</h3>
+<p>Un equipo de inteligencia epidémica recibe en una semana <strong>50.000 artículos</strong>. El sistema automático descarta los irrelevantes y agrupa el resto en <strong>800 eventos</strong>. Un clasificador ordena esos eventos por probabilidad de ser relevantes y los epidemiólogos revisan los <strong>150 primeros</strong>. De ellos, <strong>12 se verifican</strong> con fuentes oficiales y <strong>2</strong> acaban en un aviso a las autoridades.</p>
+<p>Lo que aporta la IA es <strong>ordenar el montón para que la aguja salga arriba</strong>. Si el clasificador tiene una sensibilidad baja, el evento importante se queda en el puesto 600 y nadie lo ve; si tiene una especificidad baja, el equipo se ahoga en ruido. Es el mismo equilibrio que en cualquier prueba de cribado, con la misma lógica de <a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">sensibilidad y especificidad</a> y de <a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">valor predictivo</a>.</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="los-pioneros-gphin-promed-y-healthmap">Los pioneros: GPHIN, ProMED y HealthMap</h3>
+<ul>
+<li><strong>GPHIN</strong> (Global Public Health Intelligence Network, Canadá, 1997): rastrea noticias en varios idiomas; captó a finales de 2002 informes sobre un brote de enfermedad respiratoria en la provincia china de Cantón, lo que más tarde se reconoció como el inicio del <a href="../../brotes-y-pandemias/sars-2003/">SARS</a>.</li>
+<li><strong>ProMED</strong> (1994): red de expertos que publica alertas comentadas; es un sistema humano, no automático, pero muchos sistemas automáticos se apoyan en él.</li>
+<li><strong>HealthMap</strong> (Boston Children's Hospital, 2006): clasifica y geolocaliza automáticamente noticias de brotes. El 14 de marzo de 2014 recogió informes de una fiebre hemorrágica en el sureste de Guinea, nueve días antes del anuncio de la OMS del brote de <a href="../../brotes-y-pandemias/ebola-en-africa-occidental-2014-2016/">ébola</a> (23 de marzo). <strong>Cuidado con la interpretación</strong>: la señal procedía de noticias que ya recogían avisos locales; el algoritmo no «descubrió» el brote, sino que lo hizo visible antes en el ámbito internacional.</li>
+<li>A finales de diciembre de 2019, ProMED, HealthMap y la empresa BlueDot difundieron avisos sobre un grupo de neumonías de causa desconocida en Wuhan, al inicio de la <a href="../../brotes-y-pandemias/pandemia-de-covid-19/">pandemia de COVID-19</a>.</li>
+</ul>
+<h3 id="eios-de-la-oms">EIOS de la OMS</h3>
+<p><strong>EIOS</strong> (<em>Epidemic Intelligence from Open Sources</em>) es la plataforma de la OMS y sus socios para la inteligencia epidémica, utilizada por la OMS, centros como el ECDC y numerosos países. En <strong>octubre de 2025</strong> se presentó la versión <strong>EIOS 2.0</strong> desde el Centro de Inteligencia sobre Pandemias y Epidemias de la OMS en Berlín, con más herramientas de IA para filtrar y clasificar señales (la ficha de <a href="../../novedades/inteligencia-artificial-en-epidemiologia/">inteligencia artificial en epidemiología</a> resume sus novedades).</p>
+<h3 id="beacon-grandes-modelos-de-lenguaje-con-revision-experta">BEACON: grandes modelos de lenguaje con revisión experta</h3>
+<p>En <strong>abril de 2025</strong> la Universidad de Boston lanzó <strong>BEACON</strong> (<em>Biothreats Emergence, Analysis and Communications Network</em>), una plataforma abierta que usa grandes modelos de lenguaje para redactar informes sobre amenazas infecciosas a partir de señales de internet (en gran parte de HealthMap). Cada informe lo revisa un experto de su red antes de publicarse. Es un buen ejemplo del modelo híbrido actual: <strong>la máquina propone, la persona decide</strong>. Todavía no hay evaluaciones independientes publicadas de su rendimiento.</p>
+<h3 id="redes-sociales-epitweetr">Redes sociales: epitweetr</h3>
+<p>El ECDC desarrolló <strong>epitweetr</strong>, una herramienta de código abierto que vigilaba mensajes de Twitter por tema e idioma y avisaba de aumentos inusuales usando un algoritmo estadístico de detección de anomalías. En su evaluación (Espinosa y colaboradores, <em>Eurosurveillance</em>, 2022) fue más sensible que la vigilancia manual de Twitter (<strong>78,6 % frente a 47,9 %</strong>) pero con menor valor predictivo positivo (<strong>74,6 % frente a 97,9 %</strong>), y su geolocalización acertaba el país solo en torno al 30 % de las veces: el intercambio clásico entre detectar más y generar más ruido. Hay además un problema de fondo: cuando la red social restringió en 2023 el acceso gratuito a sus datos, las herramientas de este tipo quedaron comprometidas. <strong>Un sistema de vigilancia no puede depender de una sola plataforma privada.</strong></p>
+<h3 id="vigilancia-sindromica-y-aguas-residuales">Vigilancia sindrómica y aguas residuales</h3>
+<p>Los sistemas de <a href="../../vigilancia-y-control/vigilancia-sindromica-y-centinela/">vigilancia sindrómica</a> (urgencias, llamadas a teléfonos sanitarios, ventas de fármacos) llevan décadas usando algoritmos estadísticos de detección de aberraciones, como el de Farrington, que usan el UKHSA y otros organismos europeos. El aprendizaje automático se está probando para combinar varias fuentes y para clasificar el texto libre del motivo de consulta en urgencias, aunque con frecuencia no supera claramente a los métodos clásicos bien calibrados.</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li><strong>Rapidez</strong>: las noticias locales suelen aparecer antes que la notificación oficial, sobre todo donde los sistemas de salud son débiles.</li>
+<li><strong>Cobertura lingüística</strong>: la traducción automática permite seguir fuentes en decenas de idiomas que ningún equipo podría leer.</li>
+<li><strong>Capacidad</strong>: se procesan cientos de miles de documentos al día.</li>
+<li><strong>Visión de <a href="../../vigilancia-y-control/una-sola-salud/">Una sola salud</a></strong>: pueden incorporarse señales de sanidad animal, medio ambiente y alimentos.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Falsos positivos y fatiga de alertas</strong>: demasiadas señales irrelevantes hacen que los equipos dejen de prestar atención.</li>
+<li><strong>Sesgo de publicación y de idioma</strong>: lo que no sale en medios digitales, o sale en lenguas mal cubiertas, no existe para el sistema. Las zonas con menos prensa y conectividad, que suelen ser las más vulnerables, quedan peor vigiladas.</li>
+<li><strong>Desplazamiento de los datos</strong>: cambian los medios, las redes sociales y el vocabulario (por ejemplo, el nombre de una enfermedad nueva), y el clasificador pierde rendimiento.</li>
+<li><strong>Desinformación</strong>: los rumores y las noticias falsas también generan señales; la verificación es imprescindible (ver <a href="../../vigilancia-y-control/comunicacion-de-riesgos/">comunicación de riesgos</a>).</li>
+<li><strong>Opacidad</strong>: si no se sabe por qué un sistema prioriza una señal, es difícil auditarlo.</li>
+<li><strong>Falta de evaluación</strong>: hay muchas descripciones de sistemas y pocos estudios que midan, con un patrón de referencia, cuántos eventos detectan, cuántos pierden y con qué antelación.</li>
+</ul>
+<h2 id="como-leer-criticamente-un-estudio-de-vigilancia-con-ia">Cómo leer críticamente un estudio de vigilancia con IA</h2>
+<ol>
+<li>¿Contra qué <strong>patrón de referencia</strong> se comparó (lista oficial de brotes, notificaciones del Reglamento Sanitario Internacional)?</li>
+<li>¿Se mide la <strong>antelación</strong> frente a la fuente oficial, y se distingue si la señal era independiente o una noticia sobre el anuncio oficial?</li>
+<li>¿Se informa de <strong>cuántas alertas</strong> tuvo que revisar el equipo por cada evento verdadero (equivalente al valor predictivo positivo)?</li>
+<li>¿Se evaluó de forma <strong>prospectiva</strong> o solo reconstruyendo eventos pasados (retrospectiva), donde ya se sabe qué buscar?</li>
+<li>¿Cómo funciona en <strong>idiomas y regiones</strong> distintas de las de desarrollo?</li>
+<li>¿Qué hace el sistema cuando cambian las fuentes de datos?</li>
+<li>¿Cómo se integra en el circuito de <a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">investigación de un brote</a> y de respuesta?</li>
+</ol>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<ul>
+<li><strong>Reglamento Sanitario Internacional</strong>: sus enmiendas de 2024 entraron en vigor en septiembre de 2025 y refuerzan la vigilancia y la notificación de eventos (ver <a href="../../vigilancia-y-control/reglamento-sanitario-internacional/">Reglamento Sanitario Internacional</a>).</li>
+<li><strong>ECDC</strong>: realiza inteligencia epidémica diaria con fuentes abiertas, incluida EIOS, y publica semanalmente su informe de amenazas de enfermedades transmisibles (<em>Communicable Disease Threats Report</em>).</li>
+<li><strong>España</strong>: la <a href="../../guias-y-recursos/centro-nacional-de-epidemiologia-y-renave/">RENAVE</a> y el Centro de Coordinación de Alertas y Emergencias Sanitarias (CCAES) del Ministerio de Sanidad integran la vigilancia basada en indicadores y en eventos. La incorporación de herramientas de IA en estos circuitos está en fase de desarrollo y no hay, que sepamos, evaluaciones publicadas.</li>
+<li><strong>Reglamento europeo de IA</strong>: obliga a la transparencia y a la supervisión humana de los sistemas de alto riesgo; la vigilancia de salud pública debe documentar cómo se usan los algoritmos. Ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>.</li>
+</ul>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Cuánta <strong>antelación real</strong> aportan estos sistemas frente a la notificación oficial, medida de forma prospectiva y en distintos contextos.</li>
+<li>Si los grandes modelos de lenguaje <strong>mejoran la detección</strong> o solo el resumen de lo ya detectado.</li>
+<li>Cómo evitar que la vigilancia digital <strong>deje atrás</strong> a las regiones con menos conectividad.</li>
+<li>Cómo combinar señales de texto, aguas residuales y <a href="../../vigilancia-y-control/vigilancia-genomica/">vigilancia genómica</a> en un solo sistema de alerta.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<p><strong>1. ¿Qué diferencia hay entre vigilancia basada en indicadores y basada en eventos?</strong>
+La primera analiza datos estructurados que llegan de forma sistemática (casos notificados, tasas); la segunda capta información no estructurada sobre sucesos inusuales (noticias, rumores, comunicados). La IA se usa sobre todo en la segunda.</p>
+<p><strong>2. Un sistema automático genera 1.000 alertas al mes y solo 10 corresponden a eventos reales. ¿Qué medida resume este problema?</strong>
+Un valor predictivo positivo del 1 %: por cada evento verdadero hay que revisar 100 alertas, con riesgo de fatiga.</p>
+<p><strong>3. ¿Detectó HealthMap el brote de ébola de 2014 antes que nadie?</strong>
+No exactamente: recogió noticias de avisos locales nueve días antes del anuncio de la OMS. Su valor fue hacer visible antes la señal en el ámbito internacional, no descubrir el brote.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Organización Mundial de la Salud. <em>WHO upgrades its public health intelligence system to boost global health security</em> (EIOS 2.0). Nota de prensa, octubre de 2025. who.int</li>
+<li>Boston University Center on Emerging Infectious Diseases. <a href="https://www.bu.edu/ceid/2025/04/23/press-release-infectious-disease-surveillance-platform-beacon-launches-as-a-new-open-source-global-resource" rel="noopener">Infectious disease surveillance platform BEACON launches as a new open-source global resource</a>. Abril de 2025.</li>
+<li>Brownstein JS, Freifeld CC, Madoff LC. Digital disease detection: harnessing the web for public health surveillance. <em>N Engl J Med</em>. 2009;360(21):2153-2157.</li>
+<li>Espinosa L, et al. Epitweetr: early warning of public health threats using Twitter data. <em>Euro Surveill</em>. 2022;27(39):2200177.</li>
+<li>Noufaily A, Enki DG, Farrington P, et al. An improved algorithm for outbreak detection in multiple surveillance systems. <em>Stat Med</em>. 2013;32(7):1206-1222.</li>
+<li>Organización Mundial de la Salud. <em>Reglamento Sanitario Internacional (2005)</em> y enmiendas adoptadas por la 77.ª Asamblea Mundial de la Salud (2024), en vigor desde septiembre de 2025.</li>
+<li>European Centre for Disease Prevention and Control. <em>Communicable Disease Threats Report</em>. Estocolmo: ECDC; informes semanales de 2025-2026.</li>
+<li>Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, de inteligencia artificial. <em>Diario Oficial de la Unión Europea</em>. 2024.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../vigilancia-y-control/vigilancia-epidemiologica/">Vigilancia epidemiológica</a></li><li><a href="../../vigilancia-y-control/vigilancia-sindromica-y-centinela/">Vigilancia sindrómica y centinela</a></li><li><a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">Investigación de un brote paso a paso</a></li><li><a href="../../vigilancia-y-control/reglamento-sanitario-internacional/">Reglamento Sanitario Internacional</a></li><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li><li><a href="../../ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

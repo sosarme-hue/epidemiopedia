@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Natural language processing and health records · Epidemiopedia</title>
+<meta name="description" content="Much of what we know about each patient is written as free text. How natural language processing turns those notes into data for epidemiology, what studies have shown and which errors to watch for.">
+<link rel="canonical" href="https://epidemiopedia.com/en/ai-in-epidemiology/natural-language-processing-and-health-records/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/natural-language-processing-and-health-records/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">
+<meta property="og:title" content="Natural language processing and health records · Epidemiopedia"><meta property="og:description" content="Much of what we know about each patient is written as free text. How natural language processing turns those notes into data for epidemiology, what studies have shown and which errors to watch for."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/ai-in-epidemiology/natural-language-processing-and-health-records/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/ai-in-epidemiology/natural-language-processing-and-health-records/#page", "url": "https://epidemiopedia.com/en/ai-in-epidemiology/natural-language-processing-and-health-records/", "name": "Natural language processing and health records", "description": "Much of what we know about each patient is written as free text. How natural language processing turns those notes into data for epidemiology, what studies have shown and which errors to watch for.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Natural language processing and health records", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li><li><a href="../../../en/ai-in-epidemiology/">AI</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/ai-in-epidemiology/">AI</a></nav><span class="eyebrow">AI</span><h1>Natural language processing and health records</h1><p class="lead">Much of what we know about each patient is written as free text. How natural language processing turns those notes into data for epidemiology, what studies have shown and which errors to watch for.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-and-how-it-works">What it is and how it works</a></li><li><a href="#real-studies-and-applications">Real studies and applications</a></li><li><a href="#advantages-over-classical-methods">Advantages over classical methods</a></li><li><a href="#limits-biases-and-common-errors">Limits, biases and common errors</a></li><li><a href="#how-to-read-a-study-that-uses-nlp-critically">How to read a study that uses NLP critically</a></li><li><a href="#situation-in-spain-the-uk-and-europe">Situation in Spain, the UK and Europe</a></li><li><a href="#what-we-still-do-not-know">What we still do not know</a></li><li><a href="#exam-questions">Exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> Natural language processing (NLP) is the branch of artificial intelligence that lets a computer "read" text written by people, such as progress notes, discharge summaries or death certificates, and turn it into structured variables.</li>
+<li><strong>What it is used for in epidemiology:</strong> To identify cases of a disease that are poorly coded, extract risk factors (smoking, alcohol, social circumstances), code causes of death or diagnoses, and feed surveillance with more complete data.</li>
+<li><strong>Real example:</strong> A systematic review (Ford and colleagues, <em>JAMIA</em>, 2016) found that adding free text to diagnostic codes improved case detection in most of the studies analysed, especially sensitivity.</li>
+<li><strong>Limits:</strong> Clinical text is full of abbreviations, negations ("no fever") and notes copied from earlier visits; a system that works in one hospital may fail in another, and using these data requires privacy safeguards.</li>
+</ul></aside>
+<h2 id="what-it-is-and-how-it-works">What it is and how it works</h2>
+<p>When an epidemiologist uses the electronic health record for a study, they almost always work with <strong>structured data</strong>: ICD-10 codes, laboratory results, prescriptions, dates. But much of the information sits in <strong>free text</strong>: "ex-smoker for 5 years", "lives alone, no family support", "tuberculosis ruled out". Codes only capture what someone decided to code, and they do so with well-known errors: under-coding of mild conditions, "billing" codes and differences between centres. This introduces <a href="../../methods/bias-in-epidemiology/">misclassification bias</a> that NLP can reduce.</p>
+<p>Clinical NLP has gone through three generations:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Generation</th>
+<th>How it works</th>
+<th>Advantages</th>
+<th>Drawbacks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rules and dictionaries</strong> (1990s to 2010)</td>
+<td>Term lists, regular expressions and rules for negation (the NegEx algorithm)</td>
+<td>Transparent, easy to audit</td>
+<td>Brittle with synonyms, typos and abbreviations; a lot of manual work</td>
+</tr>
+<tr>
+<td><strong>Classical machine learning</strong></td>
+<td>A model learns to classify sentences from examples annotated by experts</td>
+<td>More flexible</td>
+<td>Needs hundreds or thousands of annotated texts</td>
+</tr>
+<tr>
+<td><strong>Language models</strong> (BERT from 2018, <a href="../../ai-in-epidemiology/large-language-models-in-research/">large language models</a> from 2022)</td>
+<td>Models pre-trained on huge amounts of text, adapted to the task with few examples</td>
+<td>Better at context, synonyms and negation</td>
+<td>Opaque, expensive to run, can invent information</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="a-concrete-example-teaching-example-invented-data">A concrete example (teaching example, invented data)</h3>
+<p>We want to estimate the prevalence of current smoking among 10,000 patients at a primary care centre. The structured "smoker" field is filled in for only 6,000 records. An NLP system reads the notes and classifies each patient as a smoker, ex-smoker or never-smoker.</p>
+<p>To know whether we can trust it, a <strong>sample of 300 records is reviewed by hand</strong> (the reference standard) and the usual 2×2 table is built:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Smoker on manual review</th>
+<th>Non-smoker on manual review</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NLP says smoker</strong></td>
+<td>54 (a)</td>
+<td>6 (b)</td>
+</tr>
+<tr>
+<td><strong>NLP says non-smoker</strong></td>
+<td>6 (c)</td>
+<td>234 (d)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sensitivity = a/(a+c) = 54/60 = <strong>90%</strong></li>
+<li>Specificity = d/(b+d) = 234/240 = <strong>97.5%</strong></li>
+<li>Positive predictive value = a/(a+b) = 54/60 = <strong>90%</strong></li>
+</ul>
+<p>This is exactly the logic of <a href="../../methods/sensitivity-and-specificity/">sensitivity and specificity</a> and of <a href="../../methods/predictive-values-and-bayes-theorem/">predictive values</a>: for an epidemiologist, an NLP algorithm is <strong>a measuring instrument</strong> that must be validated like any other. You can do the sums with the <a href="../../calculators/sensitivity-specificity-and-predictive-value-calculator/">sensitivity, specificity and predictive values calculator</a>.</p>
+<p class="disclaim alarm"><strong>Important</strong>: if NLP is used to look for a <strong>rare</strong> disease, its positive predictive value can fall sharply even when specificity is high, just as with a screening test in a low-prevalence population.</p>
+<h2 id="real-studies-and-applications">Real studies and applications</h2>
+<h3 id="identifying-cases-and-phenotypes">Identifying cases and phenotypes</h3>
+<ul>
+<li><strong>Review by Ford and colleagues</strong> (<em>JAMIA</em>, 2016): analysed 67 studies that used the text of the health record to identify cases. In the great majority, combining text and codes improved detection compared with codes alone, especially sensitivity. The authors warned that few studies validated the method outside the centre where it was developed.</li>
+<li><strong>eMERGE network</strong> (United States): a consortium of biobanks that since 2007 has developed "phenotyping algorithms" combining codes, medicines and NLP to define cases of diseases (type 2 diabetes, cataracts, hypothyroidism) reproducibly across hospitals.</li>
+</ul>
+<h3 id="hospital-platforms-cogstack-and-medcat">Hospital platforms: CogStack and MedCAT</h3>
+<p>At King's College Hospital and the South London and Maudsley (London), researchers developed <strong>CogStack</strong>, a platform that indexes millions of clinical documents, and <strong>MedCAT</strong> (Kraljevic and colleagues, <em>Artificial Intelligence in Medicine</em>, 2021), a tool that recognises medical concepts in text and links them to terminologies such as SNOMED CT. It was used, for example, to describe patients admitted with <a href="../../diseases/covid-19/">COVID-19</a> during the first wave using variables that were not coded. In mental health, the CRIS register at the South London and Maudsley uses NLP to detect self-harm, symptoms or substance use in the notes, information that is key to studying <a href="../../diseases/suicide/">suicide</a> and <a href="../../diseases/depression-and-mental-health/">mental health</a> in the population.</p>
+<h3 id="coding-causes-of-death-and-diagnoses">Coding causes of death and diagnoses</h3>
+<p><a href="../../surveillance/cancer-and-mortality-registries/">Mortality statistics</a> depend on translating what the doctor writes on the death certificate into ICD-10 codes. Automatic systems have been used for years, and the CLEF eHealth challenges (2016-2018) evaluated NLP methods for coding certificates in several languages.</p>
+<h3 id="nlp-in-spanish">NLP in Spanish</h3>
+<p>Clinical Spanish has its own resources. Under Spain's Plan for the Advancement of Language Technologies, the Barcelona Supercomputing Center organised shared tasks with Spanish clinical texts, such as <strong>MEDDOCAN</strong> (2019, de-identification of clinical documents), <strong>CodiEsp</strong> (2020, automatic ICD-10 coding) and <strong>CANTEMIST</strong> (2020, tumour morphology, useful for <a href="../../surveillance/cancer-and-mortality-registries/">cancer registries</a>), and released biomedical language models in Spanish. In 2025 the Spanish government presented <strong>ALIA</strong>, a family of public, open language models in Spanish and Spain's co-official languages, trained on the MareNostrum 5 supercomputer. In the UK, NHS trusts and research platforms such as CogStack and CRIS are the main examples of clinical NLP at scale.</p>
+<h2 id="advantages-over-classical-methods">Advantages over classical methods</h2>
+<ul>
+<li><strong>Greater sensitivity</strong> for finding cases that were never coded.</li>
+<li><strong>Variables that do not exist in structured fields</strong>: social circumstances, alcohol use, severity of a symptom, reasons for not being vaccinated (useful for studying <a href="../../vaccines/vaccine-hesitancy/">vaccine hesitancy</a>).</li>
+<li><strong>Speed</strong> in <a href="../../ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">surveillance</a>: emergency department or microbiology reports can be processed almost in real time.</li>
+</ul>
+<h2 id="limits-biases-and-common-errors">Limits, biases and common errors</h2>
+<ul>
+<li><strong>Negation and timing</strong>: "pneumonia ruled out", "history of breast cancer in mother" or "smoked until 2010" fool simple systems.</li>
+<li><strong>Copy and paste</strong>: notes are carried over from one visit to the next; the same item appears repeatedly and can inflate prevalence or misdate a diagnosis.</li>
+<li><strong>Data drift</strong>: templates, software, terminology or the way clinicians write change, and performance drops without anyone noticing.</li>
+<li><strong>Lack of external validation</strong>: the model is trained and evaluated in the same hospital; in another centre, with other abbreviations, it performs worse (a problem of <a href="../../methods/internal-and-external-validity/">external validity</a>).</li>
+<li><strong>Documentation bias</strong>: more is written about some patients than others (those who attend more, those with more conditions, those who speak the clinician's language). What is not written cannot be extracted, and this can worsen <a href="../../prevention/health-inequalities/">inequalities</a>. More in <a href="../../ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">bias, fairness and validation of algorithms</a>.</li>
+<li><strong>Data leakage</strong>: if the note used to "predict" a diagnosis already contains it (for example, the discharge summary), performance is overestimated.</li>
+<li><strong>Privacy</strong>: free text contains names and highly sensitive data; automatic de-identification is never perfect.</li>
+</ul>
+<h2 id="how-to-read-a-study-that-uses-nlp-critically">How to read a study that uses NLP critically</h2>
+<ol>
+<li>What <strong>reference standard</strong> was used (manual review by two people, with agreement measured), and on how many documents?</li>
+<li>Are <strong>sensitivity, specificity and predictive values</strong> reported, with their <a href="../../methods/confidence-intervals-and-p-values/">confidence interval</a>, and not just an overall "accuracy"?</li>
+<li>Was it validated in <strong>another centre or another period</strong> from the development one?</li>
+<li>How were <strong>negation</strong>, uncertainty and information about relatives handled?</li>
+<li>Was performance checked to be <strong>equal across subgroups</strong> (age, sex, language, socioeconomic position)?</li>
+<li>Is the code or algorithm published so that others can reproduce it?</li>
+<li>If a commercial model or a large language model was used, are <strong>the version and date</strong> stated, and where were the data processed?</li>
+</ol>
+<p>The <strong>TRIPOD+AI</strong> (2024) and <strong>TRIPOD-LLM</strong> (2025) guidelines cover these points; they are explained in <a href="../../ai-in-epidemiology/reporting-guidelines-for-ai-studies/">reporting guidelines for AI studies</a>.</p>
+<h2 id="situation-in-spain-the-uk-and-europe">Situation in Spain, the UK and Europe</h2>
+<ul>
+<li><strong>European Health Data Space</strong> (Regulation (EU) 2025/327): regulates the secondary use of electronic health data for research, public health and statistics through health data access bodies and secure processing environments. It applies in stages over the coming years.</li>
+<li><strong>EU AI Act</strong> (Regulation (EU) 2024/1689): an NLP system that is part of a medical device or influences clinical decisions may be <strong>high-risk</strong>; purely research uses are treated differently. See <a href="../../ai-in-epidemiology/regulation-and-ethics-of-ai-in-health/">regulation and ethics of AI in health</a>.</li>
+<li><strong>Data protection</strong>: the General Data Protection Regulation and Spain's Organic Law 3/2018 (seventeenth additional provision) allow research with pseudonymised data under safeguards. In the UK, the UK GDPR and the Data Protection Act 2018 apply.</li>
+<li>In Spain, databases such as <strong>SIDIAP</strong> (Catalan primary care) and <strong>BIFAP</strong> (Spanish Agency of Medicines, AEMPS) have long been used in pharmacoepidemiology; systematic use of their free text is still in development.</li>
+</ul>
+<h2 id="what-we-still-do-not-know">What we still do not know</h2>
+<ul>
+<li>Whether large language models keep their performance <strong>on real clinical Spanish</strong> (or real NHS notes), with local abbreviations, and not just on sample texts.</li>
+<li>How to <strong>monitor the performance</strong> of algorithms once deployed, just as an <a href="../../surveillance/public-health-surveillance/">epidemiological surveillance</a> system is monitored.</li>
+<li>Whether variables extracted by NLP actually change estimates of <a href="../../methods/incidence-and-prevalence/">incidence and prevalence</a> or the associations we use to make decisions.</li>
+</ul>
+<h2 id="exam-questions">Exam questions</h2>
+<p><strong>1. An NLP algorithm identifies cases of heart failure with 98% specificity. Is this enough to use it in a prevalence study?</strong>
+No. You also need the sensitivity and, above all, the positive predictive value in the specific population: with low prevalence, even 2% false positives can make up a large share of the "cases".</p>
+<p><strong>2. What error is made if the text used to predict a diagnosis includes the discharge summary in which that diagnosis already appears?</strong>
+Data leakage: the model "sees" the answer and its performance is overestimated; in real practice it will fail.</p>
+<p><strong>3. Why can an algorithm validated in one hospital perform worse in another?</strong>
+Because of lack of external validity and data drift: templates, abbreviations, the population served and documentation habits all change.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Ford E, Carroll JA, Smith HE, Scott D, Cassell JA. Extracting information from the text of electronic medical records to improve case detection: a systematic review. <em>J Am Med Inform Assoc</em>. 2016;23(5):1007-1015.</li>
+<li>Kraljevic Z, Searle T, Shek A, et al. Multi-domain clinical natural language processing with MedCAT: the Medical Concept Annotation Toolkit. <em>Artif Intell Med</em>. 2021;117:102083.</li>
+<li>Miranda-Escalada A, Gonzalez-Agirre A, Armengol-Estapé J, Krallinger M. Overview of automatic clinical coding: annotations, guidelines, and solutions for non-English clinical cases at CodiEsp track of CLEF eHealth 2020. <em>CLEF Working Notes</em>. 2020.</li>
+<li>Gallifant J, Afshar M, Ameen S, et al. The TRIPOD-LLM reporting guideline for studies using large language models. <em>Nat Med</em>. 2025;31(1):60-69.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Regulation (EU) 2025/327 of the European Parliament and of the Council of 11 February 2025 on the European Health Data Space. <em>Official Journal of the European Union</em>. 2025.</li>
+<li>Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence. <em>Official Journal of the European Union</em>. 2024.</li>
+<li>Barcelona Supercomputing Center. <a href="https://bsc.es/news/bsc-news/alia-europes-first-public-open-and-multilingual-ai-infrastructure" rel="noopener">ALIA, Europe's first public, open and multilingual AI infrastructure</a>. 2025.</li>
+<li>World Health Organization. <em>Ethics and governance of artificial intelligence for health: guidance on large multi-modal models</em>. Geneva: WHO; 2024.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li><a href="../../../en/methods/sensitivity-and-specificity/">Sensitivity and specificity</a></li><li><a href="../../../en/methods/bias-in-epidemiology/">Bias in epidemiology</a></li><li><a href="../../../en/surveillance/cancer-and-mortality-registries/">Cancer and mortality registries</a></li><li><a href="../../../en/ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">Bias, fairness and validation of algorithms</a></li><li><a href="../../../en/guidelines/open-health-data-sources/">Open health data sources</a></li></ul></div><div class="box"><h4>In this section: AI</h4><ul><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li><a href="../../../en/ai-in-epidemiology/what-ai-means-for-epidemiology/">What AI means for epidemiology</a></li><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">AI for surveillance and outbreak detection</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/">AI in epidemic modelling and forecasting</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a></li><li class="all"><a href="../../../en/ai-in-epidemiology/"><b>See all 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/ai-in-epidemiology/">AI</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=4" defer></script>
+<script src="../../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

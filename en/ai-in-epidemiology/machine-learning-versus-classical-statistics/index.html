@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Machine learning versus classical statistics · Epidemiopedia</title>
+<meta name="description" content="Is a random forest better than logistic regression? What really separates machine learning from classical statistics, when each one wins, how much data each needs and why the advantage is usually small with tabular data.">
+<link rel="canonical" href="https://epidemiopedia.com/en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/machine-learning-versus-classical-statistics/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">
+<meta property="og:title" content="Machine learning versus classical statistics · Epidemiopedia"><meta property="og:description" content="Is a random forest better than logistic regression? What really separates machine learning from classical statistics, when each one wins, how much data each needs and why the advantage is usually small with tabular data."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/ai-in-epidemiology/machine-learning-versus-classical-statistics/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/ai-in-epidemiology/machine-learning-versus-classical-statistics/#page", "url": "https://epidemiopedia.com/en/ai-in-epidemiology/machine-learning-versus-classical-statistics/", "name": "Machine learning versus classical statistics", "description": "Is a random forest better than logistic regression? What really separates machine learning from classical statistics, when each one wins, how much data each needs and why the advantage is usually small with tabular data.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Machine learning versus classical statistics", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li><li><a href="../../../en/ai-in-epidemiology/">AI</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/ai-in-epidemiology/">AI</a></nav><span class="eyebrow">AI</span><h1>Machine learning versus classical statistics</h1><p class="lead">Is a random forest better than logistic regression? What really separates machine learning from classical statistics, when each one wins, how much data each needs and why the advantage is usually small with tabular data.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-and-how-it-works">What it is and how it works</a></li><li><a href="#real-studies-and-applications">Real studies and applications</a></li><li><a href="#advantages-over-classical-methods">Advantages over classical methods</a></li><li><a href="#limitations-biases-and-common-errors">Limitations, biases and common errors</a></li><li><a href="#how-to-critically-read-a-study-comparing-methods">How to critically read a study comparing methods</a></li><li><a href="#the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</a></li><li><a href="#what-we-still-do-not-know">What we still do not know</a></li><li><a href="#exam-questions">Exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> Two traditions for learning from data. <strong>Classical statistics</strong> (linear, logistic and Cox regression) starts from a model with a few chosen variables and aims to <strong>estimate and explain</strong> effects with their uncertainty. <strong>Machine learning</strong> lets the algorithm find the shape of the relationship and aims above all to <strong>predict well</strong> in new data.</li>
+<li><strong>What it is for in epidemiology:</strong> Machine learning shines with images, text and thousands of variables; classical statistics remains the reference for estimating associations, effects and risks with tabular data.</li>
+<li><strong>Real-world example:</strong> A systematic review of 71 studies (Christodoulou and colleagues, 2019) found no advantage of machine learning methods over logistic regression in clinical prediction models at low risk of bias.</li>
+<li><strong>Limitations:</strong> Flexible algorithms need far more data, overfit easily and tend to be worse calibrated; regression requires the model to be specified correctly and can miss non-linear relationships.</li>
+</ul></aside>
+<h2 id="what-it-is-and-how-it-works">What it is and how it works</h2>
+<p>In 2001 the statistician Leo Breiman described "the two cultures" of modelling. The first assumes the data are generated by a known model (for example, the log odds of the outcome is a sum of effects) and sets out to estimate its parameters. The second treats the mechanism as an unknown box and judges models by <strong>how accurate they are on new data</strong>. Galit Shmueli put it another way in 2010: <strong>explaining is not predicting</strong>. A model that is excellent for explanation may predict only moderately well, and vice versa.</p>
+<p>The boundary is blurred: logistic regression is both the epidemiological method par excellence and a supervised learning algorithm. What changes is <strong>the question and the way of evaluating</strong>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Classical statistics (regression)</th>
+<th>Machine learning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Main aim</td>
+<td>Estimate and explain: <a href="../../methods/odds-ratio/">odds ratio</a>, <a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio</a>, with 95% CI</td>
+<td>Predict or classify in new data</td>
+</tr>
+<tr>
+<td>Shape of the relationship</td>
+<td>Set by the researcher (linear, with chosen interactions)</td>
+<td>Discovered by the algorithm</td>
+</tr>
+<tr>
+<td>Number of variables</td>
+<td>Few, chosen from prior knowledge</td>
+<td>Can be thousands</td>
+</tr>
+<tr>
+<td>Data needed</td>
+<td>Moderate</td>
+<td>Much more</td>
+</tr>
+<tr>
+<td>How it is evaluated</td>
+<td>Fit, <a href="../../methods/confidence-intervals-and-p-values/">confidence intervals and p values</a>, plausibility</td>
+<td>Performance on validation data: discrimination, calibration</td>
+</tr>
+<tr>
+<td>Interpretation</td>
+<td>Direct (each coefficient)</td>
+<td>Indirect (variable importance, plots)</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>Logistic, Poisson and Cox regression</td>
+<td>LASSO, random forests, gradient boosting, neural networks</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-most-used-algorithms-without-jargon">The most used algorithms, without jargon</h3>
+<ul>
+<li><strong>Penalised regression (LASSO, ridge):</strong> a classical regression that "penalises" large coefficients to avoid overfitting. It is the bridge between the two cultures.</li>
+<li><strong>Decision tree:</strong> splits the population into branches ("age &gt; 65?", "diabetes?") until it forms risk groups. Easy to read, but unstable.</li>
+<li><strong>Random forest:</strong> hundreds of trees built on different samples of the data that "vote" on the prediction.</li>
+<li><strong>Gradient boosting</strong> (XGBoost, LightGBM): trees built one after another, each correcting the errors of the last. Usually the most competitive with tabular data.</li>
+<li><strong>Neural networks:</strong> layers of simple functions chained together; essential for images and text.</li>
+</ul>
+<h3 id="overfitting-bias-and-variance">Overfitting, bias and variance</h3>
+<p>A model that is too simple is systematically wrong (<strong>bias</strong>); one that is too flexible memorises noise and changes a lot from sample to sample (<strong>variance</strong>). Machine learning manages this trade-off with <strong>regularisation</strong> (penalising complexity) and <strong>cross-validation</strong>: splitting the data into, say, five parts, training on four and testing on the fifth, in rotation.</p>
+<p><strong>Example</strong> (made-up data): with 5,000 people in a <a href="../../methods/cohort-studies/">cohort</a> and 250 events (heart attacks over five years), two models are fitted with 20 predictors.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Logistic regression</th>
+<th>Gradient boosting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AUC on development data</td>
+<td>0.78</td>
+<td>0.93</td>
+</tr>
+<tr>
+<td>AUC on an external validation sample</td>
+<td>0.76</td>
+<td>0.75</td>
+</tr>
+<tr>
+<td>Calibration slope on validation</td>
+<td>0.95</td>
+<td>0.70</td>
+</tr>
+</tbody>
+</table></div>
+<p>Step by step: in development, boosting looks far better (0.93), but on new data both discriminate equally (0.76 versus 0.75). The ideal calibration slope is 1; a value of 0.70 means boosting gives <strong>predictions that are too extreme</strong>: it overstates risk in high-risk people and understates it in low-risk people. The apparent 0.93 was overfitting.</p>
+<h3 id="how-much-data-is-needed">How much data is needed</h3>
+<p>Regression used to follow the rule of <strong>10 events per variable</strong>, now replaced by specific calculations (Riley and colleagues, <em>BMJ</em>, 2020) that depend on the number of predictors, the frequency of the outcome and the expected performance (see the <a href="../../calculators/sample-size-calculator/">sample size calculator</a>). Flexible methods are <strong>far more "data hungry"</strong>: in simulations by van der Ploeg and colleagues (2014), random forests, support vector machines and neural networks needed <strong>more than 200 events per variable</strong> to stabilise their performance, several times more than logistic regression.</p>
+<h2 id="real-studies-and-applications">Real studies and applications</h2>
+<h3 id="christodoulou-and-colleagues-journal-of-clinical-epidemiology-2019">Christodoulou and colleagues (<em>Journal of Clinical Epidemiology</em>, 2019)</h3>
+<p>A systematic review of <strong>71 studies</strong> comparing logistic regression with machine learning to predict binary clinical outcomes. In comparisons at <strong>low risk of bias</strong>, the mean difference in AUC (on the logit scale) was <strong>practically zero</strong>; in those at high risk of bias, machine learning appeared better. In other words, <strong>the advantage showed up mainly when the comparison was poorly done</strong> (for example, regression without non-linear terms against a carefully tuned algorithm). Calibration was also rarely reported.</p>
+<h3 id="cardiovascular-risk-in-the-cprd-database-uk">Cardiovascular risk in the CPRD database (UK)</h3>
+<p>Weng and colleagues (<em>PLOS ONE</em>, 2017) compared the classical ACC/AHA algorithm with four machine learning methods in <strong>378,256 patients</strong> in UK primary care to predict ten-year <a href="../../diseases/cardiovascular-disease/">cardiovascular disease</a>. The neural network improved discrimination <strong>modestly</strong> (AUC 0.76 versus 0.73). A real but small gain in a huge database: the typical pattern with tabular data.</p>
+<h3 id="where-machine-learning-does-change-the-game">Where machine learning does change the game</h3>
+<p>With <strong>unstructured</strong> data the comparison does not even arise: no classical regression can read a retinal photograph or a mammogram. There, deep learning has achieved performance comparable to that of specialists (see <a href="../../ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a>) and makes it possible to extract information from free text (see <a href="../../ai-in-epidemiology/natural-language-processing-and-health-records/">natural language processing and health records</a>).</p>
+<h2 id="advantages-over-classical-methods">Advantages over classical methods</h2>
+<ul>
+<li>Captures <strong>non-linear relationships and interactions</strong> without specifying them.</li>
+<li>Handles <strong>many variables</strong>, including correlated ones.</li>
+<li>Works with <strong>images, text and signals</strong>.</li>
+<li>Its culture of <strong>validation on unseen data</strong> is a useful lesson for regression too.</li>
+</ul>
+<h2 id="limitations-biases-and-common-errors">Limitations, biases and common errors</h2>
+<ul>
+<li><strong>Overfitting</strong> and optimism when there is no independent validation.</li>
+<li><strong>Poor calibration</strong>: good at ranking people by risk, worse at giving the correct absolute risk.</li>
+<li><strong>Data leakage</strong> during cross-validation: scaling, imputing or selecting variables using all the data before splitting inflates performance.</li>
+<li><strong>Unfair comparisons</strong>: a "straw man" regression against an optimised algorithm.</li>
+<li><strong>Opacity</strong>: there is no coefficient with a 95% CI to interpret.</li>
+<li><strong>Dataset shift</strong>: complex models can be more fragile when the population or recording changes.</li>
+<li><strong>Neither culture solves <a href="../../methods/confounding-and-effect-modification/">confounding</a></strong>: predicting well is not estimating an effect (see <a href="../../ai-in-epidemiology/causal-inference-and-machine-learning/">causal inference and machine learning</a>).</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: the "variable importance" of a random forest is not a relative risk. It shows how much a variable helps prediction in that model, not how much risk would change if we modified it. That is the error of confusing <a href="../../methods/correlation-is-not-causation/">correlation and causation</a>.</p>
+<h2 id="how-to-critically-read-a-study-comparing-methods">How to critically read a study comparing methods</h2>
+<ol>
+<li>Was the regression fitted <strong>with the same care</strong> (non-linear terms, plausible interactions)?</li>
+<li>Were <strong>the same data and predictors</strong> used for every model?</li>
+<li>Was hyperparameter tuning done <strong>inside</strong> the cross-validation?</li>
+<li>Is <strong>calibration</strong> reported as well as AUC?</li>
+<li>Is there <strong>external validation</strong> or only internal?</li>
+<li>Is the difference in AUC <strong>clinically relevant</strong>, and does it have a 95% CI?</li>
+<li>Is <strong>net benefit</strong> assessed for decision-making (see <a href="../../ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a>)?</li>
+<li>Does it follow <strong>TRIPOD+AI</strong>, and has it been appraised with <strong>PROBAST+AI</strong> (see <a href="../../ai-in-epidemiology/reporting-guidelines-for-ai-studies/">reporting guidelines for AI studies</a>)?</li>
+</ol>
+<h2 id="the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</h2>
+<p>The risk tools recommended by European guidelines, such as <strong>SCORE2</strong> (2021) for cardiovascular risk, are still regression models recalibrated by region, because they are transparent, portable and well calibrated; in the UK, <strong>QRISK3</strong> (2017), also a regression model, plays the same role. Machine learning models with a clinical purpose are medical devices regulated by the <strong>AEMPS</strong> in Spain (the MHRA in the UK) and, under the <strong>EU AI Act</strong>, high-risk systems (see <a href="../../ai-in-epidemiology/regulation-and-ethics-of-ai-in-health/">regulation and ethics of AI in health</a>). The <strong>European Health Data Space</strong> (2025) will make it easier to access the large databases these methods need.</p>
+<h2 id="what-we-still-do-not-know">What we still do not know</h2>
+<ul>
+<li>In which kinds of tabular public health data flexible methods have a <strong>consistent advantage</strong>.</li>
+<li>How to <strong>calculate sample size</strong> for complex algorithms.</li>
+<li>How to combine the best of both worlds: interpretable models with the flexibility needed.</li>
+</ul>
+<h2 id="exam-questions">Exam questions</h2>
+<ol>
+<li><strong>Which technique reduces overfitting by penalising the size of the coefficients and also selects variables?</strong> LASSO regression.</li>
+<li><strong>A study claims its neural network "beats" logistic regression (AUC 0.91 versus 0.80) using only internal validation with 120 events and 60 predictors. What is your main objection?</strong> Too few events per variable (2 per predictor): high risk of overfitting; external validation, calibration and a well-specified regression are missing.</li>
+<li><strong>What does a calibration slope of 0.6 on validation mean?</strong> Predictions that are too extreme, typical of overfitting: the model overestimates high risks and underestimates low ones.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Breiman L. Statistical modeling: the two cultures. <em>Stat Sci</em>. 2001;16:199-231.</li>
+<li>Shmueli G. To explain or to predict? <em>Stat Sci</em>. 2010;25:289-310.</li>
+<li>Christodoulou E, Ma J, Collins GS, Steyerberg EW, Verbakel JY, Van Calster B. A systematic review shows no performance benefit of machine learning over logistic regression for clinical prediction models. <em>J Clin Epidemiol</em>. 2019;110:12-22.</li>
+<li>van der Ploeg T, Austin PC, Steyerberg EW. Modern modelling techniques are data hungry: a simulation study for predicting dichotomous endpoints. <em>BMC Med Res Methodol</em>. 2014;14:137.</li>
+<li>Riley RD, Ensor J, Snell KIE, et al. Calculating the sample size required for developing a clinical prediction model. <em>BMJ</em>. 2020;368:m441.</li>
+<li>Weng SF, Reps J, Kai J, Garibaldi JM, Qureshi N. Can machine-learning improve cardiovascular risk prediction using routine clinical data? <em>PLOS ONE</em>. 2017;12:e0174944.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Moons KGM, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. <em>BMJ</em>. 2025;388:e082505.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>SCORE2 working group and ESC Cardiovascular risk collaboration. SCORE2 risk prediction algorithms. <em>Eur Heart J</em>. 2021;42:2439-2454.</li>
+<li>Hippisley-Cox J, Coupland C, Brindle P. Development and validation of QRISK3 risk prediction algorithms to estimate future risk of cardiovascular disease. <em>BMJ</em>. 2017;357:j2099.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/ai-in-epidemiology/what-ai-means-for-epidemiology/">What AI means for epidemiology</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li></ul></div><div class="box"><h4>In this section: AI</h4><ul><li><a href="../../../en/ai-in-epidemiology/what-ai-means-for-epidemiology/">What AI means for epidemiology</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/ai-in-epidemiology/natural-language-processing-and-health-records/">Natural language processing and health records</a></li><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li><a href="../../../en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">AI for surveillance and outbreak detection</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/">AI in epidemic modelling and forecasting</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a></li><li class="all"><a href="../../../en/ai-in-epidemiology/"><b>See all 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/ai-in-epidemiology/">AI</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=4" defer></script>
+<script src="../../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

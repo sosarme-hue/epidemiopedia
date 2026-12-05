@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reporting guidelines for AI studies · Epidemiopedia</title>
+<meta name="description" content="CONSORT-AI, SPIRIT-AI, DECIDE-AI, TRIPOD+AI, STARD-AI, TRIPOD-LLM and CHART: which reporting guideline fits each study that uses artificial intelligence, what they add to the classic guidelines and how to use them to write or critically read a paper.">
+<link rel="canonical" href="https://epidemiopedia.com/en/ai-in-epidemiology/reporting-guidelines-for-ai-studies/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/guias-para-publicar-estudios-con-ia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/reporting-guidelines-for-ai-studies/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/guias-para-publicar-estudios-con-ia/">
+<meta property="og:title" content="Reporting guidelines for AI studies · Epidemiopedia"><meta property="og:description" content="CONSORT-AI, SPIRIT-AI, DECIDE-AI, TRIPOD+AI, STARD-AI, TRIPOD-LLM and CHART: which reporting guideline fits each study that uses artificial intelligence, what they add to the classic guidelines and how to use them to write or critically read a paper."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/ai-in-epidemiology/reporting-guidelines-for-ai-studies/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/ai-in-epidemiology/reporting-guidelines-for-ai-studies/#page", "url": "https://epidemiopedia.com/en/ai-in-epidemiology/reporting-guidelines-for-ai-studies/", "name": "Reporting guidelines for AI studies", "description": "CONSORT-AI, SPIRIT-AI, DECIDE-AI, TRIPOD+AI, STARD-AI, TRIPOD-LLM and CHART: which reporting guideline fits each study that uses artificial intelligence, what they add to the classic guidelines and how to use them to write or critically read a paper.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Reporting guidelines for AI studies", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li><li><a href="../../../en/ai-in-epidemiology/">AI</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../ia-en-epidemiologia/guias-para-publicar-estudios-con-ia/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/ai-in-epidemiology/">AI</a></nav><span class="eyebrow">AI</span><h1>Reporting guidelines for AI studies</h1><p class="lead">CONSORT-AI, SPIRIT-AI, DECIDE-AI, TRIPOD+AI, STARD-AI, TRIPOD-LLM and CHART: which reporting guideline fits each study that uses artificial intelligence, what they add to the classic guidelines and how to use them to write or critically read a paper.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-and-how-it-works">What it is and how it works</a></li><li><a href="#real-studies-and-applications">Real studies and applications</a></li><li><a href="#what-they-add-to-the-classic-guidelines">What they add to the classic guidelines</a></li><li><a href="#limits-biases-and-common-mistakes">Limits, biases and common mistakes</a></li><li><a href="#how-to-read-a-study-that-uses-ai-critically">How to read a study that uses AI critically</a></li><li><a href="#situation-in-spain-the-uk-and-europe">Situation in Spain, the UK and Europe</a></li><li><a href="#what-we-still-need-to-know">What we still need to know</a></li><li><a href="#exam-questions">Exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> A set of checklists, most of them collected by the EQUATOR Network, stating the minimum information that a study developing, evaluating or using an artificial intelligence system in health should report.</li>
+<li><strong>What it is for in epidemiology:</strong> To make sure a paper reports what is needed to judge its validity and reproduce it: which version of the algorithm was used, on what data, how uncertain cases were handled, how it was validated and in whom it fails.</li>
+<li><strong>Real example:</strong> <strong>TRIPOD+AI</strong> (<em>BMJ</em>, 2024) replaced TRIPOD 2015 as the guideline for reporting any prediction model, whether built with classical regression or machine learning.</li>
+<li><strong>Limits:</strong> A checklist improves transparency, not the quality of the study. Adherence is still patchy and several guidelines (for systematic reviews or AI diagnostic accuracy studies) are still in development.</li>
+</ul></aside>
+<h2 id="what-it-is-and-how-it-works">What it is and how it works</h2>
+<p><strong>Reporting guidelines</strong> emerged in the 1990s to tackle incomplete papers: trials that did not say how randomisation was done, observational studies that did not explain where participants came from. The best known are <a href="../../guidelines/consort/">CONSORT</a> for trials, <a href="../../guidelines/strobe/">STROBE</a> for observational studies, <a href="../../guidelines/stard/">STARD</a> for diagnostic accuracy and <a href="../../guidelines/prisma/">PRISMA</a> for systematic reviews. The <strong>EQUATOR</strong> Network (<em>Enhancing the QUAlity and Transparency Of health Research</em>) brings them together on its website.</p>
+<p>When the intervention or test is an algorithm, the classic guidelines fall short. Readers need to know things that did not exist in a drug trial:</p>
+<ul>
+<li><strong>Which version</strong> of the algorithm was used and whether it changed during the study.</li>
+<li><strong>What data</strong> it was trained on, and whether the study patients were among them (risk of data leakage).</li>
+<li><strong>What goes in</strong> (images, text, variables), of what quality, and what happens with missing or poor-quality data.</li>
+<li><strong>What comes out</strong> and how it is used: the chosen threshold, who sees the output and who decides.</li>
+<li><strong>Human-AI interaction</strong>: user training, whether users could override the recommendation and how often they did.</li>
+<li><strong>Error analysis</strong>: in which cases and groups the system fails.</li>
+</ul>
+<p>That is why, since 2020, <strong>"-AI" extensions</strong> of the classic guidelines and some new guidelines have been published. Each one corresponds to a design and an evaluation stage.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Guideline (year)</th>
+<th>Type of study</th>
+<th>What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SPIRIT-AI</strong> (2020)</td>
+<td>Protocol of a clinical trial with an AI intervention</td>
+<td>Items on version, input data, interaction and error analysis, already in the protocol</td>
+</tr>
+<tr>
+<td><strong>CONSORT-AI</strong> (2020)</td>
+<td>Report of a <a href="../../methods/randomised-controlled-trials/">randomised controlled trial</a> with AI</td>
+<td>The same aspects, in the final report</td>
+</tr>
+<tr>
+<td><strong>DECIDE-AI</strong> (2022)</td>
+<td>First small-scale, live clinical evaluation of a decision support system</td>
+<td>Safety, human factors, learning curve and changes to the algorithm before a large trial</td>
+</tr>
+<tr>
+<td><strong>TRIPOD+AI</strong> (2024)</td>
+<td>Development or validation of a diagnostic or prognostic prediction model</td>
+<td>Replaces TRIPOD 2015; fairness, data, validation, calibration, availability of code and model</td>
+</tr>
+<tr>
+<td><strong>STARD-AI</strong> (2025)</td>
+<td>Diagnostic accuracy study whose index test is an AI system</td>
+<td>18 new or modified items on top of STARD 2015: data handling, description of the AI test, algorithmic bias</td>
+</tr>
+<tr>
+<td><strong>TRIPOD-LLM</strong> (2025)</td>
+<td>Studies developing or evaluating large language models</td>
+<td>Model version, prompts, parameters, human evaluation</td>
+</tr>
+<tr>
+<td><strong>CHART</strong> (2025)</td>
+<td>Studies evaluating chatbots that give health advice</td>
+<td>12 items and 39 sub-items: model, prompts, criteria for assessing answers</td>
+</tr>
+<tr>
+<td><strong>CLAIM</strong> (2020; updated 2024)</td>
+<td>AI studies in medical imaging</td>
+<td>Specific checklist from the journal <em>Radiology: Artificial Intelligence</em></td>
+</tr>
+</tbody>
+</table></div>
+<p>To these is added a tool that is for <strong>risk of bias assessment</strong> rather than reporting: <strong>PROBAST+AI</strong> (<em>BMJ</em>, 2025), with 16 questions for model development and 18 for model evaluation, used in systematic reviews of prediction models (see <a href="../../ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">bias, fairness and validation of algorithms</a>).</p>
+<h3 id="choosing-the-guideline-an-example">Choosing the guideline: an example</h3>
+<p><strong>Example</strong> (made up): a public health team wants to publish three papers on an algorithm that predicts the risk of hospital admission for <a href="../../diseases/influenza/">influenza</a> in older people from primary care records.</p>
+<ol>
+<li>Paper 1: development of the model with 2018-2023 data and validation in another region → <strong>TRIPOD+AI</strong>.</li>
+<li>Paper 2: pilot study in ten primary care centres, where professionals see the score when recommending the <a href="../../vaccines/flu-vaccine/">flu vaccine</a> → <strong>DECIDE-AI</strong>.</li>
+<li>Paper 3: cluster randomised trial (centres with and without the algorithm), with vaccine uptake and hospital admissions as outcomes → protocol with <strong>SPIRIT-AI</strong> and results with <strong>CONSORT-AI</strong> (plus its extension for cluster trials).</li>
+</ol>
+<p>If the team had also used a large language model to extract variables from clinical notes, it should describe it according to <strong>TRIPOD-LLM</strong> (see <a href="../../ai-in-epidemiology/large-language-models-in-research/">large language models in research</a> and <a href="../../ai-in-epidemiology/natural-language-processing-and-health-records/">natural language processing and health records</a>).</p>
+<h2 id="real-studies-and-applications">Real studies and applications</h2>
+<ul>
+<li><strong>The starting problem</strong>: a systematic review of studies comparing deep learning with clinicians in medical imaging (Nagendran et al., <em>BMJ</em>, 2020) found very few randomised trials and prospective studies; most studies were at high risk of bias and did not follow existing reporting guidelines. This was one of the arguments for creating the "-AI" extensions.</li>
+<li><strong>Prediction models</strong>: the living review of COVID-19 models (Wynants et al., <em>BMJ</em>, 2020) showed that many papers did not even describe the population or outcome properly, making it impossible to tell whether they were useful; it was a direct spur for TRIPOD+AI.</li>
+<li><strong>AI trials</strong>: a review of randomised trials of machine learning interventions (Plana et al., <em>JAMA Network Open</em>, 2022) found that none met every CONSORT-AI item, and that error analysis and descriptions of input data were often missing.</li>
+<li><strong>Use in screening</strong>: AI trials in cancer screening, such as MASAI, are exactly the kind of study CONSORT-AI and STARD-AI were designed for; reading them with the checklist in hand helps compare their designs (see <a href="../../ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a>).</li>
+</ul>
+<h2 id="what-they-add-to-the-classic-guidelines">What they add to the classic guidelines</h2>
+<ul>
+<li>They require the <strong>algorithm to be described as an intervention</strong>: version, training, threshold and mode of use.</li>
+<li>They focus on <strong>external validity</strong> and <strong>fairness</strong>: performance by subgroup, representativeness of the data.</li>
+<li>They ask for <strong>transparency</strong> about data and code, or at least an explanation of why they are not shared.</li>
+<li>They introduce <strong>human-AI interaction</strong>, absent from the classic guidelines.</li>
+<li>They fit with the <a href="../../methods/evidence-hierarchy-and-grade/">evidence pyramid and GRADE</a>: a well-reported study is easier to appraise and to include in a <a href="../../methods/systematic-reviews-and-meta-analyses/">systematic review</a>.</li>
+</ul>
+<h2 id="limits-biases-and-common-mistakes">Limits, biases and common mistakes</h2>
+<ul>
+<li><strong>Ticking the checklist is not doing a good study</strong>: an overfitted model without external validation can be perfectly "reported according to TRIPOD+AI".</li>
+<li><strong>Patchy adherence</strong>: many journals do not require the "-AI" extensions and reviewers do not always check them.</li>
+<li><strong>Guidelines that age</strong>: technology moves faster than consensus; CONSORT and SPIRIT were updated in 2025, and their AI extensions, published in 2020, are based on the earlier versions.</li>
+<li><strong>Proliferation</strong>: there are so many checklists that choosing is hard; using the wrong one (for example, STROBE for a prediction model) is a common mistake.</li>
+<li><strong>Gaps</strong>: extensions for systematic reviews of AI studies and for quality assessment of AI diagnostic accuracy studies are still in development.</li>
+</ul>
+<h2 id="how-to-read-a-study-that-uses-ai-critically">How to read a study that uses AI critically</h2>
+<ol>
+<li>What design is it (model development, diagnostic accuracy, early evaluation, trial) and which guideline applies?</li>
+<li>Do the authors state that they followed it and attach the completed checklist?</li>
+<li>Is the algorithm <strong>version</strong> identified, and is it stated whether it changed during the study?</li>
+<li>Are the training data described, and is it ruled out that the study patients were among them?</li>
+<li>Is there <strong>error analysis</strong> and are results given by subgroup?</li>
+<li>Are the code, model or data available, or is there an explanation of why not?</li>
+<li>Is the use of generative AI in writing or analysis declared, as journals require?</li>
+</ol>
+<h2 id="situation-in-spain-the-uk-and-europe">Situation in Spain, the UK and Europe</h2>
+<p>Reporting guidelines are not legal rules but editorial requirements: biomedical journals, in Spain, the UK and elsewhere, ask authors to submit the relevant checklist with their manuscript. The ICMJE recommendations also require authors to declare the use of AI tools in writing and do not accept them as authors. Several of these guidelines (CONSORT-AI, SPIRIT-AI, DECIDE-AI, STARD-AI) were led by UK groups, particularly in Birmingham, Oxford and London.</p>
+<p>There is a useful overlap with regulation: the <strong>EU AI Act</strong> requires high-risk systems to have technical documentation on data, performance and limitations, and medical devices need clinical evaluation under Regulation (EU) 2017/745. A study reported according to TRIPOD+AI, STARD-AI or CONSORT-AI makes that evaluation easier (see <a href="../../ai-in-epidemiology/regulation-and-ethics-of-ai-in-health/">regulation and ethics of AI in health</a>).</p>
+<h2 id="what-we-still-need-to-know">What we still need to know</h2>
+<ul>
+<li>Whether using these guidelines really improves the quality and reproducibility of AI studies.</li>
+<li>How CONSORT-AI and SPIRIT-AI will be updated to match CONSORT 2025 and SPIRIT 2025.</li>
+<li>How to report studies of models that change every few months, such as large language models.</li>
+</ul>
+<h2 id="exam-questions">Exam questions</h2>
+<ol>
+<li><strong>A team develops a machine learning model that predicts 30-day mortality after admission and validates it in another hospital. Which guideline should it follow?</strong> TRIPOD+AI.</li>
+<li><strong>What is the difference between TRIPOD+AI and PROBAST+AI?</strong> TRIPOD+AI states what the paper must report (reporting); PROBAST+AI is used to assess the study's risk of bias and applicability (critical appraisal).</li>
+<li><strong>Which guideline applies to the first test of a decision support system in real practice, with few patients, before a trial?</strong> DECIDE-AI.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Liu X, Cruz Rivera S, Moher D, Calvert MJ, Denniston AK; SPIRIT-AI and CONSORT-AI Working Group. Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI extension. <em>Nat Med</em>. 2020;26:1364-1374.</li>
+<li>Cruz Rivera S, Liu X, Chan AW, et al. Guidelines for clinical trial protocols for interventions involving artificial intelligence: the SPIRIT-AI extension. <em>Nat Med</em>. 2020;26:1351-1363.</li>
+<li>Vasey B, Nagendran M, Campbell B, et al. Reporting guideline for the early-stage clinical evaluation of decision support systems driven by artificial intelligence: DECIDE-AI. <em>Nat Med</em>. 2022;28:924-933.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Sounderajah V, et al. The STARD-AI reporting guideline for diagnostic accuracy studies using artificial intelligence. <em>Nat Med</em>. 2025;31:3283-3289.</li>
+<li>Gallifant J, Afshar M, Ameen S, et al. The TRIPOD-LLM reporting guideline for studies using large language models. <em>Nat Med</em>. 2025.</li>
+<li>CHART Collaborative. Reporting guideline for chatbot health advice studies: the CHART statement. <em>BMC Med</em>. 2025;23. Published simultaneously in other journals.</li>
+<li>Moons KGM, Damen JAA, Kaul T, et al. PROBAST+AI. <em>BMJ</em>. 2025;388:e082505.</li>
+<li>Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). <em>Radiol Artif Intell</em>. 2020;2:e200029.</li>
+<li>Nagendran M, Chen Y, Lovejoy CA, et al. Artificial intelligence versus clinicians: systematic review of design, reporting standards, and claims of deep learning studies. <em>BMJ</em>. 2020;368:m689.</li>
+<li>Plana D, Shung DL, Grimshaw AA, et al. Randomized clinical trials of machine learning interventions in health care: a systematic review. <em>JAMA Netw Open</em>. 2022;5:e2233946.</li>
+<li>EQUATOR Network. Reporting guidelines for artificial intelligence studies. equator-network.org (accessed December 2026).</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/guidelines/consort/">CONSORT</a></li><li><a href="../../../en/guidelines/stard/">STARD</a></li><li><a href="../../../en/guidelines/strobe/">STROBE</a></li><li><a href="../../../en/guidelines/prisma/">PRISMA</a></li><li><a href="../../../en/ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">Bias, fairness and validation of algorithms</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li></ul></div><div class="box"><h4>In this section: AI</h4><ul><li><a href="../../../en/ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">Bias, fairness and validation of algorithms</a></li><li><a href="../../../en/ai-in-epidemiology/regulation-and-ethics-of-ai-in-health/">Regulation and ethics of AI in health</a></li><li><a href="../../../en/ai-in-epidemiology/what-ai-means-for-epidemiology/">What AI means for epidemiology</a></li><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/ai-in-epidemiology/natural-language-processing-and-health-records/">Natural language processing and health records</a></li><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li class="all"><a href="../../../en/ai-in-epidemiology/"><b>See all 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/ai-in-epidemiology/">AI</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=4" defer></script>
+<script src="../../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

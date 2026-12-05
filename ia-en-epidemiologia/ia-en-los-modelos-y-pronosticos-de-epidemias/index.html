@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA en los modelos y pronósticos de epidemias · Epidemiopedia</title>
+<meta name="description" content="Modelos SIR, aprendizaje automático y conjuntos de modelos: qué aporta la IA a la predicción de la gripe, la COVID-19 o el dengue, qué dicen las evaluaciones de FluSight y de los hubs europeos y por qué ningún modelo acierta más allá de unas pocas semanas.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">
+<meta property="og:title" content="IA en los modelos y pronósticos de epidemias · Epidemiopedia"><meta property="og:description" content="Modelos SIR, aprendizaje automático y conjuntos de modelos: qué aporta la IA a la predicción de la gripe, la COVID-19 o el dengue, qué dicen las evaluaciones de FluSight y de los hubs europeos y por qué ningún modelo acierta más allá de unas pocas semanas."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/", "name": "IA en los modelos y pronósticos de epidemias", "description": "Modelos SIR, aprendizaje automático y conjuntos de modelos: qué aporta la IA a la predicción de la gripe, la COVID-19 o el dengue, qué dicen las evaluaciones de FluSight y de los hubs europeos y por qué ningún modelo acierta más allá de unas pocas semanas.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "IA en los modelos y pronósticos de epidemias", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>IA en los modelos y pronósticos de epidemias</h1><p class="lead">Modelos SIR, aprendizaje automático y conjuntos de modelos: qué aporta la IA a la predicción de la gripe, la COVID-19 o el dengue, qué dicen las evaluaciones de FluSight y de los hubs europeos y por qué ningún modelo acierta más allá de unas pocas semanas.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-de-prediccion-epidemica-con-ia">Cómo leer críticamente un estudio de predicción epidémica con IA</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> El uso de aprendizaje automático, solo o combinado con los modelos epidemiológicos clásicos (como el SIR), para predecir cuántos casos, hospitalizaciones o muertes habrá en las próximas semanas o para estimar el curso de una epidemia.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Para anticipar la demanda hospitalaria en la temporada de gripe, ayudar a planificar recursos en una pandemia, prever brotes de dengue con datos climáticos o combinar muchas fuentes de vigilancia en una sola estimación.</li>
+<li><strong>Ejemplo real:</strong> En las temporadas 2021-22 y 2022-23, el conjunto de modelos FluSight de los CDC fue uno de los predictores más fiables de hospitalizaciones por gripe en Estados Unidos, pero, como todos los modelos, falló más en los cambios bruscos y a más semanas vista (<em>Nature Communications</em>, 2024).</li>
+<li><strong>Límites:</strong> Las epidemias dependen del comportamiento humano y de las decisiones políticas, que el modelo no conoce de antemano; la precisión cae rápidamente más allá de 2-4 semanas y los métodos de IA no han demostrado ser sistemáticamente mejores que los clásicos.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<p>Hay tres grandes familias de modelos para anticipar una epidemia:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Cómo funciona</th>
+<th>Fortalezas</th>
+<th>Debilidades</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mecanicistas</strong> (SIR, SEIR, modelos de agentes)</td>
+<td>Representan cómo se transmite la infección: susceptibles, infectados, recuperados, contactos</td>
+<td>Permiten simular «qué pasaría si» (vacunar, cerrar colegios); interpretables</td>
+<td>Dependen de supuestos (R, duración de la inmunidad) que pueden ser erróneos</td>
+</tr>
+<tr>
+<td><strong>Estadísticos</strong> (series temporales, regresión)</td>
+<td>Extrapolan la tendencia reciente y la estacionalidad</td>
+<td>Sencillos, buenos a corto plazo</td>
+<td>No entienden la transmisión; fallan ante cambios bruscos</td>
+</tr>
+<tr>
+<td><strong>Aprendizaje automático</strong> (árboles de decisión, redes neuronales, modelos fundacionales de series temporales)</td>
+<td>Aprenden patrones complejos a partir de muchas variables (clima, movilidad, búsquedas, aguas residuales)</td>
+<td>Combinan muchas fuentes; capturan relaciones no lineales</td>
+<td>Necesitan muchos datos históricos; opacos; sobreajuste</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada vez son más frecuentes los <strong>modelos híbridos</strong>: un modelo mecanicista cuyos parámetros (por ejemplo, el <a href="../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">número reproductivo efectivo</a>) se estiman con aprendizaje automático a partir de datos de movilidad o clima. Y, sobre todo, los <strong>conjuntos de modelos</strong> (<em>ensembles</em>): se combinan las predicciones de muchos equipos y se toma, por ejemplo, la mediana. Una predicción de conjunto suele ser más estable que la de cualquier modelo individual. El fundamento de los modelos SIR se explica en <a href="../../conceptos-y-metodos/modelos-epidemiologicos/">modelos epidemiológicos</a> y puede probarse en el <a href="../../calculadoras/simulador-sir-de-una-epidemia/">simulador SIR</a>.</p>
+<h3 id="pronostico-proyeccion-y-escenario">Pronóstico, proyección y escenario</h3>
+<p><strong>Cuidado con la interpretación</strong>: no es lo mismo:</p>
+<ul>
+<li><strong>Pronóstico</strong> (<em>forecast</em>): lo que se espera que ocurra en las próximas 1-4 semanas, con un intervalo. Se puede comprobar después.</li>
+<li><strong>Escenario</strong> (<em>scenario</em>): lo que ocurriría <strong>si</strong> se cumplen ciertos supuestos (una nueva variante, una cobertura vacunal). No es una predicción y no se «falla» si el supuesto no ocurre.</li>
+</ul>
+<p>Muchas críticas a los «modelos de la pandemia» confundieron ambas cosas.</p>
+<h3 id="como-se-evalua-un-pronostico-ejemplo-didactico-datos-inventados">Cómo se evalúa un pronóstico (ejemplo didáctico, datos inventados)</h3>
+<p>Un modelo predice para la semana próxima <strong>1.200 ingresos por gripe</strong>, con un intervalo de predicción del 95 % de 900 a 1.600. Ocurren <strong>1.450</strong>. El valor cae dentro del intervalo: el pronóstico es <strong>bien calibrado</strong> en esta semana, aunque el valor central falló en 250 (un error del 17 %).</p>
+<p>Se evalúan dos cosas a lo largo de muchas semanas:</p>
+<ol>
+<li><strong>Cobertura</strong>: los intervalos del 95 % deberían contener el valor real en torno al 95 % de las veces. Si solo lo contienen el 70 %, el modelo es demasiado confiado.</li>
+<li><strong>Precisión</strong>: se mide con puntuaciones como el <em>weighted interval score</em> (WIS), que penaliza a la vez la distancia al valor real y la anchura del intervalo, y se compara con un <strong>modelo de referencia ingenuo</strong> (por ejemplo, «la semana que viene será igual que esta»). Un modelo sofisticado que no supera a ese modelo ingenuo no aporta nada.</li>
+</ol>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="flusight-una-decada-de-pronosticos-de-gripe">FluSight: una década de pronósticos de gripe</h3>
+<p>Los CDC organizan desde la temporada 2013-14 el reto <strong>FluSight</strong>, en el que decenas de equipos envían cada semana pronósticos de <a href="../../enfermedades/gripe/">gripe</a>. En la evaluación de las temporadas 2021-22 y 2022-23 (Mathis y colaboradores, <em>Nature Communications</em>, 2024), con hospitalizaciones confirmadas como objetivo, <strong>solo 6 de 23 modelos</strong> superaron al modelo de referencia en la primera temporada y <strong>12 de 18</strong> en la segunda. El <strong>conjunto</strong> fue de los mejores (2.º y 5.º puesto), pero la precisión y la cobertura de los intervalos empeoraron a más semanas vista y en los cambios rápidos de tendencia.</p>
+<h3 id="hubs-de-covid-19-en-estados-unidos-y-europa">Hubs de COVID-19 en Estados Unidos y Europa</h3>
+<p>En la <a href="../../brotes-y-pandemias/pandemia-de-covid-19/">pandemia de COVID-19</a>, el <strong>COVID-19 Forecast Hub</strong> de Estados Unidos (Cramer y colaboradores, <em>PNAS</em>, 2022) y el <strong>European COVID-19 Forecast Hub</strong> coordinado con el ECDC (Sherratt y colaboradores, <em>eLife</em>, 2023) recogieron miles de pronósticos. Conclusiones coincidentes: el <strong>conjunto</strong> fue más fiable que casi todos los modelos individuales, y los pronósticos de casos más allá de 1-2 semanas fueron poco fiables; los de muertes, algo mejores porque siguen a los casos con retraso.</p>
+<h3 id="respicast-y-respicompass-ecdc">RespiCast y RespiCompass (ECDC)</h3>
+<p>A finales de <strong>2023</strong> el ECDC lanzó <strong>RespiCast</strong>, el centro europeo de pronósticos de enfermedades respiratorias, que recoge cada semana pronósticos probabilísticos a 1-4 semanas de síndrome gripal, infección respiratoria aguda y COVID-19 en los países europeos, y publica un conjunto. Se complementa con <strong>RespiCompass</strong>, un centro de <strong>escenarios</strong> para la temporada respiratoria. Ambos ilustran la tendencia actual: más que un modelo «inteligente», muchos modelos evaluados de forma abierta y combinados.</p>
+<h3 id="dengue-y-clima">Dengue y clima</h3>
+<p>El <a href="../../enfermedades/dengue/">dengue</a> depende de la temperatura, la lluvia y el mosquito <em>Aedes</em>. En un reto abierto del Gobierno de Estados Unidos para predecir el dengue en Perú y Puerto Rico (Johansson y colaboradores, <em>PNAS</em>, 2019), los conjuntos de modelos volvieron a estar entre los mejores. Con la expansión del dengue autóctono en Europa (ver <a href="../../novedades/dengue-en-europa/">dengue en Europa</a>) y el <a href="../../enfermedades/cambio-climatico-y-salud/">cambio climático</a>, crece el interés por estos modelos, que también se benefician de las nuevas predicciones meteorológicas basadas en IA.</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li><strong>Integración de muchas fuentes</strong>: vigilancia clínica, <a href="../../vigilancia-y-control/vigilancia-de-aguas-residuales/">aguas residuales</a>, movilidad, clima, búsquedas en internet.</li>
+<li><strong>Relaciones no lineales</strong>: el efecto del calor o la humedad sobre la transmisión no es una línea recta.</li>
+<li><strong>Corrección de retrasos de notificación</strong> (<em>nowcasting</em>): estimar los casos de esta semana que todavía no se han notificado.</li>
+<li><strong>Automatización</strong>: pronósticos semanales para muchos países y enfermedades con poco trabajo manual.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Sobreajuste</strong>: con pocas temporadas de datos (una por año en la gripe), un modelo complejo aprende el ruido; predice muy bien el pasado y mal el futuro.</li>
+<li><strong>Pocos datos para lo excepcional</strong>: una pandemia o una variante nueva no se parecen a nada del conjunto de entrenamiento.</li>
+<li><strong>Desplazamiento de los datos</strong>: cambian las definiciones de caso, la intensidad de las pruebas diagnósticas o la forma de notificar, y el modelo se desajusta.</li>
+<li><strong>Profecías que se autodestruyen</strong>: si un pronóstico alarmante lleva a adoptar <a href="../../vigilancia-y-control/medidas-no-farmacologicas/">medidas no farmacológicas</a>, la epidemia cambia y el pronóstico parece «fallado».</li>
+<li><strong>Fuga de datos</strong>: evaluar un modelo con datos que no estaban disponibles en el momento de la predicción (datos ya corregidos) sobreestima su rendimiento; las evaluaciones honestas usan los datos «tal como se conocían» cada semana.</li>
+<li><strong>Opacidad</strong>: un modelo que no explica por qué predice un pico es difícil de defender ante quien debe tomar decisiones.</li>
+<li><strong>Intervalos demasiado estrechos</strong>: dar una cifra única o un intervalo optimista transmite falsa certeza (ver <a href="../../vigilancia-y-control/comunicacion-de-riesgos/">comunicación de riesgos</a>).</li>
+</ul>
+<h2 id="como-leer-criticamente-un-estudio-de-prediccion-epidemica-con-ia">Cómo leer críticamente un estudio de predicción epidémica con IA</h2>
+<ol>
+<li>¿Es un <strong>pronóstico</strong> o un <strong>escenario</strong>?</li>
+<li>¿Se evaluó de forma <strong>prospectiva</strong> (pronósticos registrados antes de conocer el resultado) o retrospectiva?</li>
+<li>¿Se usaron los datos <strong>tal como estaban disponibles</strong> en cada momento?</li>
+<li>¿Se compara con un <strong>modelo de referencia ingenuo</strong> y con modelos clásicos?</li>
+<li>¿Se informa de <strong>intervalos de predicción</strong> y de su cobertura, y no solo de un error medio?</li>
+<li>¿Cuántas temporadas o regiones se evaluaron? ¿Funciona fuera de donde se desarrolló (<a href="../../conceptos-y-metodos/validez-interna-y-externa/">validez externa</a>)?</li>
+<li>¿Se separa el rendimiento por <strong>horizonte</strong> (1, 2, 3, 4 semanas)?</li>
+<li>¿Se publican el código y los datos?</li>
+</ol>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<ul>
+<li>El <strong>ECDC</strong> coordina RespiCast y RespiCompass, a los que contribuyen equipos de varios países europeos; sus resultados son públicos y se actualizan cada semana durante la temporada.</li>
+<li>En España, la vigilancia de infecciones respiratorias agudas (<strong>SiVIRA</strong>) del <a href="../../guias-y-recursos/centro-nacional-de-epidemiologia-y-renave/">Centro Nacional de Epidemiología y la RENAVE</a> proporciona los datos de base; durante la COVID-19 numerosos grupos académicos españoles publicaron modelos. No existe, que sepamos, un sistema nacional oficial de pronóstico basado en IA evaluado públicamente.</li>
+<li>El <strong>Reglamento europeo de IA</strong> afecta sobre todo a los sistemas que toman decisiones sobre personas; los modelos poblacionales de pronóstico tienen menos obligaciones, pero las buenas prácticas de transparencia siguen siendo exigibles. Ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>.</li>
+<li>El <strong>Acuerdo de la OMS sobre Pandemias</strong> (2025) y la <a href="../../vigilancia-y-control/preparacion-ante-pandemias/">preparación ante pandemias</a> insisten en compartir datos y capacidades de análisis.</li>
+</ul>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Si los modelos fundacionales de series temporales y los grandes modelos de lenguaje mejoran <strong>de forma consistente</strong> los pronósticos frente a los conjuntos clásicos.</li>
+<li>Cómo incorporar el <strong>comportamiento humano</strong> y las decisiones políticas en los modelos.</li>
+<li>Qué valor tienen los pronósticos para la <strong>toma de decisiones</strong> real (camas, vacunas, personal), más allá de su precisión.</li>
+<li>Cómo hacer útiles estos modelos en países con vigilancia débil, donde más falta hacen.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<p><strong>1. ¿Qué es un pronóstico bien calibrado?</strong>
+Aquel cuyos intervalos de predicción contienen el valor real con la frecuencia anunciada: los intervalos del 95 % aciertan en torno al 95 % de las veces.</p>
+<p><strong>2. Un modelo de aprendizaje automático predice muy bien las cinco temporadas de gripe con las que se entrenó y mal la sexta. ¿Qué problema es probable?</strong>
+Sobreajuste: el modelo aprendió particularidades de los datos de entrenamiento y no generaliza; debe evaluarse con datos fuera de la muestra y de forma prospectiva.</p>
+<p><strong>3. ¿Por qué no se puede decir que un escenario «falló» si la epidemia no siguió su curva?</strong>
+Porque un escenario no es una predicción, sino una simulación condicionada a unos supuestos; si los supuestos no se cumplen (por ejemplo, porque se adoptaron medidas), la curva es distinta.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Mathis SM, et al. Evaluation of FluSight influenza forecasting in the 2021-22 and 2022-23 seasons with a new target laboratory-confirmed influenza hospitalizations. <em>Nat Commun</em>. 2024;15:6289.</li>
+<li>European Centre for Disease Prevention and Control. <a href="https://respicast.ecdc.europa.eu/" rel="noopener">The European Respiratory Diseases Forecasting Hub (RespiCast)</a>. Consultado en 2026.</li>
+<li>Cramer EY, Ray EL, Lopez VK, et al. Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the United States. <em>Proc Natl Acad Sci USA</em>. 2022;119(15):e2113561119.</li>
+<li>Sherratt K, Gruson H, Grah R, et al. Predictive performance of multi-model ensemble forecasts of COVID-19 across European nations. <em>eLife</em>. 2023;12:e81916.</li>
+<li>Johansson MA, Apfeldorf KM, Dobson S, et al. An open challenge to advance probabilistic forecasting for dengue epidemics. <em>Proc Natl Acad Sci USA</em>. 2019;116(48):24268-24274.</li>
+<li>Reich NG, Brooks LC, Fox SJ, et al. A collaborative multiyear, multimodel assessment of seasonal influenza forecasting in the United States. <em>Proc Natl Acad Sci USA</em>. 2019;116(8):3146-3154.</li>
+<li>Bracher J, Ray EL, Gneiting T, Reich NG. Evaluating epidemic forecasts in an interval format. <em>PLoS Comput Biol</em>. 2021;17(2):e1008618.</li>
+<li>European Centre for Disease Prevention and Control. <a href="https://respicompass.ecdc.europa.eu/" rel="noopener">RespiCompass: European Respiratory Diseases Scenario Modelling Hub</a>. Consultado en 2026.</li>
+<li>Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, de inteligencia artificial. <em>Diario Oficial de la Unión Europea</em>. 2024.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/modelos-epidemiologicos/">Modelos epidemiológicos (SIR)</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">Número reproductivo básico (R0) y efectivo</a></li><li><a href="../../vigilancia-y-control/preparacion-ante-pandemias/">Preparación ante pandemias</a></li><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../enfermedades/gripe/">Gripe</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What AI means for epidemiology · Epidemiopedia</title>
+<meta name="description" content="What &quot;artificial intelligence&quot; really means in public health: supervised and unsupervised learning, neural networks and large language models, explained for epidemiologists, with real examples, limitations and what European rules require.">
+<link rel="canonical" href="https://epidemiopedia.com/en/ai-in-epidemiology/what-ai-means-for-epidemiology/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/what-ai-means-for-epidemiology/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">
+<meta property="og:title" content="What AI means for epidemiology · Epidemiopedia"><meta property="og:description" content="What &quot;artificial intelligence&quot; really means in public health: supervised and unsupervised learning, neural networks and large language models, explained for epidemiologists, with real examples, limitations and what European rules require."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/ai-in-epidemiology/what-ai-means-for-epidemiology/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/ai-in-epidemiology/what-ai-means-for-epidemiology/#page", "url": "https://epidemiopedia.com/en/ai-in-epidemiology/what-ai-means-for-epidemiology/", "name": "What AI means for epidemiology", "description": "What \"artificial intelligence\" really means in public health: supervised and unsupervised learning, neural networks and large language models, explained for epidemiologists, with real examples, limitations and what European rules require.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "What AI means for epidemiology", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li><li><a href="../../../en/ai-in-epidemiology/">AI</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/ai-in-epidemiology/">AI</a></nav><span class="eyebrow">AI</span><h1>What AI means for epidemiology</h1><p class="lead">What &quot;artificial intelligence&quot; really means in public health: supervised and unsupervised learning, neural networks and large language models, explained for epidemiologists, with real examples, limitations and what European rules require.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-and-how-it-works">What it is and how it works</a></li><li><a href="#real-studies-and-applications">Real studies and applications</a></li><li><a href="#advantages-over-classical-methods">Advantages over classical methods</a></li><li><a href="#limitations-biases-and-common-errors">Limitations, biases and common errors</a></li><li><a href="#how-to-critically-read-a-study-that-uses-ai">How to critically read a study that uses AI</a></li><li><a href="#the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</a></li><li><a href="#what-we-still-do-not-know">What we still do not know</a></li><li><a href="#exam-questions">Exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> A set of computing techniques that <strong>learn patterns from data</strong> instead of following hand-written rules. In epidemiology the main ones are machine learning, deep neural networks and, since 2022, large language models.</li>
+<li><strong>What it is for in epidemiology:</strong> To <strong>predict</strong> (who will fall ill, how many cases there will be next week), <strong>classify</strong> (an X-ray, a report, a news item), <strong>extract information</strong> from text and images, and <strong>sort large volumes of data</strong> so that a person can review them.</li>
+<li><strong>Real-world example:</strong> In 2018 the FDA authorised IDx-DR, the first autonomous system for diagnosing diabetic retinopathy, after a prospective study of 900 people (sensitivity 87%, specificity 91%).</li>
+<li><strong>Limitations:</strong> An algorithm inherits the biases in its data, can <strong>overfit</strong>, fails when the population changes and <strong>cannot tell correlation from causation</strong>. Almost all the evidence is retrospective.</li>
+</ul></aside>
+<h2 id="what-it-is-and-how-it-works">What it is and how it works</h2>
+<p>"Artificial intelligence" is a broad and somewhat misleading label. In public health we are almost never talking about machines that think, but about <strong>programs that tune millions of parameters so that their output matches a known result as closely as possible</strong>. For an epidemiologist the idea is familiar: it is <strong>a very flexible regression</strong>, with more variables, more interactions and fewer prior assumptions than logistic regression.</p>
+<h3 id="the-four-families-worth-knowing">The four families worth knowing</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>What it does</th>
+<th>Epidemiological analogy</th>
+<th>Public health example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Supervised learning</strong></td>
+<td>Learns to predict a known label (ill/well, number of cases)</td>
+<td>A diagnostic test or a prognostic model</td>
+<td>Predicting influenza admission from the health record</td>
+</tr>
+<tr>
+<td><strong>Unsupervised learning</strong></td>
+<td>Looks for groups or structure with no prior label</td>
+<td>Cluster analysis, detecting aggregations</td>
+<td>Identifying multimorbidity phenotypes in primary care</td>
+</tr>
+<tr>
+<td><strong>Deep learning</strong> (neural networks)</td>
+<td>Learns directly from raw images, sound or text</td>
+<td>An expert reader who has seen millions of cases</td>
+<td>Reading retinal photographs, mammograms or chest X-rays</td>
+</tr>
+<tr>
+<td><strong>Large language models</strong></td>
+<td>Read, summarise, classify and generate text</td>
+<td>An assistant who codes and summarises documents</td>
+<td>Extracting variables from reports, supporting systematic reviews</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="how-an-algorithm-learns-an-example">How an algorithm "learns": an example</h3>
+<p>A public health service wants to anticipate which weeks will see a peak in consultations for gastroenteritis in a city.</p>
+<ol>
+<li><strong>Training data.</strong> It gathers ten years of weekly data: consultations, temperature, public holidays, sales of antidiarrhoeal drugs, norovirus load in <a href="../../surveillance/wastewater-surveillance/">wastewater</a>.</li>
+<li><strong>Target.</strong> It defines what it wants to predict: "next week the epidemic threshold will be exceeded, yes or no".</li>
+<li><strong>Fitting.</strong> The algorithm (for example a random forest, which combines hundreds of decision trees) tries combinations of variables and thresholds until it is as accurate as possible.</li>
+<li><strong>Validation.</strong> The last two years, which the model has <strong>never seen</strong>, are held back to measure how accurate it really is.</li>
+<li><strong>Use and follow-up.</strong> If it works, it is built into <a href="../../surveillance/public-health-surveillance/">public health surveillance</a> and reviewed every season.</li>
+</ol>
+<p><strong>Example</strong> (made-up data): in the validation years there were 12 epidemic weeks. The model raised the alert in 10 of them (sensitivity 10/12 = 83%) and gave 8 false alarms in the 92 weeks without a peak (specificity 84/92 = 91%). Of the 18 alerts, 10 were real: <strong>positive predictive value 10/18 = 56%</strong>. Almost half the alarms would be false, a direct consequence of peaks being uncommon, as explained in <a href="../../methods/predictive-values-and-bayes-theorem/">predictive values and Bayes' theorem</a>.</p>
+<p>The lesson is that <strong>an algorithm is evaluated like any test</strong>: with <a href="../../methods/sensitivity-and-specificity/">sensitivity and specificity</a>, predictive values, calibration and, above all, with data different from those used to build it.</p>
+<h2 id="real-studies-and-applications">Real studies and applications</h2>
+<p>The advances page on <a href="../../advances/artificial-intelligence-in-epidemiology/">artificial intelligence in epidemiology</a> covers the mammography screening trials (MASAI, PRAIM), WHO's EIOS system and famous failures such as Google Flu Trends. Here we add other examples that illustrate the different uses.</p>
+<h3 id="autonomous-diagnosis-in-primary-care-idx-dr-2018">Autonomous diagnosis in primary care: IDx-DR (2018)</h3>
+<p><a href="../../diseases/type-2-diabetes/">Type 2 diabetes</a> requires a retinal check every one or two years, and many people do not get one. The IDx-DR system (now LumineticsCore) analyses retinal photographs without a doctor's input. In a <strong>prospective trial in 10 US primary care sites with 900 people</strong> with diabetes, it detected more-than-mild retinopathy with a <strong>sensitivity of 87.2%</strong> and a <strong>specificity of 90.7%</strong> against the reference standard (Abràmoff and colleagues, <em>npj Digital Medicine</em>, 2018). The FDA authorised it in April 2018: it was the first autonomous AI device approved in medicine. It is a good example because it was <strong>evaluated prospectively</strong> against an independent reference standard.</p>
+<h3 id="event-based-surveillance-healthmap">Event-based surveillance: HealthMap</h3>
+<p>Since 2006 the <strong>HealthMap</strong> system (Boston Children's Hospital) has automatically scanned news and official alerts in several languages and classified them by disease and place. In March 2014 it picked up reports of a "mysterious haemorrhagic fever" in Guinea days before WHO announced the <a href="../../outbreaks/ebola-in-west-africa-2014-2016/">Ebola outbreak in West Africa</a>. The algorithms <strong>filter and prioritise</strong> signals that an epidemiologist then verifies: that is how <a href="../../ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">AI for surveillance and outbreak detection</a> should be understood.</p>
+<h3 id="the-flood-of-covid-19-models">The flood of COVID-19 models</h3>
+<p>The living systematic review by Wynants and colleagues (<em>BMJ</em>, 2020, with later updates) assessed hundreds of diagnostic and prognostic models for <a href="../../diseases/covid-19/">COVID-19</a> and found that <strong>almost all were at high risk of bias</strong>: small samples, overfitting and no external validation. Roberts and colleagues (<em>Nature Machine Intelligence</em>, 2021) reviewed 62 machine learning studies using chest X-rays and CT scans and concluded that <strong>none was ready for clinical use</strong>.</p>
+<h2 id="advantages-over-classical-methods">Advantages over classical methods</h2>
+<ul>
+<li><strong>Unstructured data:</strong> images, free text from health records or news, which classical statistics handles poorly (see <a href="../../ai-in-epidemiology/natural-language-processing-and-health-records/">natural language processing and health records</a>).</li>
+<li><strong>Many variables and interactions</strong> without specifying them one by one.</li>
+<li><strong>Scale and automation:</strong> reviewing thousands of signals, images or article abstracts a day.</li>
+</ul>
+<p>With simple tabular data, however, the advantage is usually small or nil compared with a good regression, as explained in <a href="../../ai-in-epidemiology/machine-learning-versus-classical-statistics/">machine learning versus classical statistics</a>.</p>
+<h2 id="limitations-biases-and-common-errors">Limitations, biases and common errors</h2>
+<ul>
+<li><strong>Overfitting:</strong> brilliant performance on the development data and mediocre performance elsewhere.</li>
+<li><strong>Data leakage:</strong> information about the outcome slips into the predictors (for example, including an antibiotic prescription to predict an infection). The model looks excellent and is useless.</li>
+<li><strong>No external validation:</strong> the same model can fail in another centre, country or period (a problem of <a href="../../methods/internal-and-external-validity/">external validity</a>).</li>
+<li><strong>Opacity:</strong> knowing which variables carry weight does not explain why.</li>
+<li><strong>Dataset shift:</strong> equipment, codes or the population change.</li>
+<li><strong>Inherited bias:</strong> if a group is under-represented or poorly measured in the data, the algorithm performs worse for it (see <a href="../../ai-in-epidemiology/bias-fairness-and-validation-of-algorithms/">bias, fairness and validation of algorithms</a>). These are classical <a href="../../methods/bias-in-epidemiology/">biases</a> wearing a new face.</li>
+<li><strong>Mistaking prediction for cause:</strong> a variable that "weighs" heavily in a model does not mean that changing it will change the outcome. <strong>Correlation is not causation</strong>, in AI too (see <a href="../../ai-in-epidemiology/causal-inference-and-machine-learning/">causal inference and machine learning</a>).</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: a high area under the curve in a single-centre retrospective study does not show that the algorithm improves anyone's health. What matters is whether using it <strong>improves health outcomes</strong> without added harms such as <a href="../../methods/overdiagnosis/">overdiagnosis</a>.</p>
+<h2 id="how-to-critically-read-a-study-that-uses-ai">How to critically read a study that uses AI</h2>
+<ol>
+<li><strong>What question does it answer?</strong> Describing, predicting and estimating a causal effect are not the same.</li>
+<li><strong>Where do the data come from?</strong> Do they resemble my population?</li>
+<li><strong>How was the outcome defined?</strong> An independent reference standard or administrative codes?</li>
+<li><strong>Was there data leakage?</strong> Is any predictor measured after the outcome or dependent on it?</li>
+<li><strong>Were the data split properly?</strong> By patient and by time, not by record.</li>
+<li><strong>Is there external validation?</strong> In another centre or period, ideally by another team.</li>
+<li><strong>Is calibration reported</strong>, not just discrimination (AUC)?</li>
+<li><strong>Is performance analysed by subgroup</strong> (sex, age, ethnicity, socioeconomic position)?</li>
+<li><strong>Is it prospective or retrospective?</strong> Is there a trial measuring health outcomes?</li>
+<li><strong>Does it follow a reporting guideline</strong> (TRIPOD+AI, CONSORT-AI, STARD-AI)? See <a href="../../ai-in-epidemiology/reporting-guidelines-for-ai-studies/">reporting guidelines for AI studies</a>.</li>
+</ol>
+<h2 id="the-situation-in-spain-the-uk-and-europe">The situation in Spain, the UK and Europe</h2>
+<ul>
+<li><strong>EU Artificial Intelligence Act</strong> (Regulation (EU) 2024/1689): in force since 1 August 2024, applying in stages. Prohibitions have applied since February 2025 and obligations for general-purpose models since August 2025. Most health systems are <strong>high risk</strong>. In May 2026 Parliament and Council reached a provisional agreement (the "Digital Omnibus" package) to postpone high-risk obligations to December 2027 and, for AI embedded in regulated products such as medical devices, to August 2028.</li>
+<li><strong>Medical devices:</strong> AI software with a medical purpose needs CE marking (Regulation (EU) 2017/745); in Spain it is overseen by the <strong>AEMPS</strong>.</li>
+<li><strong>European Health Data Space</strong> (Regulation (EU) 2025/327): governs the secondary use of health data for research and public health, applying progressively.</li>
+<li><strong>Spain:</strong> the Spanish Agency for the Supervision of Artificial Intelligence (<strong>AESIA</strong>), based in A Coruña, is the market surveillance authority for AI.</li>
+<li><strong>United Kingdom:</strong> AI as a medical device is regulated by the MHRA, and NICE assesses digital health technologies. The regulatory detail is in <a href="../../ai-in-epidemiology/regulation-and-ethics-of-ai-in-health/">regulation and ethics of AI in health</a>.</li>
+</ul>
+<h2 id="what-we-still-do-not-know">What we still do not know</h2>
+<ul>
+<li>How many of the thousands of published models <strong>improve health outcomes</strong> when actually used.</li>
+<li>How to <strong>monitor algorithms after deployment</strong>, as is done with medicines.</li>
+<li>How to make sure they work equally well <strong>for every group</strong>.</li>
+</ul>
+<h2 id="exam-questions">Exam questions</h2>
+<ol>
+<li><strong>An AI model reaches an AUC of 0.95 on its training data and 0.68 in another hospital. What has probably happened?</strong> Overfitting and lack of external validity (or dataset shift between centres). The real performance is the one seen on external validation.</li>
+<li><strong>What kind of learning would you use to discover groups of patients with multimorbidity patterns without a prior label?</strong> Unsupervised learning (for example, cluster analysis).</li>
+<li><strong>An outbreak alert algorithm has 90% sensitivity and 95% specificity, but outbreaks occur in 2% of weeks. Will its positive predictive value be high?</strong> No: at that prevalence, PPV = (0.90 × 0.02) / (0.90 × 0.02 + 0.05 × 0.98) ≈ 27%. Most alerts will be false.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Abràmoff MD, Lavin PT, Birch M, Shah N, Folk JC. Pivotal trial of an autonomous AI-based diagnostic system for detection of diabetic retinopathy in primary care offices. <em>npj Digit Med</em>. 2018;1:39.</li>
+<li>Wynants L, Van Calster B, Collins GS, et al. Prediction models for diagnosis and prognosis of covid-19: systematic review and critical appraisal. <em>BMJ</em>. 2020;369:m1328.</li>
+<li>Roberts M, Driggs D, Thorpe M, et al. Common pitfalls and recommendations for using machine learning to detect and prognosticate for COVID-19 using chest radiographs and CT scans. <em>Nat Mach Intell</em>. 2021;3:199-217.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Moons KGM, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. <em>BMJ</em>. 2025;388:e082505.</li>
+<li>World Health Organization (WHO). <em>Ethics and governance of artificial intelligence for health: guidance on large multi-modal models</em>. Geneva: WHO; 2024.</li>
+<li>Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence. <em>Official Journal of the European Union</em>.</li>
+<li>Regulation (EU) 2025/327 of the European Parliament and of the Council on the European Health Data Space. <em>Official Journal of the European Union</em>. 2025.</li>
+<li>Council of the EU and European Parliament. Provisional agreement on the AI "Digital Omnibus" (amendment of the AI Act). May 2026.</li>
+<li>Brownstein JS, Freifeld CC, Madoff LC. Digital disease detection: harnessing the web for public health surveillance. <em>N Engl J Med</em>. 2009;360:2153-2157.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/advances/artificial-intelligence-in-epidemiology/">Artificial intelligence in epidemiology</a></li><li><a href="../../../en/methods/sensitivity-and-specificity/">Sensitivity and specificity</a></li><li><a href="../../../en/methods/internal-and-external-validity/">Internal and external validity</a></li></ul></div><div class="box"><h4>In this section: AI</h4><ul><li><a href="../../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/">Machine learning versus classical statistics</a></li><li><a href="../../../en/ai-in-epidemiology/ai-risk-prediction-models/">AI risk prediction models</a></li><li><a href="../../../en/ai-in-epidemiology/causal-inference-and-machine-learning/">Causal inference and machine learning</a></li><li><a href="../../../en/ai-in-epidemiology/natural-language-processing-and-health-records/">Natural language processing and health records</a></li><li><a href="../../../en/ai-in-epidemiology/large-language-models-in-research/">Large language models in research</a></li><li><a href="../../../en/ai-in-epidemiology/ai-for-surveillance-and-outbreak-detection/">AI for surveillance and outbreak detection</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-epidemic-modelling-and-forecasting/">AI in epidemic modelling and forecasting</a></li><li><a href="../../../en/ai-in-epidemiology/ai-in-cancer-screening/">AI in cancer screening</a></li><li class="all"><a href="../../../en/ai-in-epidemiology/"><b>See all 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/ai-in-epidemiology/">AI</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=4" defer></script>
+<script src="../../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

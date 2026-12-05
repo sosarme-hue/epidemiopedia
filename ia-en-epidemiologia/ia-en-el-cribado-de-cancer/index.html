@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IA en el cribado de cáncer · Epidemiopedia</title>
+<meta name="description" content="La inteligencia artificial ya lee mamografías, señala pólipos en la colonoscopia y analiza TC de pulmón. Qué han demostrado los ensayos (MASAI, ScreenTrustCAD, PRAIM), qué no se sabe aún (mortalidad, sobrediagnóstico) y cómo evaluarla como epidemiólogo.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-el-cribado-de-cancer/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/ai-in-cancer-screening/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">
+<meta property="og:title" content="IA en el cribado de cáncer · Epidemiopedia"><meta property="og:description" content="La inteligencia artificial ya lee mamografías, señala pólipos en la colonoscopia y analiza TC de pulmón. Qué han demostrado los ensayos (MASAI, ScreenTrustCAD, PRAIM), qué no se sabe aún (mortalidad, sobrediagnóstico) y cómo evaluarla como epidemiólogo."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/ia-en-el-cribado-de-cancer/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/ia-en-el-cribado-de-cancer/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/ia-en-el-cribado-de-cancer/", "name": "IA en el cribado de cáncer", "description": "La inteligencia artificial ya lee mamografías, señala pólipos en la colonoscopia y analiza TC de pulmón. Qué han demostrado los ensayos (MASAI, ScreenTrustCAD, PRAIM), qué no se sabe aún (mortalidad, sobrediagnóstico) y cómo evaluarla como epidemiólogo.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "IA en el cribado de cáncer", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/ai-in-cancer-screening/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>IA en el cribado de cáncer</h1><p class="lead">La inteligencia artificial ya lee mamografías, señala pólipos en la colonoscopia y analiza TC de pulmón. Qué han demostrado los ensayos (MASAI, ScreenTrustCAD, PRAIM), qué no se sabe aún (mortalidad, sobrediagnóstico) y cómo evaluarla como epidemiólogo.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-de-ia-en-cribado">Cómo leer críticamente un estudio de IA en cribado</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> El uso de algoritmos, casi siempre redes neuronales entrenadas con imágenes, para ayudar a leer las pruebas de los programas de cribado de cáncer: mamografías, colonoscopias, TC de baja dosis de pulmón y citologías o imágenes del cuello uterino.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Para repartir mejor el trabajo de los lectores, detectar más cánceres en fase temprana y, en teoría, reducir los cánceres de intervalo. Para el epidemiólogo, un algoritmo es una prueba más que se evalúa con sensibilidad, especificidad, valores predictivos e impacto en resultados de salud.</li>
+<li><strong>Ejemplo real:</strong> En el ensayo aleatorizado sueco <strong>MASAI</strong> (unas 106.000 mujeres), la lectura apoyada por IA redujo un 44 % el trabajo de los radiólogos y dejó <strong>1,55 cánceres de intervalo por 1.000 mujeres frente a 1,76</strong> con la doble lectura habitual (<em>The Lancet</em>, 2026).</li>
+<li><strong>Límites:</strong> Detectar más no equivale a salvar vidas: aún no hay datos de mortalidad, parte de los cánceres extra pueden ser sobrediagnóstico y el rendimiento cambia de una población y un aparato a otro.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<p>Un programa de cribado poblacional examina a miles de personas sin síntomas para encontrar a las pocas que tienen un cáncer en fase precoz. Cumple los <a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">criterios de un buen cribado</a> solo si la detección temprana reduce la mortalidad y los daños (falsos positivos, <a href="../../conceptos-y-metodos/sobrediagnostico/">sobrediagnóstico</a>) son aceptables. La IA entra en la fase más laboriosa: <strong>leer las pruebas</strong>.</p>
+<p>Los sistemas actuales son casi siempre <strong>redes neuronales convolucionales</strong>: se entrenan con decenas o cientos de miles de imágenes etiquetadas (cáncer confirmado o no) y aprenden a asignar a cada imagen una <strong>puntuación de sospecha</strong>. No «ven» un tumor como un radiólogo; detectan patrones de píxeles asociados a los casos positivos del entrenamiento. Por eso funcionan bien en datos parecidos a aquellos con los que aprendieron y pueden fallar en otros (ver <a href="../aprendizaje-automatico-frente-a-estadistica-clasica/">aprendizaje automático frente a estadística clásica</a>).</p>
+<p>Hay cuatro formas de integrarlos:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Modelo de uso</th>
+<th>Cómo funciona</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Segundo lector</strong></td>
+<td>La IA sustituye a uno de los dos radiólogos de la doble lectura</td>
+<td>ScreenTrustCAD (Suecia)</td>
+</tr>
+<tr>
+<td><strong>Triaje por riesgo</strong></td>
+<td>Las pruebas de bajo riesgo las lee un solo radiólogo y las de alto riesgo, dos</td>
+<td>MASAI (Suecia)</td>
+</tr>
+<tr>
+<td><strong>Ayuda en tiempo real</strong></td>
+<td>El sistema marca zonas sospechosas mientras el profesional lee o explora</td>
+<td>Detección de pólipos en colonoscopia (CADe)</td>
+</tr>
+<tr>
+<td><strong>Red de seguridad</strong></td>
+<td>La IA revisa las pruebas ya leídas como normales y avisa de las más sospechosas</td>
+<td>Estudiado sobre todo en análisis retrospectivos</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ejemplo</strong> (inventado, para entender los números): un programa criba 100.000 mujeres con una prevalencia de cáncer del 0,6 % (600 cánceres). Un lector con sensibilidad del 85 % y especificidad del 96 % detecta 510 cánceres y genera unos 3.976 falsos positivos; su valor predictivo positivo es 510 / (510 + 3.976) ≈ 11 %. Si con IA la sensibilidad sube al 90 % sin cambiar la especificidad, se detectan 540 cánceres (30 más) y el VPP sube apenas al 12 %. La lección: en una población de baja prevalencia, la mayoría de los positivos siguen siendo falsos aunque el algoritmo sea muy bueno (ver <a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">valores predictivos y teorema de Bayes</a> y la <a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">calculadora de sensibilidad, especificidad y valores predictivos</a>).</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="cancer-de-mama-la-evidencia-mas-solida">Cáncer de mama: la evidencia más sólida</h3>
+<p>El <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-mama/">cribado de cáncer de mama</a> es el terreno donde la IA tiene más estudios prospectivos, porque la mamografía es digital, estandarizada y se lee en grandes volúmenes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estudio</th>
+<th>Diseño y población</th>
+<th>Resultado principal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MASAI</strong> (Lång y cols., <em>Lancet Oncol</em> 2023; <em>The Lancet</em> 2026)</td>
+<td>Ensayo aleatorizado, unas 106.000 mujeres en Suecia</td>
+<td>44 % menos lecturas; más cánceres detectados; 1,55 frente a 1,76 cánceres de intervalo por 1.000 (no inferior, un 12 % menos)</td>
+</tr>
+<tr>
+<td><strong>ScreenTrustCAD</strong> (Dembrower y cols., <em>Lancet Digit Health</em> 2023)</td>
+<td>Prospectivo poblacional, Estocolmo</td>
+<td>Un radiólogo más IA detectó 261 cánceres frente a 250 con dos radiólogos (no inferior) y redujo los falsos positivos</td>
+</tr>
+<tr>
+<td><strong>PRAIM</strong> (Eisemann y cols., <em>Nat Med</em> 2025)</td>
+<td>Observacional en el programa alemán, unas 463.000 mujeres</td>
+<td>6,7 frente a 5,7 cánceres por 1.000 con IA, sin más rellamadas</td>
+</tr>
+<tr>
+<td><strong>EDITH</strong> (Reino Unido, iniciado en noviembre de 2026)</td>
+<td>Ensayo aleatorizado en el NHS, unas 660.000-700.000 mujeres en unos 30 centros</td>
+<td>Sin resultados todavía</td>
+</tr>
+</tbody>
+</table></div>
+<p>MASAI es importante por su <strong>variable principal</strong>: no midió solo cuántos cánceres se detectaban, sino los <strong>cánceres de intervalo</strong>, los que aparecen entre dos rondas de cribado y que en general son más agresivos. Que bajen sugiere que la IA encuentra cánceres que importan, y no solo lesiones lentas. Según la Universidad de Lund, el grupo con IA tuvo menos cánceres de intervalo grandes y de subtipos agresivos.</p>
+<p><strong>Cuidado con la interpretación</strong>: un aumento de la detección del 17-29 % puede deberse en parte a sobrediagnóstico (carcinomas <em>in situ</em> o tumores de bajo grado que nunca habrían dado síntomas). Solo el seguimiento a largo plazo, con cánceres avanzados y <a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">mortalidad</a> como resultados, dirá si el beneficio es real.</p>
+<h3 id="cancer-colorrectal-deteccion-de-polipos-en-la-colonoscopia">Cáncer colorrectal: detección de pólipos en la colonoscopia</h3>
+<p>En el <a href="../../prevencion-y-salud-publica/cribado-de-cancer-colorrectal/">cribado de cáncer colorrectal</a>, la colonoscopia tras un test de sangre oculta positivo es el paso clave. Los sistemas de <strong>detección asistida por ordenador (CADe)</strong> dibujan un recuadro en la pantalla cuando ven una lesión. Decenas de ensayos aleatorizados muestran que aumentan la <strong>tasa de detección de adenomas</strong>, sobre todo de adenomas pequeños; el efecto sobre los adenomas avanzados, que son los que más pesan en el riesgo de cáncer, es menos claro.</p>
+<p>Un estudio observacional en cuatro centros de Polonia (Budzyń y cols., <em>Lancet Gastroenterol Hepatol</em>, 2025) añadió una advertencia: tras unos meses de uso habitual de la IA, la tasa de detección de adenomas en las colonoscopias <strong>sin</strong> IA bajó del <strong>28,4 % al 22,4 %</strong>. Es un estudio de antes y después, con posibles factores de confusión, pero plantea el riesgo de <strong>pérdida de habilidades</strong> (<em>deskilling</em>) si el profesional se acostumbra a que la máquina vigile por él.</p>
+<h3 id="cancer-de-pulmon-y-cuello-uterino">Cáncer de pulmón y cuello uterino</h3>
+<p>En el <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-pulmon/">cribado de cáncer de pulmón</a> con TC de baja dosis, los algoritmos ayudan a medir nódulos y a estimar su probabilidad de malignidad. Un modelo de aprendizaje profundo entrenado con datos del ensayo estadounidense NLST (Ardila y cols., <em>Nat Med</em>, 2019) igualó o superó a radiólogos en un conjunto de prueba retrospectivo; falta evidencia prospectiva de que reduzca la mortalidad o los falsos positivos en programas reales.</p>
+<p>En el <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-cuello-uterino/">cribado de cáncer de cuello uterino</a>, donde la prueba de elección es ya la del <a href="../../enfermedades/virus-del-papiloma-humano/">virus del papiloma humano</a>, la IA se investiga sobre todo para clasificar a las mujeres positivas a partir de citologías digitalizadas o fotografías del cuello uterino.</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li><strong>Capacidad</strong>: faltan radiólogos y endoscopistas; MASAI redujo un 44 % las lecturas sin bajar la calidad.</li>
+<li><strong>Consistencia</strong>: el algoritmo no se cansa, aunque sí puede variar entre aparatos.</li>
+<li><strong>Estratificación</strong>: la puntuación podría permitir adaptar el intervalo de cribado al riesgo.</li>
+<li><strong>Vigilancia</strong>: unida a los <a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">registros de cáncer</a>, permite auditar los cánceres de intervalo.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Sesgo de espectro</strong>: los estudios retrospectivos con conjuntos enriquecidos en cánceres inflan la sensibilidad.</li>
+<li><strong>Falta de validación externa</strong>: un algoritmo entrenado con mamógrafos de un fabricante puede rendir peor con otro, o en mujeres con mamas densas o de otra etnia (ver <a href="../sesgos-equidad-y-validacion-de-algoritmos/">sesgos, equidad y validación de algoritmos</a>).</li>
+<li><strong>Desplazamiento de los datos</strong>: cambian los aparatos, el software y la población cribada; el rendimiento debe vigilarse tras la implantación.</li>
+<li><strong>Sesgo de automatización</strong>: el lector tiende a aceptar lo que dice la máquina, y se descuida cuando la máquina calla.</li>
+<li><strong>Resultados intermedios</strong>: detección, rellamadas o tasa de adenomas no son mortalidad. Los sesgos de <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">adelanto diagnóstico y de duración</a> pueden hacer que un cribado parezca mejor de lo que es.</li>
+<li><strong>Equidad</strong>: si la IA se implanta primero en centros con más recursos, puede ampliar las <a href="../../prevencion-y-salud-publica/desigualdades-sociales-en-salud/">desigualdades sociales en salud</a>.</li>
+</ul>
+<h2 id="como-leer-criticamente-un-estudio-de-ia-en-cribado">Cómo leer críticamente un estudio de IA en cribado</h2>
+<ol>
+<li>¿Es un <strong>ensayo aleatorizado o prospectivo</strong> en un programa real, o un estudio retrospectivo con imágenes seleccionadas?</li>
+<li>¿La población del estudio se parece a la tuya (edad, densidad mamaria, aparatos, prevalencia)?</li>
+<li>¿Cuál es la variable principal: detección, <strong>cánceres de intervalo</strong>, estadio o mortalidad?</li>
+<li>¿Se informan <strong>rellamadas, falsos positivos y VPP</strong>, no solo la sensibilidad?</li>
+<li>¿Se analizan subgrupos (edad, etnia, densidad) y se publica la calibración?</li>
+<li>¿Se siguió la guía de publicación adecuada: CONSORT-AI, STARD-AI o DECIDE-AI (ver <a href="../guias-para-publicar-estudios-con-ia/">guías para publicar estudios con IA</a>)?</li>
+</ol>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<p>Los programas españoles de cribado de mama, colon y cuello uterino los gestionan las comunidades autónomas, y la incorporación de la IA a la lectura depende, por tanto, de cada programa autonómico. No hay todavía una recomendación nacional ni un ensayo español comparable a MASAI; toda implantación debería evaluarse con los datos del propio programa.</p>
+<p>En la Unión Europea, los algoritmos de lectura son <strong>productos sanitarios</strong> (Reglamento (UE) 2017/745) y, a la vez, sistemas de IA de <strong>alto riesgo</strong> según el Reglamento europeo de IA; sus obligaciones específicas como alto riesgo se aplicarán desde agosto de 2028 tras el aplazamiento aprobado en 2026 (ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>).</p>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Si el cribado con IA reduce la <strong>mortalidad</strong> por cáncer y los cánceres avanzados, no solo si detecta más.</li>
+<li>Cuánto <strong>sobrediagnóstico</strong> añade y cómo comunicarlo a las personas invitadas (ver <a href="../../vigilancia-y-control/comunicacion-de-riesgos/">comunicación de riesgos</a>).</li>
+<li>Cómo rinde en <strong>poblaciones distintas</strong> de las de entrenamiento y con aparatos nuevos.</li>
+<li>Si la dependencia de la IA <strong>erosiona la habilidad</strong> de los profesionales a largo plazo.</li>
+<li>Si permitirá un cribado <strong>personalizado por riesgo</strong> con mejor balance entre beneficios y daños.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<ol>
+<li><strong>Un algoritmo de lectura de mamografías aumenta la detección de cánceres un 20 %. ¿Basta para recomendarlo?</strong> No. Hay que saber si reduce los cánceres de intervalo, los cánceres avanzados y, en último término, la mortalidad, y cuánto aumenta el sobrediagnóstico y las rellamadas.</li>
+<li><strong>¿Por qué el ensayo MASAI eligió los cánceres de intervalo como variable principal?</strong> Porque son cánceres clínicamente relevantes que el cribado no detectó; reducirlos indica que la IA encuentra tumores que importan y no solo lesiones indolentes.</li>
+<li><strong>Una IA con especificidad del 96 % se aplica a una población con prevalencia del 0,5 %. ¿Qué ocurre con el VPP?</strong> Será bajo: la mayoría de los positivos serán falsos, porque el número de personas sanas es enorme comparado con el de enfermas.</li>
+</ol>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Lång K, Josefsson V, Larsson AM, et al. Artificial intelligence-supported screen reading versus standard double reading in the Mammography Screening with Artificial Intelligence trial (MASAI). <em>Lancet Oncol</em>. 2023;24:936-944.</li>
+<li>Ensayo MASAI: resultados finales sobre cánceres de intervalo. <em>The Lancet</em>. 2026;407:505-514.</li>
+<li>Dembrower K, et al. Artificial intelligence for breast cancer detection in screening mammography in Sweden: a prospective, population-based, paired-reader, non-inferiority study (ScreenTrustCAD). <em>Lancet Digit Health</em>. 2023.</li>
+<li>Eisemann N, Bunk S, Mukama T, et al. Nationwide real-world implementation of AI for cancer detection in population-based mammography screening (PRAIM). <em>Nat Med</em>. 2025.</li>
+<li>Budzyń K, et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. <em>Lancet Gastroenterol Hepatol</em>. 2025;10:896-903.</li>
+<li>Ardila D, Kiraly AP, Bharadwaj S, et al. End-to-end lung cancer screening with three-dimensional deep learning on low-dose chest computed tomography. <em>Nat Med</em>. 2019;25:954-961.</li>
+<li>University of Warwick / NHS England. EDITH trial: Artificial intelligence to help healthcare professionals detect cancer in the UK breast screening programme. ISRCTN81384017. 2026.</li>
+<li>Sounderajah V, et al. The STARD-AI reporting guideline for diagnostic accuracy studies using artificial intelligence. <em>Nat Med</em>. 2025;31:3283-3289.</li>
+<li>Reglamento (UE) 2024/1689 de inteligencia artificial, modificado por el Reglamento (UE) 2026/1744. <em>Diario Oficial de la Unión Europea</em>.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-mama/">Cribado de cáncer de mama</a></li><li><a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">Criterios de un buen cribado</a></li><li><a href="../../conceptos-y-metodos/sobrediagnostico/">Sobrediagnóstico</a></li><li><a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">Valores predictivos y teorema de Bayes</a></li><li><a href="../../ia-en-epidemiologia/sesgos-equidad-y-validacion-de-algoritmos/">Sesgos, equidad y validación de algoritmos</a></li><li><a href="../../novedades/inteligencia-artificial-en-epidemiologia/">Inteligencia artificial en epidemiología</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aprendizaje automático frente a estadística clásica · Epidemiopedia</title>
+<meta name="description" content="¿Es mejor un bosque aleatorio que una regresión logística? Qué distingue de verdad al aprendizaje automático de la estadística clásica, cuándo gana cada uno, cuántos datos necesita y por qué en datos tabulares la ventaja suele ser pequeña.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/machine-learning-versus-classical-statistics/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">
+<meta property="og:title" content="Aprendizaje automático frente a estadística clásica · Epidemiopedia"><meta property="og:description" content="¿Es mejor un bosque aleatorio que una regresión logística? Qué distingue de verdad al aprendizaje automático de la estadística clásica, cuándo gana cada uno, cuántos datos necesita y por qué en datos tabulares la ventaja suele ser pequeña."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/", "name": "Aprendizaje automático frente a estadística clásica", "description": "¿Es mejor un bosque aleatorio que una regresión logística? Qué distingue de verdad al aprendizaje automático de la estadística clásica, cuándo gana cada uno, cuántos datos necesita y por qué en datos tabulares la ventaja suele ser pequeña.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Aprendizaje automático frente a estadística clásica", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/machine-learning-versus-classical-statistics/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>Aprendizaje automático frente a estadística clásica</h1><p class="lead">¿Es mejor un bosque aleatorio que una regresión logística? Qué distingue de verdad al aprendizaje automático de la estadística clásica, cuándo gana cada uno, cuántos datos necesita y por qué en datos tabulares la ventaja suele ser pequeña.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-que-compara-metodos">Cómo leer críticamente un estudio que compara métodos</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> Dos tradiciones para aprender de los datos. La <strong>estadística clásica</strong> (regresión lineal, logística, de Cox) parte de un modelo con pocas variables elegidas y busca <strong>estimar y explicar</strong> efectos con su incertidumbre. El <strong>aprendizaje automático</strong> deja que el algoritmo encuentre la forma de la relación y busca sobre todo <strong>predecir bien</strong> en datos nuevos.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> El aprendizaje automático brilla con imágenes, texto y miles de variables; la estadística clásica sigue siendo la referencia para estimar asociaciones, efectos y riesgos con datos tabulares.</li>
+<li><strong>Ejemplo real:</strong> Una revisión sistemática de 71 estudios (Christodoulou y colaboradores, 2019) no encontró ventaja de los métodos de aprendizaje automático sobre la regresión logística en los modelos clínicos de predicción con bajo riesgo de sesgo.</li>
+<li><strong>Límites:</strong> Los algoritmos flexibles necesitan muchos más datos, se sobreajustan con facilidad y suelen estar peor calibrados; la regresión exige especificar bien el modelo y puede perder relaciones no lineales.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<p>En 2001 el estadístico Leo Breiman describió «las dos culturas» del modelado. La primera supone que los datos se generan según un modelo conocido (por ejemplo, el logaritmo de la odds del resultado es una suma de efectos) y se dedica a estimar sus parámetros. La segunda trata el mecanismo como una caja desconocida y evalúa los modelos por <strong>cuánto aciertan en datos nuevos</strong>. Galit Shmueli lo resumió en 2010 con otra fórmula: <strong>explicar no es predecir</strong>. Un modelo excelente para explicar puede predecir regular, y al revés.</p>
+<p>La frontera es difusa: la regresión logística es a la vez el método epidemiológico por excelencia y un algoritmo de aprendizaje supervisado. Lo que cambia es <strong>la pregunta y la forma de evaluar</strong>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Estadística clásica (regresión)</th>
+<th>Aprendizaje automático</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Objetivo principal</td>
+<td>Estimar y explicar: <a href="../../conceptos-y-metodos/odds-ratio/">odds ratio</a>, <a href="../../conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a>, con su IC 95 %</td>
+<td>Predecir o clasificar en datos nuevos</td>
+</tr>
+<tr>
+<td>Forma de la relación</td>
+<td>La fija el investigador (lineal, con interacciones elegidas)</td>
+<td>La descubre el algoritmo</td>
+</tr>
+<tr>
+<td>Número de variables</td>
+<td>Pocas, elegidas con conocimiento previo</td>
+<td>Pueden ser miles</td>
+</tr>
+<tr>
+<td>Datos que necesita</td>
+<td>Moderados</td>
+<td>Muchos más</td>
+</tr>
+<tr>
+<td>Cómo se evalúa</td>
+<td>Ajuste, <a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">intervalos de confianza y valor p</a>, plausibilidad</td>
+<td>Rendimiento en datos de validación: discriminación, calibración</td>
+</tr>
+<tr>
+<td>Interpretación</td>
+<td>Directa (cada coeficiente)</td>
+<td>Indirecta (importancia de variables, gráficos)</td>
+</tr>
+<tr>
+<td>Ejemplos</td>
+<td>Regresión logística, de Poisson, de Cox</td>
+<td>LASSO, bosques aleatorios, <em>gradient boosting</em>, redes neuronales</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="los-algoritmos-mas-usados-sin-jerga">Los algoritmos más usados, sin jerga</h3>
+<ul>
+<li><strong>Regresión penalizada (LASSO, ridge):</strong> una regresión clásica que «castiga» los coeficientes grandes para evitar el sobreajuste. Es el puente entre las dos culturas.</li>
+<li><strong>Árbol de decisión:</strong> divide a la población en ramas («¿edad &gt; 65?», «¿diabetes?») hasta formar grupos de riesgo. Fácil de leer, pero inestable.</li>
+<li><strong>Bosque aleatorio:</strong> cientos de árboles construidos con muestras distintas de los datos que «votan» la predicción.</li>
+<li><strong>Gradient boosting</strong> (XGBoost, LightGBM): árboles que se construyen uno tras otro, cada uno corrigiendo los errores del anterior. Suele ser el más competitivo en datos tabulares.</li>
+<li><strong>Redes neuronales:</strong> capas de funciones simples encadenadas; imprescindibles para imágenes y texto.</li>
+</ul>
+<h3 id="sobreajuste-sesgo-y-varianza">Sobreajuste, sesgo y varianza</h3>
+<p>Un modelo demasiado simple se equivoca de forma sistemática (<strong>sesgo</strong>); uno demasiado flexible memoriza el ruido y cambia mucho con cada muestra (<strong>varianza</strong>). El aprendizaje automático controla este equilibrio con <strong>regularización</strong> (penalizar la complejidad) y <strong>validación cruzada</strong>: dividir los datos en, por ejemplo, cinco partes, entrenar con cuatro y evaluar con la quinta, rotando.</p>
+<p><strong>Ejemplo</strong> (datos inventados): con 5.000 personas de una <a href="../../conceptos-y-metodos/estudios-de-cohortes/">cohorte</a> y 250 eventos (infartos a cinco años), se ajustan dos modelos con 20 predictores.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Regresión logística</th>
+<th>Gradient boosting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AUC en los datos de desarrollo</td>
+<td>0,78</td>
+<td>0,93</td>
+</tr>
+<tr>
+<td>AUC en una muestra de validación externa</td>
+<td>0,76</td>
+<td>0,75</td>
+</tr>
+<tr>
+<td>Pendiente de calibración en validación</td>
+<td>0,95</td>
+<td>0,70</td>
+</tr>
+</tbody>
+</table></div>
+<p>Paso a paso: en desarrollo el <em>boosting</em> parece muy superior (0,93), pero en datos nuevos ambos discriminan igual (0,76 frente a 0,75). La pendiente de calibración ideal es 1; un valor de 0,70 indica que el <em>boosting</em> da <strong>predicciones demasiado extremas</strong>: exagera el riesgo de los de alto riesgo y lo infravalora en los de bajo riesgo. El aparente 0,93 era sobreajuste.</p>
+<h3 id="cuantos-datos-hacen-falta">Cuántos datos hacen falta</h3>
+<p>En regresión se usaba la regla de <strong>10 eventos por variable</strong>, hoy sustituida por cálculos específicos (Riley y colaboradores, <em>BMJ</em>, 2020), que dependen del número de predictores, la frecuencia del resultado y el rendimiento esperado (ver la <a href="../../calculadoras/calculadora-de-tamano-muestral/">calculadora de tamaño muestral</a>). Los métodos flexibles son <strong>mucho más «hambrientos» de datos</strong>: en simulaciones de van der Ploeg y colaboradores (2014), los bosques aleatorios, las máquinas de vectores de soporte y las redes neuronales necesitaron <strong>más de 200 eventos por variable</strong> para estabilizar su rendimiento, varias veces más que la regresión logística.</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="christodoulou-y-colaboradores-journal-of-clinical-epidemiology-2019">Christodoulou y colaboradores (<em>Journal of Clinical Epidemiology</em>, 2019)</h3>
+<p>Revisión sistemática de <strong>71 estudios</strong> que comparaban regresión logística con aprendizaje automático para predecir resultados clínicos binarios. En las comparaciones con <strong>bajo riesgo de sesgo</strong>, la diferencia media de AUC (en escala logit) fue <strong>prácticamente nula</strong>; en las de alto riesgo de sesgo, el aprendizaje automático parecía mejor. Es decir: <strong>la ventaja aparecía sobre todo cuando la comparación estaba mal hecha</strong> (por ejemplo, regresión sin términos no lineales frente a un algoritmo afinado con esmero). Además, la calibración rara vez se informaba.</p>
+<h3 id="riesgo-cardiovascular-en-la-base-cprd-reino-unido">Riesgo cardiovascular en la base CPRD (Reino Unido)</h3>
+<p>Weng y colaboradores (<em>PLOS ONE</em>, 2017) compararon el algoritmo clásico ACC/AHA con cuatro métodos de aprendizaje automático en <strong>378.256 pacientes</strong> de atención primaria británica para predecir la <a href="../../enfermedades/enfermedad-cardiovascular/">enfermedad cardiovascular</a> a diez años. La red neuronal mejoró la discriminación de forma <strong>modesta</strong> (AUC 0,76 frente a 0,73). Una mejora real, pero pequeña, en una base de datos enorme: el patrón típico en datos tabulares.</p>
+<h3 id="donde-el-aprendizaje-automatico-si-cambia-el-juego">Donde el aprendizaje automático sí cambia el juego</h3>
+<p>Con datos <strong>no estructurados</strong> la comparación ni se plantea: ninguna regresión clásica lee una retinografía o una mamografía. Ahí el aprendizaje profundo ha logrado rendimientos comparables a los de especialistas (ver <a href="../ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a>) y permite extraer información del texto libre (ver <a href="../procesamiento-del-lenguaje-natural-e-historias-clinicas/">procesamiento del lenguaje natural e historias clínicas</a>).</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li>Captura <strong>relaciones no lineales e interacciones</strong> sin especificarlas.</li>
+<li>Maneja <strong>muchas variables</strong>, incluidas las correlacionadas.</li>
+<li>Funciona con <strong>imágenes, texto y señales</strong>.</li>
+<li>Su cultura de <strong>validación en datos no vistos</strong> es una lección útil también para la regresión.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Sobreajuste</strong> y optimismo cuando no hay validación independiente.</li>
+<li><strong>Mala calibración</strong>: buenos en ordenar a las personas por riesgo, peores en dar el riesgo absoluto correcto.</li>
+<li><strong>Fuga de datos</strong> en la validación cruzada: normalizar, imputar o seleccionar variables con todos los datos antes de dividirlos infla el rendimiento.</li>
+<li><strong>Comparaciones injustas</strong>: una regresión «de paja» frente a un algoritmo optimizado.</li>
+<li><strong>Opacidad</strong>: no hay un coeficiente con su IC 95 % que interpretar.</li>
+<li><strong>Deriva de los datos</strong>: los modelos complejos pueden ser más frágiles ante cambios de población o de registro.</li>
+<li><strong>Ninguna de las dos culturas resuelve la <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión</a></strong>: predecir bien no es estimar un efecto (ver <a href="../inferencia-causal-y-aprendizaje-automatico/">inferencia causal y aprendizaje automático</a>).</li>
+</ul>
+<p><strong>Cuidado con la interpretación</strong>: la «importancia de variables» de un bosque aleatorio no es un riesgo relativo. Indica cuánto ayuda una variable a predecir en ese modelo, no cuánto cambiaría el riesgo si la modificáramos. Ese es el error de confundir <a href="../../conceptos-y-metodos/correlacion-no-es-causalidad/">correlación y causalidad</a>.</p>
+<h2 id="como-leer-criticamente-un-estudio-que-compara-metodos">Cómo leer críticamente un estudio que compara métodos</h2>
+<ol>
+<li>¿La regresión se ajustó <strong>con el mismo cuidado</strong> (términos no lineales, interacciones plausibles)?</li>
+<li>¿Se usaron <strong>los mismos datos y predictores</strong> para todos los modelos?</li>
+<li>¿La afinación de hiperparámetros se hizo <strong>dentro</strong> de la validación cruzada?</li>
+<li>¿Se informa la <strong>calibración</strong> además del AUC?</li>
+<li>¿Hay <strong>validación externa</strong> o solo interna?</li>
+<li>¿La diferencia de AUC es <strong>clínicamente relevante</strong> y tiene IC 95 %?</li>
+<li>¿Se evalúa el <strong>beneficio neto</strong> para decidir (ver <a href="../modelos-predictivos-de-riesgo-con-ia/">modelos predictivos de riesgo con IA</a>)?</li>
+<li>¿Sigue <strong>TRIPOD+AI</strong> y se ha valorado con <strong>PROBAST+AI</strong> (ver <a href="../guias-para-publicar-estudios-con-ia/">guías para publicar estudios con IA</a>)?</li>
+</ol>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<p>Las herramientas de riesgo que recomiendan las guías europeas, como <strong>SCORE2</strong> (2021) para el riesgo cardiovascular, siguen siendo modelos de regresión recalibrados por región, porque son transparentes, portables y bien calibrados. Los modelos de aprendizaje automático con finalidad clínica son productos sanitarios regulados por la <strong>AEMPS</strong> y, según el <strong>Reglamento europeo de IA</strong>, sistemas de alto riesgo (ver <a href="../regulacion-y-etica-de-la-ia-en-salud/">regulación y ética de la IA en salud</a>). El <strong>Espacio Europeo de Datos Sanitarios</strong> (2025) facilitará disponer de las grandes bases que estos métodos necesitan.</p>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>En qué tipos de datos tabulares de salud pública hay una <strong>ventaja consistente</strong> de los métodos flexibles.</li>
+<li>Cómo <strong>calcular el tamaño muestral</strong> para algoritmos complejos.</li>
+<li>Cómo combinar lo mejor de ambos mundos: modelos interpretables con la flexibilidad necesaria.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<ol>
+<li><strong>¿Qué técnica reduce el sobreajuste penalizando la magnitud de los coeficientes y además selecciona variables?</strong> La regresión LASSO.</li>
+<li><strong>Un estudio afirma que su red neuronal «supera» a la regresión logística (AUC 0,91 frente a 0,80) usando solo validación interna con 120 eventos y 60 predictores. ¿Qué objeción principal harías?</strong> Muy pocos eventos por variable (2 por predictor): alto riesgo de sobreajuste; faltan validación externa, calibración y una regresión bien especificada.</li>
+<li><strong>¿Qué significa una pendiente de calibración de 0,6 en la validación?</strong> Predicciones demasiado extremas, típico del sobreajuste: el modelo sobreestima los riesgos altos e infraestima los bajos.</li>
+</ol>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Breiman L. Statistical modeling: the two cultures. <em>Stat Sci</em>. 2001;16:199-231.</li>
+<li>Shmueli G. To explain or to predict? <em>Stat Sci</em>. 2010;25:289-310.</li>
+<li>Christodoulou E, Ma J, Collins GS, Steyerberg EW, Verbakel JY, Van Calster B. A systematic review shows no performance benefit of machine learning over logistic regression for clinical prediction models. <em>J Clin Epidemiol</em>. 2019;110:12-22.</li>
+<li>van der Ploeg T, Austin PC, Steyerberg EW. Modern modelling techniques are data hungry: a simulation study for predicting dichotomous endpoints. <em>BMC Med Res Methodol</em>. 2014;14:137.</li>
+<li>Riley RD, Ensor J, Snell KIE, et al. Calculating the sample size required for developing a clinical prediction model. <em>BMJ</em>. 2020;368:m441.</li>
+<li>Weng SF, Reps J, Kai J, Garibaldi JM, Qureshi N. Can machine-learning improve cardiovascular risk prediction using routine clinical data? <em>PLOS ONE</em>. 2017;12:e0174944.</li>
+<li>Collins GS, Moons KGM, Dhiman P, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. <em>BMJ</em>. 2024;385:e078378.</li>
+<li>Moons KGM, et al. PROBAST+AI: an updated quality, risk of bias, and applicability assessment tool for prediction models using regression or artificial intelligence methods. <em>BMJ</em>. 2025;388:e082505.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>SCORE2 working group and ESC Cardiovascular risk collaboration. SCORE2 risk prediction algorithms. <em>Eur Heart J</em>. 2021;42:2439-2454.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">Inferencia causal y aprendizaje automático</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li><li><a href="../../ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>

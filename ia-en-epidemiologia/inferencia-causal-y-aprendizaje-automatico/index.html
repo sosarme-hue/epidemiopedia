@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inferencia causal y aprendizaje automático · Epidemiopedia</title>
+<meta name="description" content="Predecir no es lo mismo que saber qué pasaría si interviniéramos. Cómo se combinan el aprendizaje automático y la inferencia causal (ensayo diana, puntuación de propensión, TMLE, doble aprendizaje automático, bosques causales), con un ejemplo resuelto y sus trampas.">
+<link rel="canonical" href="https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/ai-in-epidemiology/causal-inference-and-machine-learning/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/">
+<meta property="og:title" content="Inferencia causal y aprendizaje automático · Epidemiopedia"><meta property="og:description" content="Predecir no es lo mismo que saber qué pasaría si interviniéramos. Cómo se combinan el aprendizaje automático y la inferencia causal (ensayo diana, puntuación de propensión, TMLE, doble aprendizaje automático, bosques causales), con un ejemplo resuelto y sus trampas."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/og-epidemiopedia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=4">
+<link rel="stylesheet" href="../../assets/site.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/#page", "url": "https://epidemiopedia.com/ia-en-epidemiologia/inferencia-causal-y-aprendizaje-automatico/", "name": "Inferencia causal y aprendizaje automático", "description": "Predecir no es lo mismo que saber qué pasaría si interviniéramos. Cómo se combinan el aprendizaje automático y la inferencia causal (ensayo diana, puntuación de propensión, TMLE, doble aprendizaje automático, bosques causales), con un ejemplo resuelto y sus trampas.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Inferencia causal y aprendizaje automático", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li><li><a href="../../ia-en-epidemiologia/">IA</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/ai-in-epidemiology/causal-inference-and-machine-learning/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../ia-en-epidemiologia/">IA</a></nav><span class="eyebrow">IA</span><h1>Inferencia causal y aprendizaje automático</h1><p class="lead">Predecir no es lo mismo que saber qué pasaría si interviniéramos. Cómo se combinan el aprendizaje automático y la inferencia causal (ensayo diana, puntuación de propensión, TMLE, doble aprendizaje automático, bosques causales), con un ejemplo resuelto y sus trampas.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-y-como-funciona">Qué es y cómo funciona</a></li><li><a href="#estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</a></li><li><a href="#ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</a></li><li><a href="#limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</a></li><li><a href="#como-leer-criticamente-un-estudio-causal-con-aprendizaje-automatico">Cómo leer críticamente un estudio causal con aprendizaje automático</a></li><li><a href="#situacion-en-espana-y-europa">Situación en España y Europa</a></li><li><a href="#que-falta-por-saber">Qué falta por saber</a></li><li><a href="#preguntas-de-examen">Preguntas de examen</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> El uso de algoritmos de aprendizaje automático <strong>dentro de un marco causal explícito</strong> (pregunta bien definida, diagrama de causas, ensayo diana) para estimar qué pasaría si se interviniera: vacunar, tratar, cambiar una política. El algoritmo ayuda a ajustar por muchos confusores o a buscar efectos distintos en subgrupos; <strong>no decide qué es causa</strong>.</li>
+<li><strong>Para qué sirve en epidemiología:</strong> Estimar efectos de intervenciones con datos observacionales masivos (historias clínicas, registros), con métodos como la puntuación de propensión ajustada con aprendizaje automático, la estimación por máxima verosimilitud dirigida (TMLE), el doble aprendizaje automático y los bosques causales.</li>
+<li><strong>Ejemplo real:</strong> En Israel, un estudio que emuló un ensayo con casi 600.000 parejas emparejadas de personas vacunadas y no vacunadas estimó una efectividad del 92 % de la vacuna BNT162b2 frente a la infección documentada por SARS-CoV-2 (<em>NEJM</em>, 2021), en línea con el ensayo aleatorizado.</li>
+<li><strong>Límites:</strong> Ningún algoritmo corrige la <strong>confusión no medida</strong>; los métodos flexibles pueden dar intervalos de confianza engañosos si se usan mal, y los efectos «personalizados» suelen ser exploratorios.</li>
+</ul></aside>
+<h2 id="que-es-y-como-funciona">Qué es y cómo funciona</h2>
+<h3 id="tres-tareas-distintas">Tres tareas distintas</h3>
+<p>Miguel Hernán y colaboradores propusieron en 2019 clasificar las tareas de la ciencia de datos en salud en tres:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tarea</th>
+<th>Pregunta</th>
+<th>Ejemplo</th>
+<th>Qué hace falta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Descripción</strong></td>
+<td>¿Qué hay?</td>
+<td>Incidencia de gripe por edad</td>
+<td>Buenos datos y medidas de frecuencia</td>
+</tr>
+<tr>
+<td><strong>Predicción</strong></td>
+<td>¿Qué pasará?</td>
+<td>Riesgo de ingreso de cada persona</td>
+<td>Asociaciones estables; validación</td>
+</tr>
+<tr>
+<td><strong>Predicción contrafactual</strong> (causal)</td>
+<td>¿Qué pasaría si…?</td>
+<td>Ingresos evitados si se vacunara a todos</td>
+<td>Conocimiento experto sobre las causas, además de datos</td>
+</tr>
+</tbody>
+</table></div>
+<p>El aprendizaje automático es excelente en la segunda tarea. La tercera requiere algo que los datos solos no dan: <strong>hipótesis sobre la estructura causal</strong> (qué variables son confusoras, cuáles mediadoras, cuáles colisionadores). Un algoritmo que predice muy bien el ingreso puede usar variables que son consecuencia del tratamiento o marcadores de la <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión</a>, y por eso <strong>sus «variables importantes» no son dianas de intervención</strong>. Recuerda el modelo que aprendió que el asma protegía de morir por neumonía (ver <a href="../modelos-predictivos-de-riesgo-con-ia/">modelos predictivos de riesgo con IA</a>).</p>
+<h3 id="el-marco-el-ensayo-diana">El marco: el ensayo diana</h3>
+<p>Hernán y Robins propusieron en 2016 empezar cualquier análisis causal con datos observacionales (por ejemplo, de <a href="../../conceptos-y-metodos/estudios-de-cohortes/">cohortes</a>) describiendo el <strong>ensayo diana</strong> (<em>target trial</em>): el <a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">ensayo aleatorizado</a> ideal que querríamos hacer (criterios de elegibilidad, estrategias comparadas, asignación, inicio del seguimiento, resultado, contraste causal) y después <strong>emularlo</strong> con los datos disponibles. Esto evita errores clásicos como el sesgo de tiempo inmortal. En 2025 se publicó la guía <strong>TARGET</strong> (<em>BMJ</em> y <em>JAMA</em>) para informar de estos estudios.</p>
+<p>Solo dentro de ese marco entra el aprendizaje automático, como herramienta para estimar las piezas del análisis.</p>
+<h3 id="donde-ayuda-el-aprendizaje-automatico">Dónde ayuda el aprendizaje automático</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Qué hace</th>
+<th>Papel del aprendizaje automático</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Puntuación de propensión</strong></td>
+<td>Probabilidad de recibir la exposición según los confusores; se usa para emparejar o ponderar</td>
+<td>Estimar esa probabilidad sin suponer relaciones lineales</td>
+</tr>
+<tr>
+<td><strong>TMLE</strong> (van der Laan y Rubin, 2006)</td>
+<td>Combina un modelo del resultado y uno de la exposición y corrige el primero con el segundo</td>
+<td>Ambos modelos se ajustan con <em>Super Learner</em>, una combinación de algoritmos</td>
+</tr>
+<tr>
+<td><strong>Doble aprendizaje automático</strong> (Chernozhukov y colaboradores, 2018)</td>
+<td>Elimina de exposición y resultado lo que explican los confusores y estima el efecto con lo que queda</td>
+<td>Los dos ajustes se hacen con cualquier algoritmo, con división de la muestra</td>
+</tr>
+<tr>
+<td><strong>Bosques causales</strong> (Wager y Athey, 2018)</td>
+<td>Buscan cómo varía el efecto entre personas (efecto heterogéneo)</td>
+<td>Árboles adaptados para estimar diferencias de efecto, no de riesgo</td>
+</tr>
+</tbody>
+</table></div>
+<p>TMLE y el doble aprendizaje automático son <strong>«doblemente robustos»</strong>: el efecto es correcto si al menos uno de los dos modelos (exposición o resultado) está bien especificado, y permiten calcular intervalos de confianza válidos aunque se usen algoritmos flexibles.</p>
+<h3 id="ejemplo-resuelto-ponderar-para-comparar-lo-comparable">Ejemplo resuelto: ponderar para comparar lo comparable</h3>
+<p><strong>Ejemplo</strong> (datos inventados): queremos saber si la vacuna antigripal reduce los ingresos en mayores. Hay 2.000 personas: 1.000 robustas y 1.000 frágiles. Las robustas se vacunan más (80 %) que las frágiles (20 %).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Vacunadas</th>
+<th>Riesgo de ingreso</th>
+<th>No vacunadas</th>
+<th>Riesgo de ingreso</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Robustas</td>
+<td>800</td>
+<td>2 % (16)</td>
+<td>200</td>
+<td>4 % (8)</td>
+</tr>
+<tr>
+<td>Frágiles</td>
+<td>200</td>
+<td>10 % (20)</td>
+<td>800</td>
+<td>20 % (160)</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>Análisis crudo:</strong> vacunadas 36/1.000 = 3,6 %; no vacunadas 168/1.000 = 16,8 %. <a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a> = 3,6/16,8 = <strong>0,21</strong>: la vacuna parecería evitar el 79 % de los ingresos.</li>
+<li><strong>Dentro de cada estrato</strong>, el RR es 2/4 = 0,5 y 10/20 = 0,5. La fragilidad confunde: los frágiles se vacunan menos y enferman más.</li>
+<li><strong>Ponderación por la inversa de la propensión:</strong> la probabilidad de vacunarse es 0,8 en robustos y 0,2 en frágiles. Cada vacunado robusto pesa 1/0,8 = 1,25; cada vacunado frágil, 1/0,2 = 5. Así, los vacunados «representan» a 800 × 1,25 = 1.000 robustos y 200 × 5 = 1.000 frágiles. Riesgo ponderado con vacuna = (1.000 × 0,02 + 1.000 × 0,10) / 2.000 = <strong>6 %</strong>. Igual con los no vacunados (pesos 1/0,2 = 5 y 1/0,8 = 1,25): (1.000 × 0,04 + 1.000 × 0,20) / 2.000 = <strong>12 %</strong>.</li>
+<li><strong>RR ajustado = 6/12 = 0,5</strong>: la vacuna reduce los ingresos a la mitad, no en un 79 %.</li>
+</ol>
+<p>Con dos estratos basta una tabla. Con 300 posibles confusores de la historia clínica (diagnósticos, fármacos, visitas, analíticas), la propensión hay que <strong>estimarla con un modelo</strong>, y ahí el aprendizaje automático es útil. Pero si la fragilidad <strong>no está registrada</strong>, ningún algoritmo la ajustará.</p>
+<h2 id="estudios-y-aplicaciones-reales">Estudios y aplicaciones reales</h2>
+<h3 id="efectividad-vacunal-con-datos-masivos-israel-2021">Efectividad vacunal con datos masivos (Israel, 2021)</h3>
+<p>Dagan y colaboradores emplearon los datos del servicio de salud Clalit para emular un ensayo de la vacuna BNT162b2 frente a la COVID-19: <strong>596.618 personas vacunadas emparejadas con otras tantas no vacunadas</strong> según muchas características. La <a href="../../vacunas/eficacia-y-efectividad-vacunal/">efectividad</a> estimada a partir de los 7 días de la segunda dosis fue del <strong>92 % frente a la infección documentada, 94 % frente a la enfermedad sintomática y 87 % frente al ingreso</strong> (<em>NEJM</em>, 2021), coherente con el ensayo aleatorizado. No usó algoritmos complejos, pero muestra el marco al que el aprendizaje automático se incorpora: pregunta bien definida, emparejamiento por muchas variables y comparación con un ensayo.</p>
+<h3 id="efectos-heterogeneos-quien-se-beneficia-mas">Efectos heterogéneos: ¿quién se beneficia más?</h3>
+<p>Varios grupos han aplicado métodos causales de aprendizaje automático a ensayos ya hechos para buscar quién se beneficia más de una intervención. Por ejemplo, Duan y colaboradores (2019) analizaron con bosques causales el ensayo SPRINT de control intensivo de la <a href="../../enfermedades/hipertension-arterial/">presión arterial</a> para predecir el beneficio individual. Estos resultados son <strong>generadores de hipótesis</strong>: buscar subgrupos en muchos sitios multiplica los falsos hallazgos, y casi ninguno se ha confirmado en un ensayo nuevo.</p>
+<h3 id="el-panorama-en-2024">El panorama en 2024</h3>
+<p>La revisión de Feuerriegel y colaboradores (<em>Nature Medicine</em>, 2024) sobre aprendizaje automático causal en medicina concluye que estos métodos son prometedores para personalizar tratamientos, pero que su uso exige <strong>hipótesis causales explícitas</strong>, comprobación de la positividad y validación cuidadosa, y que todavía hay pocas aplicaciones con impacto demostrado.</p>
+<h2 id="ventajas-frente-a-los-metodos-clasicos">Ventajas frente a los métodos clásicos</h2>
+<ul>
+<li><strong>Menos riesgo de especificar mal</strong> la relación entre confusores y exposición o resultado (ver <a href="../aprendizaje-automatico-frente-a-estadistica-clasica/">aprendizaje automático frente a estadística clásica</a>).</li>
+<li>Manejo de <strong>muchos confusores</strong> (cientos de variables de la historia clínica).</li>
+<li><strong>Robustez doble</strong> (TMLE, doble aprendizaje automático) con intervalos de confianza válidos.</li>
+<li>Herramientas para explorar <strong>efectos heterogéneos</strong> de forma más disciplinada que el análisis de subgrupos tradicional.</li>
+</ul>
+<h2 id="limites-sesgos-y-errores-frecuentes">Límites, sesgos y errores frecuentes</h2>
+<ul>
+<li><strong>Confusión no medida:</strong> el problema central de la epidemiología observacional sigue ahí. Los algoritmos ajustan mejor lo que se ha medido, nada más.</li>
+<li><strong>Ajustar por lo que no se debe:</strong> meter todas las variables disponibles incluye mediadores y colisionadores e introduce <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgos</a>. La selección de variables debe guiarse por un diagrama causal, no por su capacidad predictiva.</li>
+<li><strong>Falta de positividad:</strong> si en algún grupo nadie (o todos) recibe la exposición, no hay con quién comparar; los pesos extremos lo delatan.</li>
+<li><strong>Sesgos de diseño</strong> que el algoritmo no ve: tiempo inmortal, inicio del seguimiento mal alineado, usuarios prevalentes.</li>
+<li><strong>Inferencia inválida</strong> si se usan algoritmos flexibles sin división de la muestra ni corrección.</li>
+<li><strong>Confundir explicabilidad con causalidad:</strong> los valores SHAP y otros métodos de «IA explicable» describen el modelo, no el mundo.</li>
+</ul>
+<p><strong>Cuidado con la interpretación</strong>: un estudio que titula «el aprendizaje automático identifica las causas de…» casi siempre ha encontrado <strong>predictores</strong>. Para hablar de causas hacen falta un diseño y unas hipótesis que la <a href="../../conceptos-y-metodos/correlacion-no-es-causalidad/">correlación</a> no aporta, como recordaban los <a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">criterios de Bradford Hill</a>.</p>
+<h2 id="como-leer-criticamente-un-estudio-causal-con-aprendizaje-automatico">Cómo leer críticamente un estudio causal con aprendizaje automático</h2>
+<ol>
+<li>¿Se formula una <strong>pregunta causal precisa</strong> (intervención, comparador, población, resultado, horizonte)?</li>
+<li>¿Se describe el <strong>ensayo diana</strong> y cómo se emula? ¿Sigue la guía <strong>TARGET</strong>?</li>
+<li>¿Hay un <strong>diagrama causal</strong> que justifique los confusores elegidos?</li>
+<li>¿Se comprueba la <strong>positividad</strong> (distribución de la propensión, pesos extremos)?</li>
+<li>¿Se usa un estimador con <strong>inferencia válida</strong> (TMLE, doble aprendizaje automático con división de la muestra)?</li>
+<li>¿Hay <strong>análisis de sensibilidad</strong> frente a confusión no medida (por ejemplo, el valor E)?</li>
+<li>¿Se comparan los resultados con <strong>ensayos existentes</strong> o controles negativos?</li>
+<li>Si se buscan efectos heterogéneos, ¿se <strong>validan</strong> en otros datos?</li>
+</ol>
+<h2 id="situacion-en-espana-y-europa">Situación en España y Europa</h2>
+<p>Las bases de datos poblacionales de atención primaria, como <strong>BIFAP</strong> (AEMPS) o <strong>SIDIAP</strong> (Cataluña), se usan cada vez más para emular ensayos en farmacoepidemiología. La red europea <strong>DARWIN EU</strong>, coordinada por la Agencia Europea de Medicamentos desde 2022, genera evidencia de vida real a partir de historias clínicas de varios países con un modelo común de datos. El <strong>Espacio Europeo de Datos Sanitarios</strong> (Reglamento (UE) 2025/327) ampliará este acceso con fines de investigación y salud pública, con garantías de protección de datos.</p>
+<h2 id="que-falta-por-saber">Qué falta por saber</h2>
+<ul>
+<li>Cuándo los métodos causales de aprendizaje automático <strong>cambian de verdad las conclusiones</strong> frente a una buena regresión con un diagrama causal.</li>
+<li>Cómo validar <strong>efectos individualizados</strong>, que por definición no se observan.</li>
+<li>Cómo combinar datos de ensayos y de vida real para estimar efectos en poblaciones no incluidas en los ensayos.</li>
+</ul>
+<h2 id="preguntas-de-examen">Preguntas de examen</h2>
+<ol>
+<li><strong>¿Por qué no deben usarse las variables más importantes de un modelo predictivo como dianas de intervención?</strong> Porque la importancia predictiva refleja asociación, que puede deberse a confusión, causalidad inversa o efecto del tratamiento; no indica qué pasaría al modificar la variable.</li>
+<li><strong>¿Qué significa que un estimador sea doblemente robusto?</strong> Que el efecto estimado es consistente si al menos uno de los dos modelos (el de la exposición o el del resultado) está bien especificado.</li>
+<li><strong>En un estudio observacional, ¿puede el aprendizaje automático corregir la confusión por una variable que no se registró?</strong> No. Solo puede ajustar mejor por los confusores medidos; para los no medidos hacen falta análisis de sensibilidad u otros diseños.</li>
+</ol>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Ratón: Chapman &amp; Hall/CRC; 2020 (versión revisada, 2024).</li>
+<li>Hernán MA, Robins JM. Using big data to emulate a target trial when a randomized trial is not available. <em>Am J Epidemiol</em>. 2016;183:758-764.</li>
+<li>Hernán MA, Hsu J, Healy B. A second chance to get causal inference right: a classification of data science tasks. <em>Chance</em>. 2019;32:42-49.</li>
+<li>Cashin AG, Hansford HJ, et al. Transparent reporting of observational studies emulating a target trial: the TARGET statement. <em>BMJ</em>. 2025;390:e087179 (publicada también en <em>JAMA</em>, 2025).</li>
+<li>van der Laan MJ, Rubin D. Targeted maximum likelihood learning. <em>Int J Biostat</em>. 2006;2(1).</li>
+<li>Chernozhukov V, Chetverikov D, Demirer M, et al. Double/debiased machine learning for treatment and structural parameters. <em>Econom J</em>. 2018;21:C1-C68.</li>
+<li>Wager S, Athey S. Estimation and inference of heterogeneous treatment effects using random forests. <em>J Am Stat Assoc</em>. 2018;113:1228-1242.</li>
+<li>Dagan N, Barda N, Kepten E, et al. BNT162b2 mRNA Covid-19 vaccine in a nationwide mass vaccination setting. <em>N Engl J Med</em>. 2021;384:1412-1423.</li>
+<li>Duan T, Rajpurkar P, Laird D, Ng AY, Basu S. Clinical value of predicting individual treatment effects for intensive blood pressure therapy. <em>Circ Cardiovasc Qual Outcomes</em>. 2019;12:e005010.</li>
+<li>Feuerriegel S, Frauen D, Melnychuk V, et al. Causal machine learning for predicting treatment outcomes. <em>Nat Med</em>. 2024;30:958-968.</li>
+<li>Reglamento (UE) 2025/327 del Parlamento Europeo y del Consejo, relativo al Espacio Europeo de Datos de Salud. <em>Diario Oficial de la Unión Europea</em>. 2025.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">Confusión y modificación del efecto</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">Ensayos clínicos aleatorizados</a></li><li><a href="../../vacunas/eficacia-y-efectividad-vacunal/">Eficacia y efectividad vacunal</a></li></ul></div><div class="box"><h4>En esta sección: IA</h4><ul><li><a href="../../ia-en-epidemiologia/modelos-predictivos-de-riesgo-con-ia/">Modelos predictivos de riesgo con IA</a></li><li><a href="../../ia-en-epidemiologia/procesamiento-del-lenguaje-natural-e-historias-clinicas/">Procesamiento del lenguaje natural e historias clínicas</a></li><li><a href="../../ia-en-epidemiologia/grandes-modelos-de-lenguaje-en-la-investigacion/">Grandes modelos de lenguaje en la investigación</a></li><li><a href="../../ia-en-epidemiologia/que-es-la-ia-aplicada-a-la-epidemiologia/">Qué es la IA aplicada a la epidemiología</a></li><li><a href="../../ia-en-epidemiologia/aprendizaje-automatico-frente-a-estadistica-clasica/">Aprendizaje automático frente a estadística clásica</a></li><li><a href="../../ia-en-epidemiologia/ia-en-la-vigilancia-y-la-deteccion-de-brotes/">IA en la vigilancia y la detección de brotes</a></li><li><a href="../../ia-en-epidemiologia/ia-en-los-modelos-y-pronosticos-de-epidemias/">IA en los modelos y pronósticos de epidemias</a></li><li><a href="../../ia-en-epidemiologia/ia-en-el-cribado-de-cancer/">IA en el cribado de cáncer</a></li><li class="all"><a href="../../ia-en-epidemiologia/"><b>Ver las 12 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../ia-en-epidemiologia/">IA</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=4" defer></script>
+<script src="../../assets/buscar.js?v=4" defer></script>
+</body>
+</html>
