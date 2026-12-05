@@ -2,7 +2,7 @@
 title: Large language models in research
 desc: ChatGPT and its relatives already write code, summarise papers and screen references for systematic reviews. What they do well, what they make up, what studies and journals say, and how to use them in epidemiology without losing rigour.
 img: ia-grandes-modelos-lenguaje
-img_alt: Illustration of a researcher in front of a screen with a text assistant
+img_alt: Diagram of the full architecture of a Transformer model
 img_pie: Large language models are useful assistants, but every piece of data they produce must be checked.
 health: si
 grupo: Methods

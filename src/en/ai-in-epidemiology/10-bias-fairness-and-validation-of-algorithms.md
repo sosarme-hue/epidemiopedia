@@ -2,7 +2,7 @@
 title: Bias, fairness and validation of algorithms
 desc: An algorithm inherits the biases of its data and may fail in a hospital other than the one where it was built. Where algorithmic bias comes from, how fairness is measured, why external validation is essential, and what the Obermeyer and Epic sepsis cases teach us.
 img: ia-sesgos-equidad
-img_alt: A pair of scales next to a screen showing data charts
+img_alt: Chart of training and validation error illustrating model overfitting
 img_pie: An algorithm is only as fair and reliable as the data used to train and validate it.
 health: si
 grupo: Ethics and regulation

@@ -2,7 +2,7 @@
 title: IA en el cribado de cáncer
 desc: La inteligencia artificial ya lee mamografías, señala pólipos en la colonoscopia y analiza TC de pulmón. Qué han demostrado los ensayos (MASAI, ScreenTrustCAD, PRAIM), qué no se sabe aún (mortalidad, sobrediagnóstico) y cómo evaluarla como epidemiólogo.
 img: ia-cribado-cancer
-img_alt: Mamografía en una pantalla con zonas resaltadas por un programa informático
+img_alt: Mamografía que muestra una pequeña lesión cancerosa y calcificaciones vasculares
 img_pie: Los sistemas de IA marcan zonas sospechosas, pero la decisión de rellamar a una persona sigue siendo humana.
 health: si
 grupo: Aplicaciones

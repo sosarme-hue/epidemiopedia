@@ -2,7 +2,7 @@
 title: AI risk prediction models
 desc: Algorithms that estimate who is most likely to deteriorate, be admitted or die. How they are built and validated, what discrimination, calibration and net benefit mean, what prospective studies have shown and why so many models fail outside the hospital where they were born.
 img: ia-modelos-predictivos
-img_alt: Calibration plot comparing predicted and observed risk
+img_alt: ROC curve of a classification model with Youden's index marked
 img_pie: A good prediction model does not just rank people by risk: it also gets the size of that risk right.
 health: si
 grupo: Methods

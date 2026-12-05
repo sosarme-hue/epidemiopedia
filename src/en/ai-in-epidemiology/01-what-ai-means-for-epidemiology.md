@@ -2,7 +2,7 @@
 title: What AI means for epidemiology
 desc: What "artificial intelligence" really means in public health: supervised and unsupervised learning, neural networks and large language models, explained for epidemiologists, with real examples, limitations and what European rules require.
 img: ia-que-es
-img_alt: Abstract diagram of data going into an algorithm and coming out as predictions
+img_alt: Diagram of a feedforward artificial neural network with two hidden layers
 img_pie: An AI algorithm learns patterns from its training data; how useful it is depends on those data and on how it is validated.
 health: si
 grupo: Foundations

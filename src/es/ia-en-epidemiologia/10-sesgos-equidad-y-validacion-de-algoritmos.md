@@ -2,7 +2,7 @@
 title: Sesgos, equidad y validación de algoritmos
 desc: Un algoritmo hereda los sesgos de sus datos y puede fallar en un hospital distinto del que lo vio nacer. De dónde vienen los sesgos algorítmicos, cómo se mide la equidad, por qué la validación externa es imprescindible y qué enseñan los casos de Obermeyer o el modelo de sepsis de Epic.
 img: ia-sesgos-equidad
-img_alt: Balanza junto a una pantalla con gráficos de datos
+img_alt: Gráfico del error de entrenamiento y de validación que ilustra el sobreajuste de un modelo
 img_pie: Un algoritmo solo es tan justo y fiable como los datos con los que se entrena y se valida.
 health: si
 grupo: Ética y regulación

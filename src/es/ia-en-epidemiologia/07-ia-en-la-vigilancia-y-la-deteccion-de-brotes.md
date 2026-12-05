@@ -2,7 +2,7 @@
 title: IA en la vigilancia y la detección de brotes
 desc: De HealthMap a EIOS y BEACON: cómo se usan los algoritmos para leer millones de noticias, informes y datos sindrómicos en busca de la primera señal de un brote, qué han logrado de verdad y por qué la última palabra sigue siendo de un epidemiólogo.
 img: ia-vigilancia-brotes
-img_alt: Mapa del mundo con puntos que señalan alertas sanitarias detectadas en distintas regiones
+img_alt: Mapa de situación del brote de ébola en Uganda con casos y defunciones por distrito, septiembre de 2022
 img_pie: Los sistemas de inteligencia epidémica filtran miles de señales para que los equipos humanos verifiquen las relevantes.
 health: si
 grupo: Aplicaciones

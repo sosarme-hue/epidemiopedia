@@ -2,7 +2,7 @@
 title: Regulación y ética de la IA en salud
 desc: Qué exige el Reglamento europeo de IA a los sistemas sanitarios y cuándo, cómo encaja con el reglamento de productos sanitarios, el RGPD y el Espacio Europeo de Datos Sanitarios, qué papel tienen AESIA y AEMPS en España y qué principios éticos propone la OMS.
 img: ia-regulacion-etica
-img_alt: Mazo de juez junto a un circuito electrónico
+img_alt: Hemiciclo del Parlamento Europeo en Bruselas
 img_pie: La regulación de la IA sanitaria combina normas sobre productos sanitarios, datos personales e inteligencia artificial.
 health: si
 grupo: Ética y regulación

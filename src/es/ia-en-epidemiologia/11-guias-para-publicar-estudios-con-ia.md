@@ -2,7 +2,7 @@
 title: Guías para publicar estudios con IA
 desc: CONSORT-AI, SPIRIT-AI, DECIDE-AI, TRIPOD+AI, STARD-AI, TRIPOD-LLM y CHART: qué guía de publicación corresponde a cada estudio que usa inteligencia artificial, qué añaden a las guías clásicas y cómo usarlas para escribir o leer críticamente un artículo.
 img: ia-guias-publicacion
-img_alt: Lista de comprobación sobre un documento científico junto a un ordenador
+img_alt: Estanterías con revistas médicas en la biblioteca de la Liverpool Medical Institution
 img_pie: Las guías de publicación indican qué debe contar un artículo para que otros puedan evaluarlo y reproducirlo.
 health: si
 grupo: Ética y regulación

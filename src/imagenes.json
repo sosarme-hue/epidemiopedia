@@ -2727,5 +2727,125 @@
   "w": 1200,
   "h": 675,
   "remoto": true
+ },
+ "ia-que-es": {
+  "artist": "Akritasa",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Two-layer_feedforward_artificial_neural_network.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 675,
+  "remoto": true
+ },
+ "ia-aprendizaje-automatico": {
+  "artist": "CollaborativeGeneticist",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Random_Forest_Diagram_Extra_Wide.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 535,
+  "remoto": true
+ },
+ "ia-modelos-predictivos": {
+  "artist": "Kognos",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ROC_Curve_Youden_J.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1154,
+  "remoto": true
+ },
+ "ia-inferencia-causal": {
+  "artist": "KaitlinHazelWade",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Directed_acyclic_graph_for_Mendelian_randomization_Wikipedia_page.png",
+  "source": "Wikimedia Commons",
+  "w": 868,
+  "h": 376,
+  "remoto": true
+ },
+ "ia-lenguaje-natural": {
+  "artist": "Whispyhistory",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:FP111_A4_medical_record_file_(UK).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1532,
+  "remoto": true
+ },
+ "ia-grandes-modelos-lenguaje": {
+  "artist": "dvgodoy",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1262,
+  "remoto": true
+ },
+ "ia-vigilancia-brotes": {
+  "artist": "ERCC - Emergency Response Coordination Centre",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:20220927_Uganda_Ebola_Outbreak(1).png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 848,
+  "remoto": true
+ },
+ "ia-pronosticos": {
+  "artist": "Kilohn limahn",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CoronavirusOutbreakProjections.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 995,
+  "remoto": true
+ },
+ "ia-cribado-cancer": {
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mammogram_showing_small_lesion.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1654,
+  "remoto": true
+ },
+ "ia-sesgos-equidad": {
+  "artist": "Dake~commonswiki",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Overfitting.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 885,
+  "remoto": true
+ },
+ "ia-guias-publicacion": {
+  "artist": "TeaAndOranges",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liverpool_Medical_Institution_Journal_Library.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "ia-regulacion-etica": {
+  "artist": "Profpcde",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:European_Parliament_Hemicycle_-_Brussels_2024.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
  }
 }

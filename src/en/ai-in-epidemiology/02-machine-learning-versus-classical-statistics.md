@@ -2,7 +2,7 @@
 title: Machine learning versus classical statistics
 desc: Is a random forest better than logistic regression? What really separates machine learning from classical statistics, when each one wins, how much data each needs and why the advantage is usually small with tabular data.
 img: ia-aprendizaje-automatico
-img_alt: Schematic comparison of a smooth regression curve and a branching decision tree
+img_alt: Diagram of a random forest of four decision trees classifying a tumour sample
 img_pie: Regression and machine learning are two ways of learning from data; choosing between them depends on the question.
 health: si
 grupo: Foundations

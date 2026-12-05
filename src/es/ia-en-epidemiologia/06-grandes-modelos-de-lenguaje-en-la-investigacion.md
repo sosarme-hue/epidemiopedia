@@ -2,7 +2,7 @@
 title: Grandes modelos de lenguaje en la investigación
 desc: ChatGPT y sus parientes ya escriben código, resumen artículos y criban referencias para revisiones sistemáticas. Qué hacen bien, qué inventan, qué dicen los estudios y las revistas, y cómo usarlos en epidemiología sin perder el rigor.
 img: ia-grandes-modelos-lenguaje
-img_alt: Ilustración de una persona investigadora frente a una pantalla con un asistente de texto
+img_alt: Diagrama de la arquitectura completa de un modelo Transformer
 img_pie: Los grandes modelos de lenguaje son asistentes útiles, pero cada dato que producen debe comprobarse.
 health: si
 grupo: Métodos

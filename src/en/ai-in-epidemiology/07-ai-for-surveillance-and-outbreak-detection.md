@@ -2,7 +2,7 @@
 title: AI for surveillance and outbreak detection
 desc: From HealthMap to EIOS and BEACON: how algorithms read millions of news items, reports and syndromic data looking for the first signal of an outbreak, what they have really achieved and why the final word still belongs to an epidemiologist.
 img: ia-vigilancia-brotes
-img_alt: World map with dots marking health alerts detected in different regions
+img_alt: Situation map of the Ebola outbreak in Uganda with cases and deaths by district, September 2022
 img_pie: Epidemic intelligence systems filter thousands of signals so that human teams can verify the relevant ones.
 health: si
 grupo: Applications

@@ -2,7 +2,7 @@
 title: Causal inference and machine learning
 desc: Predicting is not the same as knowing what would happen if we intervened. How machine learning and causal inference are combined (target trial, propensity scores, TMLE, double machine learning, causal forests), with a worked example and the traps to avoid.
 img: ia-inferencia-causal
-img_alt: Causal diagram with arrows between exposure, confounders and outcome
+img_alt: Directed acyclic graph showing the assumptions of Mendelian randomization
 img_pie: A causal diagram makes assumptions explicit; machine learning can help with estimation, but cannot replace that reasoning.
 health: si
 grupo: Methods

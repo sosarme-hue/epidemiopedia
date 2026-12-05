@@ -2,7 +2,7 @@
 title: Inferencia causal y aprendizaje automático
 desc: Predecir no es lo mismo que saber qué pasaría si interviniéramos. Cómo se combinan el aprendizaje automático y la inferencia causal (ensayo diana, puntuación de propensión, TMLE, doble aprendizaje automático, bosques causales), con un ejemplo resuelto y sus trampas.
 img: ia-inferencia-causal
-img_alt: Diagrama causal con flechas entre exposición, confusores y resultado
+img_alt: Grafo acíclico dirigido con los supuestos de la aleatorización mendeliana
 img_pie: Un diagrama causal hace explícitas las hipótesis; el aprendizaje automático puede ayudar a estimar, pero no a sustituir ese razonamiento.
 health: si
 grupo: Métodos

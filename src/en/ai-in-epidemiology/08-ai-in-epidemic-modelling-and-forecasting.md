@@ -2,7 +2,7 @@
 title: AI in epidemic modelling and forecasting
 desc: SIR models, machine learning and model ensembles: what AI adds to forecasting influenza, COVID-19 or dengue, what the evaluations of FluSight and the European hubs show, and why no model is accurate beyond a few weeks.
 img: ia-pronosticos
-img_alt: Chart of an epidemic curve with a shaded forecast band extending into the future
+img_alt: Chart of case projections for the coronavirus outbreak in early 2020
 img_pie: A good epidemic forecast does not give a single number but a range of likely values.
 health: si
 grupo: Applications

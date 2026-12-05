@@ -2,7 +2,7 @@
 title: Procesamiento del lenguaje natural e historias clínicas
 desc: Buena parte de lo que sabemos de cada paciente está escrito en texto libre. Cómo el procesamiento del lenguaje natural convierte esas notas en datos para la epidemiología, qué han demostrado los estudios y qué errores hay que vigilar.
 img: ia-lenguaje-natural
-img_alt: Ilustración de un texto clínico del que se extraen palabras clave hacia una tabla de datos
+img_alt: Carpeta de historia clínica en papel del sistema sanitario británico
 img_pie: El procesamiento del lenguaje natural transforma notas escritas en variables que se pueden contar.
 health: si
 grupo: Métodos

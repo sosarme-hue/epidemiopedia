@@ -2,7 +2,7 @@
 title: Aprendizaje automático frente a estadística clásica
 desc: ¿Es mejor un bosque aleatorio que una regresión logística? Qué distingue de verdad al aprendizaje automático de la estadística clásica, cuándo gana cada uno, cuántos datos necesita y por qué en datos tabulares la ventaja suele ser pequeña.
 img: ia-aprendizaje-automatico
-img_alt: Comparación esquemática entre una curva de regresión suave y un árbol de decisiones ramificado
+img_alt: Diagrama de un bosque aleatorio de cuatro árboles de decisión que clasifican una muestra tumoral
 img_pie: La regresión y el aprendizaje automático son dos formas de aprender de los datos; elegir entre ellas depende de la pregunta.
 health: si
 grupo: Fundamentos

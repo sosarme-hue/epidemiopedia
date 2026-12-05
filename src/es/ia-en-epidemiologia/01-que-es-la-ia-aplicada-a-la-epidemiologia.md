@@ -2,7 +2,7 @@
 title: Qué es la IA aplicada a la epidemiología
 desc: Qué significa de verdad «inteligencia artificial» cuando se habla de salud pública: aprendizaje supervisado, no supervisado, redes neuronales y grandes modelos de lenguaje, explicados para epidemiólogos, con ejemplos reales, límites y lo que exige la normativa europea.
 img: ia-que-es
-img_alt: Esquema abstracto de datos que entran en un algoritmo y salen como predicciones
+img_alt: Diagrama de una red neuronal artificial prealimentada con dos capas ocultas
 img_pie: Un algoritmo de IA aprende patrones de los datos con los que se entrena; su utilidad depende de esos datos y de cómo se valida.
 health: si
 grupo: Fundamentos

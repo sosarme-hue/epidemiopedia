@@ -2,7 +2,7 @@
 title: Natural language processing and health records
 desc: Much of what we know about each patient is written as free text. How natural language processing turns those notes into data for epidemiology, what studies have shown and which errors to watch for.
 img: ia-lenguaje-natural
-img_alt: Illustration of clinical text from which key words are extracted into a data table
+img_alt: Paper medical record folder from the UK health service
 img_pie: Natural language processing turns written notes into variables that can be counted.
 health: si
 grupo: Methods

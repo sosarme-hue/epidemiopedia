@@ -2,7 +2,7 @@
 title: IA en los modelos y pronósticos de epidemias
 desc: Modelos SIR, aprendizaje automático y conjuntos de modelos: qué aporta la IA a la predicción de la gripe, la COVID-19 o el dengue, qué dicen las evaluaciones de FluSight y de los hubs europeos y por qué ningún modelo acierta más allá de unas pocas semanas.
 img: ia-pronosticos
-img_alt: Gráfico de una curva epidémica con una banda sombreada de predicción hacia el futuro
+img_alt: Gráfico de proyecciones de casos del brote de coronavirus a comienzos de 2020
 img_pie: Un buen pronóstico epidémico no da una cifra única, sino un intervalo de valores probables.
 health: si
 grupo: Aplicaciones

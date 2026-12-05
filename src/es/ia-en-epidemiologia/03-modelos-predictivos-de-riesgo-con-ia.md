@@ -2,7 +2,7 @@
 title: Modelos predictivos de riesgo con IA
 desc: Algoritmos que calculan quién tiene más riesgo de empeorar, ingresar o morir. Cómo se construyen y validan, qué son la discriminación, la calibración y el beneficio neto, qué han demostrado los estudios prospectivos y por qué tantos modelos fallan fuera del hospital donde nacieron.
 img: ia-modelos-predictivos
-img_alt: Gráfico de calibración que compara riesgo predicho y riesgo observado
+img_alt: Curva ROC de un modelo de clasificación con el índice de Youden señalado
 img_pie: Un buen modelo predictivo no solo ordena a las personas por riesgo: también acierta en la magnitud de ese riesgo.
 health: si
 grupo: Métodos

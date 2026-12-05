@@ -2,7 +2,7 @@
 title: Regulation and ethics of AI in health
 desc: What the EU AI Act requires of health systems and when, how it fits with medical device regulation, the GDPR and the European Health Data Space, the roles of AESIA and AEMPS in Spain and the MHRA in the UK, and the ethical principles proposed by WHO.
 img: ia-regulacion-etica
-img_alt: Judge's gavel next to an electronic circuit
+img_alt: Hemicycle of the European Parliament in Brussels
 img_pie: Regulating health AI combines rules on medical devices, personal data and artificial intelligence.
 health: si
 grupo: Ethics and regulation

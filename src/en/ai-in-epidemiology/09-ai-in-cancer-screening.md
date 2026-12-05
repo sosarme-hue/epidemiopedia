@@ -2,7 +2,7 @@
 title: AI in cancer screening
 desc: Artificial intelligence already reads mammograms, flags polyps during colonoscopy and analyses lung CT scans. What the trials have shown (MASAI, ScreenTrustCAD, PRAIM), what is still unknown (mortality, overdiagnosis) and how to appraise it as an epidemiologist.
 img: ia-cribado-cancer
-img_alt: Mammogram on a screen with areas highlighted by a software program
+img_alt: Mammogram showing a small cancerous lesion and vascular calcifications
 img_pie: AI systems flag suspicious areas, but the decision to recall a person remains a human one.
 health: si
 grupo: Applications

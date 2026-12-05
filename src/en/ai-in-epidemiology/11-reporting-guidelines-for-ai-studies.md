@@ -2,7 +2,7 @@
 title: Reporting guidelines for AI studies
 desc: CONSORT-AI, SPIRIT-AI, DECIDE-AI, TRIPOD+AI, STARD-AI, TRIPOD-LLM and CHART: which reporting guideline fits each study that uses artificial intelligence, what they add to the classic guidelines and how to use them to write or critically read a paper.
 img: ia-guias-publicacion
-img_alt: Checklist on a scientific document next to a computer
+img_alt: Shelves of medical journals in the Liverpool Medical Institution library
 img_pie: Reporting guidelines set out what a paper must report so that others can appraise and reproduce it.
 health: si
 grupo: Ethics and regulation
