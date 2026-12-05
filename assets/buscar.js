@@ -185,7 +185,7 @@
 
   // ---------- botón y panel en la cabecera de todas las páginas ----------
   var top = document.querySelector("header.top .wrap") || document.querySelector("header.top");
-  if (top) {
+  if (top && !document.getElementById("hero-q")) { // en la portada ya está el buscador grande
     if (getComputedStyle(top).position === "static") top.style.position = "relative";
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "srch-btn"; btn.setAttribute("aria-label", TX.open); btn.setAttribute("aria-expanded", "false");
