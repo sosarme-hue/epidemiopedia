@@ -78,7 +78,7 @@ HOME = {
         calc_e="Practica", calc_h="Calculadoras", calc_p="Tabla 2×2, valores predictivos, tasas estandarizadas, tamaño muestral y un simulador de epidemias, con la explicación de cada fórmula.", calc_a="Abrir las calculadoras →",
         ppl_e="Personajes", ppl_h="Las personas detrás de los datos", ppl_a="Ver todos los personajes →",
         exam_e="Formación", exam_h="Pon a prueba lo que sabes",
-        exam_p="Prueba gratis 5 preguntas de epidemiología. Los 5 exámenes completos (200 preguntas cada uno, con explicaciones y resultado en PDF) estarán en Medpedia, con la suscripción anual de 45 € para todas las especialidades.",
+        exam_p="Prueba gratis 5 preguntas de epidemiología. Los 5 exámenes completos (200 preguntas cada uno, con explicaciones y resultado en PDF) están en Medpedia, con la suscripción anual de 45 € para todas las especialidades.",
         exam_a="Examen gratuito", exam_b="Suscribirse en Medpedia ↗",
         cong_h="Próximos congresos", cong_a="Todos los congresos →",
         nov_e="Novedades", nov_h="Lo último", nov_a="Todas las novedades →",
@@ -106,7 +106,7 @@ HOME = {
         calc_e="Practise", calc_h="Calculators", calc_p="2×2 table, predictive values, standardised rates, sample size and an epidemic simulator, with each formula explained.", calc_a="Open the calculators →",
         ppl_e="People", ppl_h="The people behind the numbers", ppl_a="See all the people →",
         exam_e="Learning", exam_h="Test what you know",
-        exam_p="Try 5 free epidemiology questions. The 5 full exams (200 questions each, with explanations and a PDF result) will be on Medpedia, with the €45 annual subscription covering every specialty.",
+        exam_p="Try 5 free epidemiology questions. The 5 full exams (200 questions each, with explanations and a PDF result) are on Medpedia, with the €45 annual subscription covering every specialty.",
         exam_a="Free sample exam", exam_b="Subscribe on Medpedia ↗",
         cong_h="Upcoming congresses", cong_a="All congresses →",
         nov_e="Advances", nov_h="What's new", nov_a="All advances →",
@@ -177,11 +177,20 @@ def home(lang, g, allsec):
     ex_href = "examenes/" if es else "exams/"
     exam = (f'<div class="door"><span class="eyebrow">{esc_(h["exam_e"])}</span><h3>{esc_(h["exam_h"])}</h3><p>{esc_(h["exam_p"])}</p><p>'
             + (f'<a class="btn primary" href="{ex_href}">{esc_(h["exam_a"])}</a> ' if os.path.isdir(os.path.join(g["OUT"], lp + ex_href)) else "")
-            + f'<a class="btn" href="https://medpedia.net/" rel="noopener">{esc_(h["exam_b"])}</a></p></div>')
+            + f'<a class="btn" href="https://medpedia.net/cuenta/?banco=epidemiologia" rel="noopener">{esc_(h["exam_b"])}</a></p></div>')
+    MP = {"es": ("Aprende haciendo exámenes · Medpedia", "Estudia epidemiología con 1.000 preguntas tipo test",
+                 "Prueba gratis 5 preguntas aquí. En Medpedia tienes los 5 exámenes completos de epidemiología y salud pública, de 200 preguntas cada uno, con la explicación de cada respuesta, las fichas para repasar y el resultado en PDF. La suscripción anual de 45 € incluye todas las especialidades de la red de enciclopedias médicas.",
+                 "Suscribirse en Medpedia ↗", "Examen gratuito", "Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de MIR, EIR ni de otros exámenes."),
+          "en": ("Learn by doing exams · Medpedia", "Study epidemiology with 1,000 multiple-choice questions",
+                 "Try 5 free questions here. Medpedia has the 5 full epidemiology and public health exams, 200 questions each, with an explanation for every answer, the articles to revise and a PDF result. The €45 annual subscription covers every specialty in the medical encyclopedia network.",
+                 "Subscribe on Medpedia ↗", "Free sample exam", "No claim of official accreditation. Questions do not replace the syllabus of MIR, EIR or other examinations.")}[lang]
+    mp = (f'<section class="wrap section"><div class="mpband"><div><span class="eyebrow">{esc_(MP[0])}</span><h2>{esc_(MP[1])}</h2><p>{esc_(MP[2])}</p>'
+          f'<p class="mpbtns"><a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=epidemiologia" target="_blank" rel="noopener">{esc_(MP[3])}</a> <a class="btn mpfree" href="{ex_href}">{esc_(MP[4])}</a></p>'
+          f'<p class="mini">{esc_(MP[5])}</p></div></div></section>')
     who = (f'<div class="door"><span class="eyebrow">{esc_(h["author_e"])}</span><h3>{esc_(h["author_h"])}</h3><p>{esc_(h["author_p"])}</p>'
            f'<p><a href="{g["PROJECT"][lang][0][0]}/">{esc_(h["author_a"])}</a> · <a href="{g["PROJECT"][lang][1][0]}/">{esc_(h["ed_a"])}</a></p></div>')
     doors = f'<section class="wrap section"><div class="doors">{calc}{exam}{who}</div></section>'
-    body = hero + sections + ideas + hist + doors + nov + ppl
+    body = hero + sections + mp + ideas + hist + doors + nov + ppl
     html_ = g["page"](lang, path, h["title"], h["desc"], body, full_title=True)
     g["write"](path, html_)
 

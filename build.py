@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist")
 SITE = "https://epidemiopedia.com/"
 TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
-V = "2"
+V = "3"
 NAME = "Epidemiopedia"
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
@@ -29,6 +29,7 @@ SECTIONS = {
         ("calculadoras", "Calculadoras", "Calculadoras epidemiológicas", "Herramientas interactivas para practicar: tabla 2×2, valores predictivos, tasas estandarizadas, tamaño muestral, NNT, intervalos de confianza, umbral de inmunidad de grupo y un simulador SIR de epidemias.", "c"),
         ("guias-y-recursos", "Recursos", "Guías y recursos", "Las guías para publicar estudios (STROBE, CONSORT, PRISMA, STARD) y los organismos y fuentes de datos que hay que conocer: OMS, ECDC, CDC, Centro Nacional de Epidemiología, carga mundial de enfermedad y datos abiertos.", "g"),
         ("novedades", "Novedades", "Novedades y avances", "Gripe aviar H5N1, vacunas frente al VRS y la malaria, lenacapavir para prevenir el VIH, dengue en Europa, vigilancia de aguas residuales, inteligencia artificial y el Acuerdo de la OMS sobre Pandemias.", "n"),
+        ("ia-en-epidemiologia", "IA", "Inteligencia artificial en epidemiología", "Cómo se usa la IA en los estudios epidemiológicos: aprendizaje automático frente a estadística clásica, modelos predictivos, inferencia causal, lenguaje natural e historias clínicas, grandes modelos de lenguaje, vigilancia y detección de brotes, pronósticos de epidemias, cribado de cáncer, sesgos y equidad, guías de publicación y regulación.", "i"),
         ("personajes", "Personajes", "Las personas detrás de la epidemiología", "De Hipócrates, Graunt y Lind a Jenner, Semmelweis, Snow, Farr y Nightingale, Koch, Pasteur y Ferran, Doll y Hill, Rose, Henderson y Rosling.", "h"),
         ("preguntas-frecuentes", "Preguntas", "Preguntas frecuentes", "Respuestas cortas y claras: epidemia, pandemia y endemia, qué significa que un riesgo se duplique, estudios que se contradicen, cuarentenas, la vacuna anual de la gripe, cribados positivos, el regreso del sarampión y la «enfermedad X».", "q"),
     ],
@@ -42,6 +43,7 @@ SECTIONS = {
         ("calculators", "Calculators", "Epidemiology calculators", "Interactive tools to practise with: 2×2 table, predictive values, standardised rates, sample size, NNT, confidence intervals, herd immunity threshold and an SIR epidemic simulator.", "c"),
         ("guidelines", "Resources", "Guidelines and resources", "The reporting guidelines for research (STROBE, CONSORT, PRISMA, STARD) and the agencies and data sources worth knowing: WHO, ECDC, CDC, Spain's National Centre of Epidemiology, the Global Burden of Disease and open data.", "g"),
         ("advances", "Advances", "News and advances", "H5N1 bird flu, RSV and malaria vaccines, lenacapavir for HIV prevention, dengue in Europe, wastewater surveillance, artificial intelligence and the WHO Pandemic Agreement.", "n"),
+        ("ai-in-epidemiology", "AI", "Artificial intelligence in epidemiology", "How AI is used in epidemiological research: machine learning versus classical statistics, prediction models, causal inference, natural language processing and health records, large language models, surveillance and outbreak detection, epidemic forecasting, cancer screening, bias and fairness, reporting guidelines and regulation.", "i"),
         ("people", "People", "The people behind epidemiology", "From Hippocrates, Graunt and Lind to Jenner, Semmelweis, Snow, Farr and Nightingale, Koch, Pasteur and Ferran, Doll and Hill, Rose, Henderson and Rosling.", "h"),
         ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: epidemic, pandemic and endemic, what a doubled risk means, studies that contradict each other, quarantine, the yearly flu jab, positive screening tests, the return of measles and 'Disease X'.", "q"),
     ],
@@ -53,10 +55,10 @@ PROJECT = {
 }
 MEGA = {
     "es": [("Entender", ["conceptos-y-metodos", "calculadoras", "guias-y-recursos", "preguntas-frecuentes"]),
-           ("Enfermedades y brotes", ["enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "novedades"]),
+           ("Enfermedades y brotes", ["enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "novedades", "ia-en-epidemiologia"]),
            ("Prevenir y aprender", ["vacunas", "prevencion-y-salud-publica", "personajes", "blog", "examenes", "congresos"])],
     "en": [("Understand", ["methods", "calculators", "guidelines", "faq"]),
-           ("Diseases and outbreaks", ["diseases", "outbreaks", "surveillance", "advances"]),
+           ("Diseases and outbreaks", ["diseases", "outbreaks", "surveillance", "advances", "ai-in-epidemiology"]),
            ("Prevent and learn", ["vaccines", "prevention", "people", "blog", "exams", "congresses"])],
 }
 TOPNAV = {"es": ["conceptos-y-metodos", "enfermedades", "brotes-y-pandemias", "vigilancia-y-control", "vacunas", "calculadoras"],

@@ -28,6 +28,7 @@ Modelos reales del formato, de la web gemela Pulmonopedia (léelos antes de empe
 | calculadoras | calculators | Explicación del cálculo + calculadora interactiva (la parte interactiva la añade el generador) |
 | guias-y-recursos | guidelines | Guías de publicación (STROBE, CONSORT…) y organismos/fuentes de datos |
 | novedades | advances | Avances recientes con sus estudios |
+| ia-en-epidemiologia | ai-in-epidemiology | Uso de la inteligencia artificial en los estudios epidemiológicos y en salud pública |
 | personajes | people | Pioneros de la epidemiología y la salud pública |
 | preguntas-frecuentes | faq | Dudas habituales |
 
@@ -107,6 +108,7 @@ Alex quiere el contenido **amplio y profundo**. Extensión de la ficha española
 - **Calculadoras: 700-1.100 palabras.** Para qué sirve · Fórmulas · Datos que necesitas · Ejemplo resuelto · Cómo leer el resultado · Limitaciones. No escribas código: el generador añade el widget.
 - **Guías y recursos: 900-1.500 palabras.** Qué es, quién lo publica, edición vigente y año, qué contiene (lista de ítems principales en tabla cuando sea una guía de publicación), cómo usarlo, enlaces oficiales.
 - **Novedades: 1.000-1.600 palabras.** Qué es · Estudios clave (nombre, año, revista, población, resultado con cifras) · Estado actual (aprobaciones, recomendaciones de la OMS/ECDC/Ministerio) **solo con lo que sepas con seguridad**, con mes y año · Para quién · Límites y dudas · Qué falta por saber · Fuentes.
+- **IA en epidemiología: 1.400-2.100 palabras.** Pedida por Alex el 5/12/2026. En resumen (Qué es · Para qué sirve en epidemiología · Ejemplo real · Límites) · Qué es y cómo funciona, explicado sin jerga para un epidemiólogo o estudiante sin formación en informática (con un ejemplo concreto y, si ayuda, una tabla comparativa) · Estudios y aplicaciones reales (nombre del estudio o sistema, año, revista u organismo, población, resultado con cifras) · Ventajas frente a los métodos clásicos · Límites, sesgos y errores frecuentes (sobreajuste, fuga de datos, falta de validación externa, opacidad, desplazamiento de los datos) · Cómo leer críticamente un estudio que usa IA (lista de comprobación) · Situación en España y Europa cuando aplique (Reglamento europeo de IA, Espacio Europeo de Datos Sanitarios, AEMPS, ISCIII) · Qué falta por saber · 2-3 preguntas de examen con respuesta · Fuentes. Nada de promesas exageradas: distingue lo demostrado en estudios prospectivos de lo que solo se ha probado en datos retrospectivos.
 - **Personajes: 700-1.100 palabras.** Quién fue · Su gran aportación (contexto científico) · Otras aportaciones · Anécdotas verificadas (y mitos desmontados, p. ej. la manivela de la bomba de Broad Street) · Su legado hoy (enlazando a las fichas) · Fuentes.
 - **Preguntas frecuentes: 600-1.000 palabras**, empezando por la respuesta corta.
 

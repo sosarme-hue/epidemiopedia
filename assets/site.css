@@ -688,3 +688,13 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .card{border-radius:18px}
 .phead h1{font-size:clamp(34px,4.4vw,58px);letter-spacing:-1.5px;font-weight:500}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .top{background:rgba(15,31,29,.94)}}
+
+.mpband{background:#16243b;color:#e6edf6;border-radius:14px;padding:28px 30px}
+.mpband .eyebrow{color:#e1b36c}
+.mpband h2{color:#fff;margin:6px 0 10px}
+.mpband p{max-width:820px;color:#d5dce6}
+.mpband .mini{font-size:13px;color:#9fb0c6;margin-top:14px}
+.mpbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.mpband .btn.mpgo{background:#e1b36c;border-color:#e1b36c;color:#16243b;padding:10px 18px;font-size:15px}
+.mpband .btn.mpfree{background:transparent;border-color:#e1b36c;color:#e1b36c;padding:10px 18px;font-size:15px}
+@media (max-width:640px){.mpband{padding:20px 18px}}
