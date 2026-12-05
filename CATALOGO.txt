@@ -263,6 +263,21 @@ personajes|people|12|richard-doll-y-austin-bradford-hill|richard-doll-and-austin
 personajes|people|13|geoffrey-rose|geoffrey-rose|Geoffrey Rose|Geoffrey Rose|Pioneros|Pioneers|person-geoffrey-rose
 personajes|people|14|donald-a-henderson|donald-a-henderson|Donald A. Henderson|Donald A. Henderson|Pioneros|Pioneers|person-donald-a-henderson
 personajes|people|15|hans-rosling|hans-rosling|Hans Rosling|Hans Rosling|Pioneros|Pioneers|person-hans-rosling
+personajes|people|16|girolamo-fracastoro|girolamo-fracastoro|Girolamo Fracastoro|Girolamo Fracastoro|Pioneros|Pioneers|person-fracastoro
+personajes|people|17|pierre-charles-alexandre-louis|pierre-charles-alexandre-louis|Pierre Charles Alexandre Louis|Pierre Charles Alexandre Louis|Pioneros|Pioneers|person-pierre-louis
+personajes|people|18|peter-ludvig-panum|peter-ludvig-panum|Peter Ludvig Panum|Peter Ludvig Panum|Pioneros|Pioneers|person-panum
+personajes|people|19|rudolf-virchow|rudolf-virchow|Rudolf Virchow|Rudolf Virchow|Pioneros|Pioneers|person-virchow
+personajes|people|20|francisco-javier-de-balmis-e-isabel-zendal|francisco-javier-de-balmis-and-isabel-zendal|Francisco Javier de Balmis e Isabel Zendal|Francisco Javier de Balmis and Isabel Zendal|Pioneros|Pioneers|person-balmis
+personajes|people|21|ronald-ross|ronald-ross|Ronald Ross|Ronald Ross|Pioneros|Pioneers|person-ronald-ross
+personajes|people|22|joseph-goldberger|joseph-goldberger|Joseph Goldberger|Joseph Goldberger|Pioneros|Pioneers|person-goldberger
+personajes|people|23|janet-lane-claypon|janet-lane-claypon|Janet Lane-Claypon|Janet Lane-Claypon|Pioneros|Pioneers|person-lane-claypon
+personajes|people|24|wade-hampton-frost|wade-hampton-frost|Wade Hampton Frost|Wade Hampton Frost|Pioneros|Pioneers|person-frost
+personajes|people|25|kermack-y-mckendrick|kermack-and-mckendrick|Kermack y McKendrick|Kermack and McKendrick|Pioneros|Pioneers|person-kermack-mckendrick
+personajes|people|26|archie-cochrane|archie-cochrane|Archie Cochrane|Archie Cochrane|Pioneros|Pioneers|person-cochrane
+personajes|people|27|jerry-morris|jerry-morris|Jerry Morris|Jerry Morris|Pioneros|Pioneers|person-jerry-morris
+personajes|people|28|alice-stewart|alice-stewart|Alice Stewart|Alice Stewart|Pioneros|Pioneers|person-alice-stewart
+personajes|people|29|jonathan-mann|jonathan-mann|Jonathan Mann|Jonathan Mann|Pioneros|Pioneers|person-jonathan-mann
+personajes|people|30|marcelino-pascua|marcelino-pascua|Marcelino Pascua|Marcelino Pascua|Pioneros|Pioneers|person-marcelino-pascua
 ## NOVEDADES (novedades / advances)
 novedades|advances|01|vigilancia-de-aguas-residuales-tras-la-covid-19|wastewater-surveillance-after-covid-19|Vigilancia de aguas residuales tras la COVID-19|Wastewater surveillance after COVID-19|Avances|Advances|noveda-vigilancia-de-aguas-residua
 novedades|advances|02|gripe-aviar-h5n1-en-mamiferos|h5n1-bird-flu-in-mammals|Gripe aviar H5N1 en mamíferos|H5N1 bird flu in mammals|Avances|Advances|noveda-gripe-aviar-h5n1-en-mamifer

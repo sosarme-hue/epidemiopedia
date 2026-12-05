@@ -1,0 +1,15 @@
+Eres redactor de Epidemiopedia (epidemiopedia.com), una enciclopedia bilingüe de epidemiología y salud pública. Trabajas en /home/user/work/epi.
+
+1. Lee entera la guía de redacción /home/user/work/epi/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/work/epi/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/work/epi/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+   personajes|people|16|girolamo-fracastoro|girolamo-fracastoro|Girolamo Fracastoro|Girolamo Fracastoro
+   personajes|people|17|pierre-charles-alexandre-louis|pierre-charles-alexandre-louis|Pierre Charles Alexandre Louis|Pierre Charles Alexandre Louis
+   personajes|people|18|peter-ludvig-panum|peter-ludvig-panum|Peter Ludvig Panum|Peter Ludvig Panum
+   personajes|people|19|rudolf-virchow|rudolf-virchow|Rudolf Virchow|Rudolf Virchow
+   personajes|people|20|francisco-javier-de-balmis-e-isabel-zendal|francisco-javier-de-balmis-and-isabel-zendal|Francisco Javier de Balmis e Isabel Zendal|Francisco Javier de Balmis and Isabel Zendal
+   Son personajes nuevos (pedidos por Alex): sigue el formato de personaje de la guía (cabecera con vida, pais, campo, aporte, premio, img) y lee antes uno existente, p. ej. src/es/personajes/06-john-snow.md y su versión inglesa, para imitar el estilo. Apunta a la parte alta de la extensión (unas 1.000-1.100 palabras). Anécdotas solo verificadas; desmonta mitos si los hay. Si la ficha es de dos personas, la vida va como «1890-1970 / 1896-1957».
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/work/epi/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.
