@@ -713,3 +713,14 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 @media (min-width:901px) and (max-width:1560px){.menu a.mtop,.mbtn{padding:8px 7px;font-size:14.5px}}
 @media (min-width:901px) and (max-width:1160px){.menu a.mtop,.mbtn{padding:6px 5px;font-size:13.5px}header.top .brand{font-size:19px}}
 @media (min-width:901px) and (max-width:1040px){header.top .brand .sym+*,header.top .brand{letter-spacing:-.01em}.menu a.mtop[href$="calculadoras/"],.menu a.mtop[href$="calculators/"]{display:none}}
+.hpgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.hpcard{display:block;background:var(--card,#fff);border:1px solid var(--line);border-radius:12px;padding:18px 20px;text-decoration:none;color:inherit}
+.hpcard:hover{border-color:var(--accent)}
+.hpcard h3{margin:10px 0 6px;font-size:22px}
+.hpcard p{color:var(--mute);margin:0 0 10px;line-height:1.6}
+.hpcard .more{font-weight:700;color:var(--accent)}
+.hpbig{width:100%;height:150px;object-fit:cover;border-radius:8px;background:#fff;display:block}
+.faces{display:flex;height:150px;align-items:center;gap:0}
+.faces img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--card,#fff);margin-left:-14px;background:var(--soft);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.faces img:first-child{margin-left:0}
+@media (max-width:760px){.hpgrid{grid-template-columns:1fr}.faces img{width:68px;height:68px}.faces,.hpbig{height:110px}}

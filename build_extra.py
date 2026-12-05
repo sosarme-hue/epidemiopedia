@@ -171,11 +171,22 @@ def home(lang, g, allsec):
                 out.append(f'<a class="card{" person" if ses == "personajes" else ""}" href="{sec}/{it["slug"]}/">{ci}<span class="tag">{esc_(sub)}</span><h3>{esc_(it["title"])}</h3><p>{esc_(it["desc"])}</p></a>')
         return "".join(out)
     sb = "brotes-y-pandemias" if es else "outbreaks"; sp = "personajes" if es else "people"; sc = "calculadoras" if es else "calculators"; sn = "novedades" if es else "advances"
-    hist = timeline_html(lang, g, [x for x in _hitos(lang, g) if x["home"]], r, "")
     hhref = "historia" if es else "history"
-    hist = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["hist_e"])}</span><h2>{esc_(h["hist_h"])}</h2></div>{hist}<p style="margin-top:14px"><a class="btn primary" href="{hhref}/">{esc_(h["hist_a"])}</a> <a class="btn" href="{sb}/">{esc_(h["sb_a"])}</a></p></section>'
-    ppl = mini("personajes", PPL)
-    ppl = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["ppl_e"])}</span><h2>{esc_(h["ppl_h"])}</h2></div><div class="grid">{ppl}</div><p><a href="{sp}/">{esc_(h["ppl_a"])}</a></p></section>' if ppl else ""
+    nh = len(_hitos(lang, g)); npl = len(allsec.get(sp, []))
+    HX = {"es": ("Historia y personajes", "La historia de la epidemiología",
+                 f"Veinticinco siglos en {nh} hitos ordenados: de Hipócrates y la peste negra a John Snow, la erradicación de la viruela y la COVID-19.", "Ver la cronología →",
+                 "Las personas detrás de los datos", "Los pioneros que enseñaron a contar, comparar y prevenir: Snow, Nightingale, Jenner, Semmelweis, Doll y Hill, Rosling…", "Conocer a los personajes →"),
+          "en": ("History and people", "The history of epidemiology",
+                 f"Twenty-five centuries in {nh} milestones, in order: from Hippocrates and the Black Death to John Snow, smallpox eradication and COVID-19.", "See the timeline →",
+                 "The people behind the numbers", "The pioneers who taught us to count, compare and prevent: Snow, Nightingale, Jenner, Semmelweis, Doll and Hill, Rosling…", "Meet the people →")}[lang]
+    faces = "".join(f'<img src="{g["isrc"](it["img"], r)}" alt="" loading="lazy">' for n in (1, 4, 6, 8, 9) for _, it in [item("personajes", n)] if it and g["has_img"](it.get("img")))
+    himg = "concep-que-es-la-epidemiologia" if not g["has_img"]("brotes-el-colera-de-broad-street-1") else "brotes-el-colera-de-broad-street-1"
+    hpic = f'<img class="hpbig" src="{g["isrc"](himg, r)}" alt="" loading="lazy">' if g["has_img"](himg) else ""
+    hist = (f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(HX[0])}</span></div><div class="hpgrid">'
+            f'<a class="hpcard" href="{hhref}/">{hpic}<h3>{esc_(HX[1])}</h3><p>{esc_(HX[2])}</p><span class="more">{esc_(HX[3])}</span></a>'
+            f'<a class="hpcard" href="{sp}/">{("<span class=\"faces\">" + faces + "</span>") if faces else ""}<h3>{esc_(HX[4])}</h3><p>{esc_(HX[5])}</p><span class="more">{esc_(HX[6])}</span></a>'
+            '</div></section>')
+    ppl = ""
     nov = mini("novedades", [1, 2, 3, 4])
     nov = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["nov_e"])}</span><h2>{esc_(h["nov_h"])}</h2></div><div class="grid">{nov}</div><p><a href="{sn}/">{esc_(h["nov_a"])}</a></p></section>' if nov else ""
     calc = (f'<div class="door"><span class="eyebrow">{esc_(h["calc_e"])}</span><h3>{esc_(h["calc_h"])}</h3><p>{esc_(h["calc_p"])}</p><p><a class="btn primary" href="{sc}/">{esc_(h["calc_a"])}</a></p></div>')

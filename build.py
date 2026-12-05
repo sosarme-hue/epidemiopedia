@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist")
 SITE = "https://epidemiopedia.com/"
 TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
-V = "5"
+V = "6"
 NAME = "Epidemiopedia"
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
