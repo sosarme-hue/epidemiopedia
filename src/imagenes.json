@@ -1,0 +1,2731 @@
+{
+ "snow-mapa-colera-1854": {
+  "artist": "John Snow",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+  "source": "Wikimedia Commons",
+  "w": 960,
+  "h": 901
+ },
+ "concep-que-es-la-epidemiologia": {
+  "artist": "Florence Nightingale",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 656,
+  "remoto": true
+ },
+ "concep-historia-natural-de-la-enfe": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hippocrates._Line_engraving._Wellcome_V0002785.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1552,
+  "remoto": true
+ },
+ "concep-causalidad-y-criterios-de-b": {
+  "artist": "Unknown authorUnknown author",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Austin_Bradford_Hill.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1131,
+  "h": 1447,
+  "remoto": true
+ },
+ "concep-la-triada-epidemiologica": {
+  "artist": "Photo Credit: James Gathany Content Providers(s): CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Anopheles_albimanus_mosquito.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 793,
+  "remoto": true
+ },
+ "concep-determinantes-de-la-salud": {
+  "artist": "seier+seier",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Favela_da_rocinha_panorama,_rio_de_janeiro,_brazil_2006_(4538075878).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 293,
+  "remoto": true
+ },
+ "concep-transicion-epidemiologica-y": {
+  "artist": "Max Roser",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Demographic-TransitionOWID.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 952,
+  "remoto": true
+ },
+ "concep-incidencia-y-prevalencia": {
+  "artist": "MDWiki(from Our World In Data)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Malaria_incidence_in_Nigeria,_2000_to_2020,_OWID.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 848,
+  "remoto": true
+ },
+ "concep-tasas-de-mortalidad-y-letal": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bills_of_Mortality_August_15_-22,_1665_Wellcome_L0043360.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1608,
+  "remoto": true
+ },
+ "concep-estandarizacion-de-tasas": {
+  "artist": "sdgedfegw",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Denmark_single_age_population_pyramid_2020.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1004,
+  "remoto": true
+ },
+ "concep-anos-de-vida-ajustados-por-": {
+  "artist": "GBD 2021 Diseases and Injuries Collaborators",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Leading_Level_3_causes_of_age-standardised_DALY_rates_by_location,_all_ages,_both_sexes,_in_2021.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 655,
+  "remoto": true
+ },
+ "concep-esperanza-de-vida": {
+  "artist": "Lady3mlnm",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Life_expectancy_map_-world_-2020.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 632,
+  "remoto": true
+ },
+ "concep-exceso-de-mortalidad": {
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Daily_mortality_in_Spain_April_2018%E2%80%93April_2020.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 591,
+  "remoto": true
+ },
+ "concep-riesgo-relativo": {
+  "artist": "Our World in Data",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Smoking-and-lung-cancer-mortality-US-only_3048.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 838,
+  "remoto": true
+ },
+ "concep-odds-ratio": {
+  "artist": "Julia.record",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Odds_Ratio-1.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 630,
+  "remoto": true
+ },
+ "concep-hazard-ratio-y-analisis-de-": {
+  "artist": "Volkdentoklin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaplan-Meyer_plot.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1015,
+  "remoto": true
+ },
+ "concep-riesgo-atribuible-y-fraccio": {
+  "artist": "CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Malaysia_Prohibition-signs-No-smoking-sign-01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "concep-numero-necesario-a-tratar": {
+  "artist": "User:Mpelletier1",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pill_Bottle_SpilledNo.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1096,
+  "remoto": true
+ },
+ "concep-intervalos-de-confianza-y-v": {
+  "artist": "Ultrabem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Confidence_interval.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 956,
+  "remoto": true
+ },
+ "concep-estudios-de-cohortes": {
+  "artist": "NIH History Office from Bethesda",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Framingham_Heart_Study_physicians_(26548315418).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 945,
+  "remoto": true
+ },
+ "concep-estudios-de-casos-y-control": {
+  "artist": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:A_hospital_corpsman_and_a_civilian_employee_file_medical_records_at_the_naval_hospital_-_DPLA_-_9020bad22ce0544eb2608a9d141da5df.jpeg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1776,
+  "remoto": true
+ },
+ "concep-estudios-transversales": {
+  "artist": "USDAgov",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8423874335).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 799,
+  "remoto": true
+ },
+ "concep-estudios-ecologicos": {
+  "artist": "Cifras Confiables",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:202012_01_Outbreak_World_Map.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 595,
+  "remoto": true
+ },
+ "concep-ensayos-clinicos-aleatoriza": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clinical_Trial_Participant_Receives_Injection_(34033294061).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1157,
+  "h": 1637,
+  "remoto": true
+ },
+ "concep-revisiones-sistematicas-y-m": {
+  "artist": "James Grellier",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Generic_forest_plot.png",
+  "source": "Wikimedia Commons",
+  "w": 1125,
+  "h": 727,
+  "remoto": true
+ },
+ "concep-piramide-de-la-evidencia-y-": {
+  "artist": "TeaAndOranges",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Liverpool_Medical_Institution_Library_with_Journals_and_Lights.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "concep-sesgos-en-epidemiologia": {
+  "artist": "McGeddon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Survivorship-bias.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 893,
+  "remoto": true
+ },
+ "concep-confusion-y-modificacion-de": {
+  "artist": "Alexey Novitsky from Kharkov, Ukraine",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coffee_and_Cigarettes_(3558159791).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "concep-validez-interna-y-externa": {
+  "artist": "Diane A. Reid (Photographer)",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pipetting.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1042,
+  "remoto": true
+ },
+ "concep-correlacion-no-es-causalida": {
+  "artist": "Ermell",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zentbechhofen_St%C3%B6rche_Nest-20200319-RM-151747.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "concep-sensibilidad-y-especificida": {
+  "artist": "USAID",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Malaria_rapid_diagnostic_test_3.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 799,
+  "remoto": true
+ },
+ "concep-valores-predictivos-y-teore": {
+  "artist": "Marián Hubinský",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Positive_COVID-19_rapid_antigen_test.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "concep-criterios-de-un-buen-cribad": {
+  "artist": "W.carter",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mammography_trailer_at_Lysekil_hospital_3.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "concep-sobrediagnostico": {
+  "artist": "Nevit Dilmen (talk)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thyroid_ultrasound_110321165224_1655450.jpg",
+  "source": "Wikimedia Commons",
+  "w": 800,
+  "h": 600,
+  "remoto": true
+ },
+ "concep-numero-reproductivo-basico-": {
+  "artist": "Mkroeger",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Compartemental_flow_in_the_SIRVD_model.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 580,
+  "remoto": true
+ },
+ "concep-periodo-de-incubacion-e-int": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Clinical_thermometer,_Europe,_1851-1900_Wellcome_L0058018.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 799,
+  "remoto": true
+ },
+ "concep-cadena-de-transmision": {
+  "artist": "James Gathany",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sneeze.JPG",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 802,
+  "remoto": true
+ },
+ "concep-modelos-epidemiologicos": {
+  "artist": "Merikanto",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Simple_python_sir_model_result_1.png",
+  "source": "Wikimedia Commons",
+  "w": 1000,
+  "h": 600,
+  "remoto": true
+ },
+ "concep-inmunidad-de-grupo": {
+  "artist": "MDGovpics",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hagerstown_Mass_Vaccination_Site_-_51072351457.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-gripe": {
+  "artist": "Dr. Frederick A. Murphy (Centers for Disease Control and Prevention)",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Influenza_virus.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1400,
+  "remoto": true
+ },
+ "enferm-covid-19": {
+  "artist": "NIAID-RML (https://www.niaid.nih.gov/ & https://www.niaid.nih.gov/about/rocky-mountain-laboratories)",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Novel_Coronavirus_SARS-CoV-2.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 938,
+  "remoto": true
+ },
+ "enferm-virus-respiratorio-sincitia": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Respiratory_Syncytial_Virus_(RSV)_EM_PHIL_2175_lores.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 799,
+  "remoto": true
+ },
+ "enferm-tuberculosis": {
+  "artist": "Photo Credit: Janice Carr Content Providers(s): CDC/ Dr. Ray Butler; Janice Carr",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mycobacterium_tuberculosis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1158,
+  "remoto": true
+ },
+ "enferm-sarampion": {
+  "artist": "NIAID",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Measlesvirus.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 918,
+  "remoto": true
+ },
+ "enferm-tos-ferina": {
+  "artist": "CDC Public Health Image Library",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bordetella_pertussis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1105,
+  "remoto": true
+ },
+ "enferm-enfermedad-meningococica": {
+  "artist": "Arthur Charles-Orszag",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Neisseria_meningitidis_Charles-Orszag_2018.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "enferm-enfermedad-neumococica": {
+  "artist": "Janice Haney Carr",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Streptococcus_pneumoniae-263.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 837,
+  "remoto": true
+ },
+ "enferm-legionelosis": {
+  "artist": "Janice Haney Carr; provided by CDC/ Margaret Williams, PhD; Claressa Lucas, PhD;Tatiana Travis, BS",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Legionella_pneumophila_(SEM).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 816,
+  "remoto": true
+ },
+ "enferm-varicela-y-herpes-zoster": {
+  "artist": "Photo Credit: Content Providers: CDC/ E. L. Palmer",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Herpesviridae_EM_PHIL_2171_lores.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 853,
+  "remoto": true
+ },
+ "enferm-difteria": {
+  "artist": "Photo Credit: Content Providers(s):",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Corynebacterium_diphtheriae_Gram_stain.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 796,
+  "remoto": true
+ },
+ "enferm-vih-y-sida": {
+  "artist": "Photo Credit: C. Goldsmith Content Providers: CDC/ C. Goldsmith, P. Feorino, E. L. Palmer, W. R. McM",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:HIV-budding-Color.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 797,
+  "remoto": true
+ },
+ "enferm-hepatitis-b": {
+  "artist": "CDC/Dr. Erskine Palmer",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hepatitis_B_virus_01.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 790,
+  "remoto": true
+ },
+ "enferm-hepatitis-c": {
+  "artist": "NIH Image Gallery",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hepatitis_C_-_53077378506.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 933,
+  "remoto": true
+ },
+ "enferm-sifilis": {
+  "artist": "NIAID",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Treponemapallidum.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 933,
+  "remoto": true
+ },
+ "enferm-gonorrea-y-clamidia": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Neisseria_gonorrhoeae_Bacteria_-_53136008302.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1027,
+  "remoto": true
+ },
+ "enferm-virus-del-papiloma-humano": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colorized_electron_micrograph_of_HPV_virus_particles_(teal).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 936,
+  "remoto": true
+ },
+ "enferm-mpox": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Monkeypox_Virus_(52097193159).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1035,
+  "remoto": true
+ },
+ "enferm-colera": {
+  "artist": "Tom Kirn, Ron Taylor, Louisa Howard - Dartmouth Electron Microscope Facility",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vibrio_cholerae.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 979,
+  "remoto": true
+ },
+ "enferm-salmonelosis": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SalmonellaNIAID.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1006,
+  "remoto": true
+ },
+ "enferm-listeriosis": {
+  "artist": "Elizabeth White",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Listeria_monocytogenes_PHIL_2287_lores.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1501,
+  "remoto": true
+ },
+ "enferm-campilobacteriosis": {
+  "artist": "CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Campylobacter_jejuni_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 816,
+  "remoto": true
+ },
+ "enferm-hepatitis-a": {
+  "artist": "Photo Credit: Content Providers(s): CDC/Betty Partin",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hepatitis_A_virus_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 921,
+  "remoto": true
+ },
+ "enferm-norovirus": {
+  "artist": "Charles D. Humphrey, USCDCP",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Norovirus.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1040,
+  "remoto": true
+ },
+ "enferm-poliomielitis": {
+  "artist": "Centers for Disease Control and Prevention",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Oral_Polio_Vaccine.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-fiebre-tifoidea": {
+  "artist": "Jtth",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salmonella_Thyphi_(S._Typhi).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1610,
+  "remoto": true
+ },
+ "enferm-malaria": {
+  "artist": "CDC / James D. Gathany",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Anopheles_gambiae_mosquito_feeding_(CDC_PHIL_1354).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 798,
+  "remoto": true
+ },
+ "enferm-dengue": {
+  "artist": "USDAgov",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Agriculture_Research_Service_(ARS)_(8412924296).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-zika": {
+  "artist": "CDC/ Cynthia Goldsmith",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Zika_EM_CDC_20541.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "enferm-chikungunya": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:An_Aedes_Mosquito_and_Dengue,_Zika,_and_Chikungunya_Viruses.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 933,
+  "remoto": true
+ },
+ "enferm-fiebre-amarilla": {
+  "artist": "Erskine Palmer, Ph.D.",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:YellowFeverVirus.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1423,
+  "remoto": true
+ },
+ "enferm-virus-del-nilo-occidental": {
+  "artist": "Visualspecialist",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Culex_mosquito_and_West_Nile_Virus_Micrograph.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 937,
+  "remoto": true
+ },
+ "enferm-enfermedad-de-lyme": {
+  "artist": "US federal government Center for Disease Control (CDC)",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Deer_tick_Ixodes_scapularis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 391,
+  "remoto": true
+ },
+ "enferm-leishmaniasis": {
+  "artist": "Content provider: CDC/ Frank Collins. Photo credit: James Gathany",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Phlebotomus_pappatasi_bloodmeal_begin.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 806,
+  "remoto": true
+ },
+ "enferm-enfermedad-de-chagas": {
+  "artist": "Photo Credit: Content Providers(s): CDC/World Health Organization",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Triatoma_infestans.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 799,
+  "remoto": true
+ },
+ "enferm-rabia": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rabies_Virus_EM_PHIL_1876.JPG",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1565,
+  "remoto": true
+ },
+ "enferm-gripe-aviar": {
+  "artist": "Photo Credit: Cynthia Goldsmith Content Providers: CDC/ Courtesy of Cynthia Goldsmith; Jacqueline Ka",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Colorized_transmission_electron_micrograph_of_Avian_influenza_A_H5N1_viruses.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 989,
+  "remoto": true
+ },
+ "enferm-enfermedad-por-el-virus-del": {
+  "artist": "CDC/Cynthia Goldsmith",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ebola_virus_virion.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 552,
+  "remoto": true
+ },
+ "enferm-fiebre-hemorragica-de-crime": {
+  "artist": "Laura Carrera-Faja",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hyalomma_marginatum_(male).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-resistencia-a-los-antimicro": {
+  "artist": "HansN.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Antibiotic_susceptibility_testing.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 964,
+  "remoto": true
+ },
+ "enferm-infecciones-relacionadas-co": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Clostridium_difficile_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 816,
+  "remoto": true
+ },
+ "enferm-enfermedad-cardiovascular": {
+  "artist": "Patrick J. Lynch, medical illustrator",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Heart_anterior_normal_anatomy.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1097,
+  "remoto": true
+ },
+ "enferm-cancer": {
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mitosis_(1).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1504,
+  "remoto": true
+ },
+ "enferm-diabetes-tipo-2": {
+  "artist": "Roy Zuo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_09.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-obesidad": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:USMC-101005-M-3215R-002.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 755,
+  "remoto": true
+ },
+ "enferm-hipertension-arterial": {
+  "artist": "ML5 at English Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sphygmomanometer%26Cuff.JPG",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 787,
+  "remoto": true
+ },
+ "enferm-epoc": {
+  "artist": "National Institute for Occupational Safety and Health (NIOSH) from USA",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Miner_spirometry_(9253624711).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1800,
+  "remoto": true
+ },
+ "enferm-demencia": {
+  "artist": "derivative work: Garrondo (talk) SEVERESLICE_HIGH.JPG: ADEAR: \"Alzheimer's Disease Education and Ref",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Alzheimer%27s_disease_brain_comparison.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 542,
+  "remoto": true
+ },
+ "enferm-depresion-y-salud-mental": {
+  "artist": "Vincent van Gogh",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:At_Eternity%27s_Gate_MET_DP-22757-001.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1775,
+  "remoto": true
+ },
+ "enferm-suicidio": {
+  "artist": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Installation_of_suicide_barriers_on_the_Golden_Gate_Bridge,_February_2020.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-tabaquismo": {
+  "artist": "Challiyil Eswaramangalath Vipin from Chalakudy, India",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cigarette_smoke.jpg",
+  "source": "Wikimedia Commons",
+  "w": 895,
+  "h": 677,
+  "remoto": true
+ },
+ "enferm-alcohol": {
+  "artist": "JIP",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alcoholic_beverages_at_Messepark_in_Dornbirn.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-sedentarismo": {
+  "artist": "Dcoetzee",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:People_walking_in_Hyde_Park,_Sydney.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1600,
+  "remoto": true
+ },
+ "enferm-contaminacion-del-aire": {
+  "artist": "Igors Jefimovs",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Smog_over_Almaty.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-calor-extremo-y-salud": {
+  "artist": "Couch-scratching-cats",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:41_Celsius_recorded_on_Thermometer_during_a_Heat_Wave.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1235,
+  "remoto": true
+ },
+ "enferm-lesiones-por-trafico": {
+  "artist": "Alextredz",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bike_crash_-_road_traffic_accident.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-violencia-de-genero": {
+  "artist": "Department of Foreign Affairs and Trade",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Women_in_Port_Vila,_Vanuatu,_march_in_support_of_ending_violence_against_women_(12779184743).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1801,
+  "remoto": true
+ },
+ "enferm-cambio-climatico-y-salud": {
+  "artist": "Rosser1954",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cracked_earth_after_prolonged_drought._2020.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 586,
+  "remoto": true
+ },
+ "enferm-cardiopatia-isquemica": {
+  "artist": "OpenStax College",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2016_Occluded_Coronay_Arteries.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1165,
+  "h": 1165,
+  "remoto": true
+ },
+ "enferm-ictus": {
+  "artist": "Goleisureintl",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Brain_CT_Scan_for_Stroke_Diagnosis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-insuficiencia-cardiaca": {
+  "artist": "CDC/ Dr. Thomas Hooten",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Congestive_heart_failure_x-ray.png",
+  "source": "Wikimedia Commons",
+  "w": 963,
+  "h": 866,
+  "remoto": true
+ },
+ "enferm-fibrilacion-auricular": {
+  "artist": "CardioNetworks: [ ]",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Afib_ecg_(CardioNetworks_ECGpedia).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 592,
+  "remoto": true
+ },
+ "enferm-hipercolesterolemia": {
+  "artist": "OpenStax College",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2113ab_Atherosclerosis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 651,
+  "remoto": true
+ },
+ "enferm-enfermedad-renal-cronica": {
+  "artist": "Anna Frodesiak",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Patient_receiving_dialysis_03.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 793,
+  "remoto": true
+ },
+ "enferm-diabetes-tipo-1": {
+  "artist": "User:Wesalius, labeled by User:Berchanhimez",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Insulin_pen_(labeled).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 288,
+  "remoto": true
+ },
+ "enferm-higado-graso": {
+  "artist": "Sameem Arif",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fatty_liver.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1598,
+  "remoto": true
+ },
+ "enferm-cirrosis-hepatica": {
+  "artist": "Ed Uthman from Houston, TX, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cirrhosis_of_the_liver_(trichrome_stain)_(5690946257).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-cancer-de-pulmon": {
+  "artist": "http://www.scientificanimations.com",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Respiratory_Tract.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 675,
+  "remoto": true
+ },
+ "enferm-cancer-de-mama": {
+  "artist": "Adoscam",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mammographe_pour_la_radiographie_mammaire_et_un_paravent_plomb%C3%A9_de_protection_contre_les_rayon-X_dans_un_h%C3%B4pital_au_B%C3%A9nin.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1882,
+  "remoto": true
+ },
+ "enferm-cancer-colorrectal": {
+  "artist": "RobLekarzMD",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Polyp_with_stalk.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-cancer-de-prostata": {
+  "artist": "ARTHUR RONINSON. MD. F.R.C.S. Ed.",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Urinary_bladder,_prostate,_and_seminal_vesicle_viewed_from_the_side.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 455,
+  "remoto": true
+ },
+ "enferm-cancer-de-estomago": {
+  "artist": "Calicut Medical College",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Carcinoma_stomach_20X.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-cancer-de-higado": {
+  "artist": "Courtesy of NIAID Ryan Kissinger",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_Liver_(NIH_BioArt_230).png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 814,
+  "remoto": true
+ },
+ "enferm-cancer-de-pancreas": {
+  "artist": "BruceBlaus. When using this image in external sources it can be cited as: Blausen.com staff (2014). ",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blausen_0698_PancreasAnatomy.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "enferm-leucemias-y-linfomas": {
+  "artist": "NIAID/NIH",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Healthy_Human_T_Cell.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "enferm-melanoma-y-cancer-de-piel": {
+  "artist": "DanTD",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wildwood_State_Park;_Use_Sunscreen_Sign.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-cancer-infantil": {
+  "artist": "M J Richardson",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Royal_Hospital_for_Children_and_Young_People_-_geograph.org.uk_-_6862037.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-asma": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Asthma_Inhaler_(29172634251).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-alergias-y-rinitis-alergica": {
+  "artist": "Asja Radja",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Three_Species_Pollen_Grains.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1285,
+  "remoto": true
+ },
+ "enferm-trastornos-de-ansiedad": {
+  "artist": "Edvard Munch",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1548,
+  "remoto": true
+ },
+ "enferm-esquizofrenia": {
+  "artist": "Photogelatine Engraving Co. Limited, Ottawa.: Publisher",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mental_Hospital,_Brandon,_Manitoba.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 814,
+  "remoto": true
+ },
+ "enferm-trastorno-bipolar": {
+  "artist": "RyTellyFan91",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Bipolar_disorder_spectrum_graph.jpg",
+  "source": "Wikimedia Commons",
+  "w": 924,
+  "h": 1152,
+  "remoto": true
+ },
+ "enferm-trastorno-del-espectro-auti": {
+  "artist": "Syced",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_light-up_for_World_Autism_Awareness_Day.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 904,
+  "remoto": true
+ },
+ "enferm-tdah": {
+  "artist": "MDWiki(from Our World In Data)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prevalence-adhd-in-males-vs-females.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 848,
+  "remoto": true
+ },
+ "enferm-drogas-y-sobredosis-por-opi": {
+  "artist": "James Heilman, MD",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NaloxoneKit.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 990,
+  "remoto": true
+ },
+ "enferm-epilepsia": {
+  "artist": "Chris Hope",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:EEG_Recording_Cap.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-migrana": {
+  "artist": "Jorge Franganillo",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Migraine_(48065852442).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 720,
+  "remoto": true
+ },
+ "enferm-enfermedad-de-parkinson": {
+  "artist": "Werner CJ., Heyny-von Haussen R., Mall G., Wolf S. Proteome analysis of human substantia nigra in Pa",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Histological_sample_of_Substantia_nigra_in_Parkinson%27s_disease_cropped.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1158,
+  "h": 735,
+  "remoto": true
+ },
+ "enferm-esclerosis-multiple": {
+  "artist": "NIH Image Gallery from Bethesda, Maryland, USA",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Axial_MRI_scans_of_a_person_with_multiple_sclerosis_(30208218503).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1469,
+  "remoto": true
+ },
+ "enferm-artrosis": {
+  "artist": "James Heilman, MD",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Osteoarthritis_on_X-ray.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1492,
+  "remoto": true
+ },
+ "enferm-dolor-lumbar": {
+  "artist": "The original uploader was Harrygouvas at Greek Wikipedia.",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Low_back_pain.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 701,
+  "remoto": true
+ },
+ "enferm-osteoporosis-y-fractura-de-": {
+  "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:X-ray_of_mildly_compressed_hip_fracture.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 716,
+  "remoto": true
+ },
+ "enferm-artritis-reumatoide": {
+  "artist": "Jojo at Polish Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Reumatoidalne_zapalenie_stawow_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 812,
+  "remoto": true
+ },
+ "enferm-perdida-de-audicion": {
+  "artist": "Jonas Bergsten",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-ceguera-y-discapacidad-visu": {
+  "artist": "Shelley Panzarella",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Buttonhook_Trachoma.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1800,
+  "remoto": true
+ },
+ "enferm-caries-y-enfermedad-periodo": {
+  "artist": "Steve Buissinne, South Africa",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Toothbrush,_Toothpaste,_Dental_Care_(571741).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-enfermedad-inflamatoria-int": {
+  "artist": "BruceBlaus",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Crohn%27s_Disease.png",
+  "source": "Wikimedia Commons",
+  "w": 800,
+  "h": 600,
+  "remoto": true
+ },
+ "enferm-enfermedad-celiaca": {
+  "artist": "Bigvai Muhoti",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Non_gluten_bread.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "enferm-infeccion-por-helicobacter-": {
+  "artist": "Ed Uthman from Houston, TX, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Helicobacter_pylori,_Gastric_Biopsy,_Giemsa_Stain_(5517582111).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "enferm-neumonia": {
+  "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:X-ray_of_lobar_pneumonia.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 954,
+  "remoto": true
+ },
+ "enferm-infeccion-urinaria": {
+  "artist": "NIAID",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:E._coli_Bacteria_(7316101966).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1009,
+  "remoto": true
+ },
+ "enferm-gastroenteritis-aguda-y-rot": {
+  "artist": "Dr Graham Beards",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Multiple_rotavirus_particles.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 830,
+  "remoto": true
+ },
+ "enferm-sepsis": {
+  "artist": "Ismael Olea",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20250808_Intensive_care_unit_bed.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 904,
+  "remoto": true
+ },
+ "enferm-parotiditis": {
+  "artist": "CDC/ Courtesy of A. Harrison and F. A. Murphy",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mumps_virions,_thin_sectioned_TEM_8757_lores.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 910,
+  "remoto": true
+ },
+ "enferm-rubeola": {
+  "artist": "CDC/ Dr. Fred Murphy; Sylvia Whitfield",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Rubella_virus_10221_lores.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1608,
+  "remoto": true
+ },
+ "enferm-tetanos": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bacilli_of_tetanus_from_a_culture._Wellcome_M0015724.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1063,
+  "remoto": true
+ },
+ "enferm-brucelosis": {
+  "artist": "CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Brucella_melitensis.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 910,
+  "remoto": true
+ },
+ "enferm-hepatitis-e": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hepatitis_E_virus.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 796,
+  "remoto": true
+ },
+ "enferm-toxoplasmosis": {
+  "artist": "Morne Arin (Ksena Longrin, previously known as Kseniia Bondarenko)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toxoplasma_parasites_(tachyzoites)_in_a_fibroblast_host_cell.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "enferm-sarna": {
+  "artist": "W. Linsenmaier",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Sarcoptes_scabiei_1950_000.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1741,
+  "remoto": true
+ },
+ "enferm-helmintiasis-transmitidas-p": {
+  "artist": "CDC/ Dr. Mae Melvin",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Fertilized_egg_of_Ascaris_lumbricoides_PHIL_410_lores.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 818,
+  "remoto": true
+ },
+ "enferm-mortalidad-materna": {
+  "artist": "Robert Yates / Department for International Development",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Maternal_health_(4798750001).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1600,
+  "remoto": true
+ },
+ "enferm-prematuridad-y-bajo-peso-al": {
+  "artist": "Bobjgalindo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:UCIN_HCM.JPG",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 902,
+  "remoto": true
+ },
+ "enferm-desnutricion-infantil": {
+  "artist": "USAID in Africa",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Uganda_Nutrition_(26941720597).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 797,
+  "remoto": true
+ },
+ "enferm-anemia-ferropenica": {
+  "artist": "Roberto J. Galindo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:AnemiaFrote.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "enferm-muerte-subita-del-lactante": {
+  "artist": "NIH Image Gallery from Bethesda, Maryland, USA",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Safe_to_Sleep_Tip_No_Toys_(44707786624).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 600,
+  "remoto": true
+ },
+ "enferm-caidas-en-personas-mayores": {
+  "artist": "rawpixel.com",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:A_woman_supporting_herself_with_a_walking_frame.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 829,
+  "remoto": true
+ },
+ "enferm-ahogamientos": {
+  "artist": "Ianaré Sévi",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lifeguard_tower,_Miami_Beach,_FL.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1631,
+  "remoto": true
+ },
+ "brotes-plaga-de-justiniano": {
+  "artist": "Jules Elie Delaunay",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Jules_Elie_Delaunay_-_The_Plague_in_Rome_-_72.128_-_Minneapolis_Institute_of_Arts.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 947,
+  "remoto": true
+ },
+ "brotes-la-peste-negra": {
+  "artist": "Pierart dou Tielt (fl. 1340-1360)",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Doutielt1.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 816,
+  "remoto": true
+ },
+ "brotes-viruela-en-america": {
+  "artist": "Bernardino de Sahagún.",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Healer_(ticitl)_tending_to_people_suffering_from_smallpox_in_1520_in_Book_12_of_the_Florentine_Codex,_1577.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 871,
+  "remoto": true
+ },
+ "brotes-fiebre-amarilla-en-barcelon": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Mazet_tending_people_suffering_from_yellow_fever_in_th_Wellcome_V0010539.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1545,
+  "remoto": true
+ },
+ "brotes-el-colera-de-broad-street-1": {
+  "artist": "John Snow",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Snow-cholera-map-1.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1126,
+  "remoto": true
+ },
+ "brotes-la-fiebre-puerperal-en-vien": {
+  "artist": "Power.corrupts",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Yearly_mortality_rates_1833-1858.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 741,
+  "remoto": true
+ },
+ "brotes-gripe-de-1918": {
+  "artist": "Otis Historical Archives, National Museum of Health and Medicine",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Emergency_hospital_during_Influenza_epidemic,_Camp_Funston,_Kansas_-_NCP_1603.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 899,
+  "remoto": true
+ },
+ "brotes-mary-mallon-maria-tifoidea": {
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Mallon_in_hospital.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 675,
+  "remoto": true
+ },
+ "brotes-polio-en-el-siglo-xx": {
+  "artist": "Photo Credit: Content Providers(s): CDC/GHO/Mary Hilpertshauser",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Iron_lung_CDC.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 793,
+  "remoto": true
+ },
+ "brotes-erradicacion-de-la-viruela": {
+  "artist": "Photo Credit: James Gathany Content Providers(s): CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine_injection.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 782,
+  "remoto": true
+ },
+ "brotes-sindrome-del-aceite-toxico-": {
+  "artist": "Diario de Madrid",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Villa_de_Vallecas_abre_un_espacio_en_memoria_de_las_v%C3%ADctimas_del_S%C3%ADndrome_del_Aceite_T%C3%B3xico_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "brotes-la-epidemia-de-vih": {
+  "artist": "Elvert Barnes",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:04.04.AIDS.Quilt.WDC.11October1996.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 785,
+  "remoto": true
+ },
+ "brotes-encefalopatia-espongiforme-": {
+  "artist": "Dr. Peter Hooper, CSIRO",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_626_Mad_Cow_Disease_or_bovine_spongiform_encephalopathy_BSE.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "brotes-sars-2003": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:SARS_Spread_as_of_03-28-2003,_larger_image.png",
+  "source": "Wikimedia Commons",
+  "w": 800,
+  "h": 921,
+  "remoto": true
+ },
+ "brotes-gripe-a-h1n1-2009": {
+  "artist": "Photo Credit: C. S. Goldsmith and A. Balish, CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CDC-11215-swine-flu.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 985,
+  "remoto": true
+ },
+ "brotes-ebola-en-africa-occidental-": {
+  "artist": "CDC Global",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ebola_Treatment_Unit.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "brotes-zika-y-microcefalia-2015-20": {
+  "artist": "Agência Brasília",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fumac%C3%AAs_aplicam_inseticida_em_toda_Brazl%C3%A2ndia_nesta_quarta-feira_(24)_(25217384306).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 797,
+  "remoto": true
+ },
+ "brotes-pandemia-de-covid-19": {
+  "artist": "י קוקי המנוח",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Surgical_masks_during_the_COVID-19_pandemic_IMG_1838.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1600,
+  "remoto": true
+ },
+ "brotes-mpox-2022": {
+  "artist": "Prosperosity",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20230121_095346_Mpox_Consultation_Clinic.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "brotes-brote-de-e-coli-en-alemania": {
+  "artist": "M.Raghu praveera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fenugreek_Sprouts.jpg",
+  "source": "Wikimedia Commons",
+  "w": 960,
+  "h": 540,
+  "remoto": true
+ },
+ "vigila-vigilancia-epidemiologica": {
+  "artist": "CDC Global",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Emergency_Operations_Center_in_Vietnam_(36374809624).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vigila-enfermedades-de-declaracion": {
+  "artist": "Julius Senegal",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Measles_Canada_1924-2018.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 785,
+  "remoto": true
+ },
+ "vigila-vigilancia-de-aguas-residua": {
+  "artist": "Ljgdsaa78900",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wastewater_Treatment_-_Primary_Clarifier.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "vigila-vigilancia-sindromica-y-cen": {
+  "artist": "Harrison Keely",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_hospital_emergency_department_entrance_in_the_United_States.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "vigila-vigilancia-genomica": {
+  "artist": "Flickr user jurvetson",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DNA-Sequencers_from_Flickr_57080968.jpg",
+  "source": "Wikimedia Commons",
+  "w": 919,
+  "h": 628,
+  "remoto": true
+ },
+ "vigila-registros-de-cancer-y-de-mo": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bills_of_MortalityAugust_15_-_22_1665_Wellcome_L0043359_(cropped).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1624,
+  "remoto": true
+ },
+ "vigila-investigacion-de-un-brote-p": {
+  "artist": "CDC Global",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Contact_Tracing_During_a_Cholera_Outbreak_-_Bangladesh_(16869482310).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "vigila-la-curva-epidemica": {
+  "artist": "CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Epi_Curve_2018_US_Salmonella_Outbreak.jpg",
+  "source": "Wikimedia Commons",
+  "w": 882,
+  "h": 535,
+  "remoto": true
+ },
+ "vigila-estudio-de-contactos": {
+  "artist": "CDC Global",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:H1N1_Outbreak-_Contact_Tracing_-_Yemen_(17029294446).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 675,
+  "remoto": true
+ },
+ "vigila-aislamiento-y-cuarentena": {
+  "artist": "4rkange1",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Point_Nepean_Quarantine_Station_Hospital_5.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1500,
+  "remoto": true
+ },
+ "vigila-medidas-no-farmacologicas": {
+  "artist": "Unknown authorUnknown author or not provided",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Medical_Department_-_Influenza_Epidemic_1918_-_MASKS_FOR_PROTECTION_AGAINST_INFLUENZA._Elevator_operator_in_New_York_City,_N.Y.,_wearing_mask_-_NARA_-_45499395_(cropped).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1616,
+  "remoto": true
+ },
+ "vigila-comunicacion-de-riesgos": {
+  "artist": "Photo Credit: Content Providers(s): CDC/Mary Hilpertshauser",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Wash_your_hands_poster_CDC_-_Wellbee.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1121,
+  "h": 1766,
+  "remoto": true
+ },
+ "vigila-reglamento-sanitario-intern": {
+  "artist": "United States Mission Geneva",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Secretary_Sebelius_Listening_to_Opening_Plenary_of_World_Health_Assembly.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vigila-una-sola-salud": {
+  "artist": "Thddbfk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:One-Health-Triad-en.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1148,
+  "remoto": true
+ },
+ "vigila-organismos-de-salud-publica": {
+  "artist": "European Centre for Disease Prevention and Control",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ECDC_Emergency_Operations_Centre_(49496835853).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vigila-preparacion-ante-pandemias": {
+  "artist": "DFID - UK Department for International Development",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Checking_Personal_Protective_Equipment_(PPE)_in_the_fight_against_Ebola_(15650272810).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vacuna-como-funciona-una-vacuna": {
+  "artist": "United States Census",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:COVID-19_Vaccine_vial_and_syringe_-_US_Census.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1024,
+  "h": 577,
+  "remoto": true
+ },
+ "vacuna-tipos-de-vacunas": {
+  "artist": "Ümit Kartoğlu for VOA",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:BioFarma_vaccine_vials_Bandung.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "vacuna-vacunas-de-arnm": {
+  "artist": "Alison Newman",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Pfizer-Comirnaty_vaccine_held_in_a_gloved_hand_-_October_2021.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1290,
+  "remoto": true
+ },
+ "vacuna-eficacia-y-efectividad-vacu": {
+  "artist": "NIH Image Gallery from Bethesda, Maryland, USA",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Universal_Influenza_Vaccine_Clinical_Trial_(46628342315).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vacuna-seguridad-y-farmacovigilanc": {
+  "artist": "Japanexperterna.se from Japan",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Japanese_female_scientist_wearing_plastic_gloves_holding_syringe_and_vial,_researching_a_coronavirus_vaccine_(50739007612).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vacuna-calendario-de-vacunacion-in": {
+  "artist": "Pascal Dagnan-Bouveret",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Vaccination_(1882),_by_Pascal_Dagnan-Bouveret.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 878,
+  "remoto": true
+ },
+ "vacuna-vacunacion-del-adulto": {
+  "artist": "Prefeitura de Pelotas",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Influenza_vaccine_(2021)_A.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vacuna-vacunacion-en-el-embarazo": {
+  "artist": "Petr Kratochvil (https://publicdomainpictures.net/en/browse-author.php?a=1)",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Pregnant_woman_holds_white_babygrow_sleeper.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "vacuna-vacunas-del-viajero": {
+  "artist": "Nederlandse Leeuw",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:International_Certificate_of_Vaccination_or_Prophylaxis_(Netherlands)_-_proof_of_vaccination_against_COVID-19.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 842,
+  "remoto": true
+ },
+ "vacuna-vacuna-de-la-gripe": {
+  "artist": "Epolk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Influenza_vaccine_syringes.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 978,
+  "remoto": true
+ },
+ "vacuna-vacuna-triple-virica": {
+  "artist": "Whispyhistory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MMR_vaccine.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1638,
+  "remoto": true
+ },
+ "vacuna-vacuna-del-vph": {
+  "artist": "Tintin0312",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HPV-vaccine-_Gardasil-9.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 445,
+  "remoto": true
+ },
+ "vacuna-vacunas-frente-al-neumococo": {
+  "artist": "Whispyhistory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prevenar,_Pneumococcal_conjugate_vaccine_(PCV13).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1144,
+  "remoto": true
+ },
+ "vacuna-vacunas-frente-al-vrs": {
+  "artist": "Whispyhistory",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Respiratory_syncytial_virus_vaccine_in_container_(UK_2024).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 939,
+  "remoto": true
+ },
+ "vacuna-reticencia-vacunal": {
+  "artist": "James Gillray",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:The_cow_pock.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 858,
+  "remoto": true
+ },
+ "vacuna-mitos-sobre-las-vacunas": {
+  "artist": "HourMinSec",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Vaccine_Evolution_Timeline.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 906,
+  "remoto": true
+ },
+ "preven-niveles-de-prevencion": {
+  "artist": "Gthuita",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hygiene_promotion_in_Sierra_Leone.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "preven-paradoja-de-la-prevencion-d": {
+  "artist": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble). Email the author",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salt-and-Pepper-6829.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "preven-promocion-de-la-salud": {
+  "artist": "USAID Africa Bureau",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Spectators_at_health_awareness_event_(7250749404).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 797,
+  "remoto": true
+ },
+ "preven-higiene-de-manos": {
+  "artist": "Amuzujoe",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pupil_washes_hands_during_COVID-19_pandemic_in_Ghana.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1795,
+  "remoto": true
+ },
+ "preven-cribado-de-cancer-de-mama": {
+  "artist": "Bill Branson (Photographer)",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Mammography_machine.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "preven-cribado-de-cancer-colorrect": {
+  "artist": "Whoisjohngalt",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fecal_occult_blood_immunoassay_testing_kit.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1330,
+  "remoto": true
+ },
+ "preven-cribado-de-cancer-de-cuello": {
+  "artist": "No machine-readable author provided. Cagliostro~commonswiki assumed (based on copyright claims).",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pap_test_wnl.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1146,
+  "h": 872,
+  "remoto": true
+ },
+ "preven-cribado-neonatal": {
+  "artist": "U.S. Air Force photo/Staff Sgt Eric T. Sheler",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Phenylketonuria_testing.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 665,
+  "remoto": true
+ },
+ "preven-cribado-de-cancer-de-pulmon": {
+  "artist": "Ptrump16",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CT-Low-Dose-1.25-Lung-Calcified-Nodule.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1084,
+  "h": 722,
+  "remoto": true
+ },
+ "preven-desigualdades-sociales-en-s": {
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Slums_in_Caracas,_Venezuela.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 666,
+  "remoto": true
+ },
+ "preven-salud-en-todas-las-politica": {
+  "artist": "Schezar",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bicycle_Lane_and_Pedestrian_Lane,_New_York_City_-_Jan_1,_2024.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "preven-salud-global": {
+  "artist": "United States Mission Geneva",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:World_Health_Organization_Headquarters_and_Flag.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1786,
+  "remoto": true
+ },
+ "preven-seguridad-alimentaria": {
+  "artist": "Ark. Agricultural Experiment Station",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Food_safety_research100.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "preven-salud-laboral": {
+  "artist": "National Institute for Occupational Safety and Health (NIOSH) from USA",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Drilling_Roughnecks_(8744524276).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "calcul-calculadora-de-tabla-2-2": {
+  "artist": "Matti Blume",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sharp_Scientific_Calculator.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1706,
+  "remoto": true
+ },
+ "calcul-calculadora-de-sensibilidad": {
+  "artist": "Nicole Schiegg/USAID.",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Malaria_rapid_diagnostic_test.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "calcul-calculadora-de-tasas-estand": {
+  "artist": "CaelemSG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toronto_Population_Pyramid,_2021.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 609,
+  "remoto": true
+ },
+ "calcul-calculadora-de-tamano-muest": {
+  "artist": "Frankincense Diala",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Laboratory_Test_Tubes;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1067,
+  "remoto": true
+ },
+ "calcul-calculadora-de-nnt": {
+  "artist": "epSos .de",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Medicine_Drug_Pills_on_Plate.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 903,
+  "remoto": true
+ },
+ "calcul-simulador-sir-de-una-epidem": {
+  "artist": "Engelbert Niehaus",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SIR_model_LibreOffice_CALC.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 519,
+  "remoto": true
+ },
+ "calcul-calculadora-de-inmunidad-de": {
+  "artist": "World Health Organization",
+  "license": "CC BY-SA 3.0 igo",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:WHO_EN_Herd_Immunity_Illustration_01_8Dec2020.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1200,
+  "remoto": true
+ },
+ "calcul-calculadora-de-intervalos-d": {
+  "artist": "Holschrk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Empirical_Rule_Normal_Distribution.png",
+  "source": "Wikimedia Commons",
+  "w": 1107,
+  "h": 599,
+  "remoto": true
+ },
+ "guias--strobe": {
+  "artist": "Vmenkov",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vitoria-University-Library-food-science-journals-4489.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "guias--consort": {
+  "artist": "Clinical Trials Transformation Initiative Clinical Trials Transformation Initiative",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Aggregate_Analysis_of_ClinicalTrials.gov_data_schema.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 2410,
+  "remoto": true
+ },
+ "guias--prisma": {
+  "artist": "National Museum of Health and Medicine",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cleaning_library_books,_Armed_Forces_Medical_Library_(NCP_000647),_National_Museum_of_Health_and_Medicine_(5061889773).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1455,
+  "remoto": true
+ },
+ "guias--stard": {
+  "artist": "Goleisureintl",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NABL_Accredited_Clinical_Pathology_Laboratory_in_Kharghar_Navi_Mumbai_Diagnostic_Services.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 675,
+  "remoto": true
+ },
+ "guias--organizacion-mundial-de-la-": {
+  "artist": "TMorata",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:WHO_Headquarter_in_Geneva.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1600,
+  "remoto": true
+ },
+ "guias--ecdc": {
+  "artist": "Uvesvensson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ECDC-2018.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 801,
+  "remoto": true
+ },
+ "guias--cdc": {
+  "artist": "Nrbelex at nl.en.wikipedia",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:CDC_HDR_I.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 898,
+  "remoto": true
+ },
+ "guias--centro-nacional-de-epidemio": {
+  "artist": "Investen",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ISCIII.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 803,
+  "remoto": true
+ },
+ "guias--carga-mundial-de-enfermedad": {
+  "artist": "MDWiki(from Our World In Data)",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:World_map_of_disease_burden_rates_from_cancers,_2019,_OWID.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 848,
+  "remoto": true
+ },
+ "guias--fuentes-de-datos-abiertos-d": {
+  "artist": "Florian Thiery",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:5_Star_Open_Data.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 436,
+  "remoto": true
+ },
+ "person-hipocrates": {
+  "artist": "Paulus Pontius / After Peter Paul Rubens",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Hippocrates_rubens.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1675,
+  "remoto": true
+ },
+ "person-john-graunt": {
+  "artist": "John Graunt",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:GRAUNT,_John._(1620-1674)._Natural_and_political_observations.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 790,
+  "remoto": true
+ },
+ "person-james-lind": {
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_James_Lind,_1716-1794,_Physician_at_Haslar_Wellcome_M0003113a.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1461,
+  "remoto": true
+ },
+ "person-edward-jenner": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edward_Jenner._Wellcome_M0006237.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1440,
+  "remoto": true
+ },
+ "person-ignaz-semmelweis": {
+  "artist": "After Jenő Doby's engravig",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ignaz_Semmelweis_1860.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1623,
+  "remoto": true
+ },
+ "person-john-snow": {
+  "artist": "Unknown",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Snow_(cropped).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1308,
+  "remoto": true
+ },
+ "person-william-farr": {
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:PSM_V23_D302_William_Farr.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1310,
+  "remoto": true
+ },
+ "person-florence-nightingale": {
+  "artist": "Hering",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_by_Henry_Hering,_1858.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1796,
+  "remoto": true
+ },
+ "person-robert-koch": {
+  "artist": "Wilhelm Fechner",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Koch.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1488,
+  "remoto": true
+ },
+ "person-louis-pasteur": {
+  "artist": "Paul Nadar",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1655,
+  "remoto": true
+ },
+ "person-jaume-ferran-i-clua": {
+  "artist": "Unknown",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jaime_Ferran_y_Clua_(1852-1929)_Wellcome_L0007382.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1556,
+  "remoto": true
+ },
+ "person-richard-doll-y-austin-bradf": {
+  "artist": "CJ DUB",
+  "license": "CC BY-SA 2.0 ca",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/ca/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Richard_Doll.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1562,
+  "remoto": true
+ },
+ "person-donald-a-henderson": {
+  "artist": "Wikifier at English Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:DAHenderson.jpg",
+  "source": "Wikimedia Commons",
+  "w": 833,
+  "h": 1084,
+  "remoto": true
+ },
+ "person-hans-rosling": {
+  "artist": "David Shankbone",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hans_Rosling_2012_Shankbone.JPG",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1500,
+  "remoto": true
+ },
+ "noveda-vigilancia-de-aguas-residua": {
+  "artist": "SuSanA Secretariat",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wastewater_sample_(15084295283).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "noveda-gripe-aviar-h5n1-en-mamifer": {
+  "artist": "Quintin Soloviev",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dairy_cattle_in_Nova_Scotia.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "noveda-vacunas-frente-al-vrs-en-ma": {
+  "artist": "ŽupaBA VUCBA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elderly_Slovak_woman_receiving_her_third_Covid-19_vaccine_01.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1802,
+  "remoto": true
+ },
+ "noveda-lenacapavir-y-la-prevencion": {
+  "artist": "NIAID",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Long-Acting_Forms_of_HIV_Prevention_Infographic_(25255435285).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 2914,
+  "remoto": true
+ },
+ "noveda-nuevas-vacunas-contra-la-ma": {
+  "artist": "GHTC",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RTS,S_bring_your_child_for_malaria_vaccination.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 657,
+  "remoto": true
+ },
+ "noveda-dengue-en-europa": {
+  "artist": "James Gathany, CDC",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:CDC-Gathany-Aedes-albopictus-2.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1460,
+  "remoto": true
+ },
+ "noveda-inteligencia-artificial-en-": {
+  "artist": "Our World in Data",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Timeline_of_artificial_intelligence_training_computation_for_the_last_8_decades.png",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1478,
+  "remoto": true
+ },
+ "noveda-el-acuerdo-de-la-oms-sobre-": {
+  "artist": "Thorkild Tylleskar",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:World_Health_Organization_Executive_Board_Room.JPG",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "pregun-que-diferencia-hay-entre-ep": {
+  "artist": "Armed Forces Institute of Pathology/National Museum of Health and Medicine, distributed via the Asso",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Camp_Funston,_at_Fort_Riley,_Kansas,_during_the_1918_Spanish_flu_pandemic.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 899,
+  "remoto": true
+ },
+ "pregun-que-significa-que-un-riesgo": {
+  "artist": "Schlurcher",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spielw%C3%BCrfel.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 900,
+  "remoto": true
+ },
+ "pregun-por-que-un-estudio-dice-una": {
+  "artist": "Andrepach",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Scholarly_journals_on_screens.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1000,
+  "h": 649,
+  "remoto": true
+ },
+ "pregun-cuando-hay-que-hacer-cuaren": {
+  "artist": "City of Minneapolis Archives",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Health_Department_employee_posting_a_quarantine_order_related_to_a_Scarlet_Fever_outbreak.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1005,
+  "remoto": true
+ },
+ "pregun-por-que-hay-que-vacunarse-d": {
+  "artist": "Pete from Liverpool, UK",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Influenza_Vaccine_(51551576704).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "pregun-un-positivo-en-un-cribado-s": {
+  "artist": "Cerevisae",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Magnification_view_mammography.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 1485,
+  "remoto": true
+ },
+ "pregun-por-que-vuelve-el-sarampion": {
+  "artist": "IBRAHOUA",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:M%C3%A8re_pr%C3%A9sentant_la_carte_de_vaccination_de_son_enfant_vaccin%C3%A9_contre_la_rougeole.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1024,
+  "h": 768,
+  "remoto": true
+ },
+ "pregun-que-es-una-enfermedad-de-de": {
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Quarantine_notice_and_city_ordinance_restricting_landings_of_steamboats_or_other_water_craft_at_or_near_Cape_Girardeau,_October_8,_1878.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 791,
+  "remoto": true
+ },
+ "pregun-como-se-trabaja-como-epidem": {
+  "artist": "CDC Global",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Alaine_Knipes_in_Haiti_(36918001202).jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 800,
+  "remoto": true
+ },
+ "pregun-que-es-la-proxima-enfermeda": {
+  "artist": "National Institute of Allergy and Infectious Diseases",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:NIAID_Integrated_Research_Facility_-_Class_III_Biosafety_Cabinet.jpg",
+  "source": "Wikimedia Commons",
+  "w": 1200,
+  "h": 675,
+  "remoto": true
+ }
+}

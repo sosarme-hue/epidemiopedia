@@ -1,0 +1,285 @@
+# sección ES | sección EN | nº | slug ES | slug EN | Título ES | Title EN | grupo ES | grupo EN | img
+## CONCEPTOS-Y-METODOS (conceptos-y-metodos / methods)
+conceptos-y-metodos|methods|01|que-es-la-epidemiologia|what-is-epidemiology|Qué es la epidemiología|What is epidemiology|Fundamentos|Foundations|concep-que-es-la-epidemiologia
+conceptos-y-metodos|methods|02|historia-natural-de-la-enfermedad|natural-history-of-disease|Historia natural de la enfermedad|Natural history of disease|Fundamentos|Foundations|concep-historia-natural-de-la-enfe
+conceptos-y-metodos|methods|03|causalidad-y-criterios-de-bradford-hill|causation-and-the-bradford-hill-criteria|Causalidad y criterios de Bradford Hill|Causation and the Bradford Hill criteria|Fundamentos|Foundations|concep-causalidad-y-criterios-de-b
+conceptos-y-metodos|methods|04|la-triada-epidemiologica|the-epidemiological-triad|La tríada epidemiológica|The epidemiological triad|Fundamentos|Foundations|concep-la-triada-epidemiologica
+conceptos-y-metodos|methods|05|determinantes-de-la-salud|determinants-of-health|Determinantes de la salud|Determinants of health|Fundamentos|Foundations|concep-determinantes-de-la-salud
+conceptos-y-metodos|methods|06|transicion-epidemiologica-y-demografica|epidemiological-and-demographic-transition|Transición epidemiológica y demográfica|Epidemiological and demographic transition|Fundamentos|Foundations|concep-transicion-epidemiologica-y
+conceptos-y-metodos|methods|07|incidencia-y-prevalencia|incidence-and-prevalence|Incidencia y prevalencia|Incidence and prevalence|Medir la enfermedad|Measuring disease|concep-incidencia-y-prevalencia
+conceptos-y-metodos|methods|08|tasas-de-mortalidad-y-letalidad|mortality-and-case-fatality-rates|Tasas de mortalidad y letalidad|Mortality and case fatality rates|Medir la enfermedad|Measuring disease|concep-tasas-de-mortalidad-y-letal
+conceptos-y-metodos|methods|09|estandarizacion-de-tasas|standardisation-of-rates|Estandarización de tasas|Standardisation of rates|Medir la enfermedad|Measuring disease|concep-estandarizacion-de-tasas
+conceptos-y-metodos|methods|10|anos-de-vida-ajustados-por-discapacidad|disability-adjusted-life-years|Años de vida ajustados por discapacidad (AVAD)|Disability-adjusted life years (DALYs)|Medir la enfermedad|Measuring disease|concep-anos-de-vida-ajustados-por-
+conceptos-y-metodos|methods|11|esperanza-de-vida|life-expectancy|Esperanza de vida|Life expectancy|Medir la enfermedad|Measuring disease|concep-esperanza-de-vida
+conceptos-y-metodos|methods|12|exceso-de-mortalidad|excess-mortality|Exceso de mortalidad|Excess mortality|Medir la enfermedad|Measuring disease|concep-exceso-de-mortalidad
+conceptos-y-metodos|methods|13|riesgo-relativo|relative-risk|Riesgo relativo|Relative risk|Medir la asociación|Measuring association|concep-riesgo-relativo
+conceptos-y-metodos|methods|14|odds-ratio|odds-ratio|Odds ratio|Odds ratio|Medir la asociación|Measuring association|concep-odds-ratio
+conceptos-y-metodos|methods|15|hazard-ratio-y-analisis-de-supervivencia|hazard-ratio-and-survival-analysis|Hazard ratio y análisis de supervivencia|Hazard ratio and survival analysis|Medir la asociación|Measuring association|concep-hazard-ratio-y-analisis-de-
+conceptos-y-metodos|methods|16|riesgo-atribuible-y-fraccion-atribuible|attributable-risk-and-attributable-fraction|Riesgo atribuible y fracción atribuible|Attributable risk and attributable fraction|Medir la asociación|Measuring association|concep-riesgo-atribuible-y-fraccio
+conceptos-y-metodos|methods|17|numero-necesario-a-tratar|number-needed-to-treat|Número necesario a tratar (NNT)|Number needed to treat (NNT)|Medir la asociación|Measuring association|concep-numero-necesario-a-tratar
+conceptos-y-metodos|methods|18|intervalos-de-confianza-y-valor-p|confidence-intervals-and-p-values|Intervalos de confianza y valor p|Confidence intervals and p-values|Medir la asociación|Measuring association|concep-intervalos-de-confianza-y-v
+conceptos-y-metodos|methods|19|estudios-de-cohortes|cohort-studies|Estudios de cohortes|Cohort studies|Diseños de estudio|Study designs|concep-estudios-de-cohortes
+conceptos-y-metodos|methods|20|estudios-de-casos-y-controles|case-control-studies|Estudios de casos y controles|Case-control studies|Diseños de estudio|Study designs|concep-estudios-de-casos-y-control
+conceptos-y-metodos|methods|21|estudios-transversales|cross-sectional-studies|Estudios transversales|Cross-sectional studies|Diseños de estudio|Study designs|concep-estudios-transversales
+conceptos-y-metodos|methods|22|estudios-ecologicos|ecological-studies|Estudios ecológicos|Ecological studies|Diseños de estudio|Study designs|concep-estudios-ecologicos
+conceptos-y-metodos|methods|23|ensayos-clinicos-aleatorizados|randomised-controlled-trials|Ensayos clínicos aleatorizados|Randomised controlled trials|Diseños de estudio|Study designs|concep-ensayos-clinicos-aleatoriza
+conceptos-y-metodos|methods|24|revisiones-sistematicas-y-metaanalisis|systematic-reviews-and-meta-analyses|Revisiones sistemáticas y metaanálisis|Systematic reviews and meta-analyses|Diseños de estudio|Study designs|concep-revisiones-sistematicas-y-m
+conceptos-y-metodos|methods|25|piramide-de-la-evidencia-y-grade|evidence-hierarchy-and-grade|Pirámide de la evidencia y GRADE|Evidence hierarchy and GRADE|Diseños de estudio|Study designs|concep-piramide-de-la-evidencia-y-
+conceptos-y-metodos|methods|26|sesgos-en-epidemiologia|bias-in-epidemiology|Sesgos en epidemiología|Bias in epidemiology|Errores y validez|Error and validity|concep-sesgos-en-epidemiologia
+conceptos-y-metodos|methods|27|confusion-y-modificacion-del-efecto|confounding-and-effect-modification|Confusión y modificación del efecto|Confounding and effect modification|Errores y validez|Error and validity|concep-confusion-y-modificacion-de
+conceptos-y-metodos|methods|28|validez-interna-y-externa|internal-and-external-validity|Validez interna y externa|Internal and external validity|Errores y validez|Error and validity|concep-validez-interna-y-externa
+conceptos-y-metodos|methods|29|correlacion-no-es-causalidad|correlation-is-not-causation|Correlación no es causalidad|Correlation is not causation|Errores y validez|Error and validity|concep-correlacion-no-es-causalida
+conceptos-y-metodos|methods|30|sensibilidad-y-especificidad|sensitivity-and-specificity|Sensibilidad y especificidad|Sensitivity and specificity|Pruebas y cribado|Tests and screening|concep-sensibilidad-y-especificida
+conceptos-y-metodos|methods|31|valores-predictivos-y-teorema-de-bayes|predictive-values-and-bayes-theorem|Valores predictivos y teorema de Bayes|Predictive values and Bayes' theorem|Pruebas y cribado|Tests and screening|concep-valores-predictivos-y-teore
+conceptos-y-metodos|methods|32|criterios-de-un-buen-cribado|principles-of-screening|Criterios de un buen cribado|Principles of screening|Pruebas y cribado|Tests and screening|concep-criterios-de-un-buen-cribad
+conceptos-y-metodos|methods|33|sobrediagnostico|overdiagnosis|Sobrediagnóstico|Overdiagnosis|Pruebas y cribado|Tests and screening|concep-sobrediagnostico
+conceptos-y-metodos|methods|34|numero-reproductivo-basico-y-efectivo|basic-and-effective-reproduction-number|Número reproductivo básico (R0) y efectivo|Basic and effective reproduction number|Dinámica de las infecciones|Infection dynamics|concep-numero-reproductivo-basico-
+conceptos-y-metodos|methods|35|periodo-de-incubacion-e-intervalo-serial|incubation-period-and-serial-interval|Periodo de incubación e intervalo serial|Incubation period and serial interval|Dinámica de las infecciones|Infection dynamics|concep-periodo-de-incubacion-e-int
+conceptos-y-metodos|methods|36|cadena-de-transmision|chain-of-infection|Cadena de transmisión|Chain of infection|Dinámica de las infecciones|Infection dynamics|concep-cadena-de-transmision
+conceptos-y-metodos|methods|37|modelos-epidemiologicos|epidemic-models|Modelos epidemiológicos (SIR)|Epidemic models (SIR)|Dinámica de las infecciones|Infection dynamics|concep-modelos-epidemiologicos
+conceptos-y-metodos|methods|38|inmunidad-de-grupo|herd-immunity|Inmunidad de grupo|Herd immunity|Dinámica de las infecciones|Infection dynamics|concep-inmunidad-de-grupo
+## ENFERMEDADES (enfermedades / diseases)
+enfermedades|diseases|01|gripe|influenza|Gripe|Influenza|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-gripe
+enfermedades|diseases|02|covid-19|covid-19|COVID-19|COVID-19|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-covid-19
+enfermedades|diseases|03|virus-respiratorio-sincitial|respiratory-syncytial-virus|Virus respiratorio sincitial|Respiratory syncytial virus|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-virus-respiratorio-sincitia
+enfermedades|diseases|04|tuberculosis|tuberculosis|Tuberculosis|Tuberculosis|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-tuberculosis
+enfermedades|diseases|05|sarampion|measles|Sarampión|Measles|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-sarampion
+enfermedades|diseases|06|tos-ferina|whooping-cough|Tos ferina|Whooping cough|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-tos-ferina
+enfermedades|diseases|07|enfermedad-meningococica|meningococcal-disease|Enfermedad meningocócica|Meningococcal disease|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-enfermedad-meningococica
+enfermedades|diseases|08|enfermedad-neumococica|pneumococcal-disease|Enfermedad neumocócica|Pneumococcal disease|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-enfermedad-neumococica
+enfermedades|diseases|09|legionelosis|legionnaires-disease|Legionelosis|Legionnaires' disease|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-legionelosis
+enfermedades|diseases|10|varicela-y-herpes-zoster|chickenpox-and-shingles|Varicela y herpes zóster|Chickenpox and shingles|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-varicela-y-herpes-zoster
+enfermedades|diseases|11|difteria|diphtheria|Difteria|Diphtheria|Respiratorias y de transmisión aérea|Respiratory and airborne|enferm-difteria
+enfermedades|diseases|12|vih-y-sida|hiv-and-aids|VIH y sida|HIV and AIDS|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-vih-y-sida
+enfermedades|diseases|13|hepatitis-b|hepatitis-b|Hepatitis B|Hepatitis B|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-hepatitis-b
+enfermedades|diseases|14|hepatitis-c|hepatitis-c|Hepatitis C|Hepatitis C|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-hepatitis-c
+enfermedades|diseases|15|sifilis|syphilis|Sífilis|Syphilis|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-sifilis
+enfermedades|diseases|16|gonorrea-y-clamidia|gonorrhoea-and-chlamydia|Gonorrea y clamidia|Gonorrhoea and chlamydia|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-gonorrea-y-clamidia
+enfermedades|diseases|17|virus-del-papiloma-humano|human-papillomavirus|Virus del papiloma humano|Human papillomavirus|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-virus-del-papiloma-humano
+enfermedades|diseases|18|mpox|mpox|Mpox|Mpox|Transmisión sexual y sanguínea|Sexual and blood-borne|enferm-mpox
+enfermedades|diseases|19|colera|cholera|Cólera|Cholera|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-colera
+enfermedades|diseases|20|salmonelosis|salmonellosis|Salmonelosis|Salmonellosis|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-salmonelosis
+enfermedades|diseases|21|listeriosis|listeriosis|Listeriosis|Listeriosis|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-listeriosis
+enfermedades|diseases|22|campilobacteriosis|campylobacteriosis|Campilobacteriosis|Campylobacteriosis|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-campilobacteriosis
+enfermedades|diseases|23|hepatitis-a|hepatitis-a|Hepatitis A|Hepatitis A|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-hepatitis-a
+enfermedades|diseases|24|norovirus|norovirus|Norovirus|Norovirus|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-norovirus
+enfermedades|diseases|25|poliomielitis|poliomyelitis|Poliomielitis|Poliomyelitis|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-poliomielitis
+enfermedades|diseases|26|fiebre-tifoidea|typhoid-fever|Fiebre tifoidea|Typhoid fever|Agua, alimentos y fecal-oral|Water, food and faecal-oral|enferm-fiebre-tifoidea
+enfermedades|diseases|27|malaria|malaria|Malaria|Malaria|Vectores y zoonosis|Vector-borne and zoonoses|enferm-malaria
+enfermedades|diseases|28|dengue|dengue|Dengue|Dengue|Vectores y zoonosis|Vector-borne and zoonoses|enferm-dengue
+enfermedades|diseases|29|zika|zika|Zika|Zika|Vectores y zoonosis|Vector-borne and zoonoses|enferm-zika
+enfermedades|diseases|30|chikungunya|chikungunya|Chikungunya|Chikungunya|Vectores y zoonosis|Vector-borne and zoonoses|enferm-chikungunya
+enfermedades|diseases|31|fiebre-amarilla|yellow-fever|Fiebre amarilla|Yellow fever|Vectores y zoonosis|Vector-borne and zoonoses|enferm-fiebre-amarilla
+enfermedades|diseases|32|virus-del-nilo-occidental|west-nile-virus|Virus del Nilo Occidental|West Nile virus|Vectores y zoonosis|Vector-borne and zoonoses|enferm-virus-del-nilo-occidental
+enfermedades|diseases|33|enfermedad-de-lyme|lyme-disease|Enfermedad de Lyme|Lyme disease|Vectores y zoonosis|Vector-borne and zoonoses|enferm-enfermedad-de-lyme
+enfermedades|diseases|34|leishmaniasis|leishmaniasis|Leishmaniasis|Leishmaniasis|Vectores y zoonosis|Vector-borne and zoonoses|enferm-leishmaniasis
+enfermedades|diseases|35|enfermedad-de-chagas|chagas-disease|Enfermedad de Chagas|Chagas disease|Vectores y zoonosis|Vector-borne and zoonoses|enferm-enfermedad-de-chagas
+enfermedades|diseases|36|rabia|rabies|Rabia|Rabies|Vectores y zoonosis|Vector-borne and zoonoses|enferm-rabia
+enfermedades|diseases|37|gripe-aviar|avian-influenza|Gripe aviar|Avian influenza|Vectores y zoonosis|Vector-borne and zoonoses|enferm-gripe-aviar
+enfermedades|diseases|38|enfermedad-por-el-virus-del-ebola|ebola-virus-disease|Enfermedad por el virus del Ébola|Ebola virus disease|Vectores y zoonosis|Vector-borne and zoonoses|enferm-enfermedad-por-el-virus-del
+enfermedades|diseases|39|fiebre-hemorragica-de-crimea-congo|crimean-congo-haemorrhagic-fever|Fiebre hemorrágica de Crimea-Congo|Crimean-Congo haemorrhagic fever|Vectores y zoonosis|Vector-borne and zoonoses|enferm-fiebre-hemorragica-de-crime
+enfermedades|diseases|40|resistencia-a-los-antimicrobianos|antimicrobial-resistance|Resistencia a los antimicrobianos|Antimicrobial resistance|Riesgos sanitarios globales|Global health threats|enferm-resistencia-a-los-antimicro
+enfermedades|diseases|41|infecciones-relacionadas-con-la-asistencia-sanitaria|healthcare-associated-infections|Infecciones relacionadas con la asistencia sanitaria|Healthcare-associated infections|Riesgos sanitarios globales|Global health threats|enferm-infecciones-relacionadas-co
+enfermedades|diseases|42|enfermedad-cardiovascular|cardiovascular-disease|Enfermedad cardiovascular|Cardiovascular disease|Enfermedades no transmisibles|Non-communicable diseases|enferm-enfermedad-cardiovascular
+enfermedades|diseases|43|cancer|cancer|Cáncer|Cancer|Enfermedades no transmisibles|Non-communicable diseases|enferm-cancer
+enfermedades|diseases|44|diabetes-tipo-2|type-2-diabetes|Diabetes tipo 2|Type 2 diabetes|Enfermedades no transmisibles|Non-communicable diseases|enferm-diabetes-tipo-2
+enfermedades|diseases|45|obesidad|obesity|Obesidad|Obesity|Enfermedades no transmisibles|Non-communicable diseases|enferm-obesidad
+enfermedades|diseases|46|hipertension-arterial|high-blood-pressure|Hipertensión arterial|High blood pressure|Enfermedades no transmisibles|Non-communicable diseases|enferm-hipertension-arterial
+enfermedades|diseases|47|epoc|copd|EPOC|COPD|Enfermedades no transmisibles|Non-communicable diseases|enferm-epoc
+enfermedades|diseases|48|demencia|dementia|Demencia|Dementia|Enfermedades no transmisibles|Non-communicable diseases|enferm-demencia
+enfermedades|diseases|49|depresion-y-salud-mental|depression-and-mental-health|Depresión y salud mental|Depression and mental health|Enfermedades no transmisibles|Non-communicable diseases|enferm-depresion-y-salud-mental
+enfermedades|diseases|50|suicidio|suicide|Suicidio|Suicide|Enfermedades no transmisibles|Non-communicable diseases|enferm-suicidio
+enfermedades|diseases|51|tabaquismo|smoking|Tabaquismo|Smoking|Estilos de vida y entorno|Lifestyle and environment|enferm-tabaquismo
+enfermedades|diseases|52|alcohol|alcohol|Alcohol|Alcohol|Estilos de vida y entorno|Lifestyle and environment|enferm-alcohol
+enfermedades|diseases|53|sedentarismo|physical-inactivity|Sedentarismo|Physical inactivity|Estilos de vida y entorno|Lifestyle and environment|enferm-sedentarismo
+enfermedades|diseases|54|contaminacion-del-aire|air-pollution|Contaminación del aire|Air pollution|Estilos de vida y entorno|Lifestyle and environment|enferm-contaminacion-del-aire
+enfermedades|diseases|55|calor-extremo-y-salud|extreme-heat-and-health|Calor extremo y salud|Extreme heat and health|Estilos de vida y entorno|Lifestyle and environment|enferm-calor-extremo-y-salud
+enfermedades|diseases|56|lesiones-por-trafico|road-traffic-injuries|Lesiones por tráfico|Road traffic injuries|Estilos de vida y entorno|Lifestyle and environment|enferm-lesiones-por-trafico
+enfermedades|diseases|57|violencia-de-genero|gender-based-violence|Violencia de género|Gender-based violence|Estilos de vida y entorno|Lifestyle and environment|enferm-violencia-de-genero
+enfermedades|diseases|58|cambio-climatico-y-salud|climate-change-and-health|Cambio climático y salud|Climate change and health|Estilos de vida y entorno|Lifestyle and environment|enferm-cambio-climatico-y-salud
+enfermedades|diseases|59|cardiopatia-isquemica|ischaemic-heart-disease|Cardiopatía isquémica|Ischaemic heart disease|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-cardiopatia-isquemica
+enfermedades|diseases|60|ictus|stroke|Ictus|Stroke|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-ictus
+enfermedades|diseases|61|insuficiencia-cardiaca|heart-failure|Insuficiencia cardiaca|Heart failure|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-insuficiencia-cardiaca
+enfermedades|diseases|62|fibrilacion-auricular|atrial-fibrillation|Fibrilación auricular|Atrial fibrillation|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-fibrilacion-auricular
+enfermedades|diseases|63|hipercolesterolemia|high-cholesterol|Hipercolesterolemia|High cholesterol|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-hipercolesterolemia
+enfermedades|diseases|64|enfermedad-renal-cronica|chronic-kidney-disease|Enfermedad renal crónica|Chronic kidney disease|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-enfermedad-renal-cronica
+enfermedades|diseases|65|diabetes-tipo-1|type-1-diabetes|Diabetes tipo 1|Type 1 diabetes|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-diabetes-tipo-1
+enfermedades|diseases|66|higado-graso|fatty-liver-disease|Hígado graso|Fatty liver disease|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-higado-graso
+enfermedades|diseases|67|cirrosis-hepatica|liver-cirrhosis|Cirrosis hepática|Liver cirrhosis|Cardiovasculares, renales y metabólicas|Cardiovascular, kidney and metabolic|enferm-cirrosis-hepatica
+enfermedades|diseases|68|cancer-de-pulmon|lung-cancer|Cáncer de pulmón|Lung cancer|Cánceres|Cancers|enferm-cancer-de-pulmon
+enfermedades|diseases|69|cancer-de-mama|breast-cancer|Cáncer de mama|Breast cancer|Cánceres|Cancers|enferm-cancer-de-mama
+enfermedades|diseases|70|cancer-colorrectal|colorectal-cancer|Cáncer colorrectal|Colorectal cancer|Cánceres|Cancers|enferm-cancer-colorrectal
+enfermedades|diseases|71|cancer-de-prostata|prostate-cancer|Cáncer de próstata|Prostate cancer|Cánceres|Cancers|enferm-cancer-de-prostata
+enfermedades|diseases|72|cancer-de-estomago|stomach-cancer|Cáncer de estómago|Stomach cancer|Cánceres|Cancers|enferm-cancer-de-estomago
+enfermedades|diseases|73|cancer-de-higado|liver-cancer|Cáncer de hígado|Liver cancer|Cánceres|Cancers|enferm-cancer-de-higado
+enfermedades|diseases|74|cancer-de-pancreas|pancreatic-cancer|Cáncer de páncreas|Pancreatic cancer|Cánceres|Cancers|enferm-cancer-de-pancreas
+enfermedades|diseases|75|leucemias-y-linfomas|leukaemias-and-lymphomas|Leucemias y linfomas|Leukaemias and lymphomas|Cánceres|Cancers|enferm-leucemias-y-linfomas
+enfermedades|diseases|76|melanoma-y-cancer-de-piel|melanoma-and-skin-cancer|Melanoma y cáncer de piel|Melanoma and skin cancer|Cánceres|Cancers|enferm-melanoma-y-cancer-de-piel
+enfermedades|diseases|77|cancer-infantil|childhood-cancer|Cáncer infantil|Childhood cancer|Cánceres|Cancers|enferm-cancer-infantil
+enfermedades|diseases|78|asma|asthma|Asma|Asthma|Respiratorias crónicas y alergias|Chronic respiratory disease and allergy|enferm-asma
+enfermedades|diseases|79|alergias-y-rinitis-alergica|allergies-and-allergic-rhinitis|Alergias y rinitis alérgica|Allergies and allergic rhinitis|Respiratorias crónicas y alergias|Chronic respiratory disease and allergy|enferm-alergias-y-rinitis-alergica
+enfermedades|diseases|80|trastornos-de-ansiedad|anxiety-disorders|Trastornos de ansiedad|Anxiety disorders|Salud mental y neurológica|Mental and neurological health|enferm-trastornos-de-ansiedad
+enfermedades|diseases|81|esquizofrenia|schizophrenia|Esquizofrenia|Schizophrenia|Salud mental y neurológica|Mental and neurological health|enferm-esquizofrenia
+enfermedades|diseases|82|trastorno-bipolar|bipolar-disorder|Trastorno bipolar|Bipolar disorder|Salud mental y neurológica|Mental and neurological health|enferm-trastorno-bipolar
+enfermedades|diseases|83|trastorno-del-espectro-autista|autism-spectrum-disorder|Trastorno del espectro autista|Autism spectrum disorder|Salud mental y neurológica|Mental and neurological health|enferm-trastorno-del-espectro-auti
+enfermedades|diseases|84|tdah|adhd|TDAH|ADHD|Salud mental y neurológica|Mental and neurological health|enferm-tdah
+enfermedades|diseases|85|drogas-y-sobredosis-por-opioides|drugs-and-opioid-overdose|Drogas y sobredosis por opioides|Drugs and opioid overdose|Salud mental y neurológica|Mental and neurological health|enferm-drogas-y-sobredosis-por-opi
+enfermedades|diseases|86|epilepsia|epilepsy|Epilepsia|Epilepsy|Salud mental y neurológica|Mental and neurological health|enferm-epilepsia
+enfermedades|diseases|87|migrana|migraine|Migraña|Migraine|Salud mental y neurológica|Mental and neurological health|enferm-migrana
+enfermedades|diseases|88|enfermedad-de-parkinson|parkinsons-disease|Enfermedad de Parkinson|Parkinson's disease|Salud mental y neurológica|Mental and neurological health|enferm-enfermedad-de-parkinson
+enfermedades|diseases|89|esclerosis-multiple|multiple-sclerosis|Esclerosis múltiple|Multiple sclerosis|Salud mental y neurológica|Mental and neurological health|enferm-esclerosis-multiple
+enfermedades|diseases|90|artrosis|osteoarthritis|Artrosis|Osteoarthritis|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-artrosis
+enfermedades|diseases|91|dolor-lumbar|low-back-pain|Dolor lumbar|Low back pain|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-dolor-lumbar
+enfermedades|diseases|92|osteoporosis-y-fractura-de-cadera|osteoporosis-and-hip-fracture|Osteoporosis y fractura de cadera|Osteoporosis and hip fracture|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-osteoporosis-y-fractura-de-
+enfermedades|diseases|93|artritis-reumatoide|rheumatoid-arthritis|Artritis reumatoide|Rheumatoid arthritis|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-artritis-reumatoide
+enfermedades|diseases|94|perdida-de-audicion|hearing-loss|Pérdida de audición|Hearing loss|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-perdida-de-audicion
+enfermedades|diseases|95|ceguera-y-discapacidad-visual|blindness-and-visual-impairment|Ceguera y discapacidad visual|Blindness and visual impairment|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-ceguera-y-discapacidad-visu
+enfermedades|diseases|96|caries-y-enfermedad-periodontal|tooth-decay-and-gum-disease|Caries y enfermedad periodontal|Tooth decay and gum disease|Musculoesqueléticas, sensoriales y bucodentales|Musculoskeletal, sensory and oral|enferm-caries-y-enfermedad-periodo
+enfermedades|diseases|97|enfermedad-inflamatoria-intestinal|inflammatory-bowel-disease|Enfermedad inflamatoria intestinal|Inflammatory bowel disease|Digestivas|Digestive|enferm-enfermedad-inflamatoria-int
+enfermedades|diseases|98|enfermedad-celiaca|coeliac-disease|Enfermedad celíaca|Coeliac disease|Digestivas|Digestive|enferm-enfermedad-celiaca
+enfermedades|diseases|99|infeccion-por-helicobacter-pylori|helicobacter-pylori-infection|Infección por Helicobacter pylori|Helicobacter pylori infection|Digestivas|Digestive|enferm-infeccion-por-helicobacter-
+enfermedades|diseases|100|neumonia|pneumonia|Neumonía|Pneumonia|Otras infecciones frecuentes|Other common infections|enferm-neumonia
+enfermedades|diseases|101|infeccion-urinaria|urinary-tract-infection|Infección urinaria|Urinary tract infection|Otras infecciones frecuentes|Other common infections|enferm-infeccion-urinaria
+enfermedades|diseases|102|gastroenteritis-aguda-y-rotavirus|acute-gastroenteritis-and-rotavirus|Gastroenteritis aguda y rotavirus|Acute gastroenteritis and rotavirus|Otras infecciones frecuentes|Other common infections|enferm-gastroenteritis-aguda-y-rot
+enfermedades|diseases|103|sepsis|sepsis|Sepsis|Sepsis|Otras infecciones frecuentes|Other common infections|enferm-sepsis
+enfermedades|diseases|104|parotiditis|mumps|Parotiditis|Mumps|Otras infecciones frecuentes|Other common infections|enferm-parotiditis
+enfermedades|diseases|105|rubeola|rubella|Rubéola|Rubella|Otras infecciones frecuentes|Other common infections|enferm-rubeola
+enfermedades|diseases|106|tetanos|tetanus|Tétanos|Tetanus|Otras infecciones frecuentes|Other common infections|enferm-tetanos
+enfermedades|diseases|107|brucelosis|brucellosis|Brucelosis|Brucellosis|Otras infecciones frecuentes|Other common infections|enferm-brucelosis
+enfermedades|diseases|108|hepatitis-e|hepatitis-e|Hepatitis E|Hepatitis E|Otras infecciones frecuentes|Other common infections|enferm-hepatitis-e
+enfermedades|diseases|109|toxoplasmosis|toxoplasmosis|Toxoplasmosis|Toxoplasmosis|Otras infecciones frecuentes|Other common infections|enferm-toxoplasmosis
+enfermedades|diseases|110|sarna|scabies|Sarna|Scabies|Otras infecciones frecuentes|Other common infections|enferm-sarna
+enfermedades|diseases|111|helmintiasis-transmitidas-por-el-suelo|soil-transmitted-helminth-infections|Helmintiasis transmitidas por el suelo|Soil-transmitted helminth infections|Otras infecciones frecuentes|Other common infections|enferm-helmintiasis-transmitidas-p
+enfermedades|diseases|112|mortalidad-materna|maternal-mortality|Mortalidad materna|Maternal mortality|Salud materno-infantil|Maternal and child health|enferm-mortalidad-materna
+enfermedades|diseases|113|prematuridad-y-bajo-peso-al-nacer|preterm-birth-and-low-birth-weight|Prematuridad y bajo peso al nacer|Preterm birth and low birth weight|Salud materno-infantil|Maternal and child health|enferm-prematuridad-y-bajo-peso-al
+enfermedades|diseases|114|desnutricion-infantil|child-undernutrition|Desnutrición infantil|Child undernutrition|Salud materno-infantil|Maternal and child health|enferm-desnutricion-infantil
+enfermedades|diseases|115|anemia-ferropenica|iron-deficiency-anaemia|Anemia ferropénica|Iron-deficiency anaemia|Salud materno-infantil|Maternal and child health|enferm-anemia-ferropenica
+enfermedades|diseases|116|muerte-subita-del-lactante|sudden-infant-death|Muerte súbita del lactante|Sudden infant death|Salud materno-infantil|Maternal and child health|enferm-muerte-subita-del-lactante
+enfermedades|diseases|117|caidas-en-personas-mayores|falls-in-older-people|Caídas en personas mayores|Falls in older people|Lesiones|Injuries|enferm-caidas-en-personas-mayores
+enfermedades|diseases|118|ahogamientos|drowning|Ahogamientos|Drowning|Lesiones|Injuries|enferm-ahogamientos
+## BROTES-Y-PANDEMIAS (brotes-y-pandemias / outbreaks)
+brotes-y-pandemias|outbreaks|01|plaga-de-justiniano|plague-of-justinian|Plaga de Justiniano|Plague of Justinian|Antes del siglo XX|Before 1900|brotes-plaga-de-justiniano
+brotes-y-pandemias|outbreaks|02|la-peste-negra|the-black-death|La peste negra|The Black Death|Antes del siglo XX|Before 1900|brotes-la-peste-negra
+brotes-y-pandemias|outbreaks|03|viruela-en-america|smallpox-in-the-americas|Viruela en América|Smallpox in the Americas|Antes del siglo XX|Before 1900|brotes-viruela-en-america
+brotes-y-pandemias|outbreaks|04|fiebre-amarilla-en-barcelona-1821|yellow-fever-in-barcelona-1821|Fiebre amarilla en Barcelona (1821)|Yellow fever in Barcelona (1821)|Antes del siglo XX|Before 1900|brotes-fiebre-amarilla-en-barcelon
+brotes-y-pandemias|outbreaks|05|el-colera-de-broad-street-1854|the-broad-street-cholera-outbreak-1854|El cólera de Broad Street (1854)|The Broad Street cholera outbreak (1854)|Antes del siglo XX|Before 1900|brotes-el-colera-de-broad-street-1
+brotes-y-pandemias|outbreaks|06|la-fiebre-puerperal-en-viena|puerperal-fever-in-vienna|La fiebre puerperal en Viena|Puerperal fever in Vienna|Antes del siglo XX|Before 1900|brotes-la-fiebre-puerperal-en-vien
+brotes-y-pandemias|outbreaks|07|gripe-de-1918|the-1918-influenza-pandemic|Gripe de 1918|The 1918 influenza pandemic|Siglo XX|20th century|brotes-gripe-de-1918
+brotes-y-pandemias|outbreaks|08|mary-mallon-maria-tifoidea|mary-mallon-typhoid-mary|Mary Mallon, «María Tifoidea»|Mary Mallon, 'Typhoid Mary'|Siglo XX|20th century|brotes-mary-mallon-maria-tifoidea
+brotes-y-pandemias|outbreaks|09|polio-en-el-siglo-xx|polio-in-the-20th-century|Polio en el siglo XX|Polio in the 20th century|Siglo XX|20th century|brotes-polio-en-el-siglo-xx
+brotes-y-pandemias|outbreaks|10|erradicacion-de-la-viruela|smallpox-eradication|Erradicación de la viruela|Smallpox eradication|Siglo XX|20th century|brotes-erradicacion-de-la-viruela
+brotes-y-pandemias|outbreaks|11|sindrome-del-aceite-toxico-1981|toxic-oil-syndrome-1981|Síndrome del aceite tóxico (1981)|Toxic oil syndrome (1981)|Siglo XX|20th century|brotes-sindrome-del-aceite-toxico-
+brotes-y-pandemias|outbreaks|12|la-epidemia-de-vih|the-hiv-epidemic|La epidemia de VIH|The HIV epidemic|Siglo XX|20th century|brotes-la-epidemia-de-vih
+brotes-y-pandemias|outbreaks|13|encefalopatia-espongiforme-bovina|mad-cow-disease|Encefalopatía espongiforme bovina|Mad cow disease (BSE)|Siglo XX|20th century|brotes-encefalopatia-espongiforme-
+brotes-y-pandemias|outbreaks|14|sars-2003|sars-2003|SARS (2003)|SARS (2003)|Siglo XXI|21st century|brotes-sars-2003
+brotes-y-pandemias|outbreaks|15|gripe-a-h1n1-2009|h1n1-influenza-2009|Gripe A H1N1 (2009)|H1N1 influenza (2009)|Siglo XXI|21st century|brotes-gripe-a-h1n1-2009
+brotes-y-pandemias|outbreaks|16|ebola-en-africa-occidental-2014-2016|ebola-in-west-africa-2014-2016|Ébola en África Occidental (2014-2016)|Ebola in West Africa (2014-2016)|Siglo XXI|21st century|brotes-ebola-en-africa-occidental-
+brotes-y-pandemias|outbreaks|17|zika-y-microcefalia-2015-2016|zika-and-microcephaly-2015-2016|Zika y microcefalia (2015-2016)|Zika and microcephaly (2015-2016)|Siglo XXI|21st century|brotes-zika-y-microcefalia-2015-20
+brotes-y-pandemias|outbreaks|18|pandemia-de-covid-19|the-covid-19-pandemic|Pandemia de COVID-19|The COVID-19 pandemic|Siglo XXI|21st century|brotes-pandemia-de-covid-19
+brotes-y-pandemias|outbreaks|19|mpox-2022|mpox-2022|Mpox (2022)|Mpox (2022)|Siglo XXI|21st century|brotes-mpox-2022
+brotes-y-pandemias|outbreaks|20|brote-de-e-coli-en-alemania-2011|e-coli-outbreak-in-germany-2011|Brote de E. coli en Alemania (2011)|E. coli outbreak in Germany (2011)|Siglo XXI|21st century|brotes-brote-de-e-coli-en-alemania
+## VIGILANCIA-Y-CONTROL (vigilancia-y-control / surveillance)
+vigilancia-y-control|surveillance|01|vigilancia-epidemiologica|public-health-surveillance|Vigilancia epidemiológica|Public health surveillance|Vigilancia|Surveillance|vigila-vigilancia-epidemiologica
+vigilancia-y-control|surveillance|02|enfermedades-de-declaracion-obligatoria|notifiable-diseases|Enfermedades de declaración obligatoria|Notifiable diseases|Vigilancia|Surveillance|vigila-enfermedades-de-declaracion
+vigilancia-y-control|surveillance|03|vigilancia-de-aguas-residuales|wastewater-surveillance|Vigilancia de aguas residuales|Wastewater surveillance|Vigilancia|Surveillance|vigila-vigilancia-de-aguas-residua
+vigilancia-y-control|surveillance|04|vigilancia-sindromica-y-centinela|syndromic-and-sentinel-surveillance|Vigilancia sindrómica y centinela|Syndromic and sentinel surveillance|Vigilancia|Surveillance|vigila-vigilancia-sindromica-y-cen
+vigilancia-y-control|surveillance|05|vigilancia-genomica|genomic-surveillance|Vigilancia genómica|Genomic surveillance|Vigilancia|Surveillance|vigila-vigilancia-genomica
+vigilancia-y-control|surveillance|06|registros-de-cancer-y-de-mortalidad|cancer-and-mortality-registries|Registros de cáncer y de mortalidad|Cancer and mortality registries|Vigilancia|Surveillance|vigila-registros-de-cancer-y-de-mo
+vigilancia-y-control|surveillance|07|investigacion-de-un-brote-paso-a-paso|investigating-an-outbreak-step-by-step|Investigación de un brote paso a paso|Investigating an outbreak step by step|Responder a un brote|Outbreak response|vigila-investigacion-de-un-brote-p
+vigilancia-y-control|surveillance|08|la-curva-epidemica|the-epidemic-curve|La curva epidémica|The epidemic curve|Responder a un brote|Outbreak response|vigila-la-curva-epidemica
+vigilancia-y-control|surveillance|09|estudio-de-contactos|contact-tracing|Estudio de contactos|Contact tracing|Responder a un brote|Outbreak response|vigila-estudio-de-contactos
+vigilancia-y-control|surveillance|10|aislamiento-y-cuarentena|isolation-and-quarantine|Aislamiento y cuarentena|Isolation and quarantine|Responder a un brote|Outbreak response|vigila-aislamiento-y-cuarentena
+vigilancia-y-control|surveillance|11|medidas-no-farmacologicas|non-pharmaceutical-interventions|Medidas no farmacológicas|Non-pharmaceutical interventions|Responder a un brote|Outbreak response|vigila-medidas-no-farmacologicas
+vigilancia-y-control|surveillance|12|comunicacion-de-riesgos|risk-communication|Comunicación de riesgos|Risk communication|Responder a un brote|Outbreak response|vigila-comunicacion-de-riesgos
+vigilancia-y-control|surveillance|13|reglamento-sanitario-internacional|international-health-regulations|Reglamento Sanitario Internacional|International Health Regulations|Organización|Organisation|vigila-reglamento-sanitario-intern
+vigilancia-y-control|surveillance|14|una-sola-salud|one-health|Una sola salud (One Health)|One Health|Organización|Organisation|vigila-una-sola-salud
+vigilancia-y-control|surveillance|15|organismos-de-salud-publica|public-health-agencies|Organismos de salud pública|Public health agencies|Organización|Organisation|vigila-organismos-de-salud-publica
+vigilancia-y-control|surveillance|16|preparacion-ante-pandemias|pandemic-preparedness|Preparación ante pandemias|Pandemic preparedness|Organización|Organisation|vigila-preparacion-ante-pandemias
+## VACUNAS (vacunas / vaccines)
+vacunas|vaccines|01|como-funciona-una-vacuna|how-a-vaccine-works|Cómo funciona una vacuna|How a vaccine works|Cómo funcionan|How they work|vacuna-como-funciona-una-vacuna
+vacunas|vaccines|02|tipos-de-vacunas|types-of-vaccines|Tipos de vacunas|Types of vaccines|Cómo funcionan|How they work|vacuna-tipos-de-vacunas
+vacunas|vaccines|03|vacunas-de-arnm|mrna-vaccines|Vacunas de ARNm|mRNA vaccines|Cómo funcionan|How they work|vacuna-vacunas-de-arnm
+vacunas|vaccines|04|eficacia-y-efectividad-vacunal|vaccine-efficacy-and-effectiveness|Eficacia y efectividad vacunal|Vaccine efficacy and effectiveness|Cómo funcionan|How they work|vacuna-eficacia-y-efectividad-vacu
+vacunas|vaccines|05|seguridad-y-farmacovigilancia-de-vacunas|vaccine-safety-and-pharmacovigilance|Seguridad y farmacovigilancia de vacunas|Vaccine safety and pharmacovigilance|Cómo funcionan|How they work|vacuna-seguridad-y-farmacovigilanc
+vacunas|vaccines|06|calendario-de-vacunacion-infantil|childhood-immunisation-schedule|Calendario de vacunación infantil|Childhood immunisation schedule|Calendarios|Schedules|vacuna-calendario-de-vacunacion-in
+vacunas|vaccines|07|vacunacion-del-adulto|adult-vaccination|Vacunación del adulto|Adult vaccination|Calendarios|Schedules|vacuna-vacunacion-del-adulto
+vacunas|vaccines|08|vacunacion-en-el-embarazo|vaccination-in-pregnancy|Vacunación en el embarazo|Vaccination in pregnancy|Calendarios|Schedules|vacuna-vacunacion-en-el-embarazo
+vacunas|vaccines|09|vacunas-del-viajero|travel-vaccines|Vacunas del viajero|Travel vaccines|Calendarios|Schedules|vacuna-vacunas-del-viajero
+vacunas|vaccines|10|vacuna-de-la-gripe|flu-vaccine|Vacuna de la gripe|Flu vaccine|Vacunas concretas|Specific vaccines|vacuna-vacuna-de-la-gripe
+vacunas|vaccines|11|vacuna-triple-virica|mmr-vaccine|Vacuna triple vírica|MMR vaccine|Vacunas concretas|Specific vaccines|vacuna-vacuna-triple-virica
+vacunas|vaccines|12|vacuna-del-vph|hpv-vaccine|Vacuna del VPH|HPV vaccine|Vacunas concretas|Specific vaccines|vacuna-vacuna-del-vph
+vacunas|vaccines|13|vacunas-frente-al-neumococo|pneumococcal-vaccines|Vacunas frente al neumococo|Pneumococcal vaccines|Vacunas concretas|Specific vaccines|vacuna-vacunas-frente-al-neumococo
+vacunas|vaccines|14|vacunas-frente-al-vrs|rsv-vaccines|Vacunas frente al VRS|RSV vaccines|Vacunas concretas|Specific vaccines|vacuna-vacunas-frente-al-vrs
+vacunas|vaccines|15|reticencia-vacunal|vaccine-hesitancy|Reticencia vacunal|Vaccine hesitancy|Sociedad|Society|vacuna-reticencia-vacunal
+vacunas|vaccines|16|mitos-sobre-las-vacunas|vaccine-myths|Mitos sobre las vacunas|Vaccine myths|Sociedad|Society|vacuna-mitos-sobre-las-vacunas
+## PREVENCION-Y-SALUD-PUBLICA (prevencion-y-salud-publica / prevention)
+prevencion-y-salud-publica|prevention|01|niveles-de-prevencion|levels-of-prevention|Niveles de prevención|Levels of prevention|Prevenir|Prevention|preven-niveles-de-prevencion
+prevencion-y-salud-publica|prevention|02|paradoja-de-la-prevencion-de-rose|roses-prevention-paradox|Paradoja de la prevención de Rose|Rose's prevention paradox|Prevenir|Prevention|preven-paradoja-de-la-prevencion-d
+prevencion-y-salud-publica|prevention|03|promocion-de-la-salud|health-promotion|Promoción de la salud|Health promotion|Prevenir|Prevention|preven-promocion-de-la-salud
+prevencion-y-salud-publica|prevention|04|higiene-de-manos|hand-hygiene|Higiene de manos|Hand hygiene|Prevenir|Prevention|preven-higiene-de-manos
+prevencion-y-salud-publica|prevention|05|cribado-de-cancer-de-mama|breast-cancer-screening|Cribado de cáncer de mama|Breast cancer screening|Cribados poblacionales|Population screening|preven-cribado-de-cancer-de-mama
+prevencion-y-salud-publica|prevention|06|cribado-de-cancer-colorrectal|bowel-cancer-screening|Cribado de cáncer colorrectal|Bowel cancer screening|Cribados poblacionales|Population screening|preven-cribado-de-cancer-colorrect
+prevencion-y-salud-publica|prevention|07|cribado-de-cancer-de-cuello-uterino|cervical-cancer-screening|Cribado de cáncer de cuello uterino|Cervical cancer screening|Cribados poblacionales|Population screening|preven-cribado-de-cancer-de-cuello
+prevencion-y-salud-publica|prevention|08|cribado-neonatal|newborn-screening|Cribado neonatal|Newborn screening|Cribados poblacionales|Population screening|preven-cribado-neonatal
+prevencion-y-salud-publica|prevention|09|cribado-de-cancer-de-pulmon|lung-cancer-screening|Cribado de cáncer de pulmón|Lung cancer screening|Cribados poblacionales|Population screening|preven-cribado-de-cancer-de-pulmon
+prevencion-y-salud-publica|prevention|10|desigualdades-sociales-en-salud|health-inequalities|Desigualdades sociales en salud|Health inequalities|Equidad y políticas|Equity and policy|preven-desigualdades-sociales-en-s
+prevencion-y-salud-publica|prevention|11|salud-en-todas-las-politicas|health-in-all-policies|Salud en todas las políticas|Health in all policies|Equidad y políticas|Equity and policy|preven-salud-en-todas-las-politica
+prevencion-y-salud-publica|prevention|12|salud-global|global-health|Salud global|Global health|Equidad y políticas|Equity and policy|preven-salud-global
+prevencion-y-salud-publica|prevention|13|seguridad-alimentaria|food-safety|Seguridad alimentaria|Food safety|Equidad y políticas|Equity and policy|preven-seguridad-alimentaria
+prevencion-y-salud-publica|prevention|14|salud-laboral|occupational-health|Salud laboral|Occupational health|Equidad y políticas|Equity and policy|preven-salud-laboral
+## CALCULADORAS (calculadoras / calculators)
+calculadoras|calculators|01|calculadora-de-tabla-2-2|2-2-table-calculator|Calculadora de tabla 2×2|2×2 table calculator|Herramientas|Tools|calcul-calculadora-de-tabla-2-2
+calculadoras|calculators|02|calculadora-de-sensibilidad-especificidad-y-valores-predictivos|sensitivity-specificity-and-predictive-value-calculator|Calculadora de sensibilidad, especificidad y valores predictivos|Sensitivity, specificity and predictive value calculator|Herramientas|Tools|calcul-calculadora-de-sensibilidad
+calculadoras|calculators|03|calculadora-de-tasas-estandarizadas|standardised-rate-calculator|Calculadora de tasas estandarizadas|Standardised rate calculator|Herramientas|Tools|calcul-calculadora-de-tasas-estand
+calculadoras|calculators|04|calculadora-de-tamano-muestral|sample-size-calculator|Calculadora de tamaño muestral|Sample size calculator|Herramientas|Tools|calcul-calculadora-de-tamano-muest
+calculadoras|calculators|05|calculadora-de-nnt|nnt-calculator|Calculadora de NNT|NNT calculator|Herramientas|Tools|calcul-calculadora-de-nnt
+calculadoras|calculators|06|simulador-sir-de-una-epidemia|sir-epidemic-simulator|Simulador SIR de una epidemia|SIR epidemic simulator|Herramientas|Tools|calcul-simulador-sir-de-una-epidem
+calculadoras|calculators|07|calculadora-de-inmunidad-de-grupo|herd-immunity-threshold-calculator|Calculadora de inmunidad de grupo|Herd immunity threshold calculator|Herramientas|Tools|calcul-calculadora-de-inmunidad-de
+calculadoras|calculators|08|calculadora-de-intervalos-de-confianza|confidence-interval-calculator|Calculadora de intervalos de confianza|Confidence interval calculator|Herramientas|Tools|calcul-calculadora-de-intervalos-d
+## GUIAS-Y-RECURSOS (guias-y-recursos / guidelines)
+guias-y-recursos|guidelines|01|strobe|strobe|STROBE|STROBE|Guías de comunicación científica|Reporting guidelines|guias--strobe
+guias-y-recursos|guidelines|02|consort|consort|CONSORT|CONSORT|Guías de comunicación científica|Reporting guidelines|guias--consort
+guias-y-recursos|guidelines|03|prisma|prisma|PRISMA|PRISMA|Guías de comunicación científica|Reporting guidelines|guias--prisma
+guias-y-recursos|guidelines|04|stard|stard|STARD|STARD|Guías de comunicación científica|Reporting guidelines|guias--stard
+guias-y-recursos|guidelines|05|organizacion-mundial-de-la-salud|world-health-organization|Organización Mundial de la Salud|World Health Organization|Organismos y datos|Agencies and data|guias--organizacion-mundial-de-la-
+guias-y-recursos|guidelines|06|ecdc|ecdc|ECDC|ECDC|Organismos y datos|Agencies and data|guias--ecdc
+guias-y-recursos|guidelines|07|cdc|cdc|CDC|CDC|Organismos y datos|Agencies and data|guias--cdc
+guias-y-recursos|guidelines|08|centro-nacional-de-epidemiologia-y-renave|spains-national-centre-of-epidemiology-and-renave|Centro Nacional de Epidemiología y RENAVE|Spain's National Centre of Epidemiology and RENAVE|Organismos y datos|Agencies and data|guias--centro-nacional-de-epidemio
+guias-y-recursos|guidelines|09|carga-mundial-de-enfermedad|global-burden-of-disease|Carga mundial de enfermedad (GBD)|Global Burden of Disease (GBD)|Organismos y datos|Agencies and data|guias--carga-mundial-de-enfermedad
+guias-y-recursos|guidelines|10|fuentes-de-datos-abiertos-de-salud|open-health-data-sources|Fuentes de datos abiertos de salud|Open health data sources|Organismos y datos|Agencies and data|guias--fuentes-de-datos-abiertos-d
+## PERSONAJES (personajes / people)
+personajes|people|01|hipocrates|hippocrates|Hipócrates|Hippocrates|Pioneros|Pioneers|person-hipocrates
+personajes|people|02|john-graunt|john-graunt|John Graunt|John Graunt|Pioneros|Pioneers|person-john-graunt
+personajes|people|03|james-lind|james-lind|James Lind|James Lind|Pioneros|Pioneers|person-james-lind
+personajes|people|04|edward-jenner|edward-jenner|Edward Jenner|Edward Jenner|Pioneros|Pioneers|person-edward-jenner
+personajes|people|05|ignaz-semmelweis|ignaz-semmelweis|Ignaz Semmelweis|Ignaz Semmelweis|Pioneros|Pioneers|person-ignaz-semmelweis
+personajes|people|06|john-snow|john-snow|John Snow|John Snow|Pioneros|Pioneers|person-john-snow
+personajes|people|07|william-farr|william-farr|William Farr|William Farr|Pioneros|Pioneers|person-william-farr
+personajes|people|08|florence-nightingale|florence-nightingale|Florence Nightingale|Florence Nightingale|Pioneros|Pioneers|person-florence-nightingale
+personajes|people|09|robert-koch|robert-koch|Robert Koch|Robert Koch|Pioneros|Pioneers|person-robert-koch
+personajes|people|10|louis-pasteur|louis-pasteur|Louis Pasteur|Louis Pasteur|Pioneros|Pioneers|person-louis-pasteur
+personajes|people|11|jaume-ferran-i-clua|jaume-ferran-i-clua|Jaume Ferran i Clua|Jaume Ferran i Clua|Pioneros|Pioneers|person-jaume-ferran-i-clua
+personajes|people|12|richard-doll-y-austin-bradford-hill|richard-doll-and-austin-bradford-hill|Richard Doll y Austin Bradford Hill|Richard Doll and Austin Bradford Hill|Pioneros|Pioneers|person-richard-doll-y-austin-bradf
+personajes|people|13|geoffrey-rose|geoffrey-rose|Geoffrey Rose|Geoffrey Rose|Pioneros|Pioneers|person-geoffrey-rose
+personajes|people|14|donald-a-henderson|donald-a-henderson|Donald A. Henderson|Donald A. Henderson|Pioneros|Pioneers|person-donald-a-henderson
+personajes|people|15|hans-rosling|hans-rosling|Hans Rosling|Hans Rosling|Pioneros|Pioneers|person-hans-rosling
+## NOVEDADES (novedades / advances)
+novedades|advances|01|vigilancia-de-aguas-residuales-tras-la-covid-19|wastewater-surveillance-after-covid-19|Vigilancia de aguas residuales tras la COVID-19|Wastewater surveillance after COVID-19|Avances|Advances|noveda-vigilancia-de-aguas-residua
+novedades|advances|02|gripe-aviar-h5n1-en-mamiferos|h5n1-bird-flu-in-mammals|Gripe aviar H5N1 en mamíferos|H5N1 bird flu in mammals|Avances|Advances|noveda-gripe-aviar-h5n1-en-mamifer
+novedades|advances|03|vacunas-frente-al-vrs-en-mayores-y-lactantes|rsv-vaccines-for-older-adults-and-infants|Vacunas frente al VRS en mayores y lactantes|RSV vaccines for older adults and infants|Avances|Advances|noveda-vacunas-frente-al-vrs-en-ma
+novedades|advances|04|lenacapavir-y-la-prevencion-del-vih|lenacapavir-and-hiv-prevention|Lenacapavir y la prevención del VIH|Lenacapavir and HIV prevention|Avances|Advances|noveda-lenacapavir-y-la-prevencion
+novedades|advances|05|nuevas-vacunas-contra-la-malaria|new-malaria-vaccines|Nuevas vacunas contra la malaria|New malaria vaccines|Avances|Advances|noveda-nuevas-vacunas-contra-la-ma
+novedades|advances|06|dengue-en-europa|dengue-in-europe|Dengue en Europa|Dengue in Europe|Avances|Advances|noveda-dengue-en-europa
+novedades|advances|07|inteligencia-artificial-en-epidemiologia|artificial-intelligence-in-epidemiology|Inteligencia artificial en epidemiología|Artificial intelligence in epidemiology|Avances|Advances|noveda-inteligencia-artificial-en-
+novedades|advances|08|el-acuerdo-de-la-oms-sobre-pandemias|the-who-pandemic-agreement|El Acuerdo de la OMS sobre Pandemias|The WHO Pandemic Agreement|Avances|Advances|noveda-el-acuerdo-de-la-oms-sobre-
+## PREGUNTAS-FRECUENTES (preguntas-frecuentes / faq)
+preguntas-frecuentes|faq|01|que-diferencia-hay-entre-epidemia-pandemia-y-endemia|what-is-the-difference-between-an-epidemic-a-pandemic-and-an-endemic-disease|¿Qué diferencia hay entre epidemia, pandemia y endemia?|What is the difference between an epidemic, a pandemic and an endemic disease?|Dudas|Questions|pregun-que-diferencia-hay-entre-ep
+preguntas-frecuentes|faq|02|que-significa-que-un-riesgo-se-duplique|what-does-it-mean-when-a-risk-doubles|¿Qué significa que un riesgo se duplique?|What does it mean when a risk doubles?|Dudas|Questions|pregun-que-significa-que-un-riesgo
+preguntas-frecuentes|faq|03|por-que-un-estudio-dice-una-cosa-y-otro-la-contraria|why-does-one-study-say-one-thing-and-another-the-opposite|¿Por qué un estudio dice una cosa y otro la contraria?|Why does one study say one thing and another the opposite?|Dudas|Questions|pregun-por-que-un-estudio-dice-una
+preguntas-frecuentes|faq|04|cuando-hay-que-hacer-cuarentena|when-do-you-need-to-quarantine|¿Cuándo hay que hacer cuarentena?|When do you need to quarantine?|Dudas|Questions|pregun-cuando-hay-que-hacer-cuaren
+preguntas-frecuentes|faq|05|por-que-hay-que-vacunarse-de-la-gripe-cada-ano|why-do-you-need-a-flu-jab-every-year|¿Por qué hay que vacunarse de la gripe cada año?|Why do you need a flu jab every year?|Dudas|Questions|pregun-por-que-hay-que-vacunarse-d
+preguntas-frecuentes|faq|06|un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad|does-a-positive-screening-test-mean-i-have-the-disease|¿Un positivo en un cribado significa que tengo la enfermedad?|Does a positive screening test mean I have the disease?|Dudas|Questions|pregun-un-positivo-en-un-cribado-s
+preguntas-frecuentes|faq|07|por-que-vuelve-el-sarampion|why-is-measles-coming-back|¿Por qué vuelve el sarampión?|Why is measles coming back?|Dudas|Questions|pregun-por-que-vuelve-el-sarampion
+preguntas-frecuentes|faq|08|que-es-una-enfermedad-de-declaracion-obligatoria|what-is-a-notifiable-disease|¿Qué es una enfermedad de declaración obligatoria?|What is a notifiable disease?|Dudas|Questions|pregun-que-es-una-enfermedad-de-de
+preguntas-frecuentes|faq|09|como-se-trabaja-como-epidemiologo|how-do-you-become-an-epidemiologist|¿Cómo se trabaja como epidemiólogo?|How do you become an epidemiologist?|Dudas|Questions|pregun-como-se-trabaja-como-epidem
+preguntas-frecuentes|faq|10|que-es-la-proxima-enfermedad-x|what-is-disease-x|¿Qué es la próxima «enfermedad X»?|What is 'Disease X'?|Dudas|Questions|pregun-que-es-la-proxima-enfermeda
