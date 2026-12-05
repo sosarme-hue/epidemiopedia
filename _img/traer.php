@@ -1,7 +1,7 @@
 <?php
 // Descarga en el servidor las imágenes de Wikimedia Commons de lista.json (solo upload.wikimedia.org)
 // a assets/img/<clave>.jpg (máx. 960 px). Cada visita hace una tanda; se puede repetir hasta que diga «Faltan: 0».
-header('Content-Type: text/plain; charset=utf-8');
+header('Content-Type: text/html; charset=utf-8');
 @set_time_limit(90);
 $L = json_decode(file_get_contents(__DIR__ . '/lista.json'), true) ?: [];
 $dir = realpath(__DIR__ . '/../assets/img');
@@ -28,4 +28,5 @@ foreach ($L as $k => $url) {
     usleep(800000);
 }
 $faltan = 0; foreach ($L as $k => $u) if (!is_file("$dir/$k.jpg")) $faltan++;
-echo "Hechas ahora: $hechas\nFaltan: $faltan\n" . ($fallos ? "Fallos: " . implode(', ', $fallos) . "\n" : "");
+if ($faltan > 0 && ($hechas > 0 || preg_grep("/429/", $fallos))) echo '<meta http-equiv="refresh" content="3">';
+echo "<pre>Hechas ahora: $hechas\nFaltan: $faltan\n" . ($fallos ? "Fallos: " . htmlspecialchars(implode(', ', $fallos)) . "\n" : "") . ($faltan > 0 && ($hechas > 0 || preg_grep("/429/", $fallos)) ? "Sigue solo; deja esta pestaña abierta.\n" : ($faltan == 0 ? "Listo. Ya puedes cerrar esta pestaña.\n" : "")) . "</pre>";
