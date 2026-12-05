@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sensibilidad y especificidad · Epidemiopedia</title>
+<meta name="description" content="La sensibilidad es la capacidad de una prueba para detectar a quien tiene la enfermedad; la especificidad, para descartarla en quien no la tiene. Fórmulas, tabla 2×2 resuelta, cocientes de probabilidad, curva ROC, pruebas en serie y en paralelo y por qué no bastan para saber qué significa un positivo.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/sensitivity-and-specificity/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/">
+<meta property="og:title" content="Sensibilidad y especificidad · Epidemiopedia"><meta property="og:description" content="La sensibilidad es la capacidad de una prueba para detectar a quien tiene la enfermedad; la especificidad, para descartarla en quien no la tiene. Fórmulas, tabla 2×2 resuelta, cocientes de probabilidad, curva ROC, pruebas en serie y en paralelo y por qué no bastan para saber qué significa un positivo."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-sensibilidad-y-especificida.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/", "name": "Sensibilidad y especificidad", "description": "La sensibilidad es la capacidad de una prueba para detectar a quien tiene la enfermedad; la especificidad, para descartarla en quien no la tiene. Fórmulas, tabla 2×2 resuelta, cocientes de probabilidad, curva ROC, pruebas en serie y en paralelo y por qué no bastan para saber qué significa un positivo.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Sensibilidad y especificidad", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-sensibilidad-y-especificida.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/sensitivity-and-specificity/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Sensibilidad y especificidad</h1><p class="lead">La sensibilidad es la capacidad de una prueba para detectar a quien tiene la enfermedad; la especificidad, para descartarla en quien no la tiene. Fórmulas, tabla 2×2 resuelta, cocientes de probabilidad, curva ROC, pruebas en serie y en paralelo y por qué no bastan para saber qué significa un positivo.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-sensibilidad-y-especificida.jpg" alt="Prueba de diagnóstico rápido de malaria en un centro de salud" width="1200" height="799" loading="lazy" decoding="async"><figcaption>Toda prueba diagnóstica o de cribado se equivoca a veces; la sensibilidad y la especificidad miden cuánto y en qué dirección. <span class="credit">Imagen: USAID · Dominio público · <a href="https://commons.wikimedia.org/wiki/File:Malaria_rapid_diagnostic_test_3.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-son">Qué son</a></li><li><a href="#ejemplo-numerico-resuelto-ejemplo-inventado">Ejemplo numérico resuelto (ejemplo inventado)</a></li><li><a href="#como-se-interpretan">Cómo se interpretan</a></li><li><a href="#el-punto-de-corte-y-la-curva-roc">El punto de corte y la curva ROC</a></li><li><a href="#pruebas-en-serie-y-en-paralelo">Pruebas en serie y en paralelo</a></li><li><a href="#ejemplos-reales">Ejemplos reales</a></li><li><a href="#errores-frecuentes-tambien-en-prensa">Errores frecuentes, también en prensa</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> La <strong>sensibilidad</strong> es la proporción de personas <strong>con</strong> la enfermedad que dan positivo; la <strong>especificidad</strong>, la proporción de personas <strong>sin</strong> la enfermedad que dan negativo.</li>
+<li><strong>Cómo se calcula:</strong> Con una tabla 2×2 frente a una prueba de referencia: sensibilidad = VP / (VP + FN); especificidad = VN / (VN + FP).</li>
+<li><strong>Cómo se interpreta:</strong> Una prueba muy sensible, si da negativo, ayuda a <strong>descartar</strong>; una muy específica, si da positivo, ayuda a <strong>confirmar</strong>. Para saber qué significa un resultado en una persona concreta hacen falta los <a href="../valores-predictivos-y-teorema-de-bayes/">valores predictivos</a>, que dependen de la prevalencia.</li>
+<li><strong>Errores frecuentes:</strong> Confundir sensibilidad con valor predictivo positivo («la prueba es 99 % fiable, así que mi positivo es 99 % seguro»); creer que son propiedades fijas de una prueba en cualquier población; olvidar que dependen del punto de corte.</li>
+</ul></aside>
+<h2 id="que-son">Qué son</h2>
+<p>Ninguna prueba diagnóstica o de <a href="../criterios-de-un-buen-cribado/">cribado</a> es perfecta. Cuando se compara con una <strong>prueba de referencia</strong> (el «patrón oro», como la biopsia o el cultivo), cada persona cae en una de cuatro casillas:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermedad presente</th>
+<th>Enfermedad ausente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prueba positiva</strong></td>
+<td>Verdaderos positivos (VP)</td>
+<td>Falsos positivos (FP)</td>
+</tr>
+<tr>
+<td><strong>Prueba negativa</strong></td>
+<td>Falsos negativos (FN)</td>
+<td>Verdaderos negativos (VN)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Sensibilidad</strong> = VP / (VP + FN): de quienes tienen la enfermedad, ¿cuántos detecta? Su complemento es la <strong>tasa de falsos negativos</strong>.</li>
+<li><strong>Especificidad</strong> = VN / (VN + FP): de quienes no la tienen, ¿cuántos clasifica bien? Su complemento es la <strong>tasa de falsos positivos</strong>.</li>
+</ul>
+<p>Los términos los introdujo en 1947 el bioestadístico Jacob Yerushalmy al estudiar las discrepancias entre radiólogos que leían radiografías de tórax para el cribado de la <a href="../../enfermedades/tuberculosis/">tuberculosis</a>. Hoy son el lenguaje común para describir cualquier prueba: una PCR, un test de antígenos, una mamografía o una definición de caso en <a href="../../vigilancia-y-control/vigilancia-epidemiologica/">vigilancia epidemiológica</a>.</p>
+<h2 id="ejemplo-numerico-resuelto-ejemplo-inventado">Ejemplo numérico resuelto (ejemplo inventado)</h2>
+<p>Una prueba con <strong>sensibilidad del 90 %</strong> y <strong>especificidad del 95 %</strong> se aplica a 1.000 personas con una prevalencia del 10 %.</p>
+<ol>
+<li>Enfermos: 1.000 × 0,10 = <strong>100</strong>; sanos: <strong>900</strong>.</li>
+<li>VP = 100 × 0,90 = <strong>90</strong>; FN = 100 − 90 = <strong>10</strong>.</li>
+<li>VN = 900 × 0,95 = <strong>855</strong>; FP = 900 − 855 = <strong>45</strong>.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermos</th>
+<th>Sanos</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positivos</td>
+<td>90</td>
+<td>45</td>
+<td>135</td>
+</tr>
+<tr>
+<td>Negativos</td>
+<td>10</td>
+<td>855</td>
+<td>865</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>100</td>
+<td>900</td>
+<td>1.000</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sensibilidad = 90 / 100 = <strong>90 %</strong>. Especificidad = 855 / 900 = <strong>95 %</strong>.</li>
+<li>Valor predictivo positivo (VPP) = 90 / 135 = <strong>66,7 %</strong>: uno de cada tres positivos es un falso positivo.</li>
+<li>Valor predictivo negativo (VPN) = 855 / 865 = <strong>98,8 %</strong>.</li>
+</ul>
+<p><strong>Misma prueba, prevalencia del 1 %</strong> (10.000 personas: 100 enfermos y 9.900 sanos): VP = 90, FN = 10, VN = 9.405, FP = 495. VPP = 90 / 585 = <strong>15,4 %</strong>. La sensibilidad y la especificidad no han cambiado, pero ahora <strong>más de ocho de cada diez positivos son falsos</strong>. Es la razón por la que <strong>una prueba positiva en una población de baja prevalencia es a menudo un falso positivo</strong>, y por la que <a href="../../preguntas-frecuentes/un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad/">un positivo en un cribado no significa que tengas la enfermedad</a>. Puedes repetir el cálculo con la <a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">calculadora de sensibilidad, especificidad y valores predictivos</a>.</p>
+<h2 id="como-se-interpretan">Cómo se interpretan</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Fórmula</th>
+<th>Pregunta que responde</th>
+<th>Depende de la prevalencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensibilidad</td>
+<td>VP / (VP + FN)</td>
+<td>Si tengo la enfermedad, ¿la detecta?</td>
+<td>En principio no*</td>
+</tr>
+<tr>
+<td>Especificidad</td>
+<td>VN / (VN + FP)</td>
+<td>Si no la tengo, ¿sale negativa?</td>
+<td>En principio no*</td>
+</tr>
+<tr>
+<td>VPP</td>
+<td>VP / (VP + FP)</td>
+<td>Si he dado positivo, ¿la tengo?</td>
+<td><strong>Sí</strong></td>
+</tr>
+<tr>
+<td>VPN</td>
+<td>VN / (VN + FN)</td>
+<td>Si he dado negativo, ¿estoy libre?</td>
+<td><strong>Sí</strong></td>
+</tr>
+<tr>
+<td>CP+ (cociente de probabilidad positivo)</td>
+<td>Sensibilidad / (1 − especificidad)</td>
+<td>¿Cuánto aumenta un positivo la probabilidad de enfermedad?</td>
+<td>No</td>
+</tr>
+<tr>
+<td>CP−</td>
+<td>(1 − sensibilidad) / especificidad</td>
+<td>¿Cuánto la reduce un negativo?</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>* Pueden variar según el <strong>espectro</strong> de la enfermedad: una prueba detecta mejor los casos graves que los leves, así que su sensibilidad será mayor en un hospital que en atención primaria.</p>
+<p>En el ejemplo: CP+ = 0,90 / 0,05 = <strong>18</strong>; CP− = 0,10 / 0,95 = <strong>0,11</strong>. Un CP+ por encima de 10 o un CP− por debajo de 0,1 cambian mucho la probabilidad de enfermedad. El <strong>índice de Youden</strong> (sensibilidad + especificidad − 1 = 0,85) resume el rendimiento en un solo número.</p>
+<p>Dos reglas mnemotécnicas útiles (en inglés): <strong>SnNout</strong> (con una prueba muy <strong>s</strong>e<strong>n</strong>sible, un <strong>n</strong>egativo descarta, <em>rules out</em>) y <strong>SpPin</strong> (con una muy es<strong>p</strong>ecífica, un <strong>p</strong>ositivo confirma, <em>rules in</em>). Son aproximaciones: el resultado depende también de la probabilidad previa.</p>
+<h2 id="el-punto-de-corte-y-la-curva-roc">El punto de corte y la curva ROC</h2>
+<p>Muchas pruebas dan un valor continuo (glucosa, PSA, un nivel de anticuerpos). Al elegir dónde poner el umbral de «positivo» se gana sensibilidad a costa de especificidad, o al revés:</p>
+<ul>
+<li><strong>Umbral bajo:</strong> detecta casi todos los casos (alta sensibilidad), con más falsos positivos.</li>
+<li><strong>Umbral alto:</strong> pocos falsos positivos (alta especificidad), pero se escapan casos.</li>
+</ul>
+<p>La <strong>curva ROC</strong> representa la sensibilidad frente a (1 − especificidad) para todos los umbrales posibles. El <strong>área bajo la curva</strong> (AUC) va de 0,5 (como tirar una moneda) a 1 (prueba perfecta). Elegir el umbral no es solo una decisión estadística: depende de qué cuesta más, un falso negativo (no detectar un cáncer o una <a href="../../enfermedades/vih-y-sida/">infección por VIH</a>) o un falso positivo (ansiedad, pruebas invasivas, <a href="../sobrediagnostico/">sobrediagnóstico</a>).</p>
+<h2 id="pruebas-en-serie-y-en-paralelo">Pruebas en serie y en paralelo</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estrategia</th>
+<th>Cómo</th>
+<th>Efecto</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>En serie</strong></td>
+<td>Solo se hace la segunda prueba si la primera es positiva; positivo si ambas lo son</td>
+<td>Aumenta la especificidad, baja la sensibilidad</td>
+<td>Cribado de VIH con prueba confirmatoria; <a href="../../prevencion-y-salud-publica/cribado-de-cancer-colorrectal/">cribado colorrectal</a> con test de sangre oculta y colonoscopia</td>
+</tr>
+<tr>
+<td><strong>En paralelo</strong></td>
+<td>Se hacen ambas; positivo si alguna lo es</td>
+<td>Aumenta la sensibilidad, baja la especificidad</td>
+<td>Urgencias, cuando no se puede dejar escapar un caso</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ejemplo</strong> (inventado, suponiendo pruebas independientes): prueba A con sensibilidad 0,90 y especificidad 0,95; prueba B con 0,80 y 0,90.</p>
+<ul>
+<li>En serie: sensibilidad = 0,90 × 0,80 = <strong>0,72</strong>; especificidad = 1 − (0,05 × 0,10) = <strong>0,995</strong>.</li>
+<li>En paralelo: sensibilidad = 1 − (0,10 × 0,20) = <strong>0,98</strong>; especificidad = 0,95 × 0,90 = <strong>0,855</strong>.</li>
+</ul>
+<h2 id="ejemplos-reales">Ejemplos reales</h2>
+<ul>
+<li><strong>Tests rápidos de antígenos de SARS-CoV-2.</strong> La revisión Cochrane de Dinnes y colaboradores (2022) estimó una sensibilidad media en torno al 73 % en personas con síntomas y bastante menor en asintomáticas, con especificidad superior al 99 %. Por eso un negativo en una persona con síntomas en plena ola de <a href="../../enfermedades/covid-19/">COVID-19</a> no descartaba la infección, mientras que un positivo era muy fiable.</li>
+<li><strong>Tuberculosis.</strong> La OMS revisa periódicamente la exactitud de las pruebas moleculares rápidas; su guía consolidada de diagnóstico se actualizó en 2024 y de nuevo en 2025, y recomienda pruebas moleculares rápidas como prueba inicial en lugar de la baciloscopia, por su mayor sensibilidad.</li>
+<li><strong>Cribados poblacionales.</strong> En el <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-mama/">cribado de cáncer de mama</a> y el <a href="../../prevencion-y-salud-publica/cribado-neonatal/">cribado neonatal</a>, la baja prevalencia hace que la mayoría de los positivos iniciales sean falsos y necesiten pruebas de confirmación.</li>
+</ul>
+<p><strong>Cuidado con la interpretación</strong>: un estudio de exactitud diagnóstica puede sobrestimar la sensibilidad si solo confirma con la prueba de referencia a quienes dieron positivo (<strong>sesgo de verificación</strong>) o si compara casos graves con personas muy sanas (<strong>sesgo de espectro</strong>). La guía <a href="../../guias-y-recursos/stard/">STARD</a> indica cómo comunicar estos estudios y la herramienta QUADAS-2, cómo valorar su riesgo de <a href="../sesgos-en-epidemiologia/">sesgo</a>.</p>
+<h2 id="errores-frecuentes-tambien-en-prensa">Errores frecuentes, también en prensa</h2>
+<ul>
+<li>«<strong>La prueba tiene un 99 % de fiabilidad</strong>»: ¿sensibilidad, especificidad o VPP? No es lo mismo.</li>
+<li>Aplicar a la población general una sensibilidad obtenida en pacientes hospitalizados.</li>
+<li>Pensar que repetir la misma prueba corrige un falso positivo: si el error es sistemático (reacción cruzada), se repetirá.</li>
+<li>Olvidar el intervalo de confianza: una sensibilidad del 95 % calculada con 20 enfermos es muy imprecisa (ver <a href="../intervalos-de-confianza-y-valor-p/">intervalos de confianza</a>).</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. De 200 enfermos, 180 dan positivo; de 800 sanos, 40 dan positivo. Calcula la sensibilidad y la especificidad.</strong> Respuesta: sensibilidad 180 / 200 = <strong>90 %</strong>; especificidad 760 / 800 = <strong>95 %</strong>.</p>
+<p><strong>2. ¿Qué medida cambia si la misma prueba se aplica en una población con menor prevalencia?</strong> Respuesta: los <strong>valores predictivos</strong> (baja el VPP y sube el VPN).</p>
+<p><strong>3. Para un cribado en el que no se quiere dejar escapar ningún caso, ¿se prioriza la sensibilidad o la especificidad?</strong> Respuesta: la <strong>sensibilidad</strong>, y los positivos se confirman después con una prueba más específica.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>World Health Organization. WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Ginebra: OMS; 2025.</li>
+<li>World Health Organization. WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Rapid diagnostics for tuberculosis detection. 3.ª ed. Ginebra: OMS; 2024.</li>
+<li>Deeks JJ, Bossuyt PM, Leeflang MM, Takwoingi Y (eds.). <em>Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy</em>. Versión 2.0. Cochrane; 2023.</li>
+<li>Dinnes J, Sharma P, Berhane S, et al. Rapid, point-of-care antigen tests for diagnosis of SARS-CoV-2 infection. <em>Cochrane Database Syst Rev</em>. 2022;7:CD013705.</li>
+<li>Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. <em>BMJ</em>. 2015;351:h5527.</li>
+<li>Whiting PF, Rutjes AWS, Westwood ME, et al. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. <em>Ann Intern Med</em>. 2011;155(8):529-536.</li>
+<li>Yerushalmy J. Statistical problems in assessing methods of medical diagnosis, with special reference to X-ray techniques. <em>Public Health Rep</em>. 1947;62(40):1432-1449.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">Valores predictivos y teorema de Bayes</a></li><li><a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">Criterios de un buen cribado</a></li><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../preguntas-frecuentes/un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad/">¿Un positivo en un cribado significa que tengo la enfermedad?</a></li><li><a href="../../guias-y-recursos/stard/">STARD</a></li><li><a href="../../conceptos-y-metodos/sobrediagnostico/">Sobrediagnóstico</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">Valores predictivos y teorema de Bayes</a></li><li><a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">Criterios de un buen cribado</a></li><li><a href="../../conceptos-y-metodos/sobrediagnostico/">Sobrediagnóstico</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li><a href="../../conceptos-y-metodos/determinantes-de-la-salud/">Determinantes de la salud</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

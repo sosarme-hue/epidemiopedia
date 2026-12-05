@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Valores predictivos y teorema de Bayes · Epidemiopedia</title>
+<meta name="description" content="Por qué un positivo no significa lo mismo en un cribado que en la consulta: valor predictivo positivo y negativo, el papel de la prevalencia, el teorema de Bayes y los cocientes de probabilidad, con ejemplos resueltos paso a paso.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/predictive-values-and-bayes-theorem/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">
+<meta property="og:title" content="Valores predictivos y teorema de Bayes · Epidemiopedia"><meta property="og:description" content="Por qué un positivo no significa lo mismo en un cribado que en la consulta: valor predictivo positivo y negativo, el papel de la prevalencia, el teorema de Bayes y los cocientes de probabilidad, con ejemplos resueltos paso a paso."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-valores-predictivos-y-teore.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/", "name": "Valores predictivos y teorema de Bayes", "description": "Por qué un positivo no significa lo mismo en un cribado que en la consulta: valor predictivo positivo y negativo, el papel de la prevalencia, el teorema de Bayes y los cocientes de probabilidad, con ejemplos resueltos paso a paso.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Valores predictivos y teorema de Bayes", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-valores-predictivos-y-teore.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/predictive-values-and-bayes-theorem/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Valores predictivos y teorema de Bayes</h1><p class="lead">Por qué un positivo no significa lo mismo en un cribado que en la consulta: valor predictivo positivo y negativo, el papel de la prevalencia, el teorema de Bayes y los cocientes de probabilidad, con ejemplos resueltos paso a paso.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-valores-predictivos-y-teore.jpg" alt="Test rápido de antígenos de COVID-19 con resultado positivo" width="1200" height="800" loading="lazy" decoding="async"><figcaption>El valor de un resultado depende tanto de la prueba como de la frecuencia de la enfermedad en quien se la hace. <span class="credit">Imagen: Marián Hubinský · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Positive_COVID-19_rapid_antigen_test.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-son-los-valores-predictivos">Qué son los valores predictivos</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#ejemplo-numerico-resuelto">Ejemplo numérico resuelto</a></li><li><a href="#cocientes-de-probabilidad-bayes-en-forma-de-odds">Cocientes de probabilidad: Bayes en forma de odds</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#un-ejemplo-real-los-test-de-antigenos-de-la-covid-19">Un ejemplo real: los test de antígenos de la COVID-19</a></li><li><a href="#el-experimento-de-harvard-1978">El experimento de Harvard (1978)</a></li><li><a href="#errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> El valor predictivo positivo (VPP) es la probabilidad de tener la enfermedad cuando la prueba sale positiva; el valor predictivo negativo (VPN), la de no tenerla cuando sale negativa. Responden a la pregunta que de verdad se hace el paciente.</li>
+<li><strong>Cómo se calcula:</strong> Con la tabla 2×2 (VPP = VP / todos los positivos) o con el teorema de Bayes, que combina sensibilidad, especificidad y <strong>prevalencia</strong> (probabilidad previa).</li>
+<li><strong>Cómo se interpreta:</strong> La misma prueba tiene un VPP alto donde la enfermedad es frecuente y bajo donde es rara. En un cribado de baja prevalencia, <strong>muchos positivos son falsos positivos</strong>.</li>
+<li><strong>Errores frecuentes:</strong> Confundir la sensibilidad con el VPP, trasladar los valores predictivos de un estudio a otra población y olvidar que un negativo en una persona con alta sospecha no descarta nada.</li>
+</ul></aside>
+<h2 id="que-son-los-valores-predictivos">Qué son los valores predictivos</h2>
+<p>La <a href="../sensibilidad-y-especificidad/">sensibilidad y la especificidad</a> describen la prueba: cuántos enfermos detecta y cuántos sanos clasifica bien. Pero a quien acaba de recibir un resultado le interesa otra cosa: <strong>«dado que he dado positivo, ¿qué probabilidad tengo de estar enfermo?»</strong>. Esa es la pregunta que responden los valores predictivos.</p>
+<ul>
+<li><strong>Valor predictivo positivo (VPP):</strong> proporción de personas con resultado positivo que realmente tienen la enfermedad.</li>
+<li><strong>Valor predictivo negativo (VPN):</strong> proporción de personas con resultado negativo que realmente no la tienen.</li>
+</ul>
+<p>La diferencia es de dirección. La sensibilidad parte de los enfermos y mira el resultado; el VPP parte del resultado y mira si hay enfermedad. Confundir una con otra es el error que los lógicos llaman <strong>falacia de la probabilidad inversa</strong> y que en los tribunales se conoce como «falacia del fiscal».</p>
+<h2 id="formulas">Fórmulas</h2>
+<p>Con la tabla 2×2 clásica:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermos</th>
+<th>Sanos</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prueba positiva</td>
+<td>a (verdaderos positivos, VP)</td>
+<td>b (falsos positivos, FP)</td>
+<td>a + b</td>
+</tr>
+<tr>
+<td>Prueba negativa</td>
+<td>c (falsos negativos, FN)</td>
+<td>d (verdaderos negativos, VN)</td>
+<td>c + d</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>a + c</td>
+<td>b + d</td>
+<td>N</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sensibilidad (Se) = a / (a + c)</li>
+<li>Especificidad (Sp) = d / (b + d)</li>
+<li><strong>VPP = a / (a + b)</strong></li>
+<li><strong>VPN = d / (c + d)</strong></li>
+<li>Prevalencia (P) = (a + c) / N</li>
+</ul>
+<p>Cuando no tenemos la tabla, sino la sensibilidad y la especificidad de un estudio y la prevalencia de nuestra población, usamos el <strong>teorema de Bayes</strong>:</p>
+<ul>
+<li><strong>VPP = (Se × P) / [Se × P + (1 − Sp) × (1 − P)]</strong></li>
+<li><strong>VPN = [Sp × (1 − P)] / [Sp × (1 − P) + (1 − Se) × P]</strong></li>
+</ul>
+<p>La <a href="../incidencia-y-prevalencia/">prevalencia</a> entra en la fórmula como <strong>probabilidad previa</strong> (o «pretest»): lo que sabíamos antes de hacer la prueba. El resultado es la <strong>probabilidad posterior</strong> («posprueba»).</p>
+<h2 id="ejemplo-numerico-resuelto">Ejemplo numérico resuelto</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Una prueba tiene una sensibilidad del 90 % y una especificidad del 95 %. La aplicamos a 10.000 personas en dos escenarios.</p>
+<h3 id="escenario-a-cribado-en-poblacion-general-prevalencia-del-1">Escenario A: cribado en población general (prevalencia del 1 %)</h3>
+<ol>
+<li>Enfermos: 1 % de 10.000 = <strong>100</strong>. Sanos: <strong>9.900</strong>.</li>
+<li>Verdaderos positivos: 90 % de 100 = <strong>90</strong>. Falsos negativos: <strong>10</strong>.</li>
+<li>Verdaderos negativos: 95 % de 9.900 = <strong>9.405</strong>. Falsos positivos: 9.900 − 9.405 = <strong>495</strong>.</li>
+<li>Positivos totales: 90 + 495 = 585. <strong>VPP = 90 / 585 = 15,4 %</strong>.</li>
+<li>Negativos totales: 10 + 9.405 = 9.415. <strong>VPN = 9.405 / 9.415 = 99,9 %</strong>.</li>
+</ol>
+<p>De cada 100 positivos, <strong>solo unos 15 están enfermos</strong>. Los otros 85 son falsos positivos que necesitarán pruebas de confirmación, con su ansiedad y su coste.</p>
+<h3 id="escenario-b-consulta-con-sintomas-prevalencia-del-30">Escenario B: consulta con síntomas (prevalencia del 30 %)</h3>
+<ol>
+<li>Enfermos: <strong>3.000</strong>. Sanos: <strong>7.000</strong>.</li>
+<li>VP = 2.700; FN = 300.</li>
+<li>VN = 6.650; FP = 350.</li>
+<li><strong>VPP = 2.700 / 3.050 = 88,5 %</strong>.</li>
+<li><strong>VPN = 6.650 / 6.950 = 95,7 %</strong>.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Prevalencia 1 %</th>
+<th>Prevalencia 30 %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensibilidad</td>
+<td>90 %</td>
+<td>90 %</td>
+</tr>
+<tr>
+<td>Especificidad</td>
+<td>95 %</td>
+<td>95 %</td>
+</tr>
+<tr>
+<td>VPP</td>
+<td>15,4 %</td>
+<td>88,5 %</td>
+</tr>
+<tr>
+<td>VPN</td>
+<td>99,9 %</td>
+<td>95,7 %</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Misma prueba, mismo laboratorio, conclusiones opuestas.</strong> Al subir la prevalencia, el VPP sube y el VPN baja. Por eso una de las ideas que repite esta web es que <strong>una prueba positiva en una población de baja prevalencia es a menudo un falso positivo</strong>. Puedes repetir el cálculo con tus propios números en la <a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">calculadora de sensibilidad, especificidad y valores predictivos</a>.</p>
+<h2 id="cocientes-de-probabilidad-bayes-en-forma-de-odds">Cocientes de probabilidad: Bayes en forma de odds</h2>
+<p>Los clínicos prefieren a menudo los <strong>cocientes de probabilidad</strong> (razones de verosimilitud, <em>likelihood ratios</em>), porque no dependen de la prevalencia y se encadenan con facilidad:</p>
+<ul>
+<li><strong>CP+ = Se / (1 − Sp)</strong>: cuánto más probable es un positivo en un enfermo que en un sano.</li>
+<li><strong>CP− = (1 − Se) / Sp</strong>: cuánto más probable es un negativo en un enfermo que en un sano.</li>
+</ul>
+<p>El teorema de Bayes se escribe entonces en términos de <em>odds</em>, como en el <a href="../odds-ratio/">odds ratio</a>:</p>
+<ul>
+<li>Odds previa = P / (1 − P)</li>
+<li><strong>Odds posterior = odds previa × CP</strong></li>
+<li>Probabilidad posterior = odds posterior / (1 + odds posterior)</li>
+</ul>
+<p><strong>Ejemplo (continuación).</strong> CP+ = 0,90 / 0,05 = <strong>18</strong>. CP− = 0,10 / 0,95 = <strong>0,105</strong>. Con prevalencia del 1 %: odds previa = 0,01 / 0,99 = 0,0101; odds posterior = 0,0101 × 18 = 0,182; probabilidad = 0,182 / 1,182 = <strong>15,4 %</strong>, el mismo VPP que antes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Cociente de probabilidad</th>
+<th>Efecto sobre la sospecha</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP+ &gt; 10</td>
+<td>Cambio grande: suele confirmar si la probabilidad previa no era muy baja</td>
+</tr>
+<tr>
+<td>CP+ 5-10</td>
+<td>Cambio moderado</td>
+</tr>
+<tr>
+<td>CP+ 2-5</td>
+<td>Cambio pequeño</td>
+</tr>
+<tr>
+<td>CP 0,5-2</td>
+<td>Prácticamente no cambia nada</td>
+</tr>
+<tr>
+<td>CP− 0,1-0,2</td>
+<td>Descenso moderado</td>
+</tr>
+<tr>
+<td>CP− &lt; 0,1</td>
+<td>Descenso grande: suele descartar si la probabilidad previa no era alta</td>
+</tr>
+</tbody>
+</table></div>
+<p>El nomograma de Fagan (1975) permite hacer este cálculo con una regla sobre el papel.</p>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<ul>
+<li><strong>El VPP depende de la prevalencia, de la especificidad y, en menor medida, de la sensibilidad.</strong> En enfermedades raras, incluso especificidades del 99 % generan más falsos positivos que verdaderos.</li>
+<li><strong>El VPN es casi siempre alto cuando la enfermedad es rara</strong>, aunque la prueba no sea muy sensible: casi todo el mundo está sano antes de hacerla.</li>
+<li><strong>Pruebas en serie.</strong> Si a los positivos se les hace una segunda prueba independiente, la probabilidad posterior de la primera pasa a ser la probabilidad previa de la segunda. Es la lógica de los algoritmos de confirmación del <a href="../../enfermedades/vih-y-sida/">VIH</a> o del <a href="../../prevencion-y-salud-publica/cribado-neonatal/">cribado neonatal</a>: una prueba muy sensible para cribar y otra muy específica para confirmar.</li>
+<li><strong>La prevalencia no es solo la de la población</strong>: es la probabilidad previa de <em>esa</em> persona, que depende de sus síntomas, su edad o su exposición. Un contacto estrecho de un caso no tiene la misma probabilidad previa que alguien elegido al azar.</li>
+</ul>
+<h2 id="un-ejemplo-real-los-test-de-antigenos-de-la-covid-19">Un ejemplo real: los test de antígenos de la COVID-19</h2>
+<p>La revisión Cochrane actualizada en 2025 sobre test rápidos de antígenos de SARS-CoV-2 en personas <strong>asintomáticas</strong> estimó una sensibilidad media del <strong>55,0 %</strong> y una especificidad del <strong>99,5 %</strong>. Apliquemos Bayes (<strong>ejemplo</strong> de cálculo con esas cifras):</p>
+<ul>
+<li>Con una prevalencia del 0,5 % (100.000 personas): 500 infectadas → 275 positivos verdaderos; 99.500 sanas → unos 498 falsos positivos. <strong>VPP ≈ 36 %</strong>.</li>
+<li>Con una prevalencia del 5 % en pleno pico: 5.000 infectadas → 2.750 verdaderos positivos; 95.000 sanas → 475 falsos positivos. <strong>VPP ≈ 85 %</strong>.</li>
+</ul>
+<p>Una especificidad del 99,5 % parece excelente, pero cuando casi nadie tiene la infección, ese 0,5 % de error pesa más que los verdaderos casos. Lo mismo ocurre con la mamografía en el <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-mama/">cribado de cáncer de mama</a>: la mayoría de las mujeres que son rellamadas tras una mamografía no tienen cáncer.</p>
+<h2 id="el-experimento-de-harvard-1978">El experimento de Harvard (1978)</h2>
+<p>Casscells, Schoenberger y Graboys preguntaron a 60 estudiantes y médicos de hospitales de Harvard: «Si una prueba para una enfermedad con prevalencia de 1/1.000 tiene una tasa de falsos positivos del 5 %, ¿qué probabilidad tiene de estar enfermo alguien con resultado positivo?». La respuesta más frecuente, casi la mitad, fue <strong>95 %</strong>. La correcta, suponiendo sensibilidad perfecta, es <strong>en torno al 2 %</strong> (1 verdadero positivo frente a unos 50 falsos positivos), y solo 11 participantes la dieron. Décadas después, Gerd Gigerenzer y su equipo mostraron que el error se reduce mucho si los datos se presentan como <strong>frecuencias naturales</strong> («de cada 1.000 personas…») en lugar de porcentajes condicionados: es la forma recomendada en <a href="../../vigilancia-y-control/comunicacion-de-riesgos/">comunicación de riesgos</a>.</p>
+<h2 id="errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</h2>
+<p><strong>Cuidado con la interpretación</strong> cuando leas titulares del tipo «una prueba con un 99 % de precisión»: sin la prevalencia de la población donde se va a usar, ese número no dice cuántos positivos serán falsos.</p>
+<ul>
+<li><strong>Confundir sensibilidad con VPP.</strong> «La prueba detecta el 90 % de los casos» no significa «el 90 % de los positivos están enfermos».</li>
+<li><strong>Trasladar valores predictivos</strong> de un estudio hecho en hospital (alta prevalencia) a un cribado poblacional (baja prevalencia). Por eso la guía <a href="../../guias-y-recursos/stard/">STARD</a> pide describir con detalle a los participantes.</li>
+<li><strong>Dar por descartada la enfermedad tras un negativo</strong> en una persona con síntomas típicos: con probabilidad previa alta, el VPN puede ser mediocre.</li>
+<li><strong>Olvidar el espectro de la enfermedad.</strong> La sensibilidad suele ser mayor en casos avanzados que en los leves que busca un cribado (<a href="../sesgos-en-epidemiologia/">sesgo de espectro</a>).</li>
+<li><strong>Multiplicar pruebas sin pensar.</strong> Cada prueba adicional en una persona sana añade oportunidades de falso positivo y de <a href="../sobrediagnostico/">sobrediagnóstico</a>.</li>
+</ul>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<ul>
+<li>Con la <strong>sensibilidad y especificidad</strong>: son las «propiedades intrínsecas» que, junto con la prevalencia, determinan los valores predictivos.</li>
+<li>Con los <strong>criterios de un buen cribado</strong>: un programa solo es aceptable si el VPP es razonable y existe una confirmación diagnóstica segura (<a href="../criterios-de-un-buen-cribado/">criterios de un buen cribado</a>).</li>
+<li>Con la <strong>inferencia bayesiana</strong> en general: la misma lógica (probabilidad previa × verosimilitud) sirve para interpretar un <a href="../intervalos-de-confianza-y-valor-p/">valor p</a> o un estudio aislado con resultado sorprendente.</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. Una prueba con Se 80 % y Sp 90 % se aplica a una población con prevalencia del 10 %. ¿Cuál es el VPP?</strong>
+Por 1.000 personas: 100 enfermos → 80 VP; 900 sanos → 90 FP. VPP = 80 / 170 = <strong>47 %</strong>.</p>
+<p><strong>2. Si la prevalencia disminuye, ¿qué ocurre con la sensibilidad, la especificidad, el VPP y el VPN?</strong>
+Sensibilidad y especificidad no cambian (en teoría); <strong>el VPP disminuye y el VPN aumenta</strong>.</p>
+<p><strong>3. Una prueba tiene CP+ = 10. La probabilidad previa es del 20 %. ¿Cuál es la probabilidad posterior?</strong>
+Odds previa = 0,25; odds posterior = 2,5; probabilidad = 2,5 / 3,5 = <strong>71 %</strong>.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Rapid, point-of-care antigen tests for diagnosis of SARS-CoV-2 infection. <em>Cochrane Database Syst Rev</em>. 2025; CD013705.pub4. <a href="https://pubmed.ncbi.nlm.nih.gov/41312797/" rel="noopener">Ficha en PubMed</a>.</li>
+<li>Casscells W, Schoenberger A, Graboys TB. Interpretation by physicians of clinical laboratory results. <em>N Engl J Med</em>. 1978;299(18):999-1001.</li>
+<li>Gigerenzer G, Gaissmaier W, Kurz-Milcke E, Schwartz LM, Woloshin S. Helping doctors and patients make sense of health statistics. <em>Psychol Sci Public Interest</em>. 2007;8(2):53-96.</li>
+<li>Fagan TJ. Nomogram for Bayes's theorem. <em>N Engl J Med</em>. 1975;293(5):257.</li>
+<li>US Preventive Services Task Force. Screening for breast cancer: US Preventive Services Task Force recommendation statement. <em>JAMA</em>. 2024;331(22):1918-1930.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6.ª ed. Oxford University Press; 2014.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">Sensibilidad y especificidad</a></li><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">Criterios de un buen cribado</a></li><li><a href="../../conceptos-y-metodos/sobrediagnostico/">Sobrediagnóstico</a></li><li><a href="../../preguntas-frecuentes/un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad/">¿Un positivo en un cribado significa que tengo la enfermedad?</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">Sensibilidad y especificidad</a></li><li><a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">Criterios de un buen cribado</a></li><li><a href="../../conceptos-y-metodos/sobrediagnostico/">Sobrediagnóstico</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li><a href="../../conceptos-y-metodos/determinantes-de-la-salud/">Determinantes de la salud</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

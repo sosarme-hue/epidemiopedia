@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riesgo relativo · Epidemiopedia</title>
+<meta name="description" content="Cuántas veces más (o menos) frecuente es una enfermedad en los expuestos que en los no expuestos. Fórmula con la tabla 2×2, ejemplo resuelto con su intervalo de confianza, cómo se interpreta y por qué un riesgo relativo sin el riesgo absoluto no informa.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/relative-risk/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/">
+<meta property="og:title" content="Riesgo relativo · Epidemiopedia"><meta property="og:description" content="Cuántas veces más (o menos) frecuente es una enfermedad en los expuestos que en los no expuestos. Fórmula con la tabla 2×2, ejemplo resuelto con su intervalo de confianza, cómo se interpreta y por qué un riesgo relativo sin el riesgo absoluto no informa."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-riesgo-relativo.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/", "name": "Riesgo relativo", "description": "Cuántas veces más (o menos) frecuente es una enfermedad en los expuestos que en los no expuestos. Fórmula con la tabla 2×2, ejemplo resuelto con su intervalo de confianza, cómo se interpreta y por qué un riesgo relativo sin el riesgo absoluto no informa.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Riesgo relativo", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-riesgo-relativo.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/relative-risk/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Riesgo relativo</h1><p class="lead">Cuántas veces más (o menos) frecuente es una enfermedad en los expuestos que en los no expuestos. Fórmula con la tabla 2×2, ejemplo resuelto con su intervalo de confianza, cómo se interpreta y por qué un riesgo relativo sin el riesgo absoluto no informa.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-riesgo-relativo.jpg" alt="Gráfico del consumo de tabaco y la mortalidad por cáncer de pulmón en EE. UU." width="1200" height="838" loading="lazy" decoding="async"><figcaption>El riesgo relativo compara la incidencia de la enfermedad en dos grupos. <span class="credit">Imagen: Our World in Data · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Smoking-and-lung-cancer-mortality-US-only_3048.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-el-riesgo-relativo">Qué es el riesgo relativo</a></li><li><a href="#como-se-calcula">Cómo se calcula</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#ejemplos-reales">Ejemplos reales</a></li><li><a href="#errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> La fuerza de la asociación entre una exposición (fumar, una vacuna, un fármaco) y un desenlace: cuántas veces es mayor (o menor) el riesgo de enfermar en los expuestos que en los no expuestos.</li>
+<li><strong>Cómo se calcula:</strong> RR = incidencia en expuestos / incidencia en no expuestos = [a/(a+b)] / [c/(c+d)], a partir de una tabla 2×2 de un estudio de cohortes o un ensayo clínico.</li>
+<li><strong>Cómo se interpreta:</strong> RR = 1, no hay asociación; RR &gt; 1, la exposición se asocia a más riesgo; RR &lt; 1, a menos riesgo (efecto protector). Siempre con su intervalo de confianza.</li>
+<li><strong>Errores frecuentes:</strong> Darlo sin el riesgo absoluto, decir «un 300 % más» cuando el RR es 3 (es un 200 % más), calcularlo en un estudio de casos y controles o tomarlo como prueba de causalidad.</li>
+</ul></aside>
+<h2 id="que-es-el-riesgo-relativo">Qué es el riesgo relativo</h2>
+<p>El <strong>riesgo relativo (RR)</strong>, también llamado <strong>razón de riesgos</strong> o <em>risk ratio</em>, es el cociente entre la <strong>incidencia acumulada</strong> (el riesgo) de un desenlace en el grupo expuesto y la del grupo no expuesto, durante el mismo periodo de seguimiento. Responde a la pregunta: <strong>¿cuántas veces más probable es enfermar si se está expuesto?</strong></p>
+<p>Es la medida natural de asociación de los <a href="../estudios-de-cohortes/">estudios de cohortes</a> y de los <a href="../ensayos-clinicos-aleatorizados/">ensayos clínicos aleatorizados</a>, en los que se parte de personas sanas, se conoce quién está expuesto y se cuentan los casos nuevos (la <a href="../incidencia-y-prevalencia/">incidencia</a>). Cuando se divide entre dos <strong>tasas</strong> de incidencia (casos por persona-tiempo) se habla, en sentido estricto, de <strong>razón de tasas</strong>; en la práctica, ambas se llaman a menudo riesgo relativo.</p>
+<h2 id="como-se-calcula">Cómo se calcula</h2>
+<h3 id="la-tabla-2-2">La tabla 2×2</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermos</th>
+<th>Sanos</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Expuestos</strong></td>
+<td>a</td>
+<td>b</td>
+<td>a + b</td>
+</tr>
+<tr>
+<td><strong>No expuestos</strong></td>
+<td>c</td>
+<td>d</td>
+<td>c + d</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Riesgo en expuestos (Ie) = a / (a + b)</li>
+<li>Riesgo en no expuestos (Io) = c / (c + d)</li>
+<li><strong>RR = Ie / Io = [a/(a+b)] / [c/(c+d)]</strong></li>
+<li><strong>Diferencia de riesgos (riesgo atribuible)</strong> = Ie − Io</li>
+<li><strong>Número necesario para dañar (o tratar)</strong> = 1 / |Ie − Io|</li>
+</ul>
+<h3 id="ejemplo-numerico-ejemplo-inventado">Ejemplo numérico (ejemplo inventado)</h3>
+<p>Una cohorte sigue durante 10 años a <strong>1.000 trabajadores expuestos</strong> a un disolvente y a <strong>2.000 no expuestos</strong>. Desarrollan la enfermedad 30 expuestos y 20 no expuestos.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermos</th>
+<th>Sanos</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Expuestos</strong></td>
+<td>30</td>
+<td>970</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td><strong>No expuestos</strong></td>
+<td>20</td>
+<td>1.980</td>
+<td>2.000</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>Riesgo en expuestos</strong> = 30 / 1.000 = 0,03 (<strong>3 %</strong>).</li>
+<li><strong>Riesgo en no expuestos</strong> = 20 / 2.000 = 0,01 (<strong>1 %</strong>).</li>
+<li><strong>RR</strong> = 0,03 / 0,01 = <strong>3</strong>. Los expuestos tienen <strong>tres veces más riesgo</strong>.</li>
+<li><strong>Diferencia de riesgos</strong> = 0,03 − 0,01 = 0,02: <strong>20 casos más por cada 1.000 expuestos</strong> en 10 años (ver <a href="../riesgo-atribuible-y-fraccion-atribuible/">riesgo atribuible</a>).</li>
+<li><strong>Número necesario para dañar</strong> = 1 / 0,02 = <strong>50</strong>: por cada 50 personas expuestas durante 10 años, aparece un caso adicional.</li>
+</ol>
+<h3 id="intervalo-de-confianza-del-95">Intervalo de confianza del 95 %</h3>
+<p>Se calcula en escala logarítmica:</p>
+<ul>
+<li>EE[ln(RR)] = raíz cuadrada de [1/a − 1/(a+b) + 1/c − 1/(c+d)]</li>
+<li>IC 95 % = exp[ln(RR) ± 1,96 × EE]</li>
+</ul>
+<p>Con los datos del ejemplo: 1/30 − 1/1.000 + 1/20 − 1/2.000 = 0,0333 − 0,0010 + 0,0500 − 0,0005 = 0,0818. La raíz cuadrada es 0,286 y 1,96 × 0,286 = 0,561. Como ln(3) = 1,099, el intervalo va de exp(0,538) = <strong>1,71</strong> a exp(1,659) = <strong>5,26</strong>.</p>
+<p><strong>RR = 3 (IC 95 %: 1,71-5,26)</strong>. Como el intervalo no incluye el 1, la asociación es estadísticamente significativa al nivel del 5 %. Más detalle en <a href="../intervalos-de-confianza-y-valor-p/">intervalos de confianza y valor p</a>; puedes hacer estos cálculos con la <a href="../../calculadoras/calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>.</p>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Valor del RR</th>
+<th>Interpretación</th>
+<th>Ejemplo de lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR = 1</td>
+<td>No hay asociación</td>
+<td>El riesgo es igual en ambos grupos</td>
+</tr>
+<tr>
+<td>RR &gt; 1</td>
+<td>Asociación positiva (factor de riesgo)</td>
+<td>RR = 1,5: un 50 % más de riesgo</td>
+</tr>
+<tr>
+<td>RR = 2</td>
+<td>El riesgo se duplica</td>
+<td>Un 100 % más de riesgo</td>
+</tr>
+<tr>
+<td>RR &lt; 1</td>
+<td>Asociación negativa (factor protector)</td>
+<td>RR = 0,7: un 30 % menos de riesgo</td>
+</tr>
+<tr>
+<td>IC 95 % que incluye el 1</td>
+<td>Compatible con ausencia de efecto</td>
+<td>No se puede descartar el azar</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cuando el RR es menor que 1, <strong>1 − RR</strong> es la <strong>reducción relativa del riesgo</strong>. En vacunas, esa misma fórmula da la <a href="../../vacunas/eficacia-y-efectividad-vacunal/">eficacia vacunal</a>: si el riesgo en vacunados es 0,1 % y en no vacunados 1 %, RR = 0,1 y la eficacia es 1 − 0,1 = <strong>90 %</strong>.</p>
+<h3 id="riesgo-relativo-y-riesgo-absoluto">Riesgo relativo y riesgo absoluto</h3>
+<p class="disclaim alarm"><strong>Importante</strong>: un riesgo relativo, por sí solo, no dice cuánto cambia la probabilidad real de enfermar. Un RR de 2 puede significar pasar de 1 a 2 casos por millón (irrelevante para una persona) o del 10 % al 20 % (enorme). Para decidir hay que conocer también el <strong>riesgo absoluto</strong> y la diferencia de riesgos, o el <a href="../numero-necesario-a-tratar/">número necesario a tratar</a>.</p>
+<h2 id="ejemplos-reales">Ejemplos reales</h2>
+<h3 id="tabaco-y-cancer-de-pulmon">Tabaco y cáncer de pulmón</h3>
+<p>El estudio de los médicos británicos, iniciado en 1951 por <a href="../../personajes/richard-doll-y-austin-bradford-hill/">Richard Doll y Austin Bradford Hill</a>, siguió durante 50 años a unos 34.000 médicos varones. Mostró que la mortalidad por cáncer de pulmón crecía con el número de cigarrillos y era muchas veces mayor en fumadores que en no fumadores, y que los fumadores habituales morían, de media, unos <strong>10 años antes</strong> (Doll y cols., <em>BMJ</em>, 2004). Un RR tan alto, con gradiente dosis-respuesta, es uno de los argumentos de los <a href="../causalidad-y-criterios-de-bradford-hill/">criterios de Bradford Hill</a> para pensar en causalidad. Ver también <a href="../../enfermedades/tabaquismo/">tabaquismo</a> y cáncer.</p>
+<h3 id="terapia-hormonal-y-cancer-de-mama-el-riesgo-relativo-en-la-prensa">Terapia hormonal y cáncer de mama: el riesgo relativo en la prensa</h3>
+<p>En 2002, el ensayo Women's Health Initiative publicó que la terapia con estrógenos y progestágeno aumentaba un <strong>26 %</strong> el riesgo de cáncer de mama invasivo (hazard ratio 1,26, una medida emparentada con el RR). En términos absolutos, eran <strong>38 casos frente a 30 por cada 10.000 mujeres y año</strong>: 8 casos más por cada 10.000 mujeres tratadas durante un año. Ambos datos son ciertos, pero los titulares con el 26 % y los titulares con «8 de cada 10.000» transmiten impresiones muy distintas. Por eso la <a href="../../vigilancia-y-control/comunicacion-de-riesgos/">comunicación de riesgos</a> recomienda dar siempre las dos cifras.</p>
+<h3 id="carne-procesada">Carne procesada</h3>
+<p>En 2015, la Agencia Internacional de Investigación sobre el Cáncer (IARC) estimó que cada 50 g diarios de carne procesada aumentan un <strong>18 %</strong> el riesgo de cáncer colorrectal (RR 1,18). Cálculo ilustrativo: si el riesgo de base a lo largo de la vida fuera del 5 %, pasaría a algo menos del 6 % (5 × 1,18 = 5,9 %). El mensaje relativo es correcto, pero el absoluto es el que permite valorar la decisión individual.</p>
+<h2 id="errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</h2>
+<ol>
+<li><strong>Dar el RR sin el riesgo basal.</strong> Es el error más común en notas de prensa y anuncios. Pregunta siempre: «¿un 50 % más, sobre qué?». Ver <a href="../../preguntas-frecuentes/que-significa-que-un-riesgo-se-duplique/">¿qué significa que un riesgo se duplique?</a>.</li>
+<li><strong>Confundir el RR con el porcentaje de aumento.</strong> RR = 3 significa un <strong>200 % más</strong> de riesgo (tres veces el riesgo), no un 300 % más.</li>
+<li><strong>Calcularlo en un estudio de casos y controles.</strong> En ese diseño el investigador fija cuántos enfermos y sanos incluye, así que la incidencia no se puede calcular: la medida correcta es la <a href="../odds-ratio/">odds ratio</a>, que se aproxima al RR solo si la enfermedad es poco frecuente.</li>
+<li><strong>Tomarlo como prueba de causalidad.</strong> Una asociación fuerte puede deberse a <a href="../confusion-y-modificacion-del-efecto/">confusión</a> o a <a href="../sesgos-en-epidemiologia/">sesgos</a>. <a href="../correlacion-no-es-causalidad/">Correlación no es causalidad</a>.</li>
+<li><strong>Confundirlo con el hazard ratio.</strong> El <a href="../hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a> compara la velocidad instantánea a la que ocurren los eventos; se parece al RR cuando el desenlace es raro, pero no es lo mismo.</li>
+<li><strong>Comparar RR de estudios con seguimientos distintos.</strong> Un riesgo a 1 año y otro a 10 años no son comparables.</li>
+</ol>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. En un ensayo, la mortalidad es del 4 % con placebo y del 3 % con el fármaco. Calcula el RR, la reducción relativa del riesgo, la reducción absoluta y el NNT.</strong>
+RR = 3/4 = <strong>0,75</strong>; reducción relativa = 1 − 0,75 = <strong>25 %</strong>; reducción absoluta = 4 % − 3 % = <strong>1 punto porcentual</strong>; NNT = 1 / 0,01 = <strong>100</strong>.</p>
+<p><strong>2. ¿Por qué no se puede calcular un riesgo relativo en un estudio de casos y controles?</strong>
+Porque el número de casos y de controles lo decide el investigador y no refleja la incidencia en la población; se calcula la odds ratio.</p>
+<p><strong>3. Un estudio de cohortes da RR = 1,4 (IC 95 %: 0,9-2,2). ¿Qué concluyes?</strong>
+Que el resultado es compatible tanto con un aumento del riesgo como con la ausencia de efecto (el intervalo incluye el 1); no es estadísticamente significativo y hacen falta más datos.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag Y. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (con versiones revisadas en línea).</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Rothman KJ, Greenland S, Lash TL, et al. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+<li>Doll R, Peto R, Boreham J, Sutherland I. Mortality in relation to smoking: 50 years' observations on male British doctors. <em>BMJ</em>. 2004;328:1519.</li>
+<li>Writing Group for the Women's Health Initiative Investigators. Risks and benefits of estrogen plus progestin in healthy postmenopausal women. <em>JAMA</em>. 2002;288:321-333.</li>
+<li>Bouvard V, Loomis D, Guyton KZ, et al. Carcinogenicity of consumption of red and processed meat. <em>Lancet Oncol</em>. 2015;16:1599-1600.</li>
+<li>Centers for Disease Control and Prevention. <em>Principles of Epidemiology in Public Health Practice</em>. 3.ª ed. Atlanta: CDC; 2012. Lección 3: medidas de riesgo.</li>
+</ol>
+<p><em>Fuentes revisadas y actualizadas en diciembre de 2026.</em></p><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li><li><a href="../../conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">Riesgo atribuible y fracción atribuible</a></li><li><a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">Número necesario a tratar (NNT)</a></li><li><a href="../../conceptos-y-metodos/estudios-de-cohortes/">Estudios de cohortes</a></li><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../enfermedades/tabaquismo/">Tabaquismo</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li><li><a href="../../conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">Hazard ratio y análisis de supervivencia</a></li><li><a href="../../conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">Riesgo atribuible y fracción atribuible</a></li><li><a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">Número necesario a tratar (NNT)</a></li><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

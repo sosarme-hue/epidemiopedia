@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Number needed to treat (NNT) · Epidemiopedia</title>
+<meta name="description" content="How many people must be treated, vaccinated or screened to prevent one event. How the NNT is calculated from the absolute risk reduction, why it depends on baseline risk and time frame, the NNH for harms and the usual mistakes when reading a trial.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/number-needed-to-treat/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/numero-necesario-a-tratar/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/number-needed-to-treat/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/numero-necesario-a-tratar/">
+<meta property="og:title" content="Number needed to treat (NNT) · Epidemiopedia"><meta property="og:description" content="How many people must be treated, vaccinated or screened to prevent one event. How the NNT is calculated from the absolute risk reduction, why it depends on baseline risk and time frame, the NNH for harms and the usual mistakes when reading a trial."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/number-needed-to-treat/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-numero-necesario-a-tratar.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/number-needed-to-treat/#page", "url": "https://epidemiopedia.com/en/methods/number-needed-to-treat/", "name": "Number needed to treat (NNT)", "description": "How many people must be treated, vaccinated or screened to prevent one event. How the NNT is calculated from the absolute risk reduction, why it depends on baseline risk and time frame, the NNH for harms and the usual mistakes when reading a trial.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Number needed to treat (NNT)", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-numero-necesario-a-tratar.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/numero-necesario-a-tratar/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Number needed to treat (NNT)</h1><p class="lead">How many people must be treated, vaccinated or screened to prevent one event. How the NNT is calculated from the absolute risk reduction, why it depends on baseline risk and time frame, the NNH for harms and the usual mistakes when reading a trial.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-numero-necesario-a-tratar.jpg" alt="Spilled bottle of pills" width="1200" height="1096" loading="lazy" decoding="async"><figcaption>The NNT turns the benefit of an intervention into people: how many must be treated for one to benefit. <span class="credit">Image: User:Mpelletier1 · <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Pill_Bottle_SpilledNo.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is">What it is</a></li><li><a href="#how-it-is-calculated">How it is calculated</a></li><li><a href="#worked-example-step-by-step">Worked example, step by step</a></li><li><a href="#how-it-is-interpreted">How it is interpreted</a></li><li><a href="#confidence-interval-of-the-nnt">Confidence interval of the NNT</a></li><li><a href="#common-mistakes-including-in-the-media">Common mistakes (including in the media)</a></li><li><a href="#a-historical-example-isis-2">A historical example: ISIS-2</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> How many people need to be treated (or vaccinated, or screened) for a given period to prevent <strong>one</strong> more adverse event than without the intervention.</li>
+<li><strong>How it is calculated:</strong> NNT = 1 / absolute risk reduction (ARR), where ARR = risk in the control group − risk in the treated group. It is always rounded up.</li>
+<li><strong>How it is interpreted:</strong> The lower, the more effective. An NNT of 40 over 5 years means that for every 40 people treated for 5 years, one avoids the event; the other 39 gain nothing for that outcome (either they would not have had it, or they have it anyway).</li>
+<li><strong>Common mistakes:</strong> Giving it without a time frame or outcome, forgetting that it depends on baseline risk, ignoring the number needed to harm (NNH) and calculating it from non-significant differences without its confidence interval.</li>
+</ul></aside>
+<h2 id="what-it-is">What it is</h2>
+<p>The <strong>number needed to treat</strong> (NNT) was proposed by Andreas Laupacis, David Sackett and Robin Roberts in the <em>New England Journal of Medicine</em> in 1988. They wanted a way to express the result of a <a href="../../methods/randomised-controlled-trials/">randomised controlled trial</a> that doctors and patients could understand and that, unlike the <a href="../../methods/relative-risk/">relative risk</a>, reflected the <strong>absolute benefit</strong>.</p>
+<p>It is the inverse of the risk difference, the same measure that in exposure studies is called <a href="../../methods/attributable-risk-and-attributable-fraction/">attributable risk</a>. It fits one of the central ideas of this site: <strong>a relative risk without the absolute risk tells you nothing</strong>.</p>
+<p>Variants you will see:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Abbreviation</th>
+<th>Name</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NNT</strong> or NNTB</td>
+<td>Number needed to treat to benefit</td>
+<td>Treatments and prevention</td>
+</tr>
+<tr>
+<td><strong>NNH</strong> or NNTH</td>
+<td>Number needed to harm</td>
+<td>Adverse effects (bleeding, reactions)</td>
+</tr>
+<tr>
+<td><strong>NNV</strong></td>
+<td>Number needed to vaccinate</td>
+<td>Vaccines (see <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine efficacy and effectiveness</a>)</td>
+</tr>
+<tr>
+<td><strong>NNS</strong></td>
+<td>Number needed to screen</td>
+<td>Screening programmes</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-it-is-calculated">How it is calculated</h2>
+<ul>
+<li>Control event rate: <strong>CER = events in controls / total controls</strong></li>
+<li>Experimental event rate: <strong>EER = events in treated / total treated</strong></li>
+<li><strong>Absolute risk reduction: ARR = CER − EER</strong></li>
+<li><strong>Relative risk reduction: RRR = (CER − EER) / CER = 1 − RR</strong></li>
+<li><strong>NNT = 1 / ARR</strong> (with ARR as a proportion; if it is in %, NNT = 100 / ARR%)</li>
+<li>If the treatment increases a harm: <strong>absolute risk increase (ARI) = EER − CER</strong> and <strong>NNH = 1 / ARI</strong></li>
+<li>If you only know the RR and the baseline risk: <strong>NNT = 1 / [CER × (1 − RR)]</strong></li>
+</ul>
+<p>The NNT is rounded <strong>up</strong> (12.3 → 13), so as not to overstate the benefit.</p>
+<h2 id="worked-example-step-by-step">Worked example, step by step</h2>
+<p><strong>Example (invented data).</strong> A trial compares a preventive drug with placebo for 5 years in 4,000 people at high cardiovascular risk.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Myocardial infarctions</th>
+<th>Total</th>
+<th>5-year risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Placebo</td>
+<td>200</td>
+<td>2,000</td>
+<td>10.0%</td>
+</tr>
+<tr>
+<td>Drug</td>
+<td>150</td>
+<td>2,000</td>
+<td>7.5%</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>RR</strong> = 7.5 / 10 = <strong>0.75</strong>.</li>
+<li><strong>RRR</strong> = 1 − 0.75 = <strong>25%</strong> (the headline: "cuts heart attacks by 25%").</li>
+<li><strong>ARR</strong> = 10.0 − 7.5 = <strong>2.5 percentage points</strong> (0.025).</li>
+<li><strong>NNT</strong> = 1 / 0.025 = <strong>40</strong>. Forty people must be treated for 5 years to prevent one heart attack.</li>
+<li><strong>Harms:</strong> the drug causes a serious adverse effect in 0.5% versus 0.1% with placebo. ARI = 0.4% → <strong>NNH</strong> = 1 / 0.004 = <strong>250</strong>.</li>
+</ol>
+<p>Reading: for every 250 people treated for 5 years, about 6 heart attacks are prevented (250 / 40) and one serious adverse effect occurs. You can reproduce this with the <a href="../../calculators/nnt-calculator/">NNT calculator</a>.</p>
+<h3 id="the-same-drug-in-low-risk-people">The same drug in low-risk people</h3>
+<p><strong>Example (invented data).</strong> If the same drug (RRR 25%) is given to people with a 5-year baseline risk of 2%, the treated risk is 1.5%, the ARR is 0.5% and the <strong>NNT rises to 200</strong>. The NNH, which does not depend on cardiovascular risk, stays at 250: <strong>now harms come close to benefits</strong>. This is why guidelines for preventing <a href="../../diseases/cardiovascular-disease/">cardiovascular disease</a> recommend treating according to absolute risk rather than a single factor.</p>
+<h2 id="how-it-is-interpreted">How it is interpreted</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>NNT (rough guide)</th>
+<th>Usual reading</th>
+<th>Nuances</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2-5</td>
+<td>Very large effect</td>
+<td>Typical of treatments for infections or short-term symptom relief</td>
+</tr>
+<tr>
+<td>10-50</td>
+<td>Important effect</td>
+<td>Common for treatments of established disease (secondary prevention)</td>
+</tr>
+<tr>
+<td>50-200</td>
+<td>Moderate effect</td>
+<td>Usual in primary prevention; may be worthwhile if the event is serious and the treatment safe and cheap</td>
+</tr>
+<tr>
+<td>Over 500</td>
+<td>Small effect per person</td>
+<td>In vaccines and screening it may still be very valuable at population level</td>
+</tr>
+</tbody>
+</table></div>
+<p>There is no universal "good" NNT: it depends on the <strong>severity of the outcome</strong> (preventing a death is not preventing a headache), the <strong>time frame</strong>, the <strong>harms</strong> (NNH), the <strong>cost</strong> and the person's <strong>preferences</strong>. A high NNV is to be expected for vaccines against uncommon diseases, and yet at population level they prevent thousands of cases: this is <a href="../../prevention/roses-prevention-paradox/">Rose's prevention paradox</a>.</p>
+<p class="disclaim alarm"><strong>Important</strong></p>
+<p>One NNT can only be compared with another if both refer to the <strong>same outcome, the same time frame and populations with similar baseline risk</strong>. "NNT = 40" without "to prevent one heart attack over 5 years in people with a 10% risk" means nothing.</p>
+<h2 id="confidence-interval-of-the-nnt">Confidence interval of the NNT</h2>
+<p>The NNT is an estimate with uncertainty. Its <a href="../../methods/confidence-intervals-and-p-values/">confidence interval</a> is obtained by inverting the limits of the ARR interval (Altman, <em>BMJ</em>, 1998).</p>
+<p><strong>Example (invented data).</strong> ARR = 2.5% (95% CI 0.7% to 4.3%). NNT = 40 (95% CI: 1/0.043 = 23.3 → <strong>24</strong> to 1/0.007 = 142.9 → <strong>143</strong>).</p>
+<p>If the ARR interval <strong>crosses zero</strong> (for example −0.5% to 5.5%), the NNT interval runs from an NNT for benefit of 19 to <strong>infinity</strong> and back from an NNH of 200: it is written "NNTB 19 to ∞ to NNTH 200". It means the data are compatible with benefit, with no effect and with harm.</p>
+<h2 id="common-mistakes-including-in-the-media">Common mistakes (including in the media)</h2>
+<ol>
+<li><strong>Giving only the relative reduction.</strong> "Halves the risk" may mean going from 2 to 1 per 10,000 (NNT 10,000). Gigerenzer and colleagues (2007) showed that relative formats lead people, including professionals, to overestimate benefit. See <a href="../../surveillance/risk-communication/">risk communication</a> and <a href="../../faq/what-does-it-mean-when-a-risk-doubles/">what does it mean when a risk doubles?</a>.</li>
+<li><strong>Leaving out the time frame.</strong> An NNT of 50 over 1 year is not the same as 50 over 10 years.</li>
+<li><strong>Transferring a trial's NNT to another population</strong> with a different baseline risk.</li>
+<li><strong>Pooling NNTs in meta-analyses by adding events</strong> from studies with different baseline risks; the correct approach is to pool the RR or ARR and then apply the baseline risk of the population of interest (see <a href="../../methods/systematic-reviews-and-meta-analyses/">systematic reviews and meta-analysis</a>).</li>
+<li><strong>Ignoring harms</strong> and <a href="../../methods/overdiagnosis/">overdiagnosis</a> in screening: the NNS of a screening programme should come with the number of false positives and overdiagnosed cases (see <a href="../../prevention/breast-cancer-screening/">breast cancer screening</a>).</li>
+<li><strong>Using it with time-to-event outcomes</strong> without adjustment: with unequal follow-up it must be calculated from survival curves at a fixed time point (see <a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio and survival analysis</a>).</li>
+</ol>
+<h2 id="a-historical-example-isis-2">A historical example: ISIS-2</h2>
+<p>The <strong>ISIS-2</strong> trial (<em>Lancet</em>, 1988) randomised more than 17,000 people with suspected acute myocardial infarction. Five-week vascular mortality was <strong>9.4% with aspirin versus 11.8% with placebo</strong>. ARR = 2.4 points → <strong>NNT ≈ 42</strong>: treating 42 people having a heart attack with aspirin prevented one death in the first 5 weeks, with a cheap drug that is safe in the short term. It is a classic example of how a modest relative effect (around 20-25%) can have a large impact when baseline risk is high.</p>
+<p>The <strong>CONSORT 2025</strong> statement for reporting trials recommends presenting both <strong>absolute</strong> and <strong>relative</strong> effects for binary outcomes, which makes it easy to calculate the NNT (see <a href="../../guidelines/consort/">CONSORT</a>).</p>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<ul>
+<li>NNT = 1 / ARR; NNH = 1 / ARI.</li>
+<li>ARR = CER × RRR: with the same RRR, the NNT is inversely proportional to baseline risk.</li>
+<li>It can also be estimated from an <a href="../../methods/odds-ratio/">odds ratio</a> if the baseline risk of the control group is known.</li>
+<li>For vaccines: NNV = 1 / (risk in the unvaccinated × vaccine efficacy).</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. In a trial, mortality is 20% with placebo and 15% with treatment. What is the NNT?</strong>
+ARR = 5% → NNT = 1 / 0.05 = <strong>20</strong>.</p>
+<p><strong>2. A drug reduces relative risk by 50%. What will its NNT be in a population with a baseline risk of 1%?</strong>
+ARR = 0.01 × 0.5 = 0.005 → NNT = <strong>200</strong>.</p>
+<p><strong>3. What does an NNT interval of "NNTB 10 to ∞ to NNTH 50" mean?</strong>
+That the confidence interval of the risk difference includes zero: the result is inconclusive and compatible with benefit, with no effect and with harm.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Laupacis A, Sackett DL, Roberts RS. An assessment of clinically useful measures of the consequences of treatment. <em>N Engl J Med</em>. 1988;318(26):1728-1733.</li>
+<li>Cook RJ, Sackett DL. The number needed to treat: a clinically useful measure of treatment effect. <em>BMJ</em>. 1995;310(6977):452-454.</li>
+<li>Altman DG. Confidence intervals for the number needed to treat. <em>BMJ</em>. 1998;317(7168):1309-1312.</li>
+<li>ISIS-2 (Second International Study of Infarct Survival) Collaborative Group. Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. <em>Lancet</em>. 1988;2(8607):349-360.</li>
+<li>Gigerenzer G, Gaissmaier W, Kurz-Milcke E, Schwartz LM, Woloshin S. Helping doctors and patients make sense of health statistics. <em>Psychol Sci Public Interest</em>. 2007;8(2):53-96.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2025 (revised online version, 2024).</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/randomised-controlled-trials/">Randomised controlled trials</a></li><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/vaccines/vaccine-efficacy-and-effectiveness/">Vaccine efficacy and effectiveness</a></li><li><a href="../../../en/surveillance/risk-communication/">Risk communication</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/hazard-ratio-and-survival-analysis/">Hazard ratio and survival analysis</a></li><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

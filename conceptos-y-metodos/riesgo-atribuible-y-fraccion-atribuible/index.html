@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riesgo atribuible y fracción atribuible · Epidemiopedia</title>
+<meta name="description" content="Cuántos casos se deben de verdad a una exposición y cuántos se evitarían si desapareciera. Diferencia de riesgos, fracción atribuible en expuestos y poblacional (fórmula de Levin), con ejemplos resueltos y los errores de interpretación más comunes.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/attributable-risk-and-attributable-fraction/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">
+<meta property="og:title" content="Riesgo atribuible y fracción atribuible · Epidemiopedia"><meta property="og:description" content="Cuántos casos se deben de verdad a una exposición y cuántos se evitarían si desapareciera. Diferencia de riesgos, fracción atribuible en expuestos y poblacional (fórmula de Levin), con ejemplos resueltos y los errores de interpretación más comunes."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-riesgo-atribuible-y-fraccio.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/", "name": "Riesgo atribuible y fracción atribuible", "description": "Cuántos casos se deben de verdad a una exposición y cuántos se evitarían si desapareciera. Diferencia de riesgos, fracción atribuible en expuestos y poblacional (fórmula de Levin), con ejemplos resueltos y los errores de interpretación más comunes.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Riesgo atribuible y fracción atribuible", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-riesgo-atribuible-y-fraccio.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/attributable-risk-and-attributable-fraction/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Riesgo atribuible y fracción atribuible</h1><p class="lead">Cuántos casos se deben de verdad a una exposición y cuántos se evitarían si desapareciera. Diferencia de riesgos, fracción atribuible en expuestos y poblacional (fórmula de Levin), con ejemplos resueltos y los errores de interpretación más comunes.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-riesgo-atribuible-y-fraccio.jpg" alt="Señal de prohibido fumar" width="1200" height="1200" loading="lazy" decoding="async"><figcaption>El riesgo atribuible separa los casos que se deben a la exposición de los que habrían aparecido igualmente. <span class="credit">Imagen: CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0" rel="license noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Malaysia_Prohibition-signs-No-smoking-sign-01.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-el-riesgo-atribuible">Qué es el riesgo atribuible</a></li><li><a href="#las-formulas">Las fórmulas</a></li><li><a href="#ejemplo-resuelto-paso-a-paso">Ejemplo resuelto paso a paso</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#errores-frecuentes-tambien-en-prensa">Errores frecuentes (también en prensa)</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#ejemplos-reales">Ejemplos reales</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> El exceso de enfermedad que se debe a una exposición (fumar, contaminación, hipertensión): en los expuestos y en toda la población. Responde a la pregunta de salud pública «¿cuántos casos evitaríamos?».</li>
+<li><strong>Cómo se calcula:</strong> Riesgo atribuible = incidencia en expuestos − incidencia en no expuestos. Fracción atribuible en expuestos = (RR − 1) / RR. Fracción atribuible poblacional (Levin) = Pe(RR − 1) / [1 + Pe(RR − 1)].</li>
+<li><strong>Cómo se interpreta:</strong> Un riesgo atribuible de 13 por 1.000 significa 13 casos de más por cada 1.000 expuestos. Una fracción atribuible poblacional del 30 % significa que, si la exposición desapareciera (y la relación fuera causal), se evitaría el 30 % de los casos.</li>
+<li><strong>Errores frecuentes:</strong> Interpretarla sin causalidad demostrada, olvidar la confusión, sumar fracciones de varios factores esperando que den 100 % y confundir «atribuible» con «evitable a corto plazo».</li>
+</ul></aside>
+<h2 id="que-es-el-riesgo-atribuible">Qué es el riesgo atribuible</h2>
+<p>El <a href="../riesgo-relativo/">riesgo relativo</a> dice <strong>cuántas veces</strong> más enferman los expuestos que los no expuestos. Es la medida preferida para valorar si una asociación puede ser causal, pero no dice <strong>cuánta enfermedad</strong> produce la exposición. Para eso existen las <strong>medidas de impacto</strong>, que trabajan con diferencias en lugar de cocientes:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Otros nombres</th>
+<th>Pregunta que responde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Riesgo atribuible (RA)</strong></td>
+<td>Diferencia de riesgos, exceso de riesgo, riesgo atribuible en expuestos</td>
+<td>¿Cuántos casos de más hay por cada 1.000 expuestos?</td>
+</tr>
+<tr>
+<td><strong>Fracción atribuible en expuestos (FAe)</strong></td>
+<td>Proporción atribuible, RA %, fracción etiológica</td>
+<td>De los casos en expuestos, ¿qué proporción se debe a la exposición?</td>
+</tr>
+<tr>
+<td><strong>Riesgo atribuible poblacional (RAP)</strong></td>
+<td>Diferencia de riesgos poblacional</td>
+<td>¿Cuántos casos de más hay por cada 1.000 habitantes de la población general?</td>
+</tr>
+<tr>
+<td><strong>Fracción atribuible poblacional (FAP)</strong></td>
+<td>Proporción atribuible poblacional, PAF</td>
+<td>De todos los casos de la población, ¿qué proporción se debe a la exposición?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Son la herramienta básica de la planificación sanitaria: el estudio de <a href="../../guias-y-recursos/carga-mundial-de-enfermedad/">carga mundial de enfermedad</a> las usa para repartir las muertes y los <a href="../anos-de-vida-ajustados-por-discapacidad/">AVAD</a> entre los factores de riesgo. Todas se calculan a partir de la <a href="../incidencia-y-prevalencia/">incidencia</a>, así que exigen datos de un <a href="../estudios-de-cohortes/">estudio de cohortes</a> o de un ensayo, o bien combinar un riesgo relativo con la prevalencia de la exposición.</p>
+<h2 id="las-formulas">Las fórmulas</h2>
+<p>Con la tabla 2×2 clásica (a, b: expuestos enfermos y sanos; c, d: no expuestos enfermos y sanos):</p>
+<ul>
+<li>Incidencia en expuestos: <strong>Ie = a / (a + b)</strong></li>
+<li>Incidencia en no expuestos: <strong>Io = c / (c + d)</strong></li>
+<li>Incidencia en la población total: <strong>It = (a + c) / N</strong></li>
+<li><strong>RA = Ie − Io</strong></li>
+<li><strong>FAe = (Ie − Io) / Ie = (RR − 1) / RR</strong></li>
+<li><strong>RAP = It − Io = RA × Pe</strong> (Pe: proporción de la población expuesta)</li>
+<li><strong>FAP = (It − Io) / It</strong>, que equivale a la <strong>fórmula de Levin (1953): FAP = Pe(RR − 1) / [1 + Pe(RR − 1)]</strong></li>
+<li><strong>Fórmula de Miettinen (1974): FAP = pc × (RR − 1) / RR</strong>, donde pc es la proporción de <strong>casos</strong> que estaban expuestos. Es la preferida cuando hay <a href="../confusion-y-modificacion-del-efecto/">confusión</a>, porque admite un RR ajustado; la de Levin con un RR ajustado da un resultado sesgado (Rockhill y cols., 1998).</li>
+</ul>
+<p>Cuando la exposición protege (RR &lt; 1), se habla de <strong>fracción prevenida</strong>: FP = 1 − RR en los expuestos.</p>
+<h2 id="ejemplo-resuelto-paso-a-paso">Ejemplo resuelto paso a paso</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Una cohorte sigue 10 años a 10.000 fumadores y 10.000 no fumadores. Aparecen 140 cánceres de pulmón en los fumadores y 10 en los no fumadores. En esa población fuma el 25 % de los adultos.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cáncer de pulmón</th>
+<th>Sin cáncer</th>
+<th>Total</th>
+<th>Incidencia a 10 años</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fumadores</td>
+<td>140</td>
+<td>9.860</td>
+<td>10.000</td>
+<td>1,4 % (14 por 1.000)</td>
+</tr>
+<tr>
+<td>No fumadores</td>
+<td>10</td>
+<td>9.990</td>
+<td>10.000</td>
+<td>0,1 % (1 por 1.000)</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>Riesgo relativo:</strong> RR = 14 / 1 = <strong>14</strong>.</li>
+<li><strong>Riesgo atribuible:</strong> RA = 14 − 1 = <strong>13 casos por 1.000 fumadores en 10 años</strong>.</li>
+<li><strong>Fracción atribuible en expuestos:</strong> FAe = (14 − 1) / 14 = <strong>0,929 → 92,9 %</strong>. De cada 100 cánceres de pulmón en fumadores, unos 93 no habrían ocurrido sin el tabaco.</li>
+<li><strong>Incidencia en la población general</strong> (25 % de fumadores): It = 0,25 × 14 + 0,75 × 1 = 3,5 + 0,75 = <strong>4,25 por 1.000</strong>.</li>
+<li><strong>Riesgo atribuible poblacional:</strong> RAP = 4,25 − 1 = <strong>3,25 por 1.000</strong> (también 13 × 0,25).</li>
+<li><strong>Fracción atribuible poblacional:</strong> FAP = 3,25 / 4,25 = <strong>76,5 %</strong>. Con Levin: 0,25 × 13 / (1 + 0,25 × 13) = 3,25 / 4,25 = <strong>76,5 %</strong>. Coinciden.</li>
+</ol>
+<p>Conclusión del ejemplo: si nadie fumara, y suponiendo que la relación es causal y que no hay confusión, se evitarían tres de cada cuatro cánceres de pulmón de esa población. Puedes comprobar las cifras con la <a href="../../calculadoras/calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>.</p>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Valor</th>
+<th>Lectura correcta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RA</td>
+<td>0</td>
+<td>La exposición no añade casos</td>
+</tr>
+<tr>
+<td>RA</td>
+<td>13 por 1.000 en 10 años</td>
+<td>13 casos de más por cada 1.000 expuestos en ese plazo</td>
+</tr>
+<tr>
+<td>FAe</td>
+<td>93 %</td>
+<td>El 93 % de los casos en expuestos se debe a la exposición</td>
+</tr>
+<tr>
+<td>FAP</td>
+<td>76 %</td>
+<td>El 76 % de los casos de la población se evitaría eliminando la exposición</td>
+</tr>
+<tr>
+<td>FAP</td>
+<td>3 %</td>
+<td>Factor con poco peso poblacional, aunque su RR sea alto (exposición rara)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="riesgo-relativo-alto-no-es-lo-mismo-que-mucho-impacto">Riesgo relativo alto no es lo mismo que mucho impacto</h3>
+<p><strong>Ejemplo (datos inventados).</strong> Una exposición multiplica por 5 el riesgo de una enfermedad rara (de 1 a 5 por 100.000 al año): RA = 4 por 100.000. Otra solo lo multiplica por 1,5, pero la enfermedad es frecuente (de 1.000 a 1.500 por 100.000): RA = 500 por 100.000. La segunda produce <strong>125 veces más casos</strong>. Es lo que ocurre con el tabaco: su RR para el cáncer de pulmón es mucho mayor que para la cardiopatía isquémica, pero como la enfermedad cardiovascular es muy frecuente, el tabaco causa un número de muertes cardiovasculares del mismo orden o mayor (Doll y Peto, cohorte de médicos británicos).</p>
+<h3 id="la-fraccion-poblacional-depende-de-cuanta-gente-esta-expuesta">La fracción poblacional depende de cuánta gente está expuesta</h3>
+<p>Con el mismo RR = 14, si fumara el 5 % de la población, la FAP sería 0,05 × 13 / (1 + 0,65) = <strong>39 %</strong>; si fumara el 50 %, sería <strong>87 %</strong>. Por eso las políticas de control del <a href="../../enfermedades/tabaquismo/">tabaquismo</a> que reducen la prevalencia reducen directamente la fracción atribuible.</p>
+<p><strong>Cuidado con la interpretación</strong></p>
+<p>La fracción atribuible solo tiene sentido si la relación es <strong>causal</strong> (ver <a href="../causalidad-y-criterios-de-bradford-hill/">criterios de Bradford Hill</a>) y si el RR está libre de sesgo y confusión. Además, «atribuible» no significa «evitable mañana»: si se elimina una exposición acumulada durante décadas, el riesgo tarda años en bajar, y quitar un factor puede no ser posible del todo (no existe una contaminación cero) o puede desplazar a otro.</p>
+<h2 id="errores-frecuentes-tambien-en-prensa">Errores frecuentes (también en prensa)</h2>
+<ol>
+<li><strong>Sumar fracciones atribuibles esperando 100 %.</strong> Una enfermedad tiene varias causas que actúan juntas. Si el tabaco y el amianto interactúan, un mismo caso de cáncer «se debe» a ambos y se puede evitar quitando cualquiera de los dos. Por eso las FAP de distintos factores <strong>pueden sumar más del 100 %</strong> (Rothman, Greenland y Lash). No es un error de cálculo.</li>
+<li><strong>Usar la fórmula de Levin con un RR ajustado.</strong> Si hay confusión, hay que usar la de Miettinen con la proporción de casos expuestos, o métodos de regresión.</li>
+<li><strong>Confundir FAe con FAP.</strong> Que el 93 % de los cánceres de pulmón en fumadores se deba al tabaco no significa que el 93 % de todos los cánceres de pulmón se deban al tabaco.</li>
+<li><strong>Leer el RA sin plazo.</strong> «13 por 1.000» sin decir en cuántos años no informa.</li>
+<li><strong>Titulares de «X causa el 20 % de...»</strong> a partir de estudios transversales o ecológicos, sin causalidad demostrada (ver <a href="../correlacion-no-es-causalidad/">correlación no es causalidad</a>).</li>
+<li><strong>Interpretarlo en el individuo.</strong> La FAe es una proporción de casos en un grupo; no permite decir si el cáncer de una persona concreta se debió a su exposición (aunque se use, con cautela, en peritajes de enfermedad profesional).</li>
+</ol>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<ul>
+<li>El <strong><a href="../numero-necesario-a-tratar/">número necesario a tratar</a></strong> es el inverso de la diferencia de riesgos cuando la exposición es un tratamiento: NNT = 1 / RA. Con RA = 13 por 1.000, el «número necesario a exponer para causar un caso» sería 1.000 / 13 ≈ 77.</li>
+<li>La <strong><a href="../odds-ratio/">odds ratio</a></strong> de un estudio de casos y controles no permite calcular el RA (no hay incidencias), pero sí la FAP con la fórmula de Miettinen si la enfermedad es rara.</li>
+<li>La <strong><a href="../../prevencion-y-salud-publica/paradoja-de-la-prevencion-de-rose/">paradoja de la prevención de Rose</a></strong> se explica con estas medidas: muchas personas con riesgo moderado generan más casos que pocas con riesgo alto, porque su RAP es mayor.</li>
+</ul>
+<h2 id="ejemplos-reales">Ejemplos reales</h2>
+<ul>
+<li><strong>Carga mundial de enfermedad.</strong> El análisis de factores de riesgo del GBD 2021 (<em>Lancet</em>, 2024) calcula fracciones atribuibles para 88 factores en 204 países. El primer factor en 2021 fue la contaminación por partículas, con un 8,0 % de los AVAD mundiales, seguido de la presión arterial sistólica elevada y el tabaco (ver <a href="../../enfermedades/contaminacion-del-aire/">contaminación del aire</a> e <a href="../../enfermedades/hipertension-arterial/">hipertensión arterial</a>).</li>
+<li><strong>Tabaco.</strong> La OMS estima que el tabaco causa más de 7 millones de muertes al año en el mundo, de ellas en torno a 1,6 millones en personas no fumadoras expuestas al humo ajeno. Son, en esencia, muertes atribuibles calculadas con fracciones atribuibles.</li>
+<li><strong>La cohorte de médicos británicos.</strong> Iniciada en 1951 por <a href="../../personajes/richard-doll-y-austin-bradford-hill/">Richard Doll y Austin Bradford Hill</a>, permitió calcular no solo el RR del tabaco para el cáncer de pulmón, sino el exceso absoluto de muertes; su seguimiento a 50 años (Doll y cols., <em>BMJ</em>, 2004) mostró que los fumadores habituales morían unos 10 años antes.</li>
+<li><strong>Enfermedad cardiovascular.</strong> Gran parte de la carga de <a href="../../enfermedades/enfermedad-cardiovascular/">enfermedad cardiovascular</a> se atribuye a un puñado de factores modificables (presión arterial, colesterol, tabaco, glucosa, obesidad), lo que orienta las estrategias de prevención.</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. En una cohorte, la incidencia de infarto es de 12 por 1.000 en hipertensos y de 4 por 1.000 en normotensos. ¿Cuál es la fracción atribuible en expuestos?</strong>
+RR = 3; FAe = (3 − 1) / 3 = <strong>66,7 %</strong>. Dos de cada tres infartos en hipertensos se deben a la hipertensión (si la relación es causal).</p>
+<p><strong>2. Un factor tiene RR = 2 y lo presenta el 40 % de la población. ¿Cuál es la fracción atribuible poblacional?</strong>
+Levin: 0,4 × 1 / (1 + 0,4) = 0,4 / 1,4 = <strong>28,6 %</strong>.</p>
+<p><strong>3. ¿Por qué las fracciones atribuibles de varios factores pueden sumar más del 100 %?</strong>
+Porque los factores actúan conjuntamente en un mismo caso (causalidad multifactorial): cada caso puede evitarse eliminando cualquiera de sus causas, de modo que se cuenta en la fracción de cada una.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Levin ML. The occurrence of lung cancer in man. <em>Acta Unio Int Contra Cancrum</em>. 1953;9(3):531-541.</li>
+<li>Miettinen OS. Proportion of disease caused or prevented by a given exposure, trait or intervention. <em>Am J Epidemiol</em>. 1974;99(5):325-332.</li>
+<li>Rockhill B, Newman B, Weinberg C. Use and misuse of population attributable fractions. <em>Am J Public Health</em>. 1998;88(1):15-19.</li>
+<li>Doll R, Peto R, Boreham J, Sutherland I. Mortality in relation to smoking: 50 years' observations on male British doctors. <em>BMJ</em>. 2004;328(7455):1519.</li>
+<li>GBD 2021 Risk Factors Collaborators. Global burden and strength of evidence for 88 risk factors in 204 countries and 811 subnational locations, 1990–2021: a systematic analysis for the Global Burden of Disease Study 2021. <em>Lancet</em>. 2024;403(10440):2162-2203.</li>
+<li>Organización Mundial de la Salud. <a href="https://www.who.int/es/news-room/fact-sheets/detail/tobacco" rel="noopener">Tabaco: nota descriptiva</a> (consultada en 2026).</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Rothman KJ, Greenland S, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2025 (versión en línea revisada, 2024).</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">Número necesario a tratar (NNT)</a></li><li><a href="../../enfermedades/tabaquismo/">Tabaquismo</a></li><li><a href="../../guias-y-recursos/carga-mundial-de-enfermedad/">Carga mundial de enfermedad (GBD)</a></li><li><a href="../../prevencion-y-salud-publica/paradoja-de-la-prevencion-de-rose/">Paradoja de la prevención de Rose</a></li><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li><li><a href="../../conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">Hazard ratio y análisis de supervivencia</a></li><li><a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">Número necesario a tratar (NNT)</a></li><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de tamaño muestral · Epidemiopedia</title>
+<meta name="description" content="Calcula cuántas personas necesita un estudio para estimar una prevalencia con la precisión deseada o para detectar una diferencia entre dos grupos con potencia suficiente. Fórmulas, ejemplos resueltos, pérdidas, efecto de diseño y errores frecuentes.">
+<link rel="canonical" href="https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/sample-size-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/">
+<meta property="og:title" content="Calculadora de tamaño muestral · Epidemiopedia"><meta property="og:description" content="Calcula cuántas personas necesita un estudio para estimar una prevalencia con la precisión deseada o para detectar una diferencia entre dos grupos con potencia suficiente. Fórmulas, ejemplos resueltos, pérdidas, efecto de diseño y errores frecuentes."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-tamano-muest.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/#page", "url": "https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/", "name": "Calculadora de tamaño muestral", "description": "Calcula cuántas personas necesita un estudio para estimar una prevalencia con la precisión deseada o para detectar una diferencia entre dos grupos con potencia suficiente. Fórmulas, ejemplos resueltos, pérdidas, efecto de diseño y errores frecuentes.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Calculadora de tamaño muestral", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-tamano-muest.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/calculators/sample-size-calculator/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../calculadoras/">Calculadoras</a></nav><span class="eyebrow">Calculadoras</span><h1>Calculadora de tamaño muestral</h1><p class="lead">Calcula cuántas personas necesita un estudio para estimar una prevalencia con la precisión deseada o para detectar una diferencia entre dos grupos con potencia suficiente. Fórmulas, ejemplos resueltos, pérdidas, efecto de diseño y errores frecuentes.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/calcul-calculadora-de-tamano-muest.jpg" alt="Tubos de muestras en un laboratorio clínico" width="1200" height="1067" loading="lazy" decoding="async"><figcaption>El tamaño de la muestra se decide antes de empezar el estudio, no al final. <span class="credit">Imagen: Frankincense Diala · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="license noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Laboratory_Test_Tubes;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve">Para qué sirve</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#que-datos-necesitas">Qué datos necesitas</a></li><li><a href="#ejemplos-resueltos">Ejemplos resueltos</a></li><li><a href="#como-leer-el-resultado">Cómo leer el resultado</a></li><li><a href="#limitaciones">Limitaciones</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Para qué sirve:</strong> Estima cuántos participantes hacen falta para que un estudio responda a su pregunta: estimar una cifra con precisión o detectar una diferencia real si existe.</li>
+<li><strong>Qué datos necesitas:</strong> Nivel de confianza (habitualmente 95 %), potencia (80-90 %), la proporción o la desviación estándar esperadas y la precisión o la diferencia mínima que importa.</li>
+<li><strong>Cómo leer el resultado:</strong> Es un <strong>mínimo</strong> aproximado por grupo o en total, al que hay que sumar las pérdidas previstas.</li>
+<li><strong>Cuidado con:</strong> Las hipótesis optimistas (efectos grandes) dan muestras pequeñas y estudios sin potencia; un estudio pequeño «sin diferencias» no demuestra que no las haya.</li>
+</ul></aside>
+<div class="calc" data-calc="4" data-lang="es"></div><script src="../../assets/calc.js?v=1" defer></script><h2 id="para-que-sirve">Para qué sirve</h2>
+<p>Un estudio demasiado pequeño no puede responder a su pregunta y expone a los participantes sin beneficio; uno demasiado grande malgasta recursos. Por eso las guías <a href="../../guias-y-recursos/consort/">CONSORT</a> 2025 y SPIRIT 2025 piden explicar <strong>cómo se calculó el tamaño muestral</strong> en todo <a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">ensayo clínico</a> y en su protocolo, y <a href="../../guias-y-recursos/strobe/">STROBE</a> pide justificarlo en los estudios observacionales.</p>
+<h2 id="formulas">Fórmulas</h2>
+<p>Valores de Z más usados: confianza del 95 % → Zα = 1,96 (bilateral); potencia del 80 % → Zβ = 0,84; potencia del 90 % → Zβ = 1,28.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Objetivo</th>
+<th>Fórmula (texto plano)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Estimar una proporción (prevalencia)</td>
+<td>n = Zα² × p × (1 − p) / e²</td>
+</tr>
+<tr>
+<td>Corrección para población finita (N)</td>
+<td>n ajustada = n / [1 + (n − 1) / N]</td>
+</tr>
+<tr>
+<td>Comparar dos proporciones (por grupo)</td>
+<td>n = [Zα × √(2 p̄ (1 − p̄)) + Zβ × √(p1(1 − p1) + p2(1 − p2))]² / (p1 − p2)², con p̄ = (p1 + p2)/2</td>
+</tr>
+<tr>
+<td>Comparar dos medias (por grupo)</td>
+<td>n = 2 × (Zα + Zβ)² × σ² / Δ²</td>
+</tr>
+<tr>
+<td>Ajuste por pérdidas (L)</td>
+<td>n final = n / (1 − L)</td>
+</tr>
+<tr>
+<td>Muestreo por conglomerados</td>
+<td>n final = n × efecto de diseño</td>
+</tr>
+</tbody>
+</table></div>
+<p>p es la proporción esperada, e el margen de error (mitad del ancho del intervalo), σ la desviación estándar y Δ la diferencia mínima relevante.</p>
+<h2 id="que-datos-necesitas">Qué datos necesitas</h2>
+<ul>
+<li><strong>Proporción o desviación estándar esperadas:</strong> de estudios previos, de un piloto o de la vigilancia. Si no tienes idea de una proporción, p = 0,5 da el tamaño máximo.</li>
+<li><strong>Precisión deseada</strong> (en un estudio descriptivo) o <strong>diferencia mínima clínicamente relevante</strong> (en uno comparativo).</li>
+<li><strong>Error α</strong> (normalmente 0,05) y <strong>potencia</strong> (1 − β, normalmente 0,80 o 0,90).</li>
+<li><strong>Pérdidas o no respuesta</strong> previstas y, si hay conglomerados (colegios, centros de salud), el <strong>efecto de diseño</strong>.</li>
+</ul>
+<h2 id="ejemplos-resueltos">Ejemplos resueltos</h2>
+<p><strong>Ejemplo 1 (datos inventados): estimar una prevalencia.</strong> Una encuesta quiere estimar la prevalencia de tabaquismo en adolescentes, que se espera en torno al 30 %, con un margen de ±5 puntos y confianza del 95 %.</p>
+<ol>
+<li>n = 1,96² × 0,30 × 0,70 / 0,05² = 3,8416 × 0,21 / 0,0025 = <strong>323</strong>.</li>
+<li>Si el instituto tiene solo 2.000 alumnos: 323 / [1 + 322 / 2.000] = <strong>278</strong>.</li>
+<li>Si se espera un 20 % de no respuesta: 323 / 0,80 = <strong>404</strong>.</li>
+<li>Si se muestrean aulas enteras con un efecto de diseño de 2: 323 × 2 = <strong>646</strong>.</li>
+</ol>
+<p><strong>Ejemplo 2 (datos inventados): comparar dos proporciones.</strong> Un ensayo espera reducir un evento del 20 % al 10 %, con α = 0,05 bilateral y potencia del 80 %.</p>
+<ol>
+<li>p̄ = 0,15; √(2 × 0,15 × 0,85) = 0,505; √(0,16 + 0,09) = 0,50.</li>
+<li>n = (1,96 × 0,505 + 0,84 × 0,50)² / 0,10² = (0,990 + 0,421)² / 0,01 = <strong>199 por grupo</strong>.</li>
+<li>Con potencia del 90 % (Zβ = 1,28): <strong>266 por grupo</strong>.</li>
+</ol>
+<p><strong>Ejemplo 3 (datos inventados): comparar dos medias.</strong> Se quiere detectar una diferencia de 5 mmHg en presión arterial con σ = 10 mmHg, α = 0,05 y potencia del 80 %: n = 2 × 2,80² × 100 / 25 = <strong>63 por grupo</strong>.</p>
+<h2 id="como-leer-el-resultado">Cómo leer el resultado</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Si cambias…</th>
+<th>El tamaño muestral…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>El margen de error a la mitad</td>
+<td>Se multiplica por 4</td>
+</tr>
+<tr>
+<td>La diferencia a detectar a la mitad</td>
+<td>Se multiplica por 4</td>
+</tr>
+<tr>
+<td>La potencia del 80 % al 90 %</td>
+<td>Aumenta un tercio aproximadamente</td>
+</tr>
+<tr>
+<td>La confianza del 95 % al 99 %</td>
+<td>Aumenta en torno a un 50-75 %</td>
+</tr>
+<tr>
+<td>p hacia 0,5</td>
+<td>Aumenta (máximo en p = 0,5)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cuidado con la interpretación.</strong> Un estudio que no encuentra diferencias con una muestra pequeña es <strong>no concluyente</strong>, no negativo: la ausencia de evidencia no es evidencia de ausencia. Mira el <a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">intervalo de confianza</a>, que suele ser amplísimo, y calcúlalo con la <a href="../calculadora-de-intervalos-de-confianza/">calculadora de intervalos de confianza</a>.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li>Las fórmulas son <strong>aproximaciones</strong> normales; para proporciones muy pequeñas, sucesos raros o análisis de supervivencia (<a href="../../conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a>) se usan métodos específicos.</li>
+<li>No sirven para <a href="../../conceptos-y-metodos/estudios-de-casos-y-controles/">estudios de casos y controles</a> ni de <a href="../../conceptos-y-metodos/estudios-de-cohortes/">cohortes</a> con fórmulas distintas (basadas en la OR o el RR esperados), ni para ensayos de no inferioridad.</li>
+<li>Si se analizan muchos subgrupos o desenlaces, la potencia de cada uno es menor.</li>
+<li>Ajustar la diferencia esperada para que «salga» un tamaño asequible es un error frecuente que produce estudios sin potencia.</li>
+<li>El tamaño no corrige <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgos</a>: una muestra enorme pero mal seleccionada da una respuesta precisa y equivocada.</li>
+</ul>
+<p>En una encuesta de prevalencia (<a href="../../conceptos-y-metodos/estudios-transversales/">estudio transversal</a>), la precisión importa más que la potencia; en un ensayo, al revés.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. <em>BMJ</em>. 2025;389:e081477.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Lwanga SK, Lemeshow S. <em>Sample size determination in health studies: a practical manual</em>. Ginebra: OMS; 1991.</li>
+<li>Fleiss JL, Levin B, Paik MC. <em>Statistical Methods for Rates and Proportions</em>. 3.ª ed. Hoboken: Wiley; 2003.</li>
+<li>Altman DG, Bland JM. Absence of evidence is not evidence of absence. <em>BMJ</em>. 1995;311(7003):485.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">Ensayos clínicos aleatorizados</a></li><li><a href="../../conceptos-y-metodos/estudios-transversales/">Estudios transversales</a></li><li><a href="../../calculadoras/calculadora-de-intervalos-de-confianza/">Calculadora de intervalos de confianza</a></li><li><a href="../../guias-y-recursos/consort/">CONSORT</a></li></ul></div><div class="box"><h4>En esta sección: Calculadoras</h4><ul><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">Calculadora de tasas estandarizadas</a></li><li><a href="../../calculadoras/calculadora-de-nnt/">Calculadora de NNT</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../calculadoras/calculadora-de-intervalos-de-confianza/">Calculadora de intervalos de confianza</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

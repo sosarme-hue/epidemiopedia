@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confidence interval calculator · Epidemiopedia</title>
+<meta name="description" content="Calculate the 95% confidence interval for a mean, a proportion, a risk ratio or an odds ratio. Formulae, step-by-step worked examples and how to interpret the result (and how not to).">
+<link rel="canonical" href="https://epidemiopedia.com/en/calculators/confidence-interval-calculator/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/confidence-interval-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/">
+<meta property="og:title" content="Confidence interval calculator · Epidemiopedia"><meta property="og:description" content="Calculate the 95% confidence interval for a mean, a proportion, a risk ratio or an odds ratio. Formulae, step-by-step worked examples and how to interpret the result (and how not to)."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/calculators/confidence-interval-calculator/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-intervalos-d.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/calculators/confidence-interval-calculator/#page", "url": "https://epidemiopedia.com/en/calculators/confidence-interval-calculator/", "name": "Confidence interval calculator", "description": "Calculate the 95% confidence interval for a mean, a proportion, a risk ratio or an odds ratio. Formulae, step-by-step worked examples and how to interpret the result (and how not to).", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Confidence interval calculator", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-intervalos-d.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../calculadoras/calculadora-de-intervalos-de-confianza/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/calculators/">Calculators</a></nav><span class="eyebrow">Calculators</span><h1>Confidence interval calculator</h1><p class="lead">Calculate the 95% confidence interval for a mean, a proportion, a risk ratio or an odds ratio. Formulae, step-by-step worked examples and how to interpret the result (and how not to).</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/calcul-calculadora-de-intervalos-d.jpg" alt="Normal distribution with the 68-95-99.7 rule" width="1107" height="599" loading="lazy" decoding="async"><figcaption>A confidence interval shows how precise an estimate is, not just whether it is &quot;significant&quot;. <span class="credit">Image: Holschrk · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Empirical_Rule_Normal_Distribution.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-for">What it is for</a></li><li><a href="#formulae">Formulae</a></li><li><a href="#what-data-you-need">What data you need</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is for:</strong> To express the <strong>precision</strong> of an estimate (a prevalence, a mean, a risk ratio) as a range of values compatible with the data.</li>
+<li><strong>What data you need:</strong> Depending on the case, the number of cases and the sample size; or the mean and standard deviation; or the four cells of a 2×2 table.</li>
+<li><strong>How to read the result:</strong> A narrow interval means a precise estimate; a wide one, a lot of uncertainty. If the 95% CI of an RR or OR includes 1, the data are compatible with no association.</li>
+<li><strong>Watch out for:</strong> The interval only reflects <strong>random error</strong>. It does not correct <a href="../../methods/bias-in-epidemiology/">bias</a> or <a href="../../methods/confounding-and-effect-modification/">confounding</a>.</li>
+</ul></aside>
+<div class="calc" data-calc="8" data-lang="en"></div><script src="../../../assets/calc.js?v=1" defer></script><h2 id="what-it-is-for">What it is for</h2>
+<p>Any figure calculated in a sample (the 15% prevalence in a survey, the RR of 3 in a <a href="../../methods/cohort-studies/">cohort study</a>) would have come out slightly differently in another sample. The <strong>confidence interval (CI)</strong> captures that variability. Reporting guidelines such as <a href="../../guidelines/strobe/">STROBE</a> and <a href="../../guidelines/consort/">CONSORT</a> ask authors always to give the estimate with its CI, not just a p-value. The theory is in <a href="../../methods/confidence-intervals-and-p-values/">confidence intervals and p-values</a>; here, the calculation.</p>
+<h2 id="formulae">Formulae</h2>
+<p>For a 95% CI, z = 1.96 (for 90%, 1.645; for 99%, 2.576).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>What you estimate</th>
+<th>Standard error (SE)</th>
+<th>CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mean</td>
+<td>SE = s / √n</td>
+<td>mean ± t · SE (with large n, t ≈ 1.96)</td>
+</tr>
+<tr>
+<td>Proportion (Wald)</td>
+<td>SE = √[p(1 − p) / n]</td>
+<td>p ± 1.96 · SE</td>
+</tr>
+<tr>
+<td>Proportion (Wilson)</td>
+<td>—</td>
+<td>[p + z²/2n ± z · √(p(1 − p)/n + z²/4n²)] / (1 + z²/n)</td>
+</tr>
+<tr>
+<td>Risk ratio</td>
+<td>SE(ln RR) = √[1/a − 1/(a+b) + 1/c − 1/(c+d)]</td>
+<td>exp(ln RR ± 1.96 · SE)</td>
+</tr>
+<tr>
+<td>Odds ratio</td>
+<td>SE(ln OR) = √(1/a + 1/b + 1/c + 1/d)</td>
+<td>exp(ln OR ± 1.96 · SE)</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the 2×2 table, a and b are exposed people with and without the outcome, and c and d unexposed people with and without it (as in the <a href="../../calculators/2-2-table-calculator/">2×2 table calculator</a>). RR and OR are calculated on the <strong>log scale</strong> because their distribution is skewed; that is why their CI is not symmetrical around the estimate.</p>
+<h2 id="what-data-you-need">What data you need</h2>
+<ul>
+<li><strong>Mean:</strong> mean, standard deviation (s) and sample size (n).</li>
+<li><strong>Proportion:</strong> number of cases (x) and sample size (n).</li>
+<li><strong>RR or OR:</strong> the four cells a, b, c and d.</li>
+</ul>
+<h2 id="worked-examples">Worked examples</h2>
+<p><strong>Example 1: prevalence</strong> (made-up data). In a survey, 30 of 200 people have undiagnosed hypertension.</p>
+<ol>
+<li>p = 30/200 = 0.15.</li>
+<li>SE = √(0.15 · 0.85 / 200) = √0.000638 = 0.0252.</li>
+<li>95% CI (Wald) = 0.15 ± 1.96 · 0.0252 = 0.15 ± 0.049 → <strong>10.1% to 19.9%</strong>.</li>
+<li>With the Wilson method: <strong>10.7% to 20.6%</strong>.</li>
+</ol>
+<p><strong>Example 2: small proportion.</strong> 2 cases in 40 people (5%). Wald gives −1.8% to 11.8%: a <strong>negative</strong> lower limit, which is impossible. Wilson gives <strong>1.4% to 16.5%</strong>. This is why, with proportions near 0 or 1 or with small samples, the calculator uses Wilson or an exact method (Clopper-Pearson).</p>
+<p><strong>Example 3: risk ratio</strong> (made-up cohort). Of 100 exposed people, 30 fall ill (a = 30, b = 70); of 150 unexposed, 15 fall ill (c = 15, d = 135).</p>
+<ol>
+<li>Risk in exposed = 30/100 = 0.30; in unexposed = 15/150 = 0.10. <strong>RR = 3.0</strong>.</li>
+<li>ln RR = ln 3 = 1.099.</li>
+<li>SE = √(1/30 − 1/100 + 1/15 − 1/150) = √0.0833 = 0.289.</li>
+<li>ln RR ± 1.96 · 0.289 = 1.099 ± 0.566 → 0.533 to 1.665.</li>
+<li>Exponentiating: <strong>95% CI 1.70 to 5.28</strong>. It excludes 1, although it is wide.</li>
+</ol>
+<p>With the same data, the <a href="../../methods/odds-ratio/">odds ratio</a> is (30 · 135)/(70 · 15) = 3.86, 95% CI 1.95 to 7.64: further from 1 than the RR because the outcome is not rare.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Narrow CI</td>
+<td>Precise estimate (large sample)</td>
+</tr>
+<tr>
+<td>Wide CI</td>
+<td>Imprecise estimate: more data are needed</td>
+</tr>
+<tr>
+<td>CI of the RR or OR excludes 1</td>
+<td>Statistically significant association at the chosen level</td>
+</tr>
+<tr>
+<td>CI of the RR or OR includes 1</td>
+<td>The data are compatible both with no effect and with effects of some size</td>
+</tr>
+<tr>
+<td>CI of a difference includes 0</td>
+<td>The same for differences in means or risks</td>
+</tr>
+</tbody>
+</table></div>
+<p>Always look at <strong>both ends</strong>. An RR of 1.05 with a CI of 1.01 to 1.09 is "significant" but clinically small; an RR of 2.0 with a CI of 0.9 to 4.5 is not significant, but does not rule out an important effect. The <a href="../../calculators/nnt-calculator/">risk difference and NNT</a> complete the picture on the absolute scale.</p>
+<p class="disclaim alarm"><strong>Important</strong>: a 95% CI does <strong>not</strong> mean there is a 95% probability that the true value lies within <em>this particular</em> interval. It means that, if the study were repeated many times, 95% of the intervals calculated this way would contain the true value. And overlapping intervals do not prove there is no difference between the groups.</p>
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li><strong>Random error only</strong>: a large, biased study gives a narrow interval around the wrong value. See <a href="../../methods/internal-and-external-validity/">internal and external validity</a>.</li>
+<li><strong>Approximations</strong>: normal-based formulae break down with small samples or cells containing zero; exact methods are then used, or 0.5 is added to each cell, with caution.</li>
+<li><strong>Sample size is decided beforehand</strong>: if you want an interval of a given width, use the <a href="../../calculators/sample-size-calculator/">sample size calculator</a>.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Altman DG, Machin D, Bryant TN, Gardner MJ, eds. <em>Statistics with Confidence</em>. 2nd ed. BMJ Books; 2000.</li>
+<li>Newcombe RG. Two-sided confidence intervals for the single proportion: comparison of seven methods. <em>Stat Med</em>. 1998;17(8):857-872.</li>
+<li>Brown LD, Cai TT, DasGupta A. Interval estimation for a binomial proportion. <em>Stat Sci</em>. 2001;16(2):101-133.</li>
+<li>Greenland S, Senn SJ, Rothman KJ, et al. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. <em>Eur J Epidemiol</em>. 2016;31(4):337-350.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Elsevier; 2024.</li>
+<li>Higgins JPT, Thomas J, Chandler J, et al., eds. <a href="https://training.cochrane.org/handbook" rel="noopener"><em>Cochrane Handbook for Systematic Reviews of Interventions</em>, version 6.5</a>. Cochrane; 2024.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li></ul></div><div class="box"><h4>In this section: Calculators</h4><ul><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/calculators/standardised-rate-calculator/">Standardised rate calculator</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

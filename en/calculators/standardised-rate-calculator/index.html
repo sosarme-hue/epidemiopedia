@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Standardised rate calculator · Epidemiopedia</title>
+<meta name="description" content="Age-adjust the mortality or incidence of two populations so they can be compared fairly. Direct method (standardised rate) and indirect method (standardised mortality ratio, SMR), with formulas, a worked example and confidence interval.">
+<link rel="canonical" href="https://epidemiopedia.com/en/calculators/standardised-rate-calculator/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/standardised-rate-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/">
+<meta property="og:title" content="Standardised rate calculator · Epidemiopedia"><meta property="og:description" content="Age-adjust the mortality or incidence of two populations so they can be compared fairly. Direct method (standardised rate) and indirect method (standardised mortality ratio, SMR), with formulas, a worked example and confidence interval."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/calculators/standardised-rate-calculator/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-tasas-estand.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/calculators/standardised-rate-calculator/#page", "url": "https://epidemiopedia.com/en/calculators/standardised-rate-calculator/", "name": "Standardised rate calculator", "description": "Age-adjust the mortality or incidence of two populations so they can be compared fairly. Direct method (standardised rate) and indirect method (standardised mortality ratio, SMR), with formulas, a worked example and confidence interval.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Standardised rate calculator", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-tasas-estand.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../calculadoras/calculadora-de-tasas-estandarizadas/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/calculators/">Calculators</a></nav><span class="eyebrow">Calculators</span><h1>Standardised rate calculator</h1><p class="lead">Age-adjust the mortality or incidence of two populations so they can be compared fairly. Direct method (standardised rate) and indirect method (standardised mortality ratio, SMR), with formulas, a worked example and confidence interval.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/calcul-calculadora-de-tasas-estand.jpg" alt="Population pyramid of Toronto, 2021" width="1200" height="609" loading="lazy" decoding="async"><figcaption>Standardisation lets us compare populations as if they had the same age structure. <span class="credit">Image: CaelemSG · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Toronto_Population_Pyramid,_2021.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-for">What it is for</a></li><li><a href="#formulas">Formulas</a></li><li><a href="#what-you-need">What you need</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is for:</strong> It compares mortality or incidence rates between populations (countries, regions, years) after removing the effect of one being older than the other.</li>
+<li><strong>What you need:</strong> Direct method: cases and population by age group for each population, plus a standard population. Indirect method: population by age of the study group, total observed cases and reference rates by age.</li>
+<li><strong>How to read the result:</strong> The standardised rate is a fictitious figure that is only useful for comparison. An SMR of 1.20 means 20% more deaths than expected for the population's age.</li>
+<li><strong>Watch out for:</strong> Only compare standardised rates that use the <strong>same</strong> standard population, and do not compare several SMRs with each other.</li>
+</ul></aside>
+<div class="calc" data-calc="3" data-lang="en"></div><script src="../../../assets/calc.js?v=1" defer></script><h2 id="what-it-is-for">What it is for</h2>
+<p>Age is the strongest determinant of the risk of dying. An older region has more deaths per head even if people at each age live as well or better. Comparing crude rates mixes that age difference with the effect we are interested in: it is a problem of <a href="../../methods/confounding-and-effect-modification/">confounding</a>. The full theory is in the entry on <a href="../../methods/standardisation-of-rates/">standardisation of rates</a>; here we explain how to do the calculation.</p>
+<h2 id="formulas">Formulas</h2>
+<p><strong>Direct method</strong> (large populations, stable age-specific rates):</p>
+<ul>
+<li>Age-specific rate for age group i = cases_i / population_i</li>
+<li>Expected cases in the standard = sum of (rate_i × standard population_i)</li>
+<li>Directly standardised rate (DSR) = expected cases / total standard population</li>
+<li>Standardised rate ratio = DSR of A / DSR of B</li>
+</ul>
+<p><strong>Indirect method</strong> (small populations or few cases per group):</p>
+<ul>
+<li>Expected cases (E) = sum of (reference rate_i × study population_i)</li>
+<li><strong>Standardised mortality (or incidence) ratio, SMR = observed (O) / expected (E)</strong></li>
+<li>Byar's approximate 95% CI: lower limit = O × [1 − 1/(9O) − 1.96/(3√O)]³ / E; upper limit = (O+1) × [1 − 1/(9(O+1)) + 1.96/(3√(O+1))]³ / E</li>
+</ul>
+<p>Common standard populations: the <strong>2013 European Standard Population</strong> (Eurostat), also used by the UK's ONS, and the <strong>WHO World Standard</strong> (2001), common in international comparisons; GBD uses its own standard.</p>
+<h2 id="what-you-need">What you need</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Direct</th>
+<th>Indirect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Population by age group in each study population</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Cases or deaths by age group</td>
+<td>Yes</td>
+<td>No (the total is enough)</td>
+</tr>
+<tr>
+<td>Standard population by age</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Reference rates by age</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Use the same age groups and the same units across all sources.</p>
+<h2 id="worked-example">Worked example</h2>
+<p><strong>Example (invented data).</strong> Two regions of 100,000 people each. Region B is older.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Age</th>
+<th>Population A</th>
+<th>Deaths A</th>
+<th>Rate A (‰)</th>
+<th>Population B</th>
+<th>Deaths B</th>
+<th>Rate B (‰)</th>
+<th>Standard</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-44</td>
+<td>70,000</td>
+<td>35</td>
+<td>0.5</td>
+<td>40,000</td>
+<td>16</td>
+<td>0.4</td>
+<td>60,000</td>
+</tr>
+<tr>
+<td>45-64</td>
+<td>20,000</td>
+<td>100</td>
+<td>5</td>
+<td>30,000</td>
+<td>120</td>
+<td>4</td>
+<td>25,000</td>
+</tr>
+<tr>
+<td>65 and over</td>
+<td>10,000</td>
+<td>400</td>
+<td>40</td>
+<td>30,000</td>
+<td>1,050</td>
+<td>35</td>
+<td>15,000</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>100,000</td>
+<td>535</td>
+<td><strong>5.35</strong></td>
+<td>100,000</td>
+<td>1,186</td>
+<td><strong>11.86</strong></td>
+<td>100,000</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>Crude rates: B (11.86 ‰) looks more than twice as bad as A (5.35 ‰).</li>
+<li>Expected deaths in the standard using A's rates: 0.5 × 60 + 5 × 25 + 40 × 15 = 30 + 125 + 600 = 755 → <strong>DSR A = 7.55 ‰</strong>.</li>
+<li>Using B's rates: 0.4 × 60 + 4 × 25 + 35 × 15 = 24 + 100 + 525 = 649 → <strong>DSR B = 6.49 ‰</strong>.</li>
+<li>Standardised rate ratio B/A = 6.49 / 7.55 = <strong>0.86</strong>: at equal age, B has 14% lower mortality. The crude difference was due to age.</li>
+</ol>
+<p><strong>Indirect method (example).</strong> Town C has 2,000 residents aged 0-44, 1,000 aged 45-64 and 1,000 aged 65 and over, and 50 deaths. Using A's rates as reference: E = 2 × 0.5 + 1 × 5 + 1 × 40 = 1 + 5 + 40 = 46. <strong>SMR = 50 / 46 = 1.09</strong> (Byar 95% CI: 0.81 to 1.43). There are 9% more deaths than expected, but the interval is compatible with no excess.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DSR of A higher than DSR of B</td>
+<td>A has higher mortality at equal age structure</td>
+</tr>
+<tr>
+<td>Rate ratio or SMR = 1</td>
+<td>Same as the reference</td>
+</tr>
+<tr>
+<td>SMR &gt; 1</td>
+<td>More cases than expected for age</td>
+</tr>
+<tr>
+<td>SMR &lt; 1</td>
+<td>Fewer than expected</td>
+</tr>
+</tbody>
+</table></div>
+<p class="disclaim alarm"><strong>Important.</strong> The absolute value of a DSR depends on the chosen standard: a rate standardised to the European population cannot be compared with one standardised to the world population. And two SMRs from different towns should not be compared with each other, because each is weighted by its own age structure.</p>
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li>Standardisation <strong>summarises</strong>; if age-specific rate ratios point in opposite directions (effect modification), the summary hides information and the specific rates should be shown.</li>
+<li>With few cases per age group, direct rates are unstable: use the indirect method or merge age groups.</li>
+<li>It adjusts only for the variables included (age, sex), not for socioeconomic position or other <a href="../../prevention/health-inequalities/">inequalities</a>.</li>
+<li>Quality depends on the numerators (death certificates, <a href="../../surveillance/cancer-and-mortality-registries/">cancer and mortality registries</a>) and on population registers.</li>
+</ul>
+<p>Spain's INE publishes deaths by cause every year (the 2024 data in 2025), with age breakdowns that allow regions to be standardised and compared; in the UK, ONS publishes age-standardised mortality rates. Related: <a href="../../methods/mortality-and-case-fatality-rates/">mortality and case fatality rates</a>, <a href="../../methods/epidemiological-and-demographic-transition/">demographic transition</a>, <a href="../../methods/excess-mortality/">excess mortality</a> and <a href="../../methods/disability-adjusted-life-years/">DALYs</a>. To compare two groups in a simple table, use the <a href="../../calculators/2-2-table-calculator/">2×2 table calculator</a>.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2024.htm" rel="noopener">Deaths by cause of death statistics. Year 2024</a>. Madrid: INE; 2025.</li>
+<li>GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, 1990–2023. <em>Lancet</em>. 2025;406(10513).</li>
+<li>Eurostat. <em>Revision of the European Standard Population. Report of Eurostat's task force</em>. Luxembourg: Publications Office of the European Union; 2013.</li>
+<li>Ahmad OB, Boschi-Pinto C, Lopez AD, et al. <em>Age standardization of rates: a new WHO standard</em>. GPE Discussion Paper Series No. 31. Geneva: WHO; 2001.</li>
+<li>Breslow NE, Day NE. <em>Statistical Methods in Cancer Research. Volume II: The Design and Analysis of Cohort Studies</em>. IARC Scientific Publications No. 82. Lyon: IARC; 1987.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/standardisation-of-rates/">Standardisation of rates</a></li><li><a href="../../../en/methods/mortality-and-case-fatality-rates/">Mortality and case fatality rates</a></li><li><a href="../../../en/methods/confounding-and-effect-modification/">Confounding and effect modification</a></li><li><a href="../../../en/methods/epidemiological-and-demographic-transition/">Epidemiological and demographic transition</a></li><li><a href="../../../en/surveillance/cancer-and-mortality-registries/">Cancer and mortality registries</a></li></ul></div><div class="box"><h4>In this section: Calculators</h4><ul><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

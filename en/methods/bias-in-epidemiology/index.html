@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bias in epidemiology · Epidemiopedia</title>
+<meta name="description" content="Bias is a systematic error that pulls a study&#x27;s result away from the truth, and recruiting more participants does not fix it. Selection and information bias, worked numerical examples, real cases and how to spot bias when reading a study or a news story.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/bias-in-epidemiology/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/sesgos-en-epidemiologia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/bias-in-epidemiology/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/sesgos-en-epidemiologia/">
+<meta property="og:title" content="Bias in epidemiology · Epidemiopedia"><meta property="og:description" content="Bias is a systematic error that pulls a study&#x27;s result away from the truth, and recruiting more participants does not fix it. Selection and information bias, worked numerical examples, real cases and how to spot bias when reading a study or a news story."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/bias-in-epidemiology/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-sesgos-en-epidemiologia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/bias-in-epidemiology/#page", "url": "https://epidemiopedia.com/en/methods/bias-in-epidemiology/", "name": "Bias in epidemiology", "description": "Bias is a systematic error that pulls a study's result away from the truth, and recruiting more participants does not fix it. Selection and information bias, worked numerical examples, real cases and how to spot bias when reading a study or a news story.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Bias in epidemiology", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-sesgos-en-epidemiologia.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/sesgos-en-epidemiologia/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Bias in epidemiology</h1><p class="lead">Bias is a systematic error that pulls a study&#x27;s result away from the truth, and recruiting more participants does not fix it. Selection and information bias, worked numerical examples, real cases and how to spot bias when reading a study or a news story.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-sesgos-en-epidemiologia.jpg" alt="Illustration of survivorship bias showing damage on a bomber" width="1200" height="893" loading="lazy" decoding="async"><figcaption>A biased study can be very precise and still point at the wrong spot. <span class="credit">Image: McGeddon · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Survivorship-bias.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-bias-is">What bias is</a></li><li><a href="#selection-bias">Selection bias</a></li><li><a href="#information-bias">Information bias</a></li><li><a href="#biases-specific-to-screening">Biases specific to screening</a></li><li><a href="#publication-and-interpretation-biases">Publication and interpretation biases</a></li><li><a href="#how-bias-is-prevented-and-assessed">How bias is prevented and assessed</a></li><li><a href="#common-mistakes-including-in-the-media">Common mistakes, including in the media</a></li><li><a href="#relationship-with-other-measures-and-concepts">Relationship with other measures and concepts</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> Bias is not measured like a rate: it is a <strong>systematic error</strong> in the design, the selection of participants or the collection of data that shifts an estimate (a <a href="../../methods/relative-risk/">relative risk</a>, an <a href="../../methods/odds-ratio/">odds ratio</a>) in a particular direction.</li>
+<li><strong>How it is calculated:</strong> It is estimated by comparing the observed result with the result that would have been obtained without the error; sensitivity analysis and quantitative bias analysis calculate how much the measure might change.</li>
+<li><strong>How it is interpreted:</strong> Bias can create an association that does not exist, hide one that does, or exaggerate it. Unlike chance, it <strong>does not shrink as the sample size grows</strong>.</li>
+<li><strong>Common mistakes:</strong> Believing that a huge study or a tiny p value guarantees the truth; mixing up bias with confounding; calling any limitation a "bias".</li>
+</ul></aside>
+<h2 id="what-bias-is">What bias is</h2>
+<p>In epidemiology, <strong>bias</strong> is any systematic error that makes a study's estimate depart from the true value. The key word is <strong>systematic</strong>: the error always pushes in the same direction. <strong>Random error</strong> (chance) falls as the number of participants rises and is expressed through <a href="../../methods/confidence-intervals-and-p-values/">confidence intervals</a>; bias does not. A study of a million poorly selected people produces a very narrow confidence interval around the wrong value.</p>
+<p>The classic image is a target: <strong>precision</strong> means the shots are tightly grouped; <strong>validity</strong> means they are grouped around the bullseye. Biases undermine a study's <a href="../../methods/internal-and-external-validity/">internal validity</a>. In 1979 the epidemiologist David Sackett catalogued more than thirty named biases, and catalogues now exceed a hundred, but almost all fit into three broad families:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>What goes wrong</th>
+<th>Question to detect it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Selection bias</strong></td>
+<td>Who enters or stays in the study</td>
+<td>Do the participants represent the source population well, and equally in the groups being compared?</td>
+</tr>
+<tr>
+<td><strong>Information</strong> (measurement) <strong>bias</strong></td>
+<td>How exposure or outcome is measured</td>
+<td>Was it measured equally well in every group?</td>
+</tr>
+<tr>
+<td><strong>Confounding</strong></td>
+<td>A third variable mixes its effect with that of the exposure</td>
+<td>Is there a factor linked to the exposure that, on its own, causes the outcome?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Some textbooks treat confounding as a type of bias and others as a separate category; it has its own entry. Here we focus on the first two.</p>
+<h2 id="selection-bias">Selection bias</h2>
+<p>It arises when the relationship between exposure and outcome <strong>among participants</strong> differs from that <strong>in the target population</strong>, because of how people were recruited or lost.</p>
+<ul>
+<li><strong>Berkson's bias</strong> (hospital admission bias): described by Joseph Berkson in 1946. If cases and controls are recruited in hospital, differing probabilities of admission can manufacture associations between diseases that do not exist in the population.</li>
+<li><strong>Healthy worker effect:</strong> workers have lower mortality than the general population because you need to be reasonably healthy to work. Comparing an occupational cohort with the general population underestimates the risks of the workplace exposure (see <a href="../../prevention/occupational-health/">occupational health</a>).</li>
+<li><strong>Loss to follow-up:</strong> in a <a href="../../methods/cohort-studies/">cohort study</a>, if exposed people who fall ill drop out more often, the risk in the exposed will look lower.</li>
+<li><strong>Non-response or volunteer bias:</strong> people who agree to take part in a survey or screening tend to be healthier, better educated and have better habits.</li>
+<li><strong>Immortal time bias:</strong> in cohorts built from health records, if someone who started a drug months after entry is classified as "treated" from the start, the earlier period (during which, by definition, they could not have died) is wrongly credited to the treatment.</li>
+</ul>
+<h3 id="numerical-example-of-selection-bias-invented-example">Numerical example of selection bias (invented example)</h3>
+<p>In the population, the true odds ratio between a habit and a disease is 1. We have 200 cases (100 exposed and 100 unexposed), and the source population has the same 50% exposed. If controls are chosen from a clinic where the exposure is <strong>under-represented</strong> (for instance, because its patients have been advised to give it up) and only 30% are exposed:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Exposed</th>
+<th>Unexposed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cases</td>
+<td>100</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Controls (hospital)</td>
+<td>60</td>
+<td>140</td>
+</tr>
+</tbody>
+</table></div>
+<p>OR = (a × d) / (b × c) = (100 × 140) / (100 × 60) = 14,000 / 6,000 = <strong>2.33</strong>.</p>
+<p>With no real relationship at all, the study "finds" that the exposure more than doubles the odds of disease. This really happened: in 1981 a <a href="../../methods/case-control-studies/">case-control study</a> published in the <em>NEJM</em> linked coffee with pancreatic cancer; some of the controls were patients with digestive disorders who had cut down on coffee on medical advice. Later studies did not confirm the association.</p>
+<h2 id="information-bias">Information bias</h2>
+<p>It occurs when the exposure, the outcome or both are <strong>measured badly</strong> and people are misclassified.</p>
+<ul>
+<li><strong>Non-differential misclassification:</strong> the error is the same in both groups (for example, a diet questionnaire that is equally imprecise for everyone). With a binary exposure it usually <strong>pulls the measure towards 1</strong> (dilutes the effect), though not always, and with more than two categories it can go either way.</li>
+<li><strong>Differential misclassification:</strong> the error differs between groups and can go in any direction.</li>
+<li><strong>Recall bias:</strong> mothers of babies with congenital anomalies remember the medicines they took in pregnancy in more detail than mothers of healthy babies.</li>
+<li><strong>Interviewer or observer bias:</strong> someone who knows whether a person is a case or a control probes harder. It is prevented by <strong>blinding</strong>.</li>
+<li><strong>Detection or surveillance bias:</strong> exposed people are examined more and so are diagnosed more (for example, extra tests for people on a closely monitored drug).</li>
+<li><strong>Hawthorne effect:</strong> knowing you are being observed changes behaviour.</li>
+</ul>
+<h3 id="numerical-example-of-non-differential-misclassification-invented-example">Numerical example of non-differential misclassification (invented example)</h3>
+<p>A cohort has 1,000 exposed people (100 fall ill) and 1,000 unexposed (50 fall ill): <strong>true RR = 0.10 / 0.05 = 2.0</strong>. Now the questionnaire misclassifies 20% of each group, equally among the ill and the well: 200 exposed people (20 ill) move to the unexposed group and 200 unexposed people (10 ill) move to the exposed group.</p>
+<ul>
+<li>Observed "exposed": 800 + 200 = 1,000 people; ill 80 + 10 = 90 → risk 0.09.</li>
+<li>Observed "unexposed": 800 + 200 = 1,000; ill 40 + 20 = 60 → risk 0.06.</li>
+<li><strong>Observed RR = 0.09 / 0.06 = 1.5.</strong> The real effect has been diluted.</li>
+</ul>
+<h2 id="biases-specific-to-screening">Biases specific to screening</h2>
+<p><a href="../../methods/principles-of-screening/">Screening</a> programmes have specific biases that make them look better than they are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Bias</th>
+<th>What happens</th>
+<th>How it is avoided</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lead-time bias</strong></td>
+<td>Earlier diagnosis lengthens survival from diagnosis even if the person dies on the same day</td>
+<td>Measure disease-specific <strong>mortality</strong>, not survival</td>
+</tr>
+<tr>
+<td><strong>Length-time bias</strong></td>
+<td>Screening mostly picks up slow-growing tumours with a better prognosis</td>
+<td>Randomised trials</td>
+</tr>
+<tr>
+<td><strong><a href="../../methods/overdiagnosis/">Overdiagnosis</a></strong></td>
+<td>Detects lesions that would never have caused symptoms; inflates survival</td>
+<td>Compare incidence and mortality between randomised groups</td>
+</tr>
+<tr>
+<td><strong>Self-selection</strong></td>
+<td>People who attend screening are healthier</td>
+<td>Analysis by invitation to screening (intention to screen)</td>
+</tr>
+</tbody>
+</table></div>
+<p>That is why <a href="../../prevention/breast-cancer-screening/">breast cancer screening</a> and bowel cancer screening programmes are evaluated with <a href="../../methods/randomised-controlled-trials/">randomised controlled trials</a> and mortality, not with five-year survival.</p>
+<h2 id="publication-and-interpretation-biases">Publication and interpretation biases</h2>
+<p>Beyond the individual study, the body of evidence can also be biased: positive results are published more often and sooner (<strong>publication bias</strong>), authors highlight favourable outcomes (<strong>selective outcome reporting</strong>) and the media amplify the eye-catching. <a href="../../methods/systematic-reviews-and-meta-analyses/">Systematic reviews</a> look for it with funnel plots and trial registries, and the <a href="../../methods/evidence-hierarchy-and-grade/">GRADE</a> system downgrades the certainty of evidence when the risk of bias is high.</p>
+<h2 id="how-bias-is-prevented-and-assessed">How bias is prevented and assessed</h2>
+<p>Most biases <strong>are prevented at the design stage</strong>; once the data are collected, little can be fixed.</p>
+<ul>
+<li><strong>Selection:</strong> define the source population carefully, choose controls from the same population base as the cases, minimise and document losses.</li>
+<li><strong>Information:</strong> validated instruments, the same methods in every group, blinding of interviewers and assessors, data from records collected before the outcome occurred.</li>
+<li><strong>Analysis:</strong> sensitivity analyses, quantitative bias analysis and, in reviews, structured tools: <strong>RoB 2</strong> for trials, and <strong>ROBINS-I</strong> and <strong>ROBINS-E</strong> (2024) for observational studies of interventions and exposures.</li>
+<li><strong>Reporting:</strong> the <a href="../../guidelines/strobe/">STROBE</a> guideline asks authors to describe potential sources of bias explicitly.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: a study that "controls for everything" with advanced statistical techniques does not correct selection bias or poor measurement. Statistical techniques adjust for measured confounding; they do not rescue badly collected data.</p>
+<h2 id="common-mistakes-including-in-the-media">Common mistakes, including in the media</h2>
+<ul>
+<li>"<strong>It is a study of 500,000 people, so it is reliable</strong>": size reduces chance, not bias.</li>
+<li>"<strong>People who take X live longer</strong>": perhaps the people who take X are those who look after themselves (healthy user bias), a mixture of selection and confounding.</li>
+<li>"<strong>Cancer survival has improved thanks to screening</strong>": it may be lead time and overdiagnosis; look at mortality.</li>
+<li>Calling a lack of external validity "bias": that a study in 50-year-old men cannot be applied to girls is not bias, it is a problem of generalisation.</li>
+</ul>
+<h2 id="relationship-with-other-measures-and-concepts">Relationship with other measures and concepts</h2>
+<p>Biases affect every measure of association: relative risk, odds ratio, <a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio</a>. They also affect test performance: verification bias (confirming only positives with the reference standard) inflates <a href="../../methods/sensitivity-and-specificity/">sensitivity</a>. That is why, before weighing <a href="../../methods/causation-and-the-bradford-hill-criteria/">causation with the Bradford Hill criteria</a>, chance, bias and confounding must be ruled out.</p>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. In a case-control study of medicines in pregnancy and congenital anomalies, which bias is most likely?</strong> Answer: <strong>recall bias</strong>, a differential information bias; it is reduced by using prescription records collected before birth.</p>
+<p><strong>2. A cohort of factory workers has mortality 20% lower than the general population. Does that mean the factory is protective?</strong> Answer: no; it is probably the <strong>healthy worker effect</strong>, a selection bias. The comparison should be with other workers.</p>
+<p><strong>3. What happens to bias if the sample size is doubled?</strong> Answer: <strong>nothing</strong>; the confidence interval narrows, but the systematic error remains.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Higgins JPT, Morgan RL, Rooney AA, et al. A tool to assess risk of bias in non-randomized follow-up studies of exposure effects (ROBINS-E). <em>Environ Int</em>. 2024;186:108602.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (online revision 2024).</li>
+<li>Lash TL, VanderWeele TJ, Haneuse S, Rothman KJ. <em>Modern Epidemiology</em>. 4th ed. Philadelphia: Wolters Kluwer; 2021.</li>
+<li>Sackett DL. Bias in analytic research. <em>J Chronic Dis</em>. 1979;32(1-2):51-63.</li>
+<li>Berkson J. Limitations of the application of fourfold table analysis to hospital data. <em>Biometrics Bulletin</em>. 1946;2(3):47-53.</li>
+<li>MacMahon B, Yen S, Trichopoulos D, Warren K, Nardi G. Coffee and cancer of the pancreas. <em>N Engl J Med</em>. 1981;304(11):630-633.</li>
+<li>Sterne JAC, Savović J, Page MJ, et al. RoB 2: a revised tool for assessing risk of bias in randomised trials. <em>BMJ</em>. 2019;366:l4898.</li>
+<li>Von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. <em>Lancet</em>. 2007;370:1453-1457.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/confounding-and-effect-modification/">Confounding and effect modification</a></li><li><a href="../../../en/methods/internal-and-external-validity/">Internal and external validity</a></li><li><a href="../../../en/methods/case-control-studies/">Case-control studies</a></li><li><a href="../../../en/methods/overdiagnosis/">Overdiagnosis</a></li><li><a href="../../../en/guidelines/strobe/">STROBE</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/confounding-and-effect-modification/">Confounding and effect modification</a></li><li><a href="../../../en/methods/internal-and-external-validity/">Internal and external validity</a></li><li><a href="../../../en/methods/correlation-is-not-causation/">Correlation is not causation</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/the-epidemiological-triad/">The epidemiological triad</a></li><li><a href="../../../en/methods/determinants-of-health/">Determinants of health</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

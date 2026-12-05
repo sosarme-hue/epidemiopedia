@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sample size calculator · Epidemiopedia</title>
+<meta name="description" content="Work out how many people a study needs to estimate a prevalence with the precision you want, or to detect a difference between two groups with enough power. Formulas, worked examples, drop-out, design effect and common mistakes.">
+<link rel="canonical" href="https://epidemiopedia.com/en/calculators/sample-size-calculator/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/sample-size-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-tamano-muestral/">
+<meta property="og:title" content="Sample size calculator · Epidemiopedia"><meta property="og:description" content="Work out how many people a study needs to estimate a prevalence with the precision you want, or to detect a difference between two groups with enough power. Formulas, worked examples, drop-out, design effect and common mistakes."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/calculators/sample-size-calculator/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-tamano-muest.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/calculators/sample-size-calculator/#page", "url": "https://epidemiopedia.com/en/calculators/sample-size-calculator/", "name": "Sample size calculator", "description": "Work out how many people a study needs to estimate a prevalence with the precision you want, or to detect a difference between two groups with enough power. Formulas, worked examples, drop-out, design effect and common mistakes.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Sample size calculator", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-tamano-muest.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../calculadoras/calculadora-de-tamano-muestral/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/calculators/">Calculators</a></nav><span class="eyebrow">Calculators</span><h1>Sample size calculator</h1><p class="lead">Work out how many people a study needs to estimate a prevalence with the precision you want, or to detect a difference between two groups with enough power. Formulas, worked examples, drop-out, design effect and common mistakes.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/calcul-calculadora-de-tamano-muest.jpg" alt="Sample tubes in a clinical laboratory" width="1200" height="1067" loading="lazy" decoding="async"><figcaption>Sample size is decided before the study starts, not at the end. <span class="credit">Image: Frankincense Diala · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="license noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Laboratory_Test_Tubes;_from_a_medical_laboratory_in_Abuja,_Nigeria.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-for">What it is for</a></li><li><a href="#formulas">Formulas</a></li><li><a href="#what-you-need">What you need</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is for:</strong> It estimates how many participants a study needs to answer its question: to estimate a figure precisely, or to detect a real difference if one exists.</li>
+<li><strong>What you need:</strong> Confidence level (usually 95%), power (80-90%), the expected proportion or standard deviation, and the precision or the smallest difference that matters.</li>
+<li><strong>How to read the result:</strong> It is an approximate <strong>minimum</strong>, per group or in total, to which expected losses must be added.</li>
+<li><strong>Watch out for:</strong> Optimistic assumptions (large effects) give small samples and underpowered studies; a small study that finds "no difference" does not show that there is none.</li>
+</ul></aside>
+<div class="calc" data-calc="4" data-lang="en"></div><script src="../../../assets/calc.js?v=1" defer></script><h2 id="what-it-is-for">What it is for</h2>
+<p>A study that is too small cannot answer its question and exposes participants without benefit; one that is too large wastes resources. That is why the <a href="../../guidelines/consort/">CONSORT</a> 2025 and SPIRIT 2025 guidelines ask every <a href="../../methods/randomised-controlled-trials/">randomised trial</a> and its protocol to explain <strong>how the sample size was determined</strong>, and <a href="../../guidelines/strobe/">STROBE</a> asks observational studies to justify it.</p>
+<h2 id="formulas">Formulas</h2>
+<p>Most commonly used Z values: 95% confidence → Zα = 1.96 (two-sided); 80% power → Zβ = 0.84; 90% power → Zβ = 1.28.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Aim</th>
+<th>Formula (plain text)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Estimate a proportion (prevalence)</td>
+<td>n = Zα² × p × (1 − p) / e²</td>
+</tr>
+<tr>
+<td>Finite population correction (N)</td>
+<td>adjusted n = n / [1 + (n − 1) / N]</td>
+</tr>
+<tr>
+<td>Compare two proportions (per group)</td>
+<td>n = [Zα × √(2 p̄ (1 − p̄)) + Zβ × √(p1(1 − p1) + p2(1 − p2))]² / (p1 − p2)², with p̄ = (p1 + p2)/2</td>
+</tr>
+<tr>
+<td>Compare two means (per group)</td>
+<td>n = 2 × (Zα + Zβ)² × σ² / Δ²</td>
+</tr>
+<tr>
+<td>Adjust for losses (L)</td>
+<td>final n = n / (1 − L)</td>
+</tr>
+<tr>
+<td>Cluster sampling</td>
+<td>final n = n × design effect</td>
+</tr>
+</tbody>
+</table></div>
+<p>p is the expected proportion, e the margin of error (half the width of the interval), σ the standard deviation and Δ the smallest relevant difference.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li><strong>Expected proportion or standard deviation:</strong> from earlier studies, a pilot or surveillance data. If you have no idea of a proportion, p = 0.5 gives the largest size.</li>
+<li><strong>Desired precision</strong> (in a descriptive study) or <strong>minimum clinically relevant difference</strong> (in a comparative one).</li>
+<li><strong>α error</strong> (usually 0.05) and <strong>power</strong> (1 − β, usually 0.80 or 0.90).</li>
+<li>Expected <strong>drop-out or non-response</strong> and, if there are clusters (schools, GP practices), the <strong>design effect</strong>.</li>
+</ul>
+<h2 id="worked-examples">Worked examples</h2>
+<p><strong>Example 1 (invented data): estimating a prevalence.</strong> A survey wants to estimate smoking prevalence among teenagers, expected to be around 30%, with a margin of ±5 points and 95% confidence.</p>
+<ol>
+<li>n = 1.96² × 0.30 × 0.70 / 0.05² = 3.8416 × 0.21 / 0.0025 = <strong>323</strong>.</li>
+<li>If the school has only 2,000 pupils: 323 / [1 + 322 / 2,000] = <strong>278</strong>.</li>
+<li>If 20% non-response is expected: 323 / 0.80 = <strong>404</strong>.</li>
+<li>If whole classes are sampled with a design effect of 2: 323 × 2 = <strong>646</strong>.</li>
+</ol>
+<p><strong>Example 2 (invented data): comparing two proportions.</strong> A trial expects to reduce an event from 20% to 10%, with two-sided α = 0.05 and 80% power.</p>
+<ol>
+<li>p̄ = 0.15; √(2 × 0.15 × 0.85) = 0.505; √(0.16 + 0.09) = 0.50.</li>
+<li>n = (1.96 × 0.505 + 0.84 × 0.50)² / 0.10² = (0.990 + 0.421)² / 0.01 = <strong>199 per group</strong>.</li>
+<li>With 90% power (Zβ = 1.28): <strong>266 per group</strong>.</li>
+</ol>
+<p><strong>Example 3 (invented data): comparing two means.</strong> The aim is to detect a 5 mmHg difference in blood pressure with σ = 10 mmHg, α = 0.05 and 80% power: n = 2 × 2.80² × 100 / 25 = <strong>63 per group</strong>.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>If you change…</th>
+<th>The sample size…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Halve the margin of error</td>
+<td>Is multiplied by 4</td>
+</tr>
+<tr>
+<td>Halve the difference to detect</td>
+<td>Is multiplied by 4</td>
+</tr>
+<tr>
+<td>Power from 80% to 90%</td>
+<td>Rises by about a third</td>
+</tr>
+<tr>
+<td>Confidence from 95% to 99%</td>
+<td>Rises by about 50-75%</td>
+</tr>
+<tr>
+<td>p towards 0.5</td>
+<td>Rises (maximum at p = 0.5)</td>
+</tr>
+</tbody>
+</table></div>
+<p class="disclaim alarm"><strong>Important.</strong> A small study that finds no difference is <strong>inconclusive</strong>, not negative: absence of evidence is not evidence of absence. Look at the <a href="../../methods/confidence-intervals-and-p-values/">confidence interval</a>, which is usually very wide, and calculate it with the <a href="../../calculators/confidence-interval-calculator/">confidence interval calculator</a>.</p>
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li>The formulas are normal <strong>approximations</strong>; very small proportions, rare events or survival analysis (<a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio</a>) need specific methods.</li>
+<li>They do not cover <a href="../../methods/case-control-studies/">case-control studies</a> or <a href="../../methods/cohort-studies/">cohort studies</a> planned with different formulas (based on the expected OR or RR), nor non-inferiority trials.</li>
+<li>If many subgroups or outcomes are analysed, each has less power.</li>
+<li>Tweaking the expected difference until an affordable size "comes out" is a common mistake that produces underpowered studies.</li>
+<li>Size does not correct <a href="../../methods/bias-in-epidemiology/">bias</a>: a huge but badly selected sample gives a precise and wrong answer.</li>
+</ul>
+<p>In a prevalence survey (a <a href="../../methods/cross-sectional-studies/">cross-sectional study</a>), precision matters more than power; in a trial, the reverse.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. <em>BMJ</em>. 2025;389:e081477.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Lwanga SK, Lemeshow S. <em>Sample size determination in health studies: a practical manual</em>. Geneva: WHO; 1991.</li>
+<li>Fleiss JL, Levin B, Paik MC. <em>Statistical Methods for Rates and Proportions</em>. 3rd ed. Hoboken: Wiley; 2003.</li>
+<li>Altman DG, Bland JM. Absence of evidence is not evidence of absence. <em>BMJ</em>. 1995;311(7003):485.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/methods/randomised-controlled-trials/">Randomised controlled trials</a></li><li><a href="../../../en/methods/cross-sectional-studies/">Cross-sectional studies</a></li><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li><li><a href="../../../en/guidelines/consort/">CONSORT</a></li></ul></div><div class="box"><h4>In this section: Calculators</h4><ul><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/calculators/standardised-rate-calculator/">Standardised rate calculator</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

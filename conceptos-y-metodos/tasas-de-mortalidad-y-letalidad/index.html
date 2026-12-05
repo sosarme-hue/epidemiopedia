@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tasas de mortalidad y letalidad · Epidemiopedia</title>
+<meta name="description" content="La mortalidad mide cuántas personas mueren en una población; la letalidad, qué proporción de los enfermos muere. Tipos de tasas, fórmulas, ejemplo resuelto, por qué la letalidad de una epidemia en curso engaña y cómo leer las cifras de mortalidad de España.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/mortality-and-case-fatality-rates/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">
+<meta property="og:title" content="Tasas de mortalidad y letalidad · Epidemiopedia"><meta property="og:description" content="La mortalidad mide cuántas personas mueren en una población; la letalidad, qué proporción de los enfermos muere. Tipos de tasas, fórmulas, ejemplo resuelto, por qué la letalidad de una epidemia en curso engaña y cómo leer las cifras de mortalidad de España."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-tasas-de-mortalidad-y-letal.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/", "name": "Tasas de mortalidad y letalidad", "description": "La mortalidad mide cuántas personas mueren en una población; la letalidad, qué proporción de los enfermos muere. Tipos de tasas, fórmulas, ejemplo resuelto, por qué la letalidad de una epidemia en curso engaña y cómo leer las cifras de mortalidad de España.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Tasas de mortalidad y letalidad", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-tasas-de-mortalidad-y-letal.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/mortality-and-case-fatality-rates/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Tasas de mortalidad y letalidad</h1><p class="lead">La mortalidad mide cuántas personas mueren en una población; la letalidad, qué proporción de los enfermos muere. Tipos de tasas, fórmulas, ejemplo resuelto, por qué la letalidad de una epidemia en curso engaña y cómo leer las cifras de mortalidad de España.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-tasas-de-mortalidad-y-letal.jpg" alt="Boletín de mortalidad de Londres de agosto de 1665" width="1200" height="1608" loading="lazy" decoding="async"><figcaption>Las tasas de mortalidad permiten comparar poblaciones de distinto tamaño. <span class="credit">Imagen: Desconocido · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bills_of_Mortality_August_15_-22,_1665_Wellcome_L0043360.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-son">Qué son</a></li><li><a href="#las-formulas">Las fórmulas</a></li><li><a href="#ejemplo-numerico-resuelto-ejemplo-inventado">Ejemplo numérico resuelto (ejemplo inventado)</a></li><li><a href="#cifras-reales-espana-y-el-mundo">Cifras reales: España y el mundo</a></li><li><a href="#la-letalidad-en-las-epidemias-por-que-engana">La letalidad en las epidemias: por qué engaña</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#errores-frecuentes-de-interpretacion-tambien-en-prensa">Errores frecuentes de interpretación (también en prensa)</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> La <strong>tasa de mortalidad</strong> mide la frecuencia de muerte en <strong>toda una población</strong> durante un periodo; la <strong>letalidad</strong> mide la proporción de <strong>personas con una enfermedad</strong> que mueren por ella.</li>
+<li><strong>Cómo se calcula:</strong> Mortalidad = defunciones / población a mitad del periodo (por 1.000 o 100.000 y año); letalidad = muertes por la enfermedad / casos de esa enfermedad × 100.</li>
+<li><strong>Cómo se interpreta:</strong> La mortalidad depende de cuánta gente enferma y de cuántos enfermos mueren; la letalidad informa de la gravedad de la enfermedad.</li>
+<li><strong>Errores frecuentes:</strong> Confundir ambas, comparar tasas brutas entre poblaciones con distinta edad y calcular la letalidad de una epidemia en curso sin tener en cuenta los casos no detectados ni las muertes que aún no han ocurrido.</li>
+</ul></aside>
+<h2 id="que-son">Qué son</h2>
+<p>Las defunciones son el dato sanitario más antiguo, completo y fiable que existe. Desde las tablas de mortalidad de Londres de <a href="../../personajes/john-graunt/">John Graunt</a> (1662) y el registro civil que organizó <a href="../../personajes/william-farr/">William Farr</a> en Inglaterra, contar las muertes y sus causas ha sido la base de la salud pública. En España las recoge el <strong>INE</strong> a partir del certificado médico de defunción y el boletín estadístico, que alimentan los <a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">registros de mortalidad</a>.</p>
+<p>Dos ideas que no deben mezclarse:</p>
+<ul>
+<li><strong>Mortalidad:</strong> ¿qué proporción de la <strong>población</strong> muere (por una causa o por todas) en un periodo? El denominador es toda la población.</li>
+<li><strong>Letalidad:</strong> ¿qué proporción de los <strong>enfermos</strong> muere por esa enfermedad? El denominador son los casos.</li>
+</ul>
+<p>Una enfermedad puede ser muy letal y causar poca mortalidad (la rabia: casi todos los casos con síntomas mueren, pero hay muy pocos casos en España) o poco letal y causar mucha mortalidad (la <a href="../../enfermedades/gripe/">gripe</a>: letalidad baja, pero millones de casos cada invierno).</p>
+<h2 id="las-formulas">Las fórmulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Fórmula (texto plano)</th>
+<th>Multiplicador habitual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tasa bruta de mortalidad</strong></td>
+<td>defunciones totales del año / población a mitad de año</td>
+<td>× 1.000</td>
+</tr>
+<tr>
+<td><strong>Tasa de mortalidad específica por causa</strong></td>
+<td>defunciones por la causa / población a mitad de año</td>
+<td>× 100.000</td>
+</tr>
+<tr>
+<td><strong>Tasa específica por edad (y sexo)</strong></td>
+<td>defunciones en ese grupo de edad / población de ese grupo</td>
+<td>× 100.000</td>
+</tr>
+<tr>
+<td><strong>Mortalidad proporcional</strong></td>
+<td>defunciones por la causa / defunciones totales</td>
+<td>× 100 (%)</td>
+</tr>
+<tr>
+<td><strong>Tasa de mortalidad infantil</strong></td>
+<td>muertes de menores de 1 año / nacidos vivos del año</td>
+<td>× 1.000 nacidos vivos</td>
+</tr>
+<tr>
+<td><strong>Mortalidad neonatal</strong></td>
+<td>muertes en los primeros 28 días / nacidos vivos</td>
+<td>× 1.000 nacidos vivos</td>
+</tr>
+<tr>
+<td><strong>Razón de mortalidad materna</strong></td>
+<td>muertes maternas / nacidos vivos</td>
+<td>× 100.000 nacidos vivos</td>
+</tr>
+<tr>
+<td><strong>Letalidad</strong> (<em>case fatality rate</em>, CFR)</td>
+<td>muertes por la enfermedad / casos de la enfermedad (en un periodo)</td>
+<td>× 100 (%)</td>
+</tr>
+<tr>
+<td><strong>Letalidad por infección</strong> (IFR)</td>
+<td>muertes / <strong>todas</strong> las infecciones (incluidas las asintomáticas)</td>
+<td>× 100 (%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Precisiones:</p>
+<ul>
+<li>La población «a mitad de año» (1 de julio) aproxima las personas-año vividas por la población, por eso la mortalidad es en sentido estricto una <strong>tasa</strong> (una <a href="../incidencia-y-prevalencia/">incidencia</a> de muerte).</li>
+<li>La letalidad, aunque en inglés se llame <em>rate</em>, es una <strong>proporción</strong>, no una tasa: no lleva tiempo en el denominador. Por eso se prefiere hablar de <strong>proporción de letalidad</strong> o simplemente letalidad.</li>
+<li>La mortalidad infantil y la materna no usan como denominador la población, sino los <strong>nacidos vivos</strong>: técnicamente son razones.</li>
+<li>La <strong>mortalidad proporcional</strong> no dice nada del riesgo: que el 26 % de las muertes sea por cáncer no significa que el 26 % de la población muera de cáncer cada año.</li>
+</ul>
+<p>Una relación útil, aproximada para enfermedades agudas: <strong>mortalidad por una causa ≈ incidencia × letalidad</strong>.</p>
+<h2 id="ejemplo-numerico-resuelto-ejemplo-inventado">Ejemplo numérico resuelto (ejemplo inventado)</h2>
+<p>Una provincia tiene 500.000 habitantes a 1 de julio. Durante el año:</p>
+<ul>
+<li>Mueren 5.000 personas por todas las causas; de ellas, 1.300 por tumores.</li>
+<li>Se declaran 2.000 casos de una neumonía grave, de los que mueren 150.</li>
+<li>Nacen 3.500 niños vivos; mueren 9 antes de cumplir un año.</li>
+</ul>
+<ol>
+<li>Tasa bruta de mortalidad = 5.000 / 500.000 × 1.000 = <strong>10 por 1.000 habitantes y año</strong>.</li>
+<li>Mortalidad por tumores = 1.300 / 500.000 × 100.000 = <strong>260 por 100.000</strong>.</li>
+<li>Mortalidad proporcional por tumores = 1.300 / 5.000 × 100 = <strong>26 %</strong>.</li>
+<li>Letalidad de la neumonía = 150 / 2.000 × 100 = <strong>7,5 %</strong>.</li>
+<li>Mortalidad por la neumonía = 150 / 500.000 × 100.000 = <strong>30 por 100.000</strong>. Se comprueba la relación: incidencia (2.000 / 500.000 = 400 por 100.000) × letalidad (0,075) = 30 por 100.000.</li>
+<li>Mortalidad infantil = 9 / 3.500 × 1.000 = <strong>2,6 por 1.000 nacidos vivos</strong>.</li>
+</ol>
+<h2 id="cifras-reales-espana-y-el-mundo">Cifras reales: España y el mundo</h2>
+<p>Según la estadística de <strong>defunciones según la causa de muerte del INE</strong>, en <strong>2024</strong> los <strong>tumores</strong> (tasa de <strong>236,4 por 100.000</strong>) superaron a las <strong>enfermedades del sistema circulatorio</strong> (<strong>231,8 por 100.000</strong>) como primera causa de muerte; con datos definitivos, los tumores supusieron el <strong>26,5 %</strong> de las defunciones y las circulatorias el <strong>26,1 %</strong>. En <strong>2025</strong> (datos provisionales publicados en junio de 2026), los tumores llegaron al <strong>26,3 %</strong> y las circulatorias bajaron al <strong>25,7 %</strong>; el cáncer de bronquios y pulmón fue el tumor que más muertes causó (<strong>23.479</strong>).</p>
+<p>En 2025 murieron en España <strong>444.945 personas</strong> (Movimiento Natural de la Población, provisional). Con una población de unos 49 millones, la tasa bruta ronda los <strong>9 por 1.000</strong>. Esa cifra es más alta que la de muchos países pobres y jóvenes, y no porque en España se muera más a cada edad: es el efecto de una población envejecida. Para comparar hay que <a href="../estandarizacion-de-tasas/">estandarizar por edad</a>.</p>
+<p>En el mundo, el estudio <strong>GBD 2023</strong> (<em>Lancet</em>, 2025) sitúa de nuevo la cardiopatía isquémica y el ictus como primeras causas de muerte estandarizadas por edad; la COVID-19, que encabezaba la lista en 2021, cayó al puesto 20 en 2023.</p>
+<h2 id="la-letalidad-en-las-epidemias-por-que-engana">La letalidad en las epidemias: por qué engaña</h2>
+<p>La letalidad parece sencilla, pero durante una epidemia en curso casi siempre está <strong>mal estimada</strong>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Problema</th>
+<th>Qué ocurre</th>
+<th>Efecto en la letalidad «bruta»</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Infradetección de casos leves</strong></td>
+<td>Solo se diagnostican los graves u hospitalizados</td>
+<td>La <strong>sobreestima</strong></td>
+</tr>
+<tr>
+<td><strong>Retraso entre caso y muerte</strong></td>
+<td>Algunos casos recientes morirán más tarde</td>
+<td>La <strong>infraestima</strong> al principio</td>
+</tr>
+<tr>
+<td><strong>Muertes no atribuidas</strong></td>
+<td>Fallecidos sin prueba diagnóstica</td>
+<td>La infraestima</td>
+</tr>
+<tr>
+<td><strong>Distinta edad de los casos</strong></td>
+<td>Una población mayor tiene más letalidad</td>
+<td>Hace incomparables países y olas</td>
+</tr>
+<tr>
+<td><strong>Cambios en las pruebas</strong></td>
+<td>Más pruebas = más casos leves en el denominador</td>
+<td>Hace bajar la letalidad sin que cambie el virus</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un ejemplo real: en la primera ola de la <a href="../../enfermedades/covid-19/">COVID-19</a> en España, la letalidad calculada con los casos confirmados superaba el 10 % en algunos momentos, porque solo se hacían pruebas a los casos graves. El estudio de seroprevalencia <strong>ENE-COVID</strong> permitió estimar todas las infecciones: la <strong>letalidad por infección</strong> fue del <strong>0,8 %</strong> con las muertes confirmadas y del <strong>1,1 %</strong> con el exceso de muertes, con un gradiente enorme por edad (del 11,6 % al 16,4 % en hombres de 80 años o más; Pastor-Barriuso y cols., <em>BMJ</em>, 2020). Por eso el <a href="../exceso-de-mortalidad/">exceso de mortalidad</a> es a menudo la mejor medida del impacto real de una epidemia.</p>
+<p>Otras letalidades de referencia: la <a href="../../enfermedades/enfermedad-por-el-virus-del-ebola/">enfermedad por el virus del Ébola</a> tiene una letalidad media en torno al <strong>50 %</strong>, con variaciones del 25 % al 90 % según el brote, según la OMS; la <a href="../../enfermedades/rabia/">rabia</a> con síntomas es casi siempre mortal. En el <a href="../../brotes-y-pandemias/ebola-en-africa-occidental-2014-2016/">brote de ébola de África Occidental</a> la letalidad se calculó con métodos que tenían en cuenta el desenlace solo de los casos cerrados (muertos o recuperados).</p>
+<p><strong>Cuidado con la interpretación:</strong> la letalidad depende del <strong>acceso a la atención</strong>. La misma enfermedad mata más donde no hay hospitales, oxígeno o cuidados intensivos.</p>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Pregunta</th>
+<th>Medida adecuada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>¿Cuánto pesa esta causa de muerte en el país?</td>
+<td>Tasa específica por causa (y estandarizada)</td>
+</tr>
+<tr>
+<td>¿Qué importancia relativa tiene entre todas las muertes?</td>
+<td>Mortalidad proporcional</td>
+</tr>
+<tr>
+<td>¿Cómo de grave es la enfermedad para quien la tiene?</td>
+<td>Letalidad (mejor, letalidad por infección)</td>
+</tr>
+<tr>
+<td>¿Muere más gente de lo esperado este invierno?</td>
+<td><a href="../exceso-de-mortalidad/">Exceso de mortalidad</a></td>
+</tr>
+<tr>
+<td>¿Se vive más que antes?</td>
+<td><a href="../esperanza-de-vida/">Esperanza de vida</a>, que se calcula con las tasas por edad</td>
+</tr>
+<tr>
+<td>¿Cuál es el nivel de desarrollo sanitario?</td>
+<td>Mortalidad infantil y materna</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="errores-frecuentes-de-interpretacion-tambien-en-prensa">Errores frecuentes de interpretación (también en prensa)</h2>
+<ul>
+<li><strong>«La enfermedad X tiene una mortalidad del 2 %»</strong>, cuando se quiere decir letalidad. La mortalidad del 2 % significaría que muere uno de cada 50 habitantes.</li>
+<li><strong>Comparar tasas brutas</strong> de regiones o países con distinta pirámide de edades: Asturias o Galicia tienen tasas brutas más altas que regiones más jóvenes, sobre todo por edad.</li>
+<li><strong>Leer la mortalidad proporcional como riesgo:</strong> si bajan las muertes cardiovasculares, el porcentaje de muertes por cáncer sube aunque el riesgo de morir de cáncer no cambie.</li>
+<li><strong>Comparar letalidades</strong> de distintos países en una pandemia sin considerar las pruebas realizadas ni la edad de los casos.</li>
+<li><strong>Olvidar la calidad de la certificación:</strong> el certificado de defunción tiene errores; la «causa básica» depende de cómo se rellene y codifique (CIE-10).</li>
+</ul>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<p>La mortalidad es una tasa de <a href="../incidencia-y-prevalencia/">incidencia</a> de muerte. Con las tasas por edad se construye la <a href="../esperanza-de-vida/">tabla de vida</a>; con las muertes y la edad a la que ocurren, los años de vida perdidos que forman parte de los <a href="../anos-de-vida-ajustados-por-discapacidad/">AVAD</a>; con una población estándar, las tasas <a href="../estandarizacion-de-tasas/">estandarizadas</a>, que también ofrece la <a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">calculadora de tasas estandarizadas</a>. En el análisis de supervivencia de los pacientes se usa el <a href="../hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a>.</p>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. Una enfermedad tiene una incidencia de 50 por 100.000 y una letalidad del 20 %. ¿Cuál es su mortalidad aproximada?</strong>
+50 × 0,20 = 10 por 100.000.</p>
+<p><strong>2. ¿Por qué la letalidad de una epidemia calculada con los casos confirmados al principio suele sobreestimar la gravedad?</strong>
+Porque se detectan sobre todo los casos graves; los leves y asintomáticos no entran en el denominador.</p>
+<p><strong>3. ¿Qué denominador usa la tasa de mortalidad infantil?</strong>
+Los nacidos vivos del mismo año, no la población total.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2024.htm" rel="noopener">Estadística de defunciones según la causa de muerte. Año 2024</a>. Madrid: INE; 2025.</li>
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2025.htm" rel="noopener">Estadística de defunciones según la causa de muerte. Año 2025 (datos provisionales)</a>. Madrid: INE; 2026.</li>
+<li>GBD 2023 Causes of Death Collaborators. Global burden of 292 causes of death in 204 countries and territories, 1990–2023. <em>Lancet</em>. 2025;406(10513).</li>
+<li>Pastor-Barriuso R, Pérez-Gómez B, Hernán MA, et al. Infection fatality risk for SARS-CoV-2 in community dwelling population of Spain: nationwide seroepidemiological study. <em>BMJ</em>. 2020;371:m4509.</li>
+<li>Organización Mundial de la Salud. <a href="https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease" rel="noopener">Ebola virus disease. Fact sheet</a>. Ginebra: OMS.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6.ª ed. Nueva York: Oxford University Press; 2014.</li>
+<li>Organización Mundial de la Salud. <a href="https://www.who.int/data/gho/publications/world-health-statistics" rel="noopener">World health statistics 2025: monitoring health for the SDGs</a>. Ginebra: OMS; 2025.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">Incidencia y prevalencia</a></li><li><a href="../../conceptos-y-metodos/estandarizacion-de-tasas/">Estandarización de tasas</a></li><li><a href="../../conceptos-y-metodos/exceso-de-mortalidad/">Exceso de mortalidad</a></li><li><a href="../../conceptos-y-metodos/esperanza-de-vida/">Esperanza de vida</a></li><li><a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">Registros de cáncer y de mortalidad</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">Incidencia y prevalencia</a></li><li><a href="../../conceptos-y-metodos/estandarizacion-de-tasas/">Estandarización de tasas</a></li><li><a href="../../conceptos-y-metodos/anos-de-vida-ajustados-por-discapacidad/">Años de vida ajustados por discapacidad (AVAD)</a></li><li><a href="../../conceptos-y-metodos/esperanza-de-vida/">Esperanza de vida</a></li><li><a href="../../conceptos-y-metodos/exceso-de-mortalidad/">Exceso de mortalidad</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

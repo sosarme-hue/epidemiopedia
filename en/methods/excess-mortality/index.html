@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Excess mortality · Epidemiopedia</title>
+<meta name="description" content="The difference between the deaths observed and those that would have been expected without an extraordinary event. How the baseline is calculated, what the P-score is, how it was used for COVID-19 and heatwaves, and the mistakes people make when reading it.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/excess-mortality/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/exceso-de-mortalidad/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/excess-mortality/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/exceso-de-mortalidad/">
+<meta property="og:title" content="Excess mortality · Epidemiopedia"><meta property="og:description" content="The difference between the deaths observed and those that would have been expected without an extraordinary event. How the baseline is calculated, what the P-score is, how it was used for COVID-19 and heatwaves, and the mistakes people make when reading it."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/excess-mortality/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-exceso-de-mortalidad.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/excess-mortality/#page", "url": "https://epidemiopedia.com/en/methods/excess-mortality/", "name": "Excess mortality", "description": "The difference between the deaths observed and those that would have been expected without an extraordinary event. How the baseline is calculated, what the P-score is, how it was used for COVID-19 and heatwaves, and the mistakes people make when reading it.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Excess mortality", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-exceso-de-mortalidad.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/exceso-de-mortalidad/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Excess mortality</h1><p class="lead">The difference between the deaths observed and those that would have been expected without an extraordinary event. How the baseline is calculated, what the P-score is, how it was used for COVID-19 and heatwaves, and the mistakes people make when reading it.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-exceso-de-mortalidad.jpg" alt="Chart of observed and expected daily mortality in Spain, 2018-2020" width="1200" height="591" loading="lazy" decoding="async"><figcaption>Excess mortality compares observed deaths with those expected on the basis of previous years. <span class="credit">Image: Unknown authorUnknown author · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Daily_mortality_in_Spain_April_2018%E2%80%93April_2020.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-excess-mortality-is">What excess mortality is</a></li><li><a href="#how-it-is-calculated">How it is calculated</a></li><li><a href="#how-to-interpret-it">How to interpret it</a></li><li><a href="#real-examples">Real examples</a></li><li><a href="#common-interpretation-mistakes">Common interpretation mistakes</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> How many <strong>extra</strong> deaths, from any cause, there have been in a period compared with those expected if nothing out of the ordinary had happened (an epidemic, a heatwave, a war).</li>
+<li><strong>How it is calculated:</strong> Excess = observed deaths − expected deaths. Expected deaths come from a model built on previous years (trend, seasonality, population). The <strong>P-score</strong> expresses it as a percentage.</li>
+<li><strong>How to interpret it:</strong> It captures at once the direct deaths from the event, undiagnosed deaths and indirect ones (for example, from delays in care), minus those that were avoided. The WHO estimated <strong>14.9 million excess deaths</strong> associated with the COVID-19 pandemic in 2020-2021.</li>
+<li><strong>Common mistakes:</strong> Confusing the excess with deaths "caused by" a disease, forgetting that it depends on the chosen baseline, and reading the figures for the most recent weeks without allowing for reporting delays.</li>
+</ul></aside>
+<h2 id="what-excess-mortality-is">What excess mortality is</h2>
+<p><strong>Excess mortality</strong> is the difference between the number of deaths <strong>observed</strong> in a given population and period and the number of deaths <strong>expected</strong> in the absence of the event being studied. It is calculated on <strong>all-cause mortality</strong>, which makes it a robust indicator: it does not depend on doctors getting the cause of death right, on the availability of diagnostic tests, or on how each country defines a "case".</p>
+<p>The idea is old. In the 19th century, <a href="../../people/william-farr/">William Farr</a> was already comparing London's weekly deaths during influenza and cholera epidemics with those of normal years. In 1963, Robert Serfling of the CDC formalised a regression model with a seasonal term to estimate pneumonia and influenza deaths above expected levels, the basis of many current <a href="../../diseases/influenza/">influenza</a> surveillance systems. The <a href="../../outbreaks/the-1918-influenza-pandemic/">1918 influenza pandemic</a> has been studied retrospectively with this approach, and the <a href="../../outbreaks/the-covid-19-pandemic/">COVID-19 pandemic</a> turned it into an indicator followed daily by the press.</p>
+<h2 id="how-it-is-calculated">How it is calculated</h2>
+<h3 id="formulae">Formulae</h3>
+<ul>
+<li><strong>Absolute excess</strong> = D(observed) − D(expected)</li>
+<li><strong>P-score (relative excess)</strong> = [D(observed) − D(expected)] / D(expected) × 100</li>
+<li><strong>Excess rate</strong> = absolute excess / population × 100,000 (allows populations of different sizes to be compared)</li>
+<li><strong>Z-score</strong> = [D(observed) − D(expected)] / standard deviation of the baseline (used by EuroMOMO to compare countries)</li>
+</ul>
+<h3 id="the-baseline-what-is-expected">The baseline: what is expected</h3>
+<p>Everything depends on how expected deaths are calculated. The most widely used methods are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it works</th>
+<th>Advantages</th>
+<th>Drawbacks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Average of the previous 5 years</td>
+<td>Mean deaths for the same week or month in earlier years</td>
+<td>Very simple</td>
+<td>Ignores ageing and population growth</td>
+</tr>
+<tr>
+<td>Regression with trend and seasonality (Serfling type)</td>
+<td>Fits a linear trend and sine-cosine waves to previous years</td>
+<td>Captures trend and winter peaks</td>
+<td>Sensitive to which years are excluded</td>
+</tr>
+<tr>
+<td>Models with population and age</td>
+<td>Calculate expected age- and sex-specific rates and apply them to the current population</td>
+<td>Corrects for ageing</td>
+<td>Needs good population data</td>
+</tr>
+<tr>
+<td>Models with temperature</td>
+<td>Include expected daily temperature (like the MoMo system in summer)</td>
+<td>Separate out the effect of heat</td>
+<td>More complex and subject to revision</td>
+</tr>
+</tbody>
+</table></div>
+<p>In Spain, the <strong>MoMo system</strong> of the National Centre of Epidemiology (ISCIII) estimates expected mortality daily using deaths from computerised civil registers, and in summer it calculates deaths attributable to extreme temperatures. In Europe, the <strong>EuroMOMO</strong> network publishes weekly excess mortality for several countries using a common method. In the UK, the ONS and the Office for Health Improvement and Disparities publish their own excess death estimates.</p>
+<h3 id="worked-example-invented">Worked example (invented)</h3>
+<p>In a region, during one week in January, <strong>9,800 deaths</strong> are registered. The baseline model, fitted on the five previous winters and the current population, expected <strong>8,000</strong> (95% prediction interval: 7,600-8,400). The region has 5 million inhabitants.</p>
+<ol>
+<li><strong>Absolute excess</strong> = 9,800 − 8,000 = <strong>1,800 deaths</strong>.</li>
+<li><strong>P-score</strong> = 1,800 / 8,000 × 100 = <strong>22.5%</strong>.</li>
+<li><strong>Excess rate</strong> = 1,800 / 5,000,000 × 100,000 = <strong>36 per 100,000 inhabitants</strong>.</li>
+<li><strong>Is it significant?</strong> Yes: 9,800 is well above the upper limit of the prediction interval (8,400). Had 8,300 deaths been observed, the "excess" of 300 would lie within expected variability.</li>
+<li><strong>Range of the excess:</strong> using the ends of the interval, between 9,800 − 8,400 = 1,400 and 9,800 − 7,600 = 2,200 deaths.</li>
+</ol>
+<p>If only 1,000 laboratory-confirmed influenza deaths have been reported that week, the other 800 may be due to undiagnosed influenza, cardiovascular complications triggered by the infection, overstretched services or other causes (cold, other viruses).</p>
+<h2 id="how-to-interpret-it">How to interpret it</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive excess outside the expected interval</td>
+<td>Something has pushed mortality above its usual level</td>
+</tr>
+<tr>
+<td>Negative excess (deficit)</td>
+<td>Fewer people died than expected (for example, a mild influenza season, or the period after a large excess)</td>
+</tr>
+<tr>
+<td>Excess much larger than reported deaths from the cause</td>
+<td>Underdiagnosis, indirect effects or both</td>
+</tr>
+<tr>
+<td>Excess followed by a deficit</td>
+<td>Possible <strong>harvesting effect</strong>: the event brought forward by a few weeks the deaths of very frail people</td>
+</tr>
+</tbody>
+</table></div>
+<p>Excess mortality is a <strong>net balance</strong>: it adds direct and indirect deaths and subtracts those avoided. During the 2020 lockdowns, for instance, deaths from <a href="../../diseases/road-traffic-injuries/">road traffic injuries</a> and some infections fell, partly offsetting the total excess.</p>
+<h2 id="real-examples">Real examples</h2>
+<h3 id="covid-19">COVID-19</h3>
+<ul>
+<li><strong>World:</strong> the WHO estimated around <strong>14.9 million excess deaths</strong> (range 13.3-16.6 million) associated with the pandemic in 2020 and 2021, compared with 5.4 million reported <a href="../../diseases/covid-19/">COVID-19</a> deaths: almost three times as many (Msemburi et al., <em>Nature</em>, 2023).</li>
+<li><strong>Spain:</strong> the INE counted 493,776 deaths in 2020, 17.9% more than in 2019. This crude increase is not exactly the excess, because an ageing population has slightly more expected deaths every year; that is why models give somewhat different figures.</li>
+</ul>
+<h3 id="heatwaves">Heatwaves</h3>
+<ul>
+<li><strong>Spain, summer 2025:</strong> MoMo estimated <strong>3,832 deaths attributable to heat</strong> between 16 May and 30 September, compared with 2,042 in 2024; almost 96% were in people over 65. In the same period only 25 deaths from heatstroke were confirmed (Spanish Ministry of Health, October 2025). The gap shows why excess mortality is indispensable: heat kills mainly by <strong>destabilising cardiovascular and respiratory disease</strong>, and those deaths are certified under another cause. More in <a href="../../diseases/extreme-heat-and-health/">extreme heat and health</a> and <a href="../../diseases/climate-change-and-health/">climate change and health</a>.</li>
+<li><strong>Europe, summer 2024:</strong> a study led by ISGlobal estimated <strong>62,775 heat-related deaths</strong> in 32 European countries (95% CI 36,765-84,379), 6,743 of them in Spain (Janoš et al., <em>Nature Medicine</em>, 2025). That this figure for Spain is more than three times MoMo's for the same summer does not mean either is wrong: they measure different things (the whole effect of temperature versus deaths attributable to days of extreme heat) with different models. It is the best lesson on <strong>why the definition and the baseline matter</strong>.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: excess mortality estimates for the latest weeks are always provisional. Registrations take time to arrive (reporting delay), so recent figures usually <strong>rise</strong> as they are consolidated, and systems such as MoMo themselves warn that their values may be revised.</p>
+<h2 id="common-interpretation-mistakes">Common interpretation mistakes</h2>
+<ol>
+<li><strong>"The excess is the deaths caused by the virus."</strong> No. It is a balance of all causes; it includes indirect effects and nets off deaths avoided. Attributing causes needs other analyses.</li>
+<li><strong>Comparing countries with absolute figures.</strong> A large country will always have more excess deaths. Use rates per 100,000, P-scores or, better still, <a href="../../methods/standardisation-of-rates/">age-standardised</a> rates.</li>
+<li><strong>Ignoring the baseline.</strong> Two teams with different methods may obtain very different excesses for the same country; a simple average of previous years tends to overestimate the excess in ageing populations.</li>
+<li><strong>Reading the latest weeks as final</strong> (see reporting delay).</li>
+<li><strong>Forgetting the harvesting effect.</strong> An excess followed by a deficit does not mean the problem "wasn't that bad": many of those people lost weeks or months of life, not days.</li>
+<li><strong>Confusing excess mortality with <a href="../../methods/mortality-and-case-fatality-rates/">case fatality</a>.</strong> Case fatality is the proportion of cases who die; the excess does not need to know the cases.</li>
+</ol>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<ul>
+<li>It is the basis for estimating the burden of seasonal influenza when not every case can be confirmed, together with <a href="../../surveillance/syndromic-and-sentinel-surveillance/">syndromic and sentinel surveillance</a>.</li>
+<li>Excess deaths translate into lost <a href="../../methods/life-expectancy/">life expectancy</a> and <a href="../../methods/disability-adjusted-life-years/">disability-adjusted life years</a>.</li>
+<li>It relies on good <a href="../../surveillance/cancer-and-mortality-registries/">mortality registers</a> and is part of the <a href="../../surveillance/public-health-surveillance/">epidemiological surveillance</a> coordinated in Spain by the <a href="../../guidelines/spains-national-centre-of-epidemiology-and-renave/">CNE and RENAVE</a>.</li>
+<li>Communicating it well, with its uncertainty, is a challenge for <a href="../../surveillance/risk-communication/">risk communication</a>.</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. In one month 4,400 deaths are observed and 4,000 were expected. What is the P-score?</strong>
+(4,400 − 4,000) / 4,000 × 100 = <strong>10%</strong>.</p>
+<p><strong>2. Why use all-cause mortality rather than only deaths attributed to the disease?</strong>
+Because it does not depend on diagnostic capacity or certification criteria, and it also captures indirect effects; so countries and periods can be compared.</p>
+<p><strong>3. After a heatwave with excess mortality, the following weeks show mortality below expected levels. What is this phenomenon called?</strong>
+The harvesting effect (or mortality displacement).</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Msemburi W, Karlinsky A, Knutson V, et al. The WHO estimates of excess mortality associated with the COVID-19 pandemic. <em>Nature</em>. 2023;613:130-137. doi:10.1038/s41586-022-05522-2.</li>
+<li>World Health Organization. <a href="https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021" rel="noopener">14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021</a>. News release, 5 May 2022.</li>
+<li>Ministerio de Sanidad (Spain). In 2025 heat-attributed mortality rose by 87% and extreme heat episodes by 73% compared with 2024. Press release (in Spanish), 2 October 2025.</li>
+<li>Centro Nacional de Epidemiología, ISCIII. <a href="https://momo.isciii.es/" rel="noopener">MoMo: daily all-cause mortality surveillance</a>. Accessed 2026.</li>
+<li>Janoš T, et al. Heat-related mortality in Europe during 2024 and health emergency forecasting to reduce preventable deaths. <em>Nat Med</em>. 2025;31(12):4065-4074. doi:10.1038/s41591-025-03954-7.</li>
+<li>Instituto Nacional de Estadística (INE). Deaths by cause of death. 2020. Press release, 2021.</li>
+<li>Karlinsky A, Kobak D. Tracking excess mortality across countries during the COVID-19 pandemic with the World Mortality Dataset. <em>eLife</em>. 2021;10:e69336.</li>
+<li>Serfling RE. Methods for current statistical analysis of excess pneumonia-influenza deaths. <em>Public Health Rep</em>. 1963;78:494-506.</li>
+<li>Celentano DD, Szklo M, Farag Y. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+</ol>
+<p><em>Sources reviewed and updated in December 2026.</em></p><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/mortality-and-case-fatality-rates/">Mortality and case fatality rates</a></li><li><a href="../../../en/methods/life-expectancy/">Life expectancy</a></li><li><a href="../../../en/diseases/extreme-heat-and-health/">Extreme heat and health</a></li><li><a href="../../../en/outbreaks/the-covid-19-pandemic/">The COVID-19 pandemic</a></li><li><a href="../../../en/surveillance/public-health-surveillance/">Public health surveillance</a></li><li><a href="../../../en/diseases/influenza/">Influenza</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/incidence-and-prevalence/">Incidence and prevalence</a></li><li><a href="../../../en/methods/mortality-and-case-fatality-rates/">Mortality and case fatality rates</a></li><li><a href="../../../en/methods/standardisation-of-rates/">Standardisation of rates</a></li><li><a href="../../../en/methods/disability-adjusted-life-years/">Disability-adjusted life years (DALYs)</a></li><li><a href="../../../en/methods/life-expectancy/">Life expectancy</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

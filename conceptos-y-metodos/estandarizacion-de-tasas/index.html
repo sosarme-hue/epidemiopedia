@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estandarización de tasas · Epidemiopedia</title>
+<meta name="description" content="Cómo comparar la mortalidad o la incidencia de poblaciones con distinta estructura de edad. Método directo y tasa estandarizada, método indirecto y razón de mortalidad estandarizada (RME), poblaciones estándar, un ejemplo resuelto paso a paso y sus trampas.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/estandarizacion-de-tasas/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/estandarizacion-de-tasas/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/standardisation-of-rates/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/estandarizacion-de-tasas/">
+<meta property="og:title" content="Estandarización de tasas · Epidemiopedia"><meta property="og:description" content="Cómo comparar la mortalidad o la incidencia de poblaciones con distinta estructura de edad. Método directo y tasa estandarizada, método indirecto y razón de mortalidad estandarizada (RME), poblaciones estándar, un ejemplo resuelto paso a paso y sus trampas."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/estandarizacion-de-tasas/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-estandarizacion-de-tasas.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/estandarizacion-de-tasas/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/estandarizacion-de-tasas/", "name": "Estandarización de tasas", "description": "Cómo comparar la mortalidad o la incidencia de poblaciones con distinta estructura de edad. Método directo y tasa estandarizada, método indirecto y razón de mortalidad estandarizada (RME), poblaciones estándar, un ejemplo resuelto paso a paso y sus trampas.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Estandarización de tasas", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-estandarizacion-de-tasas.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/standardisation-of-rates/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Estandarización de tasas</h1><p class="lead">Cómo comparar la mortalidad o la incidencia de poblaciones con distinta estructura de edad. Método directo y tasa estandarizada, método indirecto y razón de mortalidad estandarizada (RME), poblaciones estándar, un ejemplo resuelto paso a paso y sus trampas.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-estandarizacion-de-tasas.jpg" alt="Pirámide de población de Dinamarca por edad simple, 2020" width="1200" height="1004" loading="lazy" decoding="async"><figcaption>Estandarizar es comparar dos poblaciones como si tuvieran la misma estructura de edad. <span class="credit">Imagen: sdgedfegw · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Denmark_single_age_population_pyramid_2020.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#por-que-hace-falta-estandarizar">Por qué hace falta estandarizar</a></li><li><a href="#metodo-directo">Método directo</a></li><li><a href="#metodo-indirecto">Método indirecto</a></li><li><a href="#ejemplo-resuelto-paso-a-paso-ejemplo-inventado">Ejemplo resuelto paso a paso (ejemplo inventado)</a></li><li><a href="#poblaciones-estandar-mas-usadas">Poblaciones estándar más usadas</a></li><li><a href="#ejemplos-reales">Ejemplos reales</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> Una tasa estandarizada es la que tendría una población <strong>si su estructura de edad (o de sexo) fuera la de una población de referencia</strong>. Permite comparar poblaciones eliminando el efecto de la edad.</li>
+<li><strong>Cómo se calcula:</strong> Método <strong>directo</strong>: se aplican las tasas por edad de cada población a una población estándar. Método <strong>indirecto</strong>: se aplican tasas de referencia a la población estudiada y se divide lo observado entre lo esperado (<strong>RME</strong>).</li>
+<li><strong>Cómo se interpreta:</strong> Sirve para comparar, no para describir: la cifra estandarizada es ficticia y cambia según el estándar elegido.</li>
+<li><strong>Errores frecuentes:</strong> Comparar tasas brutas de poblaciones envejecidas y jóvenes, comparar tasas estandarizadas con estándares distintos o comparar entre sí varias RME.</li>
+</ul></aside>
+<h2 id="por-que-hace-falta-estandarizar">Por qué hace falta estandarizar</h2>
+<p>La edad es el mayor determinante del riesgo de morir y de casi todas las enfermedades crónicas. Una población envejecida tendrá <strong>más muertes por habitante</strong> aunque a cada edad se viva mejor que en una población joven. Si se comparan tasas brutas, la diferencia de edad se cuela en la comparación: es un problema de <a href="../confusion-y-modificacion-del-efecto/">confusión</a>, con la edad como variable de confusión.</p>
+<p>Ejemplos habituales:</p>
+<ul>
+<li>La tasa bruta de mortalidad de España (unos 9 por 1.000) es más alta que la de muchos países de renta baja con poblaciones muy jóvenes.</li>
+<li>Dentro de España, comunidades envejecidas como Asturias, Galicia o Castilla y León tienen tasas brutas de mortalidad y de <a href="../../enfermedades/cancer/">cáncer</a> más altas que comunidades más jóvenes, sobre todo por edad.</li>
+<li>Una misma región, comparada con ella misma hace 30 años, tiene más muertes por <a href="../../enfermedades/demencia/">demencia</a> o cáncer, en gran parte porque hay más personas mayores (la <a href="../transicion-epidemiologica-y-demografica/">transición demográfica</a>).</li>
+</ul>
+<p>La solución es comparar <strong>tasa a tasa por grupos de edad</strong> (lo más informativo, pero difícil de resumir) o <strong>resumirlo en una sola cifra ajustada por edad</strong>: eso es estandarizar.</p>
+<h2 id="metodo-directo">Método directo</h2>
+<p>Se toma una <strong>población estándar</strong> y se le aplican las <strong>tasas específicas por edad</strong> de cada población que se compara. El resultado es el número de muertes (o casos) que habría en la población estándar si tuviera las tasas de la población estudiada.</p>
+<p><strong>Fórmula (texto plano):</strong></p>
+<p>Tasa estandarizada directa = suma de (tasa específica de la edad i en la población estudiada × población estándar de la edad i) / población estándar total</p>
+<p><strong>Cuándo usarlo:</strong> cuando las poblaciones son <strong>grandes</strong> y se conocen tasas por edad estables (países, comunidades autónomas, series temporales).</p>
+<h2 id="metodo-indirecto">Método indirecto</h2>
+<p>Se toman las <strong>tasas por edad de una población de referencia</strong> (por ejemplo, España) y se aplican a la estructura de edad de la población estudiada (por ejemplo, un municipio). Así se obtienen las muertes <strong>esperadas</strong>. Se comparan con las <strong>observadas</strong>.</p>
+<p><strong>Fórmulas (texto plano):</strong></p>
+<p>Muertes esperadas = suma de (tasa de referencia de la edad i × población estudiada de la edad i)</p>
+<p><strong>RME = muertes observadas / muertes esperadas</strong> (a menudo × 100)</p>
+<p>La <strong>razón de mortalidad estandarizada (RME)</strong>, en inglés <em>standardised mortality ratio</em> (SMR), vale 1 (o 100) si la población estudiada muere como la de referencia; 1,25 (o 125) significa un 25 % más de muertes de las esperadas por su edad. Para la incidencia se usa la razón de incidencia estandarizada (RIE).</p>
+<p><strong>Cuándo usarlo:</strong> cuando las poblaciones son <strong>pequeñas</strong> (municipios, cohortes de trabajadores) y sus tasas por edad son inestables, o cuando solo se conoce el número total de muertes y no su distribución por edad.</p>
+<h2 id="ejemplo-resuelto-paso-a-paso-ejemplo-inventado">Ejemplo resuelto paso a paso (ejemplo inventado)</h2>
+<p>Dos ciudades de 100.000 habitantes. La ciudad A es joven; la B, envejecida.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Edad</th>
+<th>Población A</th>
+<th>Tasa A (por 1.000)</th>
+<th>Muertes A</th>
+<th>Población B</th>
+<th>Tasa B (por 1.000)</th>
+<th>Muertes B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-39</td>
+<td>60.000</td>
+<td>1,0</td>
+<td>60</td>
+<td>30.000</td>
+<td>0,8</td>
+<td>24</td>
+</tr>
+<tr>
+<td>40-64</td>
+<td>30.000</td>
+<td>4,0</td>
+<td>120</td>
+<td>35.000</td>
+<td>3,6</td>
+<td>126</td>
+</tr>
+<tr>
+<td>65 y más</td>
+<td>10.000</td>
+<td>40,0</td>
+<td>400</td>
+<td>35.000</td>
+<td>35,0</td>
+<td>1.225</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>100.000</td>
+<td>—</td>
+<td><strong>580</strong></td>
+<td>100.000</td>
+<td>—</td>
+<td><strong>1.375</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tasas brutas:</strong> A = 580 / 100.000 × 1.000 = <strong>5,8 por 1.000</strong>; B = 1.375 / 100.000 × 1.000 = <strong>13,75 por 1.000</strong>. A primera vista, en B se muere más del doble.</p>
+<p>Pero <strong>a cada edad la tasa de B es menor</strong> que la de A. La diferencia bruta se debe solo a la edad.</p>
+<p><strong>Paso 1. Método directo.</strong> Población estándar (inventada): 40.000 de 0-39 años, 35.000 de 40-64 y 25.000 de 65 y más (total 100.000).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Edad</th>
+<th>Población estándar</th>
+<th>Muertes esperadas con tasas de A</th>
+<th>Muertes esperadas con tasas de B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-39</td>
+<td>40.000</td>
+<td>40.000 × 0,001 = 40</td>
+<td>40.000 × 0,0008 = 32</td>
+</tr>
+<tr>
+<td>40-64</td>
+<td>35.000</td>
+<td>35.000 × 0,004 = 140</td>
+<td>35.000 × 0,0036 = 126</td>
+</tr>
+<tr>
+<td>65 y más</td>
+<td>25.000</td>
+<td>25.000 × 0,040 = 1.000</td>
+<td>25.000 × 0,035 = 875</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>100.000</td>
+<td><strong>1.180</strong></td>
+<td><strong>1.033</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Tasa estandarizada de A = 1.180 / 100.000 × 1.000 = <strong>11,8 por 1.000</strong>.
+Tasa estandarizada de B = 1.033 / 100.000 × 1.000 = <strong>10,3 por 1.000</strong>.</p>
+<p>La <strong>razón de tasas estandarizadas</strong> (<em>comparative mortality figure</em>) B/A = 10,33 / 11,8 = <strong>0,88</strong>: ajustando por edad, en B se muere un 12 % menos que en A. La comparación se ha invertido.</p>
+<p><strong>Paso 2. Método indirecto.</strong> Imaginemos que de la ciudad B solo conocemos el total de muertes (1.375) y su población por edad, y usamos como referencia las tasas de A.</p>
+<p>Muertes esperadas en B = 30.000 × 0,001 + 35.000 × 0,004 + 35.000 × 0,040 = 30 + 140 + 1.400 = <strong>1.570</strong>.</p>
+<p>RME de B = 1.375 / 1.570 = <strong>0,88</strong> (o 88): B tiene un 12 % menos de muertes de las que tendría con las tasas de A.</p>
+<p>Este ejemplo es una forma de la <strong>paradoja de Simpson</strong>: una asociación que aparece en el total y se invierte dentro de cada estrato. Puedes repetir el cálculo con tus propios datos en la <a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">calculadora de tasas estandarizadas</a>.</p>
+<h2 id="poblaciones-estandar-mas-usadas">Poblaciones estándar más usadas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estándar</th>
+<th>Quién la usa</th>
+<th>Comentario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Población estándar europea 2013</strong> (ESP 2013)</td>
+<td>Eurostat y muchos organismos europeos</td>
+<td>Sustituyó a la de 1976, más joven; refleja el envejecimiento europeo</td>
+</tr>
+<tr>
+<td><strong>Población estándar mundial de la OMS</strong> (2000-2025)</td>
+<td>OMS</td>
+<td>Basada en la media mundial; publicada por Ahmad y cols. en 2001</td>
+</tr>
+<tr>
+<td><strong>Población mundial de Segi</strong> (1960)</td>
+<td>Registros de cáncer, IARC</td>
+<td>Muy joven; tradicional para comparar incidencia de cáncer</td>
+</tr>
+<tr>
+<td><strong>Estándar propio de GBD</strong></td>
+<td>Estudio de Carga Mundial de Enfermedad</td>
+<td>El GBD 2023 informa de todas sus tasas «estandarizadas por edad» con su propia población</td>
+</tr>
+<tr>
+<td>Población del país o de un año concreto</td>
+<td>Estudios nacionales</td>
+<td>Útil para series temporales internas</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cuidado con la interpretación:</strong> la cifra estandarizada <strong>depende del estándar</strong>. Con una población estándar más envejecida, las tasas estandarizadas son más altas. Por eso <strong>solo se pueden comparar tasas estandarizadas con el mismo estándar</strong>, y el texto debe decir cuál se ha usado.</p>
+<h2 id="ejemplos-reales">Ejemplos reales</h2>
+<ul>
+<li>El <strong>GBD 2023</strong> (<em>Lancet</em>, 2025) muestra la utilidad de estandarizar: los <a href="../anos-de-vida-ajustados-por-discapacidad/">AVAD</a> totales del mundo <strong>aumentaron</strong> de 2.640 millones en 2010 a 2.800 millones en 2023 por el crecimiento y envejecimiento de la población, pero la <strong>tasa estandarizada por edad bajó un 12,6 %</strong>. Ambas cifras son ciertas: responden a preguntas distintas (cuánta carga hay y cuál es el riesgo a cada edad).</li>
+<li>La mortalidad cardiovascular en España lleva décadas bajando en tasas estandarizadas, aunque el número absoluto de muertes no baje tanto porque hay muchas más personas mayores; en 2024 y 2025 los tumores superaron a las enfermedades circulatorias como primera causa de muerte, según el INE.</li>
+<li>En <a href="../../prevencion-y-salud-publica/salud-laboral/">salud laboral</a>, las RME se usan para comparar la mortalidad de una cohorte de trabajadores con la de la población general. Suelen salir por debajo de 1 por el <strong>efecto del trabajador sano</strong>: quienes trabajan están, de entrada, más sanos que la población general, que incluye a personas enfermas o con discapacidad.</li>
+<li>Los atlas de mortalidad por municipios o secciones censales usan RME (a menudo suavizadas con métodos bayesianos) para mostrar <a href="../../prevencion-y-salud-publica/desigualdades-sociales-en-salud/">desigualdades sociales en salud</a> dentro de una misma ciudad.</li>
+</ul>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Resultado</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tasa bruta mayor, tasa estandarizada igual</td>
+<td>La diferencia se explica por la edad</td>
+</tr>
+<tr>
+<td>Tasa estandarizada mayor</td>
+<td>Más riesgo a igual edad (con el estándar usado)</td>
+</tr>
+<tr>
+<td>RME = 1,00</td>
+<td>Mortalidad igual a la esperada por la edad</td>
+</tr>
+<tr>
+<td>RME = 1,30 (IC 95 %: 1,10-1,52)</td>
+<td>30 % más de muertes de las esperadas; el intervalo excluye 1</td>
+</tr>
+<tr>
+<td>RME = 1,30 (IC 95 %: 0,85-1,90)</td>
+<td>Compatible con no haber exceso; población pequeña</td>
+</tr>
+<tr>
+<td>Tasas por edad que se cruzan</td>
+<td>No resumas en una sola cifra: hay <a href="../confusion-y-modificacion-del-efecto/">modificación del efecto</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</h2>
+<ul>
+<li><strong>Comparar tasas brutas</strong> entre regiones o países con distinta pirámide de edad. Es el error más común en prensa («la provincia con más muertes de cáncer»).</li>
+<li><strong>Presentar la tasa estandarizada como «la real».</strong> Es un número ficticio que solo sirve para comparar.</li>
+<li><strong>Comparar tasas estandarizadas con estándares distintos</strong> (por ejemplo, una con la población europea de 1976 y otra con la de 2013).</li>
+<li><strong>Comparar varias RME entre sí.</strong> Cada RME usa la estructura de edad de su propia población como ponderación; dos municipios con RME de 1,10 y 1,20 no se pueden ordenar con seguridad. La RME compara cada población con la de referencia, no entre ellas.</li>
+<li><strong>Olvidar el azar:</strong> en poblaciones pequeñas, una RME alta puede deberse a pocas muertes. Hay que mirar el <a href="../intervalos-de-confianza-y-valor-p/">intervalo de confianza</a>.</li>
+<li><strong>Estandarizar cuando las tasas por edad se cruzan:</strong> la cifra resumen oculta que en jóvenes ocurre una cosa y en mayores la contraria.</li>
+</ul>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<p>La estandarización es una forma de controlar la confusión en el análisis, como la estratificación o la regresión. Se aplica a las <a href="../tasas-de-mortalidad-y-letalidad/">tasas de mortalidad</a>, de <a href="../incidencia-y-prevalencia/">incidencia y prevalencia</a> y a los indicadores de carga. La <a href="../esperanza-de-vida/">esperanza de vida</a> es, en sí misma, un indicador que no depende de la estructura de edad, porque se calcula con las tasas por edad. Las primeras comparaciones de mortalidad entre distritos ajustadas por edad se remontan a <a href="../../personajes/william-farr/">William Farr</a> en el siglo XIX.</p>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. Quieres comparar la mortalidad de un pequeño pueblo con la de España. ¿Qué método usas?</strong>
+El indirecto (RME), porque las tasas por edad del pueblo serían muy inestables.</p>
+<p><strong>2. La tasa bruta de cáncer de la provincia X es mayor que la de la provincia Y, pero la tasa estandarizada es igual. ¿Qué concluyes?</strong>
+Que la diferencia bruta se debe a la distinta estructura de edad (X está más envejecida).</p>
+<p><strong>3. ¿Por qué no se pueden comparar directamente dos RME calculadas para dos municipios distintos?</strong>
+Porque cada una está ponderada por la estructura de edad de su propio municipio.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Rothman KJ, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+<li>Eurostat. <em>Revision of the European Standard Population. Report of Eurostat's task force</em>. Luxemburgo: Oficina de Publicaciones de la Unión Europea; 2013.</li>
+<li>Ahmad OB, Boschi-Pinto C, Lopez AD, et al. <em>Age standardization of rates: a new WHO standard</em>. GPE Discussion Paper Series n.º 31. Ginebra: OMS; 2001.</li>
+<li>GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, 1990–2023. <em>Lancet</em>. 2025;406(10513).</li>
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2024.htm" rel="noopener">Estadística de defunciones según la causa de muerte. Año 2024</a>. Madrid: INE; 2025.</li>
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2025.htm" rel="noopener">Estadística de defunciones según la causa de muerte. Año 2025 (datos provisionales)</a>. Madrid: INE; 2026.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6.ª ed. Nueva York: Oxford University Press; 2014.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">Tasas de mortalidad y letalidad</a></li><li><a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">Calculadora de tasas estandarizadas</a></li><li><a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">Confusión y modificación del efecto</a></li><li><a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">Incidencia y prevalencia</a></li><li><a href="../../conceptos-y-metodos/transicion-epidemiologica-y-demografica/">Transición epidemiológica y demográfica</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">Incidencia y prevalencia</a></li><li><a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">Tasas de mortalidad y letalidad</a></li><li><a href="../../conceptos-y-metodos/anos-de-vida-ajustados-por-discapacidad/">Años de vida ajustados por discapacidad (AVAD)</a></li><li><a href="../../conceptos-y-metodos/esperanza-de-vida/">Esperanza de vida</a></li><li><a href="../../conceptos-y-metodos/exceso-de-mortalidad/">Exceso de mortalidad</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

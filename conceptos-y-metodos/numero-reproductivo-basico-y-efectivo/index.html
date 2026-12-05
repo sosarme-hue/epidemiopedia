@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Número reproductivo básico (R0) y efectivo · Epidemiopedia</title>
+<meta name="description" content="Cuántas personas contagia, de media, cada caso: qué son el R0 y el número reproductivo efectivo (Rt), cómo se calculan, qué valores tienen el sarampión, la gripe o la COVID-19, su relación con la inmunidad de grupo y los errores al leerlos en prensa.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/basic-and-effective-reproduction-number/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">
+<meta property="og:title" content="Número reproductivo básico (R0) y efectivo · Epidemiopedia"><meta property="og:description" content="Cuántas personas contagia, de media, cada caso: qué son el R0 y el número reproductivo efectivo (Rt), cómo se calculan, qué valores tienen el sarampión, la gripe o la COVID-19, su relación con la inmunidad de grupo y los errores al leerlos en prensa."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-numero-reproductivo-basico-.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/", "name": "Número reproductivo básico (R0) y efectivo", "description": "Cuántas personas contagia, de media, cada caso: qué son el R0 y el número reproductivo efectivo (Rt), cómo se calculan, qué valores tienen el sarampión, la gripe o la COVID-19, su relación con la inmunidad de grupo y los errores al leerlos en prensa.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Número reproductivo básico (R0) y efectivo", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-numero-reproductivo-basico-.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/basic-and-effective-reproduction-number/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Número reproductivo básico (R0) y efectivo</h1><p class="lead">Cuántas personas contagia, de media, cada caso: qué son el R0 y el número reproductivo efectivo (Rt), cómo se calculan, qué valores tienen el sarampión, la gripe o la COVID-19, su relación con la inmunidad de grupo y los errores al leerlos en prensa.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-numero-reproductivo-basico-.jpg" alt="Esquema de compartimentos de un modelo epidemiológico" width="1200" height="580" loading="lazy" decoding="async"><figcaption>Si cada caso contagia de media a más de una persona, la epidemia crece; si a menos de una, se apaga. <span class="credit">Imagen: Mkroeger · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Compartemental_flow_in_the_SIRVD_model.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-son-r0-y-rt">Qué son R0 y Rt</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#ejemplo-numerico-resuelto">Ejemplo numérico resuelto</a></li><li><a href="#valores-orientativos-de-r0">Valores orientativos de R0</a></li><li><a href="#como-se-estima-rt-en-la-practica">Cómo se estima Rt en la práctica</a></li><li><a href="#la-media-no-lo-es-todo-la-superpropagacion">La media no lo es todo: la superpropagación</a></li><li><a href="#errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> El <strong>R0</strong> es el número medio de casos secundarios que produce un caso típico en una población totalmente susceptible y sin medidas de control. El <strong>número reproductivo efectivo (Re o Rt)</strong> es ese mismo promedio en las condiciones reales de un momento dado, con inmunidad y medidas.</li>
+<li><strong>Cómo se calcula:</strong> De forma simplificada, R0 = probabilidad de transmisión por contacto × contactos por unidad de tiempo × duración del periodo infeccioso. Rt se estima a partir de la curva de casos y del intervalo serial.</li>
+<li><strong>Cómo se interpreta:</strong> Con R &gt; 1 la epidemia crece; con R = 1 se mantiene estable; con R &lt; 1 se apaga. El umbral de inmunidad de grupo es 1 − 1/R0.</li>
+<li><strong>Errores frecuentes:</strong> Creer que R0 es una constante biológica del microorganismo, confundirlo con la gravedad y leer un Rt nacional como si valiera para cada barrio.</li>
+</ul></aside>
+<h2 id="que-son-r0-y-rt">Qué son R0 y Rt</h2>
+<p>El <strong>número reproductivo básico (R0)</strong>, que se lee «erre cero», responde a una pregunta sencilla: <strong>si una persona infectada entra en una población en la que nadie es inmune y nadie hace nada para evitarlo, ¿a cuántas personas contagiará de media?</strong> Es una medida del potencial de transmisión de una infección en una población concreta.</p>
+<p>En cuanto la epidemia avanza, la situación cambia: parte de la población ya es inmune (por infección previa o por vacunación), la gente modifica su conducta y se aplican medidas de control. El <strong>número reproductivo efectivo</strong> (Re, o Rt cuando se estima día a día) es el número medio de casos secundarios por caso <strong>en las condiciones de ese momento</strong>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>R0</th>
+<th>Rt (o Re)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Población</td>
+<td>Totalmente susceptible</td>
+<td>Real, con inmunidad parcial</td>
+</tr>
+<tr>
+<td>Medidas de control</td>
+<td>Ninguna</td>
+<td>Las que haya en ese momento</td>
+</tr>
+<tr>
+<td>Cambia con el tiempo</td>
+<td>No (en teoría)</td>
+<td>Sí, continuamente</td>
+</tr>
+<tr>
+<td>Para qué sirve</td>
+<td>Potencial de la infección, umbral de inmunidad de grupo</td>
+<td>Seguir la epidemia y evaluar medidas</td>
+</tr>
+</tbody>
+</table></div>
+<p>La idea de un umbral de transmisión aparece en los modelos de Ronald Ross para la malaria a principios del siglo XX y en el trabajo de Kermack y McKendrick (1927); George Macdonald la formalizó para la malaria en los años cincuenta, y Roy Anderson y Robert May la popularizaron en su libro <em>Infectious Diseases of Humans</em> (1991). Se apoya en los <a href="../modelos-epidemiologicos/">modelos epidemiológicos tipo SIR</a>.</p>
+<h2 id="formulas">Fórmulas</h2>
+<p><strong>R0 = β × c × D</strong></p>
+<ul>
+<li><strong>β</strong>: probabilidad de transmisión en cada contacto entre un infectado y un susceptible.</li>
+<li><strong>c</strong>: número de contactos por unidad de tiempo.</li>
+<li><strong>D</strong>: duración del periodo infeccioso.</li>
+</ul>
+<p>Cada término indica una forma de control: reducir β (mascarillas, preservativos, ventilación, higiene de manos), reducir c (<a href="../../vigilancia-y-control/medidas-no-farmacologicas/">medidas no farmacológicas</a>, aislamiento y cuarentena) o reducir D (diagnóstico y tratamiento precoz, como en la tuberculosis).</p>
+<p><strong>Rt ≈ R0 × s × (1 − efecto de las medidas)</strong>, donde <strong>s</strong> es la proporción de población todavía susceptible.</p>
+<p><strong>Umbral de inmunidad de grupo = 1 − 1/R0</strong>. Es la proporción de población inmune por encima de la cual Rt &lt; 1 sin otras medidas (ver <a href="../inmunidad-de-grupo/">inmunidad de grupo</a>).</p>
+<p><strong>Cobertura vacunal crítica = (1 − 1/R0) / E</strong>, donde E es la efectividad de la vacuna (ver <a href="../../vacunas/eficacia-y-efectividad-vacunal/">eficacia y efectividad vacunal</a>).</p>
+<p><strong>Relación con la velocidad de crecimiento.</strong> Si r es la tasa de crecimiento diario de la epidemia y Tg el tiempo de generación (aproximado por el <a href="../periodo-de-incubacion-e-intervalo-serial/">intervalo serial</a>), una aproximación sencilla es <strong>R ≈ e^(r × Tg)</strong>. El tiempo de duplicación es ln 2 / r.</p>
+<h2 id="ejemplo-numerico-resuelto">Ejemplo numérico resuelto</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Una infección respiratoria tiene una probabilidad de transmisión por contacto de 0,05; cada persona tiene 10 contactos al día y es contagiosa durante 6 días.</p>
+<ol>
+<li><strong>R0</strong> = 0,05 × 10 × 6 = <strong>3</strong>.</li>
+<li><strong>Umbral de inmunidad de grupo</strong> = 1 − 1/3 = <strong>0,67 (67 %)</strong>.</li>
+<li>Tras una primera ola, el 40 % de la población es inmune (s = 0,6). <strong>Rt</strong> = 3 × 0,6 = <strong>1,8</strong>: la epidemia sigue creciendo.</li>
+<li>Se aplican medidas que reducen los contactos a la mitad. <strong>Rt</strong> = 1,8 × 0,5 = <strong>0,9</strong>: la epidemia empieza a decrecer.</li>
+<li>Con una vacuna de efectividad del 90 %, la <strong>cobertura crítica</strong> sería 0,67 / 0,9 = <strong>74 %</strong>.</li>
+</ol>
+<p><strong>Ejemplo (datos inventados) a partir del crecimiento.</strong> Los casos se duplican cada 7 días: r = 0,693 / 7 = 0,099 por día. Con un tiempo de generación de 5 días: R ≈ e^(0,099 × 5) = e^0,495 ≈ <strong>1,64</strong>.</p>
+<p>Puedes explorar cómo cambia la curva con distintos R0 en el <a href="../../calculadoras/simulador-sir-de-una-epidemia/">simulador SIR de una epidemia</a> y calcular umbrales en la <a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">calculadora de inmunidad de grupo</a>.</p>
+<h2 id="valores-orientativos-de-r0">Valores orientativos de R0</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Infección</th>
+<th>R0 orientativo</th>
+<th>Umbral de inmunidad de grupo aproximado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../enfermedades/sarampion/">Sarampión</a></td>
+<td>12-18</td>
+<td>92-94 %</td>
+</tr>
+<tr>
+<td>Tos ferina</td>
+<td>12-17</td>
+<td>92-94 %</td>
+</tr>
+<tr>
+<td>Poliomielitis</td>
+<td>5-7</td>
+<td>80-86 %</td>
+</tr>
+<tr>
+<td>Viruela</td>
+<td>3,5-6</td>
+<td>71-83 %</td>
+</tr>
+<tr>
+<td><a href="../../enfermedades/covid-19/">COVID-19</a> (variante original)</td>
+<td>2-3</td>
+<td>50-67 %</td>
+</tr>
+<tr>
+<td><a href="../../brotes-y-pandemias/gripe-de-1918/">Gripe de 1918</a></td>
+<td>≈ 1,8 (mediana de estudios)</td>
+<td>≈ 45 %</td>
+</tr>
+<tr>
+<td>Gripe estacional</td>
+<td>≈ 1,3 (mediana de estudios)</td>
+<td>≈ 23 %</td>
+</tr>
+<tr>
+<td><a href="../../brotes-y-pandemias/ebola-en-africa-occidental-2014-2016/">Ébola, África Occidental 2014</a></td>
+<td>1,7-2,0</td>
+<td>41-50 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Son <strong>valores orientativos de la literatura</strong> (Anderson y May, 1991; Biggerstaff y cols., 2014; Equipo de Respuesta al Ébola de la OMS, 2014). Guerra y cols. (<em>Lancet Infect Dis</em>, 2017) revisaron los estudios de sarampión y encontraron estimaciones muy dispersas, lo que recuerda que <strong>R0 depende de la población</strong> (densidad, estructura de edades, hacinamiento, natalidad) y del método.</p>
+<p class="disclaim alarm"><strong>Importante:</strong> el sarampión, con un R0 de 12-18, exige más del 95 % de la población con dos dosis de <a href="../../vacunas/vacuna-triple-virica/">vacuna triple vírica</a>. Cuando la cobertura cae, el virus vuelve: el ECDC registró <strong>35.212 casos en la UE/EEE en 2024</strong>, unas diez veces más que en 2023, el 87 % en Rumanía (informe epidemiológico anual publicado en 2025).</p>
+<h2 id="como-se-estima-rt-en-la-practica">Cómo se estima Rt en la práctica</h2>
+<p>Durante una epidemia, Rt se estima a partir de la serie de casos con métodos estadísticos como el de <strong>Wallinga y Teunis</strong> (2004) o el de <strong>Cori y colaboradores</strong> (2013, paquete EpiEstim), que combinan la <a href="../../vigilancia-y-control/la-curva-epidemica/">curva epidémica</a> con la distribución del intervalo serial. Durante la COVID-19, el Centro Nacional de Epidemiología publicó estimaciones diarias de Rt para España y sus comunidades.</p>
+<p>Retos de la estimación:</p>
+<ul>
+<li><strong>Retrasos</strong>: entre infección, síntomas, prueba y notificación pasan días; el Rt «de hoy» refleja contagios de hace una o dos semanas.</li>
+<li><strong>Cambios en las pruebas</strong>: si se hacen más pruebas, suben los casos sin que cambie la transmisión.</li>
+<li><strong>Pocos casos</strong>: con números pequeños, Rt oscila mucho y los intervalos de confianza son anchos.</li>
+<li><strong>Elección del intervalo serial</strong>: un intervalo más largo da un Rt más alto para el mismo crecimiento.</li>
+</ul>
+<h2 id="la-media-no-lo-es-todo-la-superpropagacion">La media no lo es todo: la superpropagación</h2>
+<p>R es un promedio. Dos infecciones con el mismo R pueden comportarse de forma muy distinta según cómo se reparta la transmisión. El <strong>parámetro de dispersión k</strong> lo mide: cuanto más bajo, más concentrada está la transmisión en unos pocos casos. Lloyd-Smith y colaboradores (<em>Nature</em>, 2005) estimaron k ≈ 0,16 para el <a href="../../brotes-y-pandemias/sars-2003/">SARS de 2003</a>: la mayoría de los casos no contagiaban a nadie y unos pocos «superpropagadores» causaban grandes brotes. Para la COVID-19 se han publicado estimaciones de k igual o inferiores. Consecuencia práctica: en estas infecciones, <strong>evitar eventos de superpropagación</strong> (lugares cerrados, concurridos y mal ventilados) y el <a href="../../vigilancia-y-control/estudio-de-contactos/">estudio de contactos</a> retrospectivo son especialmente eficaces.</p>
+<h2 id="errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</h2>
+<p><strong>Cuidado con la interpretación</strong> de los titulares que hablan del «R0 de una variante» como si fuera un dato fijo:</p>
+<ul>
+<li><strong>R0 no es una constante del microorganismo.</strong> Depende del patógeno, del huésped y del entorno (la tríada epidemiológica).</li>
+<li><strong>R no mide la gravedad.</strong> El sarampión tiene un R0 muy alto; el ébola, bajo, pero una <a href="../tasas-de-mortalidad-y-letalidad/">letalidad</a> mucho mayor.</li>
+<li><strong>Rt &lt; 1 no significa cero casos.</strong> La epidemia decrece, pero sigue habiendo transmisión durante semanas.</li>
+<li><strong>Un Rt nacional esconde focos locales</strong> con Rt muy superior a 1.</li>
+<li><strong>Un Rt de 1,1 frente a 0,9 parece poco</strong>, pero marca la diferencia entre crecer y decrecer de forma exponencial.</li>
+<li><strong>Alcanzar el umbral de inmunidad de grupo no detiene la epidemia en seco</strong>: si se llega con muchos infectados activos, siguen produciéndose casos (el llamado «sobrepasamiento»).</li>
+</ul>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<ul>
+<li>Con el <strong>periodo de incubación e intervalo serial</strong>: R dice cuántos casos genera cada caso; el intervalo serial, cada cuánto. Juntos determinan la velocidad de la epidemia.</li>
+<li>Con la <strong><a href="../cadena-de-transmision/">cadena de transmisión</a></strong>: cada eslabón que se rompe reduce β, c o D.</li>
+<li>Con la <strong>inmunidad de grupo</strong>: el umbral depende directamente de R0.</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. Una infección tiene un R0 de 5. ¿Qué proporción de la población debe ser inmune para interrumpir la transmisión?</strong>
+1 − 1/5 = <strong>80 %</strong>.</p>
+<p><strong>2. Con la misma infección, la vacuna tiene una efectividad del 85 %. ¿Qué cobertura vacunal se necesita?</strong>
+0,80 / 0,85 = <strong>94 %</strong>.</p>
+<p><strong>3. R0 = 4 y el 60 % de la población es inmune. ¿Cuál es Rt sin otras medidas? ¿Crece la epidemia?</strong>
+Rt = 4 × 0,4 = <strong>1,6</strong>. Sí, crece.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford University Press; 1991.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>European Centre for Disease Prevention and Control. <a href="https://www.ecdc.europa.eu/en/publications-data/measles-annual-epidemiological-report-2024" rel="noopener">Measles. Annual Epidemiological Report for 2024</a>. Estocolmo: ECDC; 2025.</li>
+<li>Guerra FM, Bolotin S, Lim G, et al. The basic reproduction number (R0) of measles: a systematic review. <em>Lancet Infect Dis</em>. 2017;17(12):e420-e428.</li>
+<li>Biggerstaff M, Cauchemez S, Reed C, Gambhir M, Finelli L. Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza: a systematic review of the literature. <em>BMC Infect Dis</em>. 2014;14:480.</li>
+<li>WHO Ebola Response Team. Ebola virus disease in West Africa: the first 9 months of the epidemic and forward projections. <em>N Engl J Med</em>. 2014;371(16):1481-1495.</li>
+<li>Cori A, Ferguson NM, Fraser C, Cauchemez S. A new framework and software to estimate time-varying reproduction numbers during epidemics. <em>Am J Epidemiol</em>. 2013;178(9):1505-1512.</li>
+<li>Lloyd-Smith JO, Schreiber SJ, Kopp PE, Getz WM. Superspreading and the effect of individual variation on disease emergence. <em>Nature</em>. 2005;438(7066):355-359.</li>
+<li>Wallinga J, Teunis P. Different epidemic curves for severe acute respiratory syndrome reveal similar impacts of control measures. <em>Am J Epidemiol</em>. 2004;160(6):509-516.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/inmunidad-de-grupo/">Inmunidad de grupo</a></li><li><a href="../../conceptos-y-metodos/modelos-epidemiologicos/">Modelos epidemiológicos (SIR)</a></li><li><a href="../../conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial/">Periodo de incubación e intervalo serial</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../vigilancia-y-control/medidas-no-farmacologicas/">Medidas no farmacológicas</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial/">Periodo de incubación e intervalo serial</a></li><li><a href="../../conceptos-y-metodos/cadena-de-transmision/">Cadena de transmisión</a></li><li><a href="../../conceptos-y-metodos/modelos-epidemiologicos/">Modelos epidemiológicos (SIR)</a></li><li><a href="../../conceptos-y-metodos/inmunidad-de-grupo/">Inmunidad de grupo</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

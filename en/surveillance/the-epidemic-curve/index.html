@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The epidemic curve · Epidemiopedia</title>
+<meta name="description" content="A histogram of cases by date of symptom onset that tells the story of an outbreak: whether the source was a point source, continuous or person to person, when exposure happened and whether control measures are working. How to build it, how to read it, a worked example and common mistakes.">
+<link rel="canonical" href="https://epidemiopedia.com/en/surveillance/the-epidemic-curve/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/vigilancia-y-control/la-curva-epidemica/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/surveillance/the-epidemic-curve/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/vigilancia-y-control/la-curva-epidemica/">
+<meta property="og:title" content="The epidemic curve · Epidemiopedia"><meta property="og:description" content="A histogram of cases by date of symptom onset that tells the story of an outbreak: whether the source was a point source, continuous or person to person, when exposure happened and whether control measures are working. How to build it, how to read it, a worked example and common mistakes."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/surveillance/the-epidemic-curve/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/vigila-la-curva-epidemica.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/surveillance/the-epidemic-curve/#page", "url": "https://epidemiopedia.com/en/surveillance/the-epidemic-curve/", "name": "The epidemic curve", "description": "A histogram of cases by date of symptom onset that tells the story of an outbreak: whether the source was a point source, continuous or person to person, when exposure happened and whether control measures are working. How to build it, how to read it, a worked example and common mistakes.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "The epidemic curve", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/vigila-la-curva-epidemica.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../vigilancia-y-control/la-curva-epidemica/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/surveillance/">Surveillance</a></nav><span class="eyebrow">Surveillance</span><h1>The epidemic curve</h1><p class="lead">A histogram of cases by date of symptom onset that tells the story of an outbreak: whether the source was a point source, continuous or person to person, when exposure happened and whether control measures are working. How to build it, how to read it, a worked example and common mistakes.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/vigila-la-curva-epidemica.jpg" alt="Epidemic curve of a Salmonella outbreak" width="882" height="535" loading="lazy" decoding="async"><figcaption>The shape of the epidemic curve points to the type of source and the timing of exposure. <span class="credit">Image: CDC · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Epi_Curve_2018_US_Salmonella_Outbreak.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is">What it is</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#real-examples-in-spain-and-worldwide">Real examples in Spain and worldwide</a></li><li><a href="#effectiveness-and-limitations">Effectiveness and limitations</a></li><li><a href="#current-situation">Current situation</a></li><li><a href="#debates-and-common-mistakes">Debates and common mistakes</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> A <strong>histogram</strong> showing the number of cases in an outbreak (vertical axis) by their <strong>date or time of symptom onset</strong> (horizontal axis). It is the most useful descriptive tool in an investigation.</li>
+<li><strong>What it is for:</strong> Knowing what stage the outbreak is at, inferring the <strong>type of source</strong> (point common source, continuous common source, propagated or mixed), estimating <strong>when exposure occurred</strong>, spotting outliers and checking whether control measures work.</li>
+<li><strong>How it works:</strong> Cases are counted per time interval, with adjoining bars and an interval width of roughly <strong>a quarter to a third of the mean incubation period</strong>; it is interpreted alongside the known incubation period of the disease.</li>
+<li><strong>Limitations:</strong> The last few days always appear to fall because of <strong>reporting delay</strong>; dates of report or diagnosis distort the shape; with few cases the shape is ambiguous.</li>
+</ul></aside>
+<h2 id="what-it-is">What it is</h2>
+<p>The epidemic curve answers the <strong>"when?"</strong> of descriptive epidemiology (time, place and person). It is step 6 of <a href="../../surveillance/investigating-an-outbreak-step-by-step/">investigating an outbreak</a> and is usually drawn from day one, because its shape guides hypotheses before any laboratory result is available.</p>
+<p>It is not a line chart but a <strong>histogram</strong>: each case occupies a square or a slice of a bar, and the bars touch because time is continuous. Bars can be shaded by category (confirmed/probable, age group, place, primary or secondary case) to add information without losing the shape.</p>
+<h2 id="how-it-works">How it works</h2>
+<h3 id="how-to-build-it">How to build it</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What to do</th>
+<th>Tip</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Choose the date</td>
+<td><strong>Date (or time) of symptom onset</strong></td>
+<td>If unknown, use specimen or diagnosis date and say so</td>
+</tr>
+<tr>
+<td>2. Choose the interval</td>
+<td>Hours, days or weeks</td>
+<td>Roughly 1/4 to 1/3 of the mean incubation period</td>
+</tr>
+<tr>
+<td>3. Leave margins</td>
+<td>Include empty intervals before and after</td>
+<td>Shows background cases and the end of the outbreak</td>
+</tr>
+<tr>
+<td>4. Mark key events</td>
+<td>Suspected exposure, control measures, change in case definition</td>
+<td>Arrows or vertical lines</td>
+</tr>
+<tr>
+<td>5. Title and label</td>
+<td>Which disease, where, when, which date is used, total n</td>
+<td>A curve without a legend informs nobody</td>
+</tr>
+</tbody>
+</table></div>
+<p>For <a href="../../diseases/norovirus/">norovirus</a>, with an incubation of 12-48 hours, 6- or 8-hour intervals are used; for <a href="../../diseases/hepatitis-a/">hepatitis A</a>, with a mean incubation of about four weeks, one-week intervals; for <a href="../../diseases/measles/">measles</a>, a few days.</p>
+<h3 id="how-to-read-it-the-main-patterns">How to read it: the main patterns</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Typical shape</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Point common source</strong></td>
+<td>Steep rise and slightly slower fall; all cases within <strong>one incubation period</strong></td>
+<td>A wedding meal, a banquet</td>
+</tr>
+<tr>
+<td><strong>Continuous common source</strong></td>
+<td>Irregular plateau lasting while exposure persists, falling when it is removed</td>
+<td>Water contaminated for weeks, a batch distributed gradually</td>
+</tr>
+<tr>
+<td><strong>Intermittent source</strong></td>
+<td>Irregular, separate peaks</td>
+<td>Repeated chlorination failures</td>
+</tr>
+<tr>
+<td><strong>Propagated (person to person)</strong></td>
+<td>Successive waves separated by <strong>one serial interval</strong>, rising while R is above 1</td>
+<td><a href="../../diseases/measles/">Measles</a> in a school, <a href="../../diseases/whooping-cough/">whooping cough</a></td>
+</tr>
+<tr>
+<td><strong>Mixed</strong></td>
+<td>Common-source peak followed by secondary cases</td>
+<td>Norovirus on a cruise ship or in a care home</td>
+</tr>
+</tbody>
+</table></div>
+<p>The waves of a propagated outbreak are separated roughly by the <a href="../../methods/incubation-period-and-serial-interval/">serial interval</a>: for measles, about 11-12 days. In a large epidemic the waves merge and the curve takes the smooth shape of <a href="../../methods/epidemic-models/">SIR models</a>, which you can explore in the <a href="../../calculators/sir-epidemic-simulator/">SIR simulator</a>.</p>
+<h3 id="worked-example-estimating-the-time-of-exposure">Worked example: estimating the time of exposure</h3>
+<p><strong>Example (invented data):</strong> a hepatitis A outbreak in a city. The first case had symptom onset on <strong>25 May</strong>, the last on <strong>20 June</strong>, and the peak was on <strong>8 June</strong>. The incubation period of hepatitis A ranges from <strong>15 to 50 days</strong>, with a mean of about <strong>28 days</strong>.</p>
+<ol>
+<li><strong>Peak method:</strong> peak − mean incubation = 8 June − 28 days = <strong>11 May</strong>.</li>
+<li><strong>Extremes method:</strong>
+   - Last case − maximum incubation = 20 June − 50 days = <strong>1 May</strong> (exposure cannot have been earlier).
+   - First case − minimum incubation = 25 May − 15 days = <strong>10 May</strong> (exposure cannot have been later).</li>
+<li><strong>Conclusion:</strong> the most likely exposure occurred between <strong>1 and 11 May</strong>. Investigators will ask what cases ate or did on those dates (for example, a batch of frozen berries or a particular event).</li>
+<li>Because all cases fall within one incubation period (27 days between first and last, less than the 35-day difference between maximum and minimum), the curve is compatible with a <strong>point common source</strong>.</li>
+</ol>
+<p>A case on 15 July, beyond the maximum incubation from the exposure window, would probably be a <strong>secondary case</strong> (infected by a primary case) or unrelated.</p>
+<h3 id="seeing-whether-measures-work">Seeing whether measures work</h3>
+<p>With a continuous source, the curve should begin to fall <strong>one incubation period after</strong> the source is removed. This is the often misunderstood lesson of the Broad Street pump: the cholera epidemic was already declining when <a href="../../people/john-snow/">John Snow</a> had the handle removed, largely because many people had fled or fallen ill; the measure probably prevented a resurgence, but the curve shows it did not cause the decline (see <a href="../../outbreaks/the-broad-street-cholera-outbreak-1854/">the Broad Street cholera outbreak</a>).</p>
+<h2 id="real-examples-in-spain-and-worldwide">Real examples in Spain and worldwide</h2>
+<ul>
+<li><strong>COVID-19 in Spain, 2020.</strong> RENAVE published curves by date of symptom onset and by date of notification; the latter showed weekend dips and Monday peaks that were administrative artefacts, not real changes in transmission (see <a href="../../outbreaks/the-covid-19-pandemic/">COVID-19 pandemic</a>). The UK dashboard similarly distinguished "by specimen date" from "by reporting date".</li>
+<li><strong>Seasonal influenza.</strong> SiVIRA's weekly <a href="../../diseases/influenza/">influenza</a> rate curves are population-scale epidemic curves, with intensity thresholds.</li>
+<li><strong>Measles in Europe.</strong> ECDC reported <strong>9,603 measles cases</strong> in 30 EU/EEA countries between November 2024 and October 2025; its monthly reports show curves by month of onset and by country.</li>
+<li><strong>Foodborne outbreaks.</strong> ECDC and EFSA rapid outbreak assessments include curves by week of isolation when onset dates are unavailable, and flag this.</li>
+</ul>
+<h2 id="effectiveness-and-limitations">Effectiveness and limitations</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What it causes</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reporting delay</td>
+<td>False fall in the last days</td>
+<td>Shade the incomplete period; nowcasting</td>
+</tr>
+<tr>
+<td>Wrong date</td>
+<td>Shifted or distorted curves</td>
+<td>Use onset date wherever possible</td>
+</tr>
+<tr>
+<td>Poorly chosen interval</td>
+<td>Too wide hides the shape; too narrow fragments it</td>
+<td>The 1/4 to 1/3 of incubation rule</td>
+</tr>
+<tr>
+<td>Few cases</td>
+<td>Ambiguous shape</td>
+<td>Combine with interviews and laboratory data</td>
+</tr>
+<tr>
+<td>Changes in testing</td>
+<td>More tests = more apparent cases</td>
+<td>Also look at positivity and hospital admissions</td>
+</tr>
+</tbody>
+</table></div>
+<p class="disclaim alarm"><strong>Important:</strong> a curve that "falls" in the last days of a report is almost always <strong>incomplete</strong>. Before announcing that an epidemic has peaked, wait for data to consolidate or use nowcasting methods, which estimate cases not yet reported. Comparing curves from countries with different testing capacity is also misleading: compare <a href="../../methods/incidence-and-prevalence/">rates</a>, not absolute numbers.</p>
+<h2 id="current-situation">Current situation</h2>
+<p>Epidemic curves are now published on interactive dashboards updated daily, combined with <a href="../../surveillance/wastewater-surveillance/">wastewater surveillance</a> (which does not depend on people seeking care) and stratified by variant thanks to <a href="../../surveillance/genomic-surveillance/">genomic surveillance</a>. Nowcasting and estimation of the <a href="../../methods/basic-and-effective-reproduction-number/">effective reproduction number (Rt)</a> from the curve, developed extensively during COVID-19, are now routine in many public health agencies.</p>
+<h2 id="debates-and-common-mistakes">Debates and common mistakes</h2>
+<ul>
+<li><strong>Using separated bars or a line.</strong> With few cases, a line suggests a continuity that does not exist; the histogram is the norm.</li>
+<li><strong>Logarithmic scale without warning.</strong> Useful for seeing exponential growth, but misleading for readers who do not recognise it.</li>
+<li><strong>Confusing cumulative with new cases.</strong> A cumulative curve never falls, even when the epidemic ends.</li>
+<li><strong>Reading the shape without knowing the incubation period.</strong> Without it, a continuous source cannot be distinguished from propagated transmission.</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Centers for Disease Control and Prevention. <em>Principles of Epidemiology in Public Health Practice</em>. 3rd ed. Atlanta: CDC; 2012. Lesson 6.</li>
+<li>European Centre for Disease Prevention and Control. <em>Field Epidemiology Manual (FEM wiki)</em>: epidemic curves. Stockholm: ECDC; accessed 2026.</li>
+<li>European Centre for Disease Prevention and Control. <em>Measles and rubella monthly monitoring</em>. Stockholm: ECDC; December 2025.</li>
+<li>European Food Safety Authority, European Centre for Disease Prevention and Control. The European Union One Health 2024 Zoonoses Report. <em>EFSA Journal</em>. 2025. doi:10.2903/j.efsa.2025.9759</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Rasmussen SA, Goodman RA, eds. <em>The CDC Field Epidemiology Manual</em>. New York: Oxford University Press; 2019.</li>
+<li>Centro Nacional de Epidemiología (ISCIII). <em>Informes de la Red Nacional de Vigilancia Epidemiológica sobre COVID-19</em>. Madrid: ISCIII; 2020-2022.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/surveillance/investigating-an-outbreak-step-by-step/">Investigating an outbreak step by step</a></li><li><a href="../../../en/methods/incubation-period-and-serial-interval/">Incubation period and serial interval</a></li><li><a href="../../../en/methods/basic-and-effective-reproduction-number/">Basic and effective reproduction number</a></li><li><a href="../../../en/outbreaks/the-broad-street-cholera-outbreak-1854/">The Broad Street cholera outbreak (1854)</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/methods/epidemic-models/">Epidemic models (SIR)</a></li></ul></div><div class="box"><h4>In this section: Surveillance</h4><ul><li><a href="../../../en/surveillance/investigating-an-outbreak-step-by-step/">Investigating an outbreak step by step</a></li><li><a href="../../../en/surveillance/contact-tracing/">Contact tracing</a></li><li><a href="../../../en/surveillance/isolation-and-quarantine/">Isolation and quarantine</a></li><li><a href="../../../en/surveillance/non-pharmaceutical-interventions/">Non-pharmaceutical interventions</a></li><li><a href="../../../en/surveillance/risk-communication/">Risk communication</a></li><li><a href="../../../en/surveillance/public-health-surveillance/">Public health surveillance</a></li><li><a href="../../../en/surveillance/notifiable-diseases/">Notifiable diseases</a></li><li><a href="../../../en/surveillance/wastewater-surveillance/">Wastewater surveillance</a></li><li class="all"><a href="../../../en/surveillance/"><b>See all 16 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

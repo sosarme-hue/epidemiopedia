@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SIR epidemic simulator · Epidemiopedia</title>
+<meta name="description" content="Simulate how an epidemic grows, peaks and burns out with the SIR model. Change R0, the length of the infectious period or the proportion already immune and see what happens to the peak and to the total number infected.">
+<link rel="canonical" href="https://epidemiopedia.com/en/calculators/sir-epidemic-simulator/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/simulador-sir-de-una-epidemia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/sir-epidemic-simulator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/simulador-sir-de-una-epidemia/">
+<meta property="og:title" content="SIR epidemic simulator · Epidemiopedia"><meta property="og:description" content="Simulate how an epidemic grows, peaks and burns out with the SIR model. Change R0, the length of the infectious period or the proportion already immune and see what happens to the peak and to the total number infected."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/calculators/sir-epidemic-simulator/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-simulador-sir-de-una-epidem.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/calculators/sir-epidemic-simulator/#page", "url": "https://epidemiopedia.com/en/calculators/sir-epidemic-simulator/", "name": "SIR epidemic simulator", "description": "Simulate how an epidemic grows, peaks and burns out with the SIR model. Change R0, the length of the infectious period or the proportion already immune and see what happens to the peak and to the total number infected.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "SIR epidemic simulator", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-simulador-sir-de-una-epidem.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../calculadoras/simulador-sir-de-una-epidemia/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/calculators/">Calculators</a></nav><span class="eyebrow">Calculators</span><h1>SIR epidemic simulator</h1><p class="lead">Simulate how an epidemic grows, peaks and burns out with the SIR model. Change R0, the length of the infectious period or the proportion already immune and see what happens to the peak and to the total number infected.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/calcul-simulador-sir-de-una-epidem.jpg" alt="Spreadsheet with an SIR epidemic model" width="1200" height="519" loading="lazy" decoding="async"><figcaption>The SIR model splits the population into three compartments and follows them day by day. <span class="credit">Image: Engelbert Niehaus · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:SIR_model_LibreOffice_CALC.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-for">What it is for</a></li><li><a href="#formulae">Formulae</a></li><li><a href="#what-data-you-need">What data you need</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#final-size-by-r0">Final size by R0</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is for:</strong> To see, with a simple model, how an epidemic of an infection that leaves immunity unfolds, and how the peak and the final size change when transmission changes.</li>
+<li><strong>What data you need:</strong> Population size, initial number infected, the <a href="../../methods/basic-and-effective-reproduction-number/">basic reproduction number (R0)</a>, the mean length of the infectious period and, optionally, the proportion already immune at the start.</li>
+<li><strong>How to read the result:</strong> Three curves: susceptible (S), infected (I) and recovered (R). Look at the height and timing of the I peak and at the final percentage in R.</li>
+<li><strong>Watch out for:</strong> It is a teaching model, not a forecast. It assumes a homogeneous, randomly mixing population with no behaviour change and no waning immunity.</li>
+</ul></aside>
+<div class="calc" data-calc="6" data-lang="en"></div><script src="../../../assets/calc.js?v=1" defer></script><h2 id="what-it-is-for">What it is for</h2>
+<p>The <strong>SIR</strong> model (susceptible, infected, recovered) is the starting point of <a href="../../methods/epidemic-models/">epidemic models</a>. Kermack and McKendrick formulated it in 1927, and it explains three ideas that the <a href="../../diseases/covid-19/">COVID-19</a> pandemic made famous: why an epidemic grows exponentially at first, why it peaks even if nobody does anything, and why <strong>"flattening the curve"</strong> greatly eases the pressure on hospitals.</p>
+<h2 id="formulae">Formulae</h2>
+<p>The population (N) is split into three compartments. Each day:</p>
+<ul>
+<li>dS/dt = −β · S · I / N</li>
+<li>dI/dt = β · S · I / N − γ · I</li>
+<li>dR/dt = γ · I</li>
+</ul>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Meaning</th>
+<th>How it is obtained</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>β (beta)</td>
+<td>Rate of transmitting contacts per person per day</td>
+<td>β = R0 · γ</td>
+</tr>
+<tr>
+<td>γ (gamma)</td>
+<td>Recovery rate</td>
+<td>γ = 1 / mean infectious period (days)</td>
+</tr>
+<tr>
+<td>R0</td>
+<td>Secondary cases per case in a fully susceptible population</td>
+<td>R0 = β / γ</td>
+</tr>
+<tr>
+<td>Rt</td>
+<td>Effective reproduction number on day t</td>
+<td>Rt = R0 · S(t) / N</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three results of the model worth knowing:</p>
+<ul>
+<li><strong>The epidemic grows while Rt &gt; 1.</strong> Infections peak when the susceptible proportion falls to <strong>1/R0</strong>, which is exactly the <a href="../../methods/herd-immunity/">herd immunity</a> threshold (1 − 1/R0 immune).</li>
+<li><strong>Maximum proportion infected at the same time</strong> (with few initial cases): i_max = 1 − (1 + ln R0) / R0.</li>
+<li><strong>Final size</strong> (proportion ever infected, r): obtained by solving r = 1 − e^(−R0 · r). It has no pencil-and-paper solution; the simulator works it out.</li>
+</ul>
+<h2 id="what-data-you-need">What data you need</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Example</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Population (N)</td>
+<td>100,000</td>
+<td>A medium-sized town</td>
+</tr>
+<tr>
+<td>Initial infected</td>
+<td>10</td>
+<td>A handful is enough</td>
+</tr>
+<tr>
+<td>R0</td>
+<td>2.5</td>
+<td>Roughly pandemic influenza or ancestral SARS-CoV-2</td>
+</tr>
+<tr>
+<td>Mean infectious period</td>
+<td>5 days</td>
+<td>See <a href="../../methods/incubation-period-and-serial-interval/">incubation period and serial interval</a></td>
+</tr>
+<tr>
+<td>Immune at start (%)</td>
+<td>0</td>
+<td>From vaccination or previous infection</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="worked-example">Worked example</h2>
+<p><strong>Example</strong> (made-up data): N = 100,000, 10 initial infected, R0 = 2.5 and an infectious period of 5 days.</p>
+<ol>
+<li>γ = 1/5 = 0.2 per day.</li>
+<li>β = R0 · γ = 2.5 · 0.2 = 0.5 per day.</li>
+<li>The peak comes when S/N = 1/2.5 = 0.40, that is, when 60% are already infected or recovered.</li>
+<li>i_max = 1 − (1 + ln 2.5) / 2.5 = 1 − (1 + 0.916) / 2.5 = 1 − 0.766 = <strong>0.234</strong>: about <strong>23,400 people infected at once</strong>, around <strong>day 32</strong>.</li>
+<li>Final size: solving r = 1 − e^(−2.5 r) gives <strong>r ≈ 0.89</strong>: nearly <strong>89%</strong> of the population is eventually infected.</li>
+</ol>
+<p>Now suppose <a href="../../surveillance/non-pharmaceutical-interventions/">non-pharmaceutical interventions</a> halve contacts from the start (effective R of 1.25):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Peak simultaneous infections</th>
+<th>Day of peak</th>
+<th>Ever infected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R0 = 2.5</td>
+<td>≈ 23,400 (23%)</td>
+<td>≈ 32</td>
+<td>≈ 89%</td>
+</tr>
+<tr>
+<td>R = 1.25</td>
+<td>≈ 2,200 (2%)</td>
+<td>≈ 137</td>
+<td>≈ 37%</td>
+</tr>
+</tbody>
+</table></div>
+<p>The peak is <strong>ten times lower</strong> and arrives four months later: that is flattening the curve, and it buys time to vaccinate.</p>
+<p class="disclaim alarm"><strong>Important</strong>: in the first scenario the epidemic "overshoots" the herd immunity threshold (60%) and ends up infecting 89%. The <strong>overshoot</strong> comes from the many infected people who keep transmitting after the peak. This is why letting an infection run "to reach herd immunity" costs far more infections than the threshold suggests.</p>
+<h2 id="final-size-by-r0">Final size by R0</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>R0</th>
+<th>Peak simultaneous infections</th>
+<th>Proportion ever infected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.3</td>
+<td>3%</td>
+<td>42%</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>6%</td>
+<td>58%</td>
+</tr>
+<tr>
+<td>2</td>
+<td>15%</td>
+<td>80%</td>
+</tr>
+<tr>
+<td>3</td>
+<td>30%</td>
+<td>94%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>40%</td>
+<td>98%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Values calculated with the basic SIR model with nobody immune at the start.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<ul>
+<li>The <strong>I curve</strong> resembles the <a href="../../surveillance/the-epidemic-curve/">epidemic curve</a>, but it counts currently infected people, not new cases (see <a href="../../methods/incidence-and-prevalence/">incidence and prevalence</a>).</li>
+<li>If you raise the <strong>initially immune</strong> percentage above 1 − 1/R0, the epidemic never takes off: this is the logic of the <a href="../../calculators/herd-immunity-threshold-calculator/">herd immunity threshold calculator</a>.</li>
+<li>An R0 close to 1 produces slow, long epidemics; a high one, explosive outbreaks such as <a href="../../diseases/measles/">measles</a> in unvaccinated populations. When coverage falls, susceptible people accumulate: in 2024 the WHO European Region reported 127,350 cases, double the 2023 figure and the highest since 1997 (WHO/Europe and UNICEF, 2025).</li>
+</ul>
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li><strong>Homogeneous mixing</strong>: real populations have ages, households, schools and networks that SIR ignores.</li>
+<li><strong>No latency</strong>: it does not include the non-infectious incubation period; the SEIR model adds an E (exposed) compartment and delays the peak.</li>
+<li><strong>Permanent immunity</strong>: it does not suit infections with frequent reinfection (SIRS or SIS models).</li>
+<li><strong>Fixed parameters</strong>: in reality behaviour, vaccines and variants change.</li>
+</ul>
+<p>The models used by the ECDC, UKHSA or Spain's National Centre of Epidemiology are far more complex and are presented as scenarios, not prophecies. See also <a href="../../surveillance/public-health-surveillance/">epidemiological surveillance</a> and <a href="../../surveillance/pandemic-preparedness/">pandemic preparedness</a>.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Kermack WO, McKendrick AG. A contribution to the mathematical theory of epidemics. <em>Proc R Soc Lond A</em>. 1927;115(772):700-721.</li>
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford University Press; 1991.</li>
+<li>Vynnycky E, White RG. <em>An Introduction to Infectious Disease Modelling</em>. Oxford University Press; 2010.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Elsevier; 2024.</li>
+<li>WHO/Europe and UNICEF. <a href="https://www.who.int/europe/news/item/13-03-2025-european-region-reports-highest-number-of-measles-cases-in-more-than-25-years---unicef--who-europe" rel="noopener">European Region reports highest number of measles cases in more than 25 years</a>. 13 March 2025.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/epidemic-models/">Epidemic models (SIR)</a></li><li><a href="../../../en/methods/basic-and-effective-reproduction-number/">Basic and effective reproduction number</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li><li><a href="../../../en/surveillance/the-epidemic-curve/">The epidemic curve</a></li><li><a href="../../../en/surveillance/non-pharmaceutical-interventions/">Non-pharmaceutical interventions</a></li></ul></div><div class="box"><h4>In this section: Calculators</h4><ul><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/calculators/standardised-rate-calculator/">Standardised rate calculator</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

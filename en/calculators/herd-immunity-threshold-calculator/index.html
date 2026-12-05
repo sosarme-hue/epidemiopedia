@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Herd immunity threshold calculator · Epidemiopedia</title>
+<meta name="description" content="Work out what proportion of a population must be immune to stop an infection spreading, from its R0, and what vaccine coverage is needed given vaccine effectiveness. With formulae, examples and limitations.">
+<link rel="canonical" href="https://epidemiopedia.com/en/calculators/herd-immunity-threshold-calculator/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-inmunidad-de-grupo/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/herd-immunity-threshold-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-inmunidad-de-grupo/">
+<meta property="og:title" content="Herd immunity threshold calculator · Epidemiopedia"><meta property="og:description" content="Work out what proportion of a population must be immune to stop an infection spreading, from its R0, and what vaccine coverage is needed given vaccine effectiveness. With formulae, examples and limitations."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/calculators/herd-immunity-threshold-calculator/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-inmunidad-de.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/calculators/herd-immunity-threshold-calculator/#page", "url": "https://epidemiopedia.com/en/calculators/herd-immunity-threshold-calculator/", "name": "Herd immunity threshold calculator", "description": "Work out what proportion of a population must be immune to stop an infection spreading, from its R0, and what vaccine coverage is needed given vaccine effectiveness. With formulae, examples and limitations.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Herd immunity threshold calculator", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-inmunidad-de.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../calculadoras/calculadora-de-inmunidad-de-grupo/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/calculators/">Calculators</a></nav><span class="eyebrow">Calculators</span><h1>Herd immunity threshold calculator</h1><p class="lead">Work out what proportion of a population must be immune to stop an infection spreading, from its R0, and what vaccine coverage is needed given vaccine effectiveness. With formulae, examples and limitations.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/calcul-calculadora-de-inmunidad-de.jpg" alt="WHO illustration of herd immunity" width="1200" height="1200" loading="lazy" decoding="async"><figcaption>When enough people are immune, chains of transmission break before they reach those who cannot be vaccinated. <span class="credit">Image: World Health Organization · <a href="https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en" rel="license noopener">CC BY-SA 3.0 igo</a> · <a href="https://commons.wikimedia.org/wiki/File:WHO_EN_Herd_Immunity_Illustration_01_8Dec2020.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-for">What it is for</a></li><li><a href="#formulae">Formulae</a></li><li><a href="#what-data-you-need">What data you need</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is for:</strong> To estimate the <strong>herd immunity threshold</strong> (the proportion immune at which each case infects, on average, fewer than one other person) and the <strong>critical vaccination coverage</strong> needed to reach it.</li>
+<li><strong>What data you need:</strong> The infection's <a href="../../methods/basic-and-effective-reproduction-number/">basic reproduction number (R0)</a> and, for coverage, the <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine's effectiveness</a> against infection.</li>
+<li><strong>How to read the result:</strong> A percentage. Above it, outbreaks tend to die out on their own; below it, they can grow.</li>
+<li><strong>Watch out for:</strong> It is an average for a randomly mixing population. Pockets of unvaccinated people can sustain outbreaks even when national coverage is above the threshold.</li>
+</ul></aside>
+<div class="calc" data-calc="7" data-lang="en"></div><script src="../../../assets/calc.js?v=1" defer></script><h2 id="what-it-is-for">What it is for</h2>
+<p><a href="../../methods/herd-immunity/">Herd immunity</a> (or community immunity) is the indirect protection that susceptible people receive when enough of those around them are immune. It protects those who cannot be vaccinated (young infants, immunocompromised people). This calculator turns the idea into a number that guides targets such as the 95% two-dose coverage that WHO sets for <a href="../../diseases/measles/">measles</a>.</p>
+<h2 id="formulae">Formulae</h2>
+<p>If each case generates R0 cases in a fully susceptible population, in a population with a proportion p immune it generates R = R0 · (1 − p). Transmission stops growing when R &lt; 1, that is:</p>
+<ul>
+<li><strong>Herd immunity threshold:</strong> HIT = 1 − 1/R0</li>
+<li><strong>Critical vaccination coverage:</strong> Vc = (1 − 1/R0) / E, where E is the vaccine's effectiveness against infection (from 0 to 1).</li>
+</ul>
+<p>If Vc comes out above 1 (more than 100%), <strong>vaccination alone cannot reach the threshold</strong>, however high the coverage.</p>
+<h2 id="what-data-you-need">What data you need</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Infection</th>
+<th>Approximate R0</th>
+<th>Threshold (1 − 1/R0)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measles</td>
+<td>12-18</td>
+<td>92-94%</td>
+</tr>
+<tr>
+<td><a href="../../diseases/whooping-cough/">Pertussis</a></td>
+<td>12-17</td>
+<td>92-94%</td>
+</tr>
+<tr>
+<td>Diphtheria</td>
+<td>6-7</td>
+<td>83-86%</td>
+</tr>
+<tr>
+<td><a href="../../diseases/rubella/">Rubella</a></td>
+<td>6-7</td>
+<td>83-86%</td>
+</tr>
+<tr>
+<td><a href="../../diseases/poliomyelitis/">Polio</a></td>
+<td>5-7</td>
+<td>80-86%</td>
+</tr>
+<tr>
+<td>Smallpox</td>
+<td>5-7</td>
+<td>80-86%</td>
+</tr>
+<tr>
+<td><a href="../../diseases/mumps/">Mumps</a></td>
+<td>4-7</td>
+<td>75-86%</td>
+</tr>
+<tr>
+<td>Seasonal <a href="../../diseases/influenza/">influenza</a></td>
+<td>1.2-1.5</td>
+<td>17-33%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Classic values compiled by Fine and colleagues (2011) and Anderson and May (1991). R0 <strong>is not a biological constant</strong>: it depends on contact patterns in each population; a systematic review of measles (Guerra and colleagues, 2017) found widely scattered estimates.</p>
+<h2 id="worked-example">Worked example</h2>
+<p><strong>Example 1</strong> (measles): R0 = 15 and two-dose MMR effectiveness E = 0.97.</p>
+<ol>
+<li>HIT = 1 − 1/15 = 1 − 0.067 = <strong>0.933 (93.3%)</strong>.</li>
+<li>Vc = 0.933 / 0.97 = <strong>0.962</strong>: more than <strong>96%</strong> must receive two doses.</li>
+</ol>
+<p><strong>Example 2</strong> (made up): a respiratory infection with R0 = 3 and a vaccine 70% effective against infection.</p>
+<ol>
+<li>HIT = 1 − 1/3 = 0.667.</li>
+<li>Vc = 0.667 / 0.70 = <strong>0.95</strong>: 95% of the whole population would need vaccinating.</li>
+<li>If a variant raises R0 to 5: HIT = 0.80 and Vc = 0.80 / 0.70 = <strong>1.14</strong>. <strong>Impossible</strong> with that vaccine alone: it must be combined with other measures, and the goal shifts to preventing severe disease.</li>
+</ol>
+<p>That is what happened with <a href="../../diseases/covid-19/">COVID-19</a>: with more transmissible variants and protection against infection that wanes, the goal became protecting those at highest risk.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>What to expect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Immunity well above the threshold</td>
+<td>Isolated imported cases, small outbreaks that fizzle out</td>
+</tr>
+<tr>
+<td>Immunity close to the threshold</td>
+<td>Outbreaks of variable size, especially in groups with lower coverage</td>
+</tr>
+<tr>
+<td>Immunity below the threshold</td>
+<td>Sustained transmission and the risk of the infection becoming endemic again</td>
+</tr>
+</tbody>
+</table></div>
+<p>Measles in Europe illustrates this. In 2024 the WHO European Region reported <strong>127,350 cases</strong>, the highest figure since 1997 (WHO/Europe and UNICEF, March 2025). Spain confirmed <strong>227 cases</strong> in 2024 (RENAVE) and, on the basis of that year's data, the WHO regional verification commission concluded in <strong>January 2026</strong> that endemic transmission had been re-established in Spain, the United Kingdom, Austria and three other countries, which lost their elimination status. Pockets of susceptible people are enough to sustain chains of transmission even when average coverage is high. See <a href="../../faq/why-is-measles-coming-back/">why measles is coming back</a> and the <a href="../../vaccines/mmr-vaccine/">MMR vaccine</a>.</p>
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li><strong>Homogeneous mixing</strong>: the formula assumes everyone mixes with everyone at random. If unvaccinated people cluster (a school, a neighbourhood, a religious community), the real local threshold is higher.</li>
+<li><strong>Effectiveness against infection, not disease</strong>: many vaccines protect more against severe disease than against infection and onward transmission; using clinical efficacy overestimates indirect protection.</li>
+<li><strong>Waning immunity</strong>: if protection fades over time (pertussis, COVID-19), the proportion truly immune is lower than coverage.</li>
+<li><strong>Not a strategy to "let it rip"</strong>: as the <a href="../../calculators/sir-epidemic-simulator/">SIR simulator</a> shows, an uncontrolled epidemic overshoots the threshold and infects many more people.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: reaching the threshold does not mean zero risk. Outbreaks still occur, although they tend to die out. <a href="../../outbreaks/smallpox-eradication/">Smallpox eradication</a> was achieved by combining vaccination with surveillance and <a href="../../surveillance/contact-tracing/">contact tracing</a>, not through coverage alone.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Fine P, Eames K, Heymann DL. "Herd immunity": a rough guide. <em>Clin Infect Dis</em>. 2011;52(7):911-916.</li>
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford University Press; 1991.</li>
+<li>Guerra FM, Bolotin S, Lim G, et al. The basic reproduction number (R0) of measles: a systematic review. <em>Lancet Infect Dis</em>. 2017;17(12):e420-e428.</li>
+<li>WHO/Europe and UNICEF. <a href="https://www.who.int/europe/news/item/13-03-2025-european-region-reports-highest-number-of-measles-cases-in-more-than-25-years---unicef--who-europe" rel="noopener">European Region reports highest number of measles cases in more than 25 years</a>. 13 March 2025.</li>
+<li>Centro Nacional de Epidemiología (ISCIII). <a href="https://cne.isciii.es/documents/d/cne/informe_sar-rub_2024_vf" rel="noopener">Annual surveillance report on measles and rubella in Spain, 2024</a> (in Spanish). RENAVE; 2025.</li>
+<li>Spanish Ministry of Health. <a href="https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2026/270126-sanidad-eliminacion-sarampion.aspx" rel="noopener">Sanidad reforzará la estrategia nacional para recuperar la eliminación del sarampión</a> (in Spanish). Press release, 27 January 2026.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Elsevier; 2024.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/herd-immunity/">Herd immunity</a></li><li><a href="../../../en/methods/basic-and-effective-reproduction-number/">Basic and effective reproduction number</a></li><li><a href="../../../en/vaccines/vaccine-efficacy-and-effectiveness/">Vaccine efficacy and effectiveness</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/diseases/measles/">Measles</a></li></ul></div><div class="box"><h4>In this section: Calculators</h4><ul><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/calculators/standardised-rate-calculator/">Standardised rate calculator</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

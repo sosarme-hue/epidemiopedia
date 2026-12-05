@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hazard ratio and survival analysis · Epidemiopedia</title>
+<meta name="description" content="How &quot;time-to-event&quot; data are analysed: censoring, Kaplan-Meier curves, the log-rank test, the Cox model and the hazard ratio. A step-by-step worked example, how to read an HR, its pitfalls and why five-year survival misleads when screening is involved.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/hazard-ratio-and-survival-analysis/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/hazard-ratio-and-survival-analysis/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">
+<meta property="og:title" content="Hazard ratio and survival analysis · Epidemiopedia"><meta property="og:description" content="How &quot;time-to-event&quot; data are analysed: censoring, Kaplan-Meier curves, the log-rank test, the Cox model and the hazard ratio. A step-by-step worked example, how to read an HR, its pitfalls and why five-year survival misleads when screening is involved."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/hazard-ratio-and-survival-analysis/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-hazard-ratio-y-analisis-de-.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/hazard-ratio-and-survival-analysis/#page", "url": "https://epidemiopedia.com/en/methods/hazard-ratio-and-survival-analysis/", "name": "Hazard ratio and survival analysis", "description": "How \"time-to-event\" data are analysed: censoring, Kaplan-Meier curves, the log-rank test, the Cox model and the hazard ratio. A step-by-step worked example, how to read an HR, its pitfalls and why five-year survival misleads when screening is involved.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Hazard ratio and survival analysis", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-hazard-ratio-y-analisis-de-.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Hazard ratio and survival analysis</h1><p class="lead">How &quot;time-to-event&quot; data are analysed: censoring, Kaplan-Meier curves, the log-rank test, the Cox model and the hazard ratio. A step-by-step worked example, how to read an HR, its pitfalls and why five-year survival misleads when screening is involved.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-hazard-ratio-y-analisis-de-.jpg" alt="Kaplan-Meier survival curves" width="1200" height="1015" loading="lazy" decoding="async"><figcaption>Kaplan-Meier curves show the proportion of people free of the event throughout follow-up. <span class="credit">Image: Volkdentoklin · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kaplan-Meyer_plot.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-survival-analysis-is-for">What survival analysis is for</a></li><li><a href="#the-kaplan-meier-curve">The Kaplan-Meier curve</a></li><li><a href="#the-hazard-and-the-hazard-ratio">The hazard and the hazard ratio</a></li><li><a href="#how-to-interpret-it">How to interpret it</a></li><li><a href="#common-mistakes-and-pitfalls">Common mistakes and pitfalls</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> Survival analysis studies <strong>how long</strong> it takes for an event (death, relapse, infection) to occur, making use of information from people who have not had it by the end of follow-up. The <strong>hazard ratio (HR)</strong> compares the instantaneous speed at which the event occurs in two groups.</li>
+<li><strong>How it is calculated:</strong> The <strong>Kaplan-Meier</strong> curve multiplies, at each time an event occurs, the proportion of survivors among those still at risk. The HR is almost always estimated with the <strong>Cox regression model</strong>.</li>
+<li><strong>How to interpret it:</strong> HR = 1, no difference; HR = 0.7, at any moment the event occurs 30% more slowly in the treated group; HR = 2, twice as fast. Always with its confidence interval and alongside the curves.</li>
+<li><strong>Common mistakes:</strong> Reading the HR as a cumulative relative risk, forgetting that it assumes proportional hazards, ignoring informative censoring and comparing five-year survival between populations with and without screening.</li>
+</ul></aside>
+<h2 id="what-survival-analysis-is-for">What survival analysis is for</h2>
+<p>In many studies it is not enough to know <strong>whether</strong> an event occurs: <strong>when</strong> matters. Two treatments may have the same ten-year mortality, but one may delay death by several years. Moreover, in <a href="../../methods/cohort-studies/">cohort studies</a> and <a href="../../methods/randomised-controlled-trials/">clinical trials</a>, participants enter at different times, some drop out and others are still alive at the end of the study.</p>
+<p>Participants of whom we only know that they <strong>remained free of the event up to a certain time</strong> are <strong>censored</strong>. They cannot be discarded (information would be lost and the result biased), nor counted as if they had survived for ever. Survival analysis solves the problem: each person contributes information while under observation. It descends directly from the demographic <a href="../../methods/life-expectancy/">life table</a> and from the concept of person-time that underlies <a href="../../methods/incidence-and-prevalence/">incidence</a> rates.</p>
+<p class="disclaim alarm"><strong>Important</strong>: the methods assume that <strong>censoring is non-informative</strong>, that is, that those who leave the study have the same prognosis as those who stay. If patients drop out because they get worse, survival is overestimated.</p>
+<h2 id="the-kaplan-meier-curve">The Kaplan-Meier curve</h2>
+<p>Published by Edward Kaplan and Paul Meier in 1958, it estimates the probability of remaining event-free over time. At each time at which at least one event occurs:</p>
+<ul>
+<li><strong>S(t) = S(previous t) × (1 − d / n)</strong>, where <strong>d</strong> is the number of events at that time and <strong>n</strong> the number of people still at risk just before.</li>
+</ul>
+<p>Censored people do not count as events, but they leave the at-risk group from the time they are censored.</p>
+<h3 id="worked-example-invented">Worked example (invented)</h3>
+<p>Ten patients followed up in months. Times: 2, 3+, 4, 5, 5, 7+, 8, 9+, 10, 12+ (the + sign indicates censoring: the patient was still alive when lost to follow-up or when the study ended).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Month</th>
+<th>At risk (n)</th>
+<th>Events (d)</th>
+<th>Calculation</th>
+<th>S(t)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>10</td>
+<td>1</td>
+<td>1 × 9/10</td>
+<td><strong>0.900</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>—</td>
+<td>censored</td>
+<td>1 leaves the at-risk group</td>
+<td>0.900</td>
+</tr>
+<tr>
+<td>4</td>
+<td>8</td>
+<td>1</td>
+<td>0.900 × 7/8</td>
+<td><strong>0.788</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>7</td>
+<td>2</td>
+<td>0.788 × 5/7</td>
+<td><strong>0.563</strong></td>
+</tr>
+<tr>
+<td>7</td>
+<td>—</td>
+<td>censored</td>
+<td>1 leaves</td>
+<td>0.563</td>
+</tr>
+<tr>
+<td>8</td>
+<td>4</td>
+<td>1</td>
+<td>0.563 × 3/4</td>
+<td><strong>0.422</strong></td>
+</tr>
+<tr>
+<td>9</td>
+<td>—</td>
+<td>censored</td>
+<td>1 leaves</td>
+<td>0.422</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2</td>
+<td>1</td>
+<td>0.422 × 1/2</td>
+<td><strong>0.211</strong></td>
+</tr>
+<tr>
+<td>12</td>
+<td>—</td>
+<td>censored</td>
+<td>1 leaves</td>
+<td>0.211</td>
+</tr>
+</tbody>
+</table></div>
+<p>Reading: the estimated probability of being alive at 6 months is 56%; the <strong>median survival</strong> (the first time the curve falls below 50%) is <strong>8 months</strong>. Had the censored patients been discarded, or counted as survivors, the result would have been different and biased.</p>
+<p>Two curves are compared with the <strong>log-rank test</strong>, which contrasts the events observed and expected at each time if there were no differences between groups.</p>
+<h2 id="the-hazard-and-the-hazard-ratio">The hazard and the hazard ratio</h2>
+<p>The <strong>hazard</strong> (instantaneous risk function) is the <strong>speed</strong> at which the event occurs at a given instant among those who have not yet had it: something like an <a href="../../methods/incidence-and-prevalence/">incidence rate</a> over a very short interval. The <strong>hazard ratio</strong> is the ratio of the hazards of two groups:</p>
+<ul>
+<li><strong>HR = hazard in group A / hazard in group B</strong></li>
+</ul>
+<p>In 1972, David Cox proposed the <strong>proportional hazards model</strong>, which estimates the HR while adjusting for other variables (age, sex, severity) without having to specify the shape of the baseline hazard. It is by far the most widely used model in clinical and epidemiological research.</p>
+<h3 id="worked-example-invented_1">Worked example (invented)</h3>
+<p>In a trial, the hazard of death is constant: <strong>0.02 per month</strong> with the drug and <strong>0.04 per month</strong> with placebo.</p>
+<ol>
+<li><strong>HR</strong> = 0.02 / 0.04 = <strong>0.5</strong>: at any moment, treated patients die at half the speed.</li>
+<li>With a constant hazard, median survival is ln(2) / hazard: with placebo, 0.693 / 0.04 = <strong>17.3 months</strong>; with the drug, 0.693 / 0.02 = <strong>34.7 months</strong>.</li>
+<li><strong>Proportion dead at 12 months</strong> = 1 − exp(−hazard × 12): with placebo, 1 − exp(−0.48) = <strong>38%</strong>; with the drug, 1 − exp(−0.24) = <strong>21%</strong>.</li>
+<li>The 12-month <strong>relative risk</strong> is 21 / 38 = <strong>0.56</strong>, not 0.5: the HR and the cumulative RR are similar but not equal, and they diverge further the more common the event.</li>
+</ol>
+<h2 id="how-to-interpret-it">How to interpret it</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>HR value</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HR = 1</td>
+<td>Same speed of events in both groups</td>
+</tr>
+<tr>
+<td>HR &lt; 1</td>
+<td>Events occur more slowly in the group of interest (e.g. HR 0.75: 25% lower hazard)</td>
+</tr>
+<tr>
+<td>HR &gt; 1</td>
+<td>Events occur faster (e.g. HR 1.26: 26% higher hazard)</td>
+</tr>
+<tr>
+<td>95% CI includes 1</td>
+<td>Compatible with no difference</td>
+</tr>
+</tbody>
+</table></div>
+<p>The HR of 1.26 for invasive breast cancer in the Women's Health Initiative trial (2002) was estimated with a Cox model; its absolute translation was 38 versus 30 cases per 10,000 women per year, the classic example of why relative measures must be accompanied by absolute ones (see <a href="../../methods/relative-risk/">relative risk</a>).</p>
+<p class="disclaim alarm"><strong>Important</strong>: an HR summarises the whole follow-up in a single number <strong>only if hazards are proportional</strong>, that is, if the ratio stays constant over time. If the curves cross (for example, surgery with high early mortality and later benefit), the average HR may represent nobody.</p>
+<h2 id="common-mistakes-and-pitfalls">Common mistakes and pitfalls</h2>
+<ol>
+<li><strong>Reading the HR as a cumulative relative risk.</strong> An HR of 0.5 does not mean that "half as many" die by the end of the study; the cumulative percentage depends on the duration and on how common the event is.</li>
+<li><strong>Saying the treatment "doubles survival".</strong> Only with a constant hazard does the median double; in general this cannot be deduced.</li>
+<li><strong>Not checking proportional hazards</strong> (Schoenfeld residuals, log-log curves). If the assumption fails, it is better to show HRs by period or to use the <strong>restricted mean survival time (RMST)</strong>, the area under the curve up to a given time, which is expressed in months gained and is easier to explain.</li>
+<li><strong>The HR has built-in selection bias.</strong> Over time, the frailest people in the group with the worse prognosis die first and the survivors in both groups are no longer comparable; that is why Miguel Hernán warned of "the hazards of hazard ratios" and recommends presenting curves and absolute risks.</li>
+<li><strong>Immortal time bias.</strong> In observational studies, classifying as "treated" from baseline someone who started treatment months later credits that group with time during which, by definition, they could not die, and creates spurious benefits (see <a href="../../methods/bias-in-epidemiology/">bias in epidemiology</a>).</li>
+<li><strong>Competing risks.</strong> When studying cancer death in older people, death from other causes prevents the event from being observed; treating it as censoring overestimates the risk. There are specific methods (cumulative incidence, the Fine and Gray model).</li>
+<li><strong>Five-year survival and screening.</strong> <a href="../../methods/principles-of-screening/">Screening</a> brings diagnosis forward (<strong>lead-time bias</strong>) and detects slow-growing tumours or ones that would never cause symptoms (<a href="../../methods/overdiagnosis/">overdiagnosis</a>). Five-year survival rises even if nobody lives longer. To evaluate a screening programme, such as <a href="../../prevention/breast-cancer-screening/">breast cancer screening</a>, look at <strong>mortality</strong> from that cause in the population, not at survival among those diagnosed.</li>
+</ol>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<ul>
+<li><a href="../../surveillance/cancer-and-mortality-registries/">Cancer registries</a> publish the <strong>net survival</strong> for each tumour, which corrects for the expected mortality of the general population; it underpins international comparisons on <a href="../../diseases/cancer/">cancer</a>.</li>
+<li>From the curves, risk differences at a given time and the <a href="../../methods/number-needed-to-treat/">number needed to treat</a> over that period can be calculated.</li>
+<li>The <a href="../../guidelines/consort/">CONSORT</a> guideline, updated in 2025, asks trials to report, for each outcome, the effect size with its precision and, for binary outcomes, both relative and absolute measures.</li>
+<li>HRs, like any observational association, may reflect <a href="../../methods/confounding-and-effect-modification/">confounding</a>; the Cox model adjusts for measured variables, not for unknown ones.</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. What is a censored observation and why can it not be removed from the analysis?</strong>
+A person of whom we only know that they had not had the event by their last contact. Removing them wastes information and biases the estimate, because it mainly removes people with long event-free follow-up.</p>
+<p><strong>2. A trial gives HR = 0.80 (95% CI 0.68-0.94) for mortality. How do you interpret it?</strong>
+At any point during follow-up, the hazard of death is 20% lower with treatment; the interval does not include 1, so the difference is statistically significant. Absolute risks are needed to judge its practical importance.</p>
+<p><strong>3. After a screening programme is introduced, five-year survival for a cancer rises from 60% to 80%, but mortality from that cancer does not change. What has happened?</strong>
+Most likely lead-time bias and overdiagnosis: diagnosis is made earlier and indolent tumours are detected, without any deaths being prevented.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag Y. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Kaplan EL, Meier P. Nonparametric estimation from incomplete observations. <em>J Am Stat Assoc</em>. 1958;53:457-481.</li>
+<li>Cox DR. Regression models and life-tables. <em>J R Stat Soc Series B</em>. 1972;34:187-220.</li>
+<li>Hernán MA. The hazards of hazard ratios. <em>Epidemiology</em>. 2010;21:13-15.</li>
+<li>Royston P, Parmar MK. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. <em>BMC Med Res Methodol</em>. 2013;13:152.</li>
+<li>Suissa S. Immortal time bias in pharmaco-epidemiology. <em>Am J Epidemiol</em>. 2008;167:492-499.</li>
+<li>Fine JP, Gray RJ. A proportional hazards model for the subdistribution of a competing risk. <em>J Am Stat Assoc</em>. 1999;94:496-509.</li>
+<li>Writing Group for the Women's Health Initiative Investigators. Risks and benefits of estrogen plus progestin in healthy postmenopausal women. <em>JAMA</em>. 2002;288:321-333.</li>
+</ol>
+<p><em>Sources reviewed and updated in December 2026.</em></p><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/cohort-studies/">Cohort studies</a></li><li><a href="../../../en/methods/randomised-controlled-trials/">Randomised controlled trials</a></li><li><a href="../../../en/methods/bias-in-epidemiology/">Bias in epidemiology</a></li><li><a href="../../../en/guidelines/consort/">CONSORT</a></li><li><a href="../../../en/diseases/cancer/">Cancer</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/number-needed-to-treat/">Number needed to treat (NNT)</a></li><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

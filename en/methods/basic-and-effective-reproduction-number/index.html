@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Basic and effective reproduction number · Epidemiopedia</title>
+<meta name="description" content="How many people each case infects on average: what R0 and the effective reproduction number (Rt) are, how they are calculated, typical values for measles, influenza or COVID-19, their link with herd immunity and the mistakes made when reading them in the news.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/basic-and-effective-reproduction-number/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/basic-and-effective-reproduction-number/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">
+<meta property="og:title" content="Basic and effective reproduction number · Epidemiopedia"><meta property="og:description" content="How many people each case infects on average: what R0 and the effective reproduction number (Rt) are, how they are calculated, typical values for measles, influenza or COVID-19, their link with herd immunity and the mistakes made when reading them in the news."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/basic-and-effective-reproduction-number/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-numero-reproductivo-basico-.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/basic-and-effective-reproduction-number/#page", "url": "https://epidemiopedia.com/en/methods/basic-and-effective-reproduction-number/", "name": "Basic and effective reproduction number", "description": "How many people each case infects on average: what R0 and the effective reproduction number (Rt) are, how they are calculated, typical values for measles, influenza or COVID-19, their link with herd immunity and the mistakes made when reading them in the news.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Basic and effective reproduction number", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-numero-reproductivo-basico-.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Basic and effective reproduction number</h1><p class="lead">How many people each case infects on average: what R0 and the effective reproduction number (Rt) are, how they are calculated, typical values for measles, influenza or COVID-19, their link with herd immunity and the mistakes made when reading them in the news.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-numero-reproductivo-basico-.jpg" alt="Diagram of compartments in an epidemic model" width="1200" height="580" loading="lazy" decoding="async"><figcaption>If each case infects more than one person on average, the epidemic grows; if fewer than one, it dies out. <span class="credit">Image: Mkroeger · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Compartemental_flow_in_the_SIRVD_model.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-r0-and-rt-are">What R0 and Rt are</a></li><li><a href="#formulae">Formulae</a></li><li><a href="#worked-numerical-example">Worked numerical example</a></li><li><a href="#indicative-r0-values">Indicative R0 values</a></li><li><a href="#how-rt-is-estimated-in-practice">How Rt is estimated in practice</a></li><li><a href="#the-average-is-not-everything-superspreading">The average is not everything: superspreading</a></li><li><a href="#common-misinterpretations">Common misinterpretations</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> <strong>R0</strong> is the average number of secondary cases produced by a typical case in a fully susceptible population with no control measures. The <strong>effective reproduction number (Re or Rt)</strong> is the same average under real conditions at a given time, with immunity and interventions.</li>
+<li><strong>How it is calculated:</strong> In simplified form, R0 = probability of transmission per contact × contacts per unit of time × duration of infectiousness. Rt is estimated from the case curve and the serial interval.</li>
+<li><strong>How it is interpreted:</strong> With R &gt; 1 the epidemic grows; with R = 1 it stays stable; with R &lt; 1 it dies out. The herd immunity threshold is 1 − 1/R0.</li>
+<li><strong>Common mistakes:</strong> Believing R0 is a fixed biological constant of the microbe, confusing it with severity, and reading a national Rt as if it applied to every neighbourhood.</li>
+</ul></aside>
+<h2 id="what-r0-and-rt-are">What R0 and Rt are</h2>
+<p>The <strong>basic reproduction number (R0)</strong>, read "R-nought", answers a simple question: <strong>if an infected person enters a population where nobody is immune and nobody does anything to prevent spread, how many people will they infect on average?</strong> It measures the transmission potential of an infection in a specific population.</p>
+<p>As the epidemic progresses, things change: part of the population becomes immune (through infection or vaccination), people change their behaviour and control measures are introduced. The <strong>effective reproduction number</strong> (Re, or Rt when estimated day by day) is the average number of secondary cases per case <strong>under the conditions at that moment</strong>.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>R0</th>
+<th>Rt (or Re)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Population</td>
+<td>Fully susceptible</td>
+<td>Real, with partial immunity</td>
+</tr>
+<tr>
+<td>Control measures</td>
+<td>None</td>
+<td>Whatever is in place at the time</td>
+</tr>
+<tr>
+<td>Changes over time</td>
+<td>No (in theory)</td>
+<td>Yes, continuously</td>
+</tr>
+<tr>
+<td>What it is used for</td>
+<td>Potential of the infection, herd immunity threshold</td>
+<td>Tracking the epidemic and evaluating measures</td>
+</tr>
+</tbody>
+</table></div>
+<p>The idea of a transmission threshold appears in Ronald Ross's malaria models in the early twentieth century and in the work of Kermack and McKendrick (1927); George Macdonald formalised it for malaria in the 1950s, and Roy Anderson and Robert May popularised it in their book <em>Infectious Diseases of Humans</em> (1991). It rests on <a href="../../methods/epidemic-models/">SIR-type epidemic models</a>.</p>
+<h2 id="formulae">Formulae</h2>
+<p><strong>R0 = β × c × D</strong></p>
+<ul>
+<li><strong>β</strong>: probability of transmission per contact between an infected and a susceptible person.</li>
+<li><strong>c</strong>: number of contacts per unit of time.</li>
+<li><strong>D</strong>: duration of the infectious period.</li>
+</ul>
+<p>Each term points to a form of control: reducing β (masks, condoms, ventilation, hand hygiene), reducing c (<a href="../../surveillance/non-pharmaceutical-interventions/">non-pharmaceutical interventions</a>, isolation and quarantine) or reducing D (early diagnosis and treatment, as in tuberculosis).</p>
+<p><strong>Rt ≈ R0 × s × (1 − effect of interventions)</strong>, where <strong>s</strong> is the proportion of the population still susceptible.</p>
+<p><strong>Herd immunity threshold = 1 − 1/R0</strong>. This is the proportion of the population that must be immune for Rt to fall below 1 without other measures (see <a href="../../methods/herd-immunity/">herd immunity</a>).</p>
+<p><strong>Critical vaccination coverage = (1 − 1/R0) / E</strong>, where E is vaccine effectiveness (see <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine efficacy and effectiveness</a>).</p>
+<p><strong>Link with growth rate.</strong> If r is the daily growth rate of the epidemic and Tg the generation time (approximated by the <a href="../../methods/incubation-period-and-serial-interval/">serial interval</a>), a simple approximation is <strong>R ≈ e^(r × Tg)</strong>. The doubling time is ln 2 / r.</p>
+<h2 id="worked-numerical-example">Worked numerical example</h2>
+<p><strong>Example (invented data).</strong> A respiratory infection has a per-contact transmission probability of 0.05; each person has 10 contacts a day and is infectious for 6 days.</p>
+<ol>
+<li><strong>R0</strong> = 0.05 × 10 × 6 = <strong>3</strong>.</li>
+<li><strong>Herd immunity threshold</strong> = 1 − 1/3 = <strong>0.67 (67%)</strong>.</li>
+<li>After a first wave, 40% of the population is immune (s = 0.6). <strong>Rt</strong> = 3 × 0.6 = <strong>1.8</strong>: the epidemic is still growing.</li>
+<li>Measures are introduced that halve contacts. <strong>Rt</strong> = 1.8 × 0.5 = <strong>0.9</strong>: the epidemic starts to decline.</li>
+<li>With a vaccine that is 90% effective, <strong>critical coverage</strong> would be 0.67 / 0.9 = <strong>74%</strong>.</li>
+</ol>
+<p><strong>Example (invented data) from growth.</strong> Cases double every 7 days: r = 0.693 / 7 = 0.099 per day. With a generation time of 5 days: R ≈ e^(0.099 × 5) = e^0.495 ≈ <strong>1.64</strong>.</p>
+<p>You can explore how the curve changes with different R0 values in the <a href="../../calculators/sir-epidemic-simulator/">SIR epidemic simulator</a> and calculate thresholds with the <a href="../../calculators/herd-immunity-threshold-calculator/">herd immunity calculator</a>.</p>
+<h2 id="indicative-r0-values">Indicative R0 values</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Infection</th>
+<th>Indicative R0</th>
+<th>Approximate herd immunity threshold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../diseases/measles/">Measles</a></td>
+<td>12-18</td>
+<td>92-94%</td>
+</tr>
+<tr>
+<td>Pertussis</td>
+<td>12-17</td>
+<td>92-94%</td>
+</tr>
+<tr>
+<td>Polio</td>
+<td>5-7</td>
+<td>80-86%</td>
+</tr>
+<tr>
+<td>Smallpox</td>
+<td>3.5-6</td>
+<td>71-83%</td>
+</tr>
+<tr>
+<td><a href="../../diseases/covid-19/">COVID-19</a> (original variant)</td>
+<td>2-3</td>
+<td>50-67%</td>
+</tr>
+<tr>
+<td><a href="../../outbreaks/the-1918-influenza-pandemic/">1918 influenza</a></td>
+<td>≈ 1.8 (median of studies)</td>
+<td>≈ 45%</td>
+</tr>
+<tr>
+<td>Seasonal influenza</td>
+<td>≈ 1.3 (median of studies)</td>
+<td>≈ 23%</td>
+</tr>
+<tr>
+<td><a href="../../outbreaks/ebola-in-west-africa-2014-2016/">Ebola, West Africa 2014</a></td>
+<td>1.7-2.0</td>
+<td>41-50%</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are <strong>indicative values from the literature</strong> (Anderson and May, 1991; Biggerstaff et al., 2014; WHO Ebola Response Team, 2014). Guerra et al. (<em>Lancet Infect Dis</em>, 2017) reviewed measles studies and found widely scattered estimates, a reminder that <strong>R0 depends on the population</strong> (density, age structure, crowding, birth rate) and on the method.</p>
+<p class="disclaim alarm"><strong>Important:</strong> measles, with an R0 of 12-18, requires more than 95% of the population to have two doses of <a href="../../vaccines/mmr-vaccine/">MMR vaccine</a>. When coverage falls, the virus returns: ECDC recorded <strong>35,212 cases in the EU/EEA in 2024</strong>, about ten times as many as in 2023, 87% of them in Romania (annual epidemiological report published in 2025).</p>
+<h2 id="how-rt-is-estimated-in-practice">How Rt is estimated in practice</h2>
+<p>During an epidemic, Rt is estimated from the case series using statistical methods such as those of <strong>Wallinga and Teunis</strong> (2004) or <strong>Cori and colleagues</strong> (2013, the EpiEstim package), which combine the <a href="../../surveillance/the-epidemic-curve/">epidemic curve</a> with the distribution of the serial interval. During COVID-19, Spain's National Centre for Epidemiology published daily Rt estimates for the country and its regions, and the UK government published a weekly R range for each nation.</p>
+<p>Estimation challenges:</p>
+<ul>
+<li><strong>Delays</strong>: days pass between infection, symptoms, testing and notification; "today's" Rt reflects infections from one or two weeks ago.</li>
+<li><strong>Changes in testing</strong>: more testing raises case numbers without any change in transmission.</li>
+<li><strong>Small numbers</strong>: with few cases, Rt swings widely and confidence intervals are wide.</li>
+<li><strong>Choice of serial interval</strong>: a longer interval gives a higher Rt for the same growth.</li>
+</ul>
+<h2 id="the-average-is-not-everything-superspreading">The average is not everything: superspreading</h2>
+<p>R is an average. Two infections with the same R can behave very differently depending on how transmission is distributed. The <strong>dispersion parameter k</strong> measures this: the lower it is, the more transmission is concentrated in a few cases. Lloyd-Smith and colleagues (<em>Nature</em>, 2005) estimated k ≈ 0.16 for <a href="../../outbreaks/sars-2003/">SARS in 2003</a>: most cases infected nobody, and a few "superspreaders" caused large outbreaks. Similar or lower values of k have been published for COVID-19. The practical consequence: for these infections, <strong>preventing superspreading events</strong> (closed, crowded, poorly ventilated places) and backward <a href="../../surveillance/contact-tracing/">contact tracing</a> are especially effective.</p>
+<h2 id="common-misinterpretations">Common misinterpretations</h2>
+<p class="disclaim alarm"><strong>Important:</strong> be wary of headlines that quote "the R0 of a variant" as if it were a fixed figure.</p>
+<ul>
+<li><strong>R0 is not a constant of the microbe.</strong> It depends on the pathogen, the host and the environment (the epidemiological triad).</li>
+<li><strong>R does not measure severity.</strong> Measles has a very high R0; Ebola a low one but a much higher <a href="../../methods/mortality-and-case-fatality-rates/">case fatality</a>.</li>
+<li><strong>Rt &lt; 1 does not mean zero cases.</strong> The epidemic is shrinking, but transmission continues for weeks.</li>
+<li><strong>A national Rt hides local hotspots</strong> with Rt well above 1.</li>
+<li><strong>An Rt of 1.1 versus 0.9 looks like a small difference</strong>, but it marks the line between exponential growth and decline.</li>
+<li><strong>Reaching the herd immunity threshold does not stop an epidemic dead</strong>: if it is reached with many active infections, cases continue (so-called "overshoot").</li>
+</ul>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<ul>
+<li>With the <strong>incubation period and serial interval</strong>: R says how many cases each case generates; the serial interval, how often. Together they set the speed of the epidemic.</li>
+<li>With the <strong><a href="../../methods/chain-of-infection/">chain of infection</a></strong>: every link broken reduces β, c or D.</li>
+<li>With <strong>herd immunity</strong>: the threshold depends directly on R0.</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. An infection has an R0 of 5. What proportion of the population must be immune to interrupt transmission?</strong>
+1 − 1/5 = <strong>80%</strong>.</p>
+<p><strong>2. For the same infection, the vaccine is 85% effective. What coverage is needed?</strong>
+0.80 / 0.85 = <strong>94%</strong>.</p>
+<p><strong>3. R0 = 4 and 60% of the population is immune. What is Rt without other measures? Is the epidemic growing?</strong>
+Rt = 4 × 0.4 = <strong>1.6</strong>. Yes, it is growing.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford University Press; 1991.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>European Centre for Disease Prevention and Control. <a href="https://www.ecdc.europa.eu/en/publications-data/measles-annual-epidemiological-report-2024" rel="noopener">Measles. Annual Epidemiological Report for 2024</a>. Stockholm: ECDC; 2025.</li>
+<li>Guerra FM, Bolotin S, Lim G, et al. The basic reproduction number (R0) of measles: a systematic review. <em>Lancet Infect Dis</em>. 2017;17(12):e420-e428.</li>
+<li>Biggerstaff M, Cauchemez S, Reed C, Gambhir M, Finelli L. Estimates of the reproduction number for seasonal, pandemic, and zoonotic influenza: a systematic review of the literature. <em>BMC Infect Dis</em>. 2014;14:480.</li>
+<li>WHO Ebola Response Team. Ebola virus disease in West Africa: the first 9 months of the epidemic and forward projections. <em>N Engl J Med</em>. 2014;371(16):1481-1495.</li>
+<li>Cori A, Ferguson NM, Fraser C, Cauchemez S. A new framework and software to estimate time-varying reproduction numbers during epidemics. <em>Am J Epidemiol</em>. 2013;178(9):1505-1512.</li>
+<li>Lloyd-Smith JO, Schreiber SJ, Kopp PE, Getz WM. Superspreading and the effect of individual variation on disease emergence. <em>Nature</em>. 2005;438(7066):355-359.</li>
+<li>Wallinga J, Teunis P. Different epidemic curves for severe acute respiratory syndrome reveal similar impacts of control measures. <em>Am J Epidemiol</em>. 2004;160(6):509-516.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/herd-immunity/">Herd immunity</a></li><li><a href="../../../en/methods/epidemic-models/">Epidemic models (SIR)</a></li><li><a href="../../../en/methods/incubation-period-and-serial-interval/">Incubation period and serial interval</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li><li><a href="../../../en/surveillance/non-pharmaceutical-interventions/">Non-pharmaceutical interventions</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/incubation-period-and-serial-interval/">Incubation period and serial interval</a></li><li><a href="../../../en/methods/chain-of-infection/">Chain of infection</a></li><li><a href="../../../en/methods/epidemic-models/">Epidemic models (SIR)</a></li><li><a href="../../../en/methods/herd-immunity/">Herd immunity</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/the-epidemiological-triad/">The epidemiological triad</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

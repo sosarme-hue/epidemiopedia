@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confidence intervals and p-values · Epidemiopedia</title>
+<meta name="description" content="What a 95% confidence interval and a p-value really say, how to calculate them for a proportion and a relative risk, why &quot;not significant&quot; does not mean &quot;no effect&quot; and the most widespread misunderstandings in papers and headlines.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/confidence-intervals-and-p-values/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/intervalos-de-confianza-y-valor-p/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/confidence-intervals-and-p-values/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">
+<meta property="og:title" content="Confidence intervals and p-values · Epidemiopedia"><meta property="og:description" content="What a 95% confidence interval and a p-value really say, how to calculate them for a proportion and a relative risk, why &quot;not significant&quot; does not mean &quot;no effect&quot; and the most widespread misunderstandings in papers and headlines."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/confidence-intervals-and-p-values/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-intervalos-de-confianza-y-v.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/confidence-intervals-and-p-values/#page", "url": "https://epidemiopedia.com/en/methods/confidence-intervals-and-p-values/", "name": "Confidence intervals and p-values", "description": "What a 95% confidence interval and a p-value really say, how to calculate them for a proportion and a relative risk, why \"not significant\" does not mean \"no effect\" and the most widespread misunderstandings in papers and headlines.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Confidence intervals and p-values", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-intervalos-de-confianza-y-v.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Confidence intervals and p-values</h1><p class="lead">What a 95% confidence interval and a p-value really say, how to calculate them for a proportion and a relative risk, why &quot;not significant&quot; does not mean &quot;no effect&quot; and the most widespread misunderstandings in papers and headlines.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-intervalos-de-confianza-y-v.jpg" alt="Illustration of 95% confidence intervals from repeated sampling" width="1200" height="956" loading="lazy" decoding="async"><figcaption>Each confidence interval shows the range of values compatible with the data around an estimate. <span class="credit">Image: Ultrabem · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Confidence_interval.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#why-we-need-them">Why we need them</a></li><li><a href="#the-confidence-interval">The confidence interval</a></li><li><a href="#the-p-value">The p-value</a></li><li><a href="#how-to-read-them-together">How to read them together</a></li><li><a href="#common-mistakes-including-in-the-media">Common mistakes (including in the media)</a></li><li><a href="#relationship-with-other-measures-and-designs">Relationship with other measures and designs</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> The <strong>confidence interval (CI)</strong> expresses the <strong>precision</strong> of an estimate (a prevalence, a relative risk): the range of values compatible with the data. The <strong>p-value</strong> measures how incompatible the data are with a specific hypothesis, almost always that of "no effect".</li>
+<li><strong>How it is calculated:</strong> For a proportion, 95% CI = p ± 1.96 × √[p(1 − p)/n]. For a relative risk, it is calculated on the log scale: exp[ln RR ± 1.96 × SE]. The p-value comes from the test statistic (for example, z = estimate / standard error).</li>
+<li><strong>How it is interpreted:</strong> An RR of 2.0 (95% CI 1.1 to 3.7) indicates a probably increased risk of uncertain size, between just over 10% higher and almost four times higher. A p of 0.03 indicates that data this extreme would be uncommon if there were no effect (and everything else were correct).</li>
+<li><strong>Common mistakes:</strong> Believing that p is the probability that the null hypothesis is true, that "not significant" proves no effect, that statistical significance equals clinical importance and that the CI protects against bias.</li>
+</ul></aside>
+<h2 id="why-we-need-them">Why we need them</h2>
+<p>Every epidemiological study works with a <strong>sample</strong>, not the whole population. If we repeated the study with another sample, we would get a slightly different result purely by chance: this is <strong>random error</strong>. The confidence interval and the p-value quantify that random error, and <strong>only that</strong>. They say nothing about systematic errors (<a href="../../methods/bias-in-epidemiology/">biases</a>) or <a href="../../methods/confounding-and-effect-modification/">confounding</a>, which often matter more.</p>
+<h2 id="the-confidence-interval">The confidence interval</h2>
+<h3 id="correct-definition">Correct definition</h3>
+<p>A 95% CI is an interval calculated by a method that, if the study were repeated many times under the same conditions, <strong>would contain the true value in 95% of repetitions</strong>. In practice it is read as the <strong>range of values reasonably compatible with the data</strong>, given the model. What it is not: a 95% probability that the true value lies within <em>this</em> particular interval (that reading belongs to Bayesian credible intervals).</p>
+<h3 id="formulas">Formulas</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estimate</th>
+<th>Standard error (SE)</th>
+<th>95% CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proportion p (n subjects)</td>
+<td>√[p(1 − p)/n]</td>
+<td>p ± 1.96 × SE</td>
+</tr>
+<tr>
+<td>Mean (standard deviation s)</td>
+<td>s / √n</td>
+<td>mean ± 1.96 × SE</td>
+</tr>
+<tr>
+<td>Risk difference</td>
+<td>√[p1(1 − p1)/n1 + p2(1 − p2)/n2]</td>
+<td>RD ± 1.96 × SE</td>
+</tr>
+<tr>
+<td>Relative risk (2×2 table)</td>
+<td>SE(ln RR) = √[1/a − 1/(a+b) + 1/c − 1/(c+d)]</td>
+<td>exp(ln RR ± 1.96 × SE)</td>
+</tr>
+<tr>
+<td><a href="../../methods/odds-ratio/">Odds ratio</a></td>
+<td>SE(ln OR) = √(1/a + 1/b + 1/c + 1/d)</td>
+<td>exp(ln OR ± 1.96 × SE)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The 1.96 corresponds to 95%; for 90% use 1.645 and for 99%, 2.576. With small samples or extreme proportions, exact methods or the Wilson method are used. The <a href="../../calculators/confidence-interval-calculator/">confidence interval calculator</a> applies these formulas.</p>
+<h3 id="worked-example-1-a-prevalence">Worked example 1: a prevalence</h3>
+<p><strong>Example (invented data).</strong> In a survey, 120 of 400 adults are overweight.</p>
+<ol>
+<li>p = 120 / 400 = <strong>0.30</strong> (30%).</li>
+<li>SE = √(0.30 × 0.70 / 400) = √0.000525 = <strong>0.0229</strong>.</li>
+<li>1.96 × 0.0229 = <strong>0.045</strong>.</li>
+<li>95% CI = 0.30 ± 0.045 → <strong>25.5% to 34.5%</strong>.</li>
+</ol>
+<p>With 1,600 people and the same proportion, the SE halves (0.0115) and the CI would be 27.8% to 32.2%: <strong>quadrupling the sample halves the width of the interval</strong>. That is why the <a href="../../calculators/sample-size-calculator/">sample size</a> is calculated before starting.</p>
+<h3 id="worked-example-2-a-relative-risk">Worked example 2: a relative risk</h3>
+<p><strong>Example (invented data).</strong> In a cohort, 30 of 1,000 exposed and 15 of 1,000 unexposed people fall ill.</p>
+<ol>
+<li><a href="../../methods/relative-risk/">RR</a> = (30/1,000) / (15/1,000) = <strong>2.0</strong>; ln 2.0 = 0.693.</li>
+<li>SE(ln RR) = √(1/30 − 1/1,000 + 1/15 − 1/1,000) = √(0.0333 − 0.001 + 0.0667 − 0.001) = √0.098 = <strong>0.313</strong>.</li>
+<li>1.96 × 0.313 = 0.614 → limits on the log scale: 0.693 − 0.614 = 0.080 and 0.693 + 0.614 = 1.307.</li>
+<li>Back on the original scale: exp(0.080) = <strong>1.08</strong> and exp(1.307) = <strong>3.69</strong>.</li>
+<li>Result: <strong>RR = 2.0 (95% CI 1.08 to 3.69)</strong>. The interval is not symmetrical around 2: this is normal for ratio measures.</li>
+</ol>
+<h2 id="the-p-value">The p-value</h2>
+<h3 id="correct-definition_1">Correct definition</h3>
+<p>The p-value is the <strong>probability of obtaining a result at least as extreme as the one observed if the null hypothesis were true</strong> (for example, RR = 1) <strong>and all the assumptions of the model held</strong> (no bias, no selective analysis, correct model).</p>
+<p>In the example above: z = ln RR / SE = 0.693 / 0.313 = 2.21, which corresponds to a <strong>two-sided p ≈ 0.027</strong>. If the factor had no effect at all, we would see an association this strong or stronger in 2.7% of similar studies.</p>
+<h3 id="from-the-0-05-threshold-to-today">From the 0.05 threshold to today</h3>
+<p>Ronald Fisher popularised 0.05 as a rough benchmark in the 1920s; Jerzy Neyman and Egon Pearson later formalised hypothesis testing with type I errors (α, false positive) and type II errors (β, false negative; power is 1 − β). The blend of the two approaches produced the habit of splitting results into "significant" and "non-significant". The American Statistical Association (2016) warned that the p-value does not measure the size of an effect or the importance of a result, and that conclusions should not rest solely on whether it crosses a threshold. In 2019, more than 800 researchers signed a call in <em>Nature</em> to abandon the dichotomy of "statistical significance". Others proposed lowering the threshold to 0.005 for claims of new discoveries (Benjamin and colleagues, 2018). In epidemiology, the general recommendation is to <strong>report the estimate with its confidence interval</strong> and to use the p-value, if at all, as a continuous measure.</p>
+<h2 id="how-to-read-them-together">How to read them together</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR 2.0 (95% CI 1.08-3.69); p = 0.03</td>
+<td>Association compatible with a small or a large effect; data not very compatible with RR = 1</td>
+</tr>
+<tr>
+<td>RR 1.05 (95% CI 1.01-1.09); p = 0.01</td>
+<td>Statistically significant but a small effect: does it matter clinically? (typical of huge samples)</td>
+</tr>
+<tr>
+<td>RR 1.8 (95% CI 0.9-3.6); p = 0.10</td>
+<td><strong>Inconclusive</strong>: compatible with no effect and with almost four times the risk; not precise enough</td>
+</tr>
+<tr>
+<td>RR 1.0 (95% CI 0.95-1.05)</td>
+<td>Evidence that there is no relevant effect: the interval is narrow around 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>The link between them: if the 95% CI of a ratio <strong>does not include 1</strong> (or that of a difference does not include 0), the two-sided p is below 0.05, and vice versa.</p>
+<p class="disclaim alarm"><strong>Important</strong></p>
+<p>"Not significant" <strong>does not mean</strong> "no effect". As Altman and Bland put it in the <em>BMJ</em> (1995), absence of evidence is not evidence of absence. A small study with RR 1.8 and p = 0.10 does not show that the exposure is harmless: it only shows that it lacks precision. Conversely, a tiny p in a sample of millions may go with a trivial effect or with bias.</p>
+<h2 id="common-mistakes-including-in-the-media">Common mistakes (including in the media)</h2>
+<p>Greenland and colleagues (2016) listed 25 common misinterpretations. The most frequent:</p>
+<ol>
+<li><strong>"p = 0.03 means there is a 3% probability that the result is due to chance"</strong> or that the null hypothesis is true. Wrong: p is calculated assuming the null is true.</li>
+<li><strong>"p = 0.05 means a 95% probability that the effect is real".</strong> Wrong.</li>
+<li><strong>Comparing significance:</strong> one study with p = 0.04 and another with p = 0.20 do not necessarily contradict each other; their intervals may overlap almost completely (see <a href="../../faq/why-does-one-study-say-one-thing-and-another-the-opposite/">why does one study say one thing and another the opposite?</a>).</li>
+<li><strong>Multiple comparisons and p-hacking:</strong> with 20 independent analyses and no real effect, on average one p &lt; 0.05 is expected by chance. The main analysis must be pre-specified.</li>
+<li><strong>Believing the CI reflects all uncertainty:</strong> it does not include selection bias, information bias or confounding (see <a href="../../methods/internal-and-external-validity/">internal and external validity</a>).</li>
+<li><strong>Confusing significance with causation:</strong> a small p in an observational study does not turn <a href="../../methods/correlation-is-not-causation/">correlation into causation</a>.</li>
+</ol>
+<h2 id="relationship-with-other-measures-and-designs">Relationship with other measures and designs</h2>
+<ul>
+<li>In <a href="../../methods/systematic-reviews-and-meta-analyses/">meta-analyses</a>, the forest plot shows each study with its CI; pooling produces a narrower interval.</li>
+<li>The <a href="../../methods/evidence-hierarchy-and-grade/">GRADE</a> system rates down the certainty of evidence for <strong>imprecision</strong> when the CI is wide or includes both important benefit and harm.</li>
+<li>The interval of the <a href="../../methods/number-needed-to-treat/">NNT</a> is obtained by inverting that of the risk difference.</li>
+<li>The <strong>CONSORT 2025</strong> statement asks <a href="../../methods/randomised-controlled-trials/">randomised trials</a> to report, for each outcome, the estimated effect size and its precision (such as the 95% CI).</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. A study obtains OR = 1.6 (95% CI 0.8 to 3.2). Is it significant at α = 0.05?</strong>
+No: the interval includes 1. The result is inconclusive; it does not show that there is no association.</p>
+<p><strong>2. What happens to the width of the CI if the sample size is multiplied by 4?</strong>
+It roughly halves, because the standard error is proportional to 1/√n.</p>
+<p><strong>3. What is a type II error?</strong>
+Failing to reject the null hypothesis when it is false (false negative). Its probability is β; power (1 − β) is usually set at 80% or 90% when calculating sample size.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Greenland S, Senn SJ, Rothman KJ, et al. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. <em>Eur J Epidemiol</em>. 2016;31(4):337-350.</li>
+<li>Wasserstein RL, Lazar NA. The ASA statement on p-values: context, process, and purpose. <em>Am Stat</em>. 2016;70(2):129-133.</li>
+<li>Amrhein V, Greenland S, McShane B. Scientists rise up against statistical significance. <em>Nature</em>. 2019;567(7748):305-307.</li>
+<li>Benjamin DJ, Berger JO, Johannesson M, et al. Redefine statistical significance. <em>Nat Hum Behav</em>. 2018;2(1):6-10.</li>
+<li>Altman DG, Bland JM. Absence of evidence is not evidence of absence. <em>BMJ</em>. 1995;311(7003):485.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2025 (revised online version, 2024).</li>
+<li>Rothman KJ, Greenland S, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4th ed. Philadelphia: Wolters Kluwer; 2021.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/bias-in-epidemiology/">Bias in epidemiology</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/faq/why-does-one-study-say-one-thing-and-another-the-opposite/">Why does one study say one thing and another the opposite?</a></li><li><a href="../../../en/methods/systematic-reviews-and-meta-analyses/">Systematic reviews and meta-analyses</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/hazard-ratio-and-survival-analysis/">Hazard ratio and survival analysis</a></li><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/number-needed-to-treat/">Number needed to treat (NNT)</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

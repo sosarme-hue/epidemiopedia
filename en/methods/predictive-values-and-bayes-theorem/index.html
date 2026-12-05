@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Predictive values and Bayes&#x27; theorem · Epidemiopedia</title>
+<meta name="description" content="Why a positive result does not mean the same in screening as in the clinic: positive and negative predictive value, the role of prevalence, Bayes&#x27; theorem and likelihood ratios, with worked examples step by step.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/predictive-values-and-bayes-theorem/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/predictive-values-and-bayes-theorem/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">
+<meta property="og:title" content="Predictive values and Bayes&#x27; theorem · Epidemiopedia"><meta property="og:description" content="Why a positive result does not mean the same in screening as in the clinic: positive and negative predictive value, the role of prevalence, Bayes&#x27; theorem and likelihood ratios, with worked examples step by step."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/predictive-values-and-bayes-theorem/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-valores-predictivos-y-teore.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/predictive-values-and-bayes-theorem/#page", "url": "https://epidemiopedia.com/en/methods/predictive-values-and-bayes-theorem/", "name": "Predictive values and Bayes' theorem", "description": "Why a positive result does not mean the same in screening as in the clinic: positive and negative predictive value, the role of prevalence, Bayes' theorem and likelihood ratios, with worked examples step by step.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Predictive values and Bayes' theorem", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-valores-predictivos-y-teore.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Predictive values and Bayes&#x27; theorem</h1><p class="lead">Why a positive result does not mean the same in screening as in the clinic: positive and negative predictive value, the role of prevalence, Bayes&#x27; theorem and likelihood ratios, with worked examples step by step.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-valores-predictivos-y-teore.jpg" alt="Positive COVID-19 rapid antigen test" width="1200" height="800" loading="lazy" decoding="async"><figcaption>The meaning of a result depends both on the test and on how common the disease is in the person tested. <span class="credit">Image: Marián Hubinský · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Positive_COVID-19_rapid_antigen_test.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-predictive-values-are">What predictive values are</a></li><li><a href="#formulae">Formulae</a></li><li><a href="#worked-numerical-example">Worked numerical example</a></li><li><a href="#likelihood-ratios-bayes-in-odds-form">Likelihood ratios: Bayes in odds form</a></li><li><a href="#how-to-interpret-them">How to interpret them</a></li><li><a href="#a-real-example-covid-19-antigen-tests">A real example: COVID-19 antigen tests</a></li><li><a href="#the-harvard-experiment-1978">The Harvard experiment (1978)</a></li><li><a href="#common-misinterpretations">Common misinterpretations</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> The positive predictive value (PPV) is the probability of having the disease when the test is positive; the negative predictive value (NPV) is the probability of not having it when the test is negative. They answer the question patients actually ask.</li>
+<li><strong>How it is calculated:</strong> From the 2×2 table (PPV = true positives / all positives) or with Bayes' theorem, which combines sensitivity, specificity and <strong>prevalence</strong> (prior probability).</li>
+<li><strong>How it is interpreted:</strong> The same test has a high PPV where the disease is common and a low PPV where it is rare. In low-prevalence screening, <strong>many positives are false positives</strong>.</li>
+<li><strong>Common mistakes:</strong> Confusing sensitivity with PPV, transferring predictive values from one study population to another, and forgetting that a negative result in someone with high suspicion rules nothing out.</li>
+</ul></aside>
+<h2 id="what-predictive-values-are">What predictive values are</h2>
+<p><a href="../../methods/sensitivity-and-specificity/">Sensitivity and specificity</a> describe the test: how many people with the disease it detects and how many healthy people it classifies correctly. But someone who has just received a result wants to know something else: <strong>"given that I tested positive, how likely am I to have the disease?"</strong> That is the question predictive values answer.</p>
+<ul>
+<li><strong>Positive predictive value (PPV):</strong> the proportion of people with a positive result who really have the disease.</li>
+<li><strong>Negative predictive value (NPV):</strong> the proportion of people with a negative result who really do not have it.</li>
+</ul>
+<p>The difference is one of direction. Sensitivity starts from the people with the disease and looks at the result; PPV starts from the result and looks for the disease. Mixing them up is what logicians call the <strong>fallacy of the inverted conditional</strong>, known in court as the "prosecutor's fallacy".</p>
+<h2 id="formulae">Formulae</h2>
+<p>Using the classic 2×2 table:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Disease</th>
+<th>No disease</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test positive</td>
+<td>a (true positives, TP)</td>
+<td>b (false positives, FP)</td>
+<td>a + b</td>
+</tr>
+<tr>
+<td>Test negative</td>
+<td>c (false negatives, FN)</td>
+<td>d (true negatives, TN)</td>
+<td>c + d</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>a + c</td>
+<td>b + d</td>
+<td>N</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sensitivity (Se) = a / (a + c)</li>
+<li>Specificity (Sp) = d / (b + d)</li>
+<li><strong>PPV = a / (a + b)</strong></li>
+<li><strong>NPV = d / (c + d)</strong></li>
+<li>Prevalence (P) = (a + c) / N</li>
+</ul>
+<p>When we do not have the table, only the sensitivity and specificity reported by a study and the prevalence in our own population, we use <strong>Bayes' theorem</strong>:</p>
+<ul>
+<li><strong>PPV = (Se × P) / [Se × P + (1 − Sp) × (1 − P)]</strong></li>
+<li><strong>NPV = [Sp × (1 − P)] / [Sp × (1 − P) + (1 − Se) × P]</strong></li>
+</ul>
+<p><a href="../../methods/incidence-and-prevalence/">Prevalence</a> enters the formula as the <strong>prior (pre-test) probability</strong>: what we knew before testing. The result is the <strong>posterior (post-test) probability</strong>.</p>
+<h2 id="worked-numerical-example">Worked numerical example</h2>
+<p><strong>Example (invented data).</strong> A test has a sensitivity of 90% and a specificity of 95%. We apply it to 10,000 people in two settings.</p>
+<h3 id="setting-a-population-screening-prevalence-1">Setting A: population screening (prevalence 1%)</h3>
+<ol>
+<li>With disease: 1% of 10,000 = <strong>100</strong>. Without: <strong>9,900</strong>.</li>
+<li>True positives: 90% of 100 = <strong>90</strong>. False negatives: <strong>10</strong>.</li>
+<li>True negatives: 95% of 9,900 = <strong>9,405</strong>. False positives: 9,900 − 9,405 = <strong>495</strong>.</li>
+<li>All positives: 90 + 495 = 585. <strong>PPV = 90 / 585 = 15.4%</strong>.</li>
+<li>All negatives: 10 + 9,405 = 9,415. <strong>NPV = 9,405 / 9,415 = 99.9%</strong>.</li>
+</ol>
+<p>Out of every 100 positives, <strong>only about 15 have the disease</strong>. The other 85 are false positives who will need confirmatory tests, with the anxiety and cost that entails.</p>
+<h3 id="setting-b-symptomatic-patients-in-clinic-prevalence-30">Setting B: symptomatic patients in clinic (prevalence 30%)</h3>
+<ol>
+<li>With disease: <strong>3,000</strong>. Without: <strong>7,000</strong>.</li>
+<li>TP = 2,700; FN = 300.</li>
+<li>TN = 6,650; FP = 350.</li>
+<li><strong>PPV = 2,700 / 3,050 = 88.5%</strong>.</li>
+<li><strong>NPV = 6,650 / 6,950 = 95.7%</strong>.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Prevalence 1%</th>
+<th>Prevalence 30%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensitivity</td>
+<td>90%</td>
+<td>90%</td>
+</tr>
+<tr>
+<td>Specificity</td>
+<td>95%</td>
+<td>95%</td>
+</tr>
+<tr>
+<td>PPV</td>
+<td>15.4%</td>
+<td>88.5%</td>
+</tr>
+<tr>
+<td>NPV</td>
+<td>99.9%</td>
+<td>95.7%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Same test, same laboratory, opposite conclusions.</strong> As prevalence rises, PPV rises and NPV falls. That is why one of the ideas this site keeps repeating is that <strong>a positive test in a low-prevalence population is often a false positive</strong>. You can repeat the calculation with your own figures in the <a href="../../calculators/sensitivity-specificity-and-predictive-value-calculator/">sensitivity, specificity and predictive value calculator</a>.</p>
+<h2 id="likelihood-ratios-bayes-in-odds-form">Likelihood ratios: Bayes in odds form</h2>
+<p>Clinicians often prefer <strong>likelihood ratios</strong>, because they do not depend on prevalence and can be chained easily:</p>
+<ul>
+<li><strong>LR+ = Se / (1 − Sp)</strong>: how much more likely a positive result is in someone with the disease than in someone without it.</li>
+<li><strong>LR− = (1 − Se) / Sp</strong>: how much more likely a negative result is in someone with the disease than in someone without it.</li>
+</ul>
+<p>Bayes' theorem is then written in terms of odds, as with the <a href="../../methods/odds-ratio/">odds ratio</a>:</p>
+<ul>
+<li>Prior odds = P / (1 − P)</li>
+<li><strong>Posterior odds = prior odds × LR</strong></li>
+<li>Posterior probability = posterior odds / (1 + posterior odds)</li>
+</ul>
+<p><strong>Example (continued).</strong> LR+ = 0.90 / 0.05 = <strong>18</strong>. LR− = 0.10 / 0.95 = <strong>0.105</strong>. With a prevalence of 1%: prior odds = 0.01 / 0.99 = 0.0101; posterior odds = 0.0101 × 18 = 0.182; probability = 0.182 / 1.182 = <strong>15.4%</strong>, the same PPV as before.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Likelihood ratio</th>
+<th>Effect on suspicion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LR+ &gt; 10</td>
+<td>Large change: usually rules in unless the prior probability was very low</td>
+</tr>
+<tr>
+<td>LR+ 5-10</td>
+<td>Moderate change</td>
+</tr>
+<tr>
+<td>LR+ 2-5</td>
+<td>Small change</td>
+</tr>
+<tr>
+<td>LR 0.5-2</td>
+<td>Practically no change</td>
+</tr>
+<tr>
+<td>LR− 0.1-0.2</td>
+<td>Moderate decrease</td>
+</tr>
+<tr>
+<td>LR− &lt; 0.1</td>
+<td>Large decrease: usually rules out unless the prior probability was high</td>
+</tr>
+</tbody>
+</table></div>
+<p>Fagan's nomogram (1975) lets you do this calculation with a ruler on paper.</p>
+<h2 id="how-to-interpret-them">How to interpret them</h2>
+<ul>
+<li><strong>PPV depends on prevalence, on specificity and, to a lesser extent, on sensitivity.</strong> For rare diseases, even a specificity of 99% produces more false positives than true ones.</li>
+<li><strong>NPV is almost always high when the disease is rare</strong>, even if the test is not very sensitive: nearly everyone was healthy before testing.</li>
+<li><strong>Serial testing.</strong> If positives undergo a second, independent test, the posterior probability after the first becomes the prior probability for the second. This is the logic behind confirmation algorithms for <a href="../../diseases/hiv-and-aids/">HIV</a> or <a href="../../prevention/newborn-screening/">newborn screening</a>: a highly sensitive test to screen and a highly specific one to confirm.</li>
+<li><strong>Prevalence is not just a population figure</strong>: it is the prior probability for <em>that</em> person, which depends on their symptoms, age or exposure. A close contact of a case does not have the same prior probability as someone picked at random.</li>
+</ul>
+<h2 id="a-real-example-covid-19-antigen-tests">A real example: COVID-19 antigen tests</h2>
+<p>The Cochrane review of rapid SARS-CoV-2 antigen tests in <strong>asymptomatic</strong> people, updated in 2025, estimated an average sensitivity of <strong>55.0%</strong> and a specificity of <strong>99.5%</strong>. Let us apply Bayes (an <strong>example</strong> calculation with those figures):</p>
+<ul>
+<li>With a prevalence of 0.5% (100,000 people): 500 infected → 275 true positives; 99,500 uninfected → about 498 false positives. <strong>PPV ≈ 36%</strong>.</li>
+<li>With a prevalence of 5% at the height of a wave: 5,000 infected → 2,750 true positives; 95,000 uninfected → 475 false positives. <strong>PPV ≈ 85%</strong>.</li>
+</ul>
+<p>A specificity of 99.5% sounds excellent, but when hardly anyone is infected, that 0.5% error outweighs the true cases. The same happens with mammography in <a href="../../prevention/breast-cancer-screening/">breast cancer screening</a>: most women recalled after a mammogram do not have cancer.</p>
+<h2 id="the-harvard-experiment-1978">The Harvard experiment (1978)</h2>
+<p>Casscells, Schoenberger and Graboys asked 60 students and doctors at Harvard teaching hospitals: "If a test for a disease with a prevalence of 1/1,000 has a false positive rate of 5%, what is the chance that a person with a positive result has the disease?" The most common answer, given by almost half, was <strong>95%</strong>. The correct answer, assuming perfect sensitivity, is <strong>about 2%</strong> (1 true positive against some 50 false positives), and only 11 participants gave it. Decades later, Gerd Gigerenzer and colleagues showed that the error falls sharply when data are presented as <strong>natural frequencies</strong> ("out of every 1,000 people…") instead of conditional percentages: this is the recommended format in <a href="../../surveillance/risk-communication/">risk communication</a>.</p>
+<h2 id="common-misinterpretations">Common misinterpretations</h2>
+<p class="disclaim alarm"><strong>Important:</strong> when you read headlines such as "a test that is 99% accurate", remember that without the prevalence in the population where it will be used, that number does not tell you how many positives will be false.</p>
+<ul>
+<li><strong>Confusing sensitivity with PPV.</strong> "The test detects 90% of cases" does not mean "90% of positives have the disease".</li>
+<li><strong>Transferring predictive values</strong> from a hospital study (high prevalence) to population screening (low prevalence). That is why the <a href="../../guidelines/stard/">STARD</a> guideline asks authors to describe participants in detail.</li>
+<li><strong>Considering the disease ruled out after a negative</strong> in someone with typical symptoms: with a high prior probability, NPV may be mediocre.</li>
+<li><strong>Forgetting the disease spectrum.</strong> Sensitivity is usually higher in advanced cases than in the mild ones that screening looks for (<a href="../../methods/bias-in-epidemiology/">spectrum bias</a>).</li>
+<li><strong>Piling up tests without thinking.</strong> Every extra test in a healthy person adds opportunities for false positives and <a href="../../methods/overdiagnosis/">overdiagnosis</a>.</li>
+</ul>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<ul>
+<li>With <strong>sensitivity and specificity</strong>: they are the "intrinsic properties" which, together with prevalence, determine predictive values.</li>
+<li>With the <strong>principles of screening</strong>: a programme is only acceptable if the PPV is reasonable and safe diagnostic confirmation exists (<a href="../../methods/principles-of-screening/">principles of screening</a>).</li>
+<li>With <strong>Bayesian inference</strong> in general: the same logic (prior probability × likelihood) helps interpret a <a href="../../methods/confidence-intervals-and-p-values/">p-value</a> or a single study with a surprising result.</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. A test with Se 80% and Sp 90% is applied to a population with a prevalence of 10%. What is the PPV?</strong>
+Per 1,000 people: 100 with disease → 80 TP; 900 without → 90 FP. PPV = 80 / 170 = <strong>47%</strong>.</p>
+<p><strong>2. If prevalence falls, what happens to sensitivity, specificity, PPV and NPV?</strong>
+Sensitivity and specificity do not change (in theory); <strong>PPV falls and NPV rises</strong>.</p>
+<p><strong>3. A test has LR+ = 10. The prior probability is 20%. What is the posterior probability?</strong>
+Prior odds = 0.25; posterior odds = 2.5; probability = 2.5 / 3.5 = <strong>71%</strong>.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Rapid, point-of-care antigen tests for diagnosis of SARS-CoV-2 infection. <em>Cochrane Database Syst Rev</em>. 2025; CD013705.pub4. <a href="https://pubmed.ncbi.nlm.nih.gov/41312797/" rel="noopener">PubMed record</a>.</li>
+<li>Casscells W, Schoenberger A, Graboys TB. Interpretation by physicians of clinical laboratory results. <em>N Engl J Med</em>. 1978;299(18):999-1001.</li>
+<li>Gigerenzer G, Gaissmaier W, Kurz-Milcke E, Schwartz LM, Woloshin S. Helping doctors and patients make sense of health statistics. <em>Psychol Sci Public Interest</em>. 2007;8(2):53-96.</li>
+<li>Fagan TJ. Nomogram for Bayes's theorem. <em>N Engl J Med</em>. 1975;293(5):257.</li>
+<li>US Preventive Services Task Force. Screening for breast cancer: US Preventive Services Task Force recommendation statement. <em>JAMA</em>. 2024;331(22):1918-1930.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6th ed. Oxford University Press; 2014.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/sensitivity-and-specificity/">Sensitivity and specificity</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/methods/principles-of-screening/">Principles of screening</a></li><li><a href="../../../en/methods/overdiagnosis/">Overdiagnosis</a></li><li><a href="../../../en/faq/does-a-positive-screening-test-mean-i-have-the-disease/">Does a positive screening test mean I have the disease?</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/sensitivity-and-specificity/">Sensitivity and specificity</a></li><li><a href="../../../en/methods/principles-of-screening/">Principles of screening</a></li><li><a href="../../../en/methods/overdiagnosis/">Overdiagnosis</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/the-epidemiological-triad/">The epidemiological triad</a></li><li><a href="../../../en/methods/determinants-of-health/">Determinants of health</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

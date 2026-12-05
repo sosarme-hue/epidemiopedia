@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Incidencia y prevalencia · Epidemiopedia</title>
+<meta name="description" content="Las dos medidas básicas de frecuencia de una enfermedad: la incidencia cuenta los casos nuevos (el riesgo de enfermar) y la prevalencia los casos existentes (la carga). Fórmulas, ejemplo resuelto, la relación P ≈ I × D y los errores más habituales.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/incidencia-y-prevalencia/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/incidencia-y-prevalencia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/incidence-and-prevalence/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/incidencia-y-prevalencia/">
+<meta property="og:title" content="Incidencia y prevalencia · Epidemiopedia"><meta property="og:description" content="Las dos medidas básicas de frecuencia de una enfermedad: la incidencia cuenta los casos nuevos (el riesgo de enfermar) y la prevalencia los casos existentes (la carga). Fórmulas, ejemplo resuelto, la relación P ≈ I × D y los errores más habituales."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/incidencia-y-prevalencia/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-incidencia-y-prevalencia.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/incidencia-y-prevalencia/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/incidencia-y-prevalencia/", "name": "Incidencia y prevalencia", "description": "Las dos medidas básicas de frecuencia de una enfermedad: la incidencia cuenta los casos nuevos (el riesgo de enfermar) y la prevalencia los casos existentes (la carga). Fórmulas, ejemplo resuelto, la relación P ≈ I × D y los errores más habituales.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Incidencia y prevalencia", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-incidencia-y-prevalencia.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/incidence-and-prevalence/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Incidencia y prevalencia</h1><p class="lead">Las dos medidas básicas de frecuencia de una enfermedad: la incidencia cuenta los casos nuevos (el riesgo de enfermar) y la prevalencia los casos existentes (la carga). Fórmulas, ejemplo resuelto, la relación P ≈ I × D y los errores más habituales.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-incidencia-y-prevalencia.jpg" alt="Gráfico de la incidencia de malaria en Nigeria entre 2000 y 2020" width="1200" height="848" loading="lazy" decoding="async"><figcaption>La bañera es una metáfora clásica: el grifo es la incidencia y el agua acumulada, la prevalencia. <span class="credit">Imagen: MDWiki(from Our World In Data) · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Malaria_incidence_in_Nigeria,_2000_to_2020,_OWID.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-son">Qué son</a></li><li><a href="#las-formulas">Las fórmulas</a></li><li><a href="#ejemplo-numerico-resuelto-ejemplo-inventado">Ejemplo numérico resuelto (ejemplo inventado)</a></li><li><a href="#la-relacion-entre-ambas-p-i-d">La relación entre ambas: P ≈ I × D</a></li><li><a href="#ejemplos-reales">Ejemplos reales</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#errores-frecuentes-de-interpretacion-tambien-en-prensa">Errores frecuentes de interpretación (también en prensa)</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> La <strong>incidencia</strong> mide los <strong>casos nuevos</strong> que aparecen en un periodo (la velocidad a la que la gente enferma); la <strong>prevalencia</strong>, los <strong>casos existentes</strong> en un momento o periodo (cuánta enfermedad hay).</li>
+<li><strong>Cómo se calcula:</strong> Incidencia acumulada = casos nuevos / población en riesgo al inicio; tasa de incidencia = casos nuevos / personas-tiempo en riesgo; prevalencia = casos existentes / población total.</li>
+<li><strong>Cómo se interpreta:</strong> La incidencia sirve para estudiar causas y riesgos; la prevalencia, para planificar servicios. En situación estable, prevalencia ≈ incidencia × duración.</li>
+<li><strong>Errores frecuentes:</strong> Dar una incidencia sin periodo de tiempo, confundir ambas medidas o pensar que una prevalencia creciente significa siempre que la enfermedad empeora.</li>
+</ul></aside>
+<h2 id="que-son">Qué son</h2>
+<p>Toda la epidemiología empieza por contar. Pero contar casos no basta: 100 casos de <a href="../../enfermedades/tuberculosis/">tuberculosis</a> no significan lo mismo en un pueblo de 2.000 habitantes que en una ciudad de 2 millones. Por eso las medidas de frecuencia son siempre <strong>un numerador (casos) sobre un denominador (población)</strong> y, cuando procede, <strong>un periodo de tiempo</strong>.</p>
+<ul>
+<li>La <strong>incidencia</strong> responde a: ¿<strong>cuántas personas sanas enferman</strong> en un tiempo dado? Mira el <strong>flujo</strong> de casos nuevos.</li>
+<li>La <strong>prevalencia</strong> responde a: ¿<strong>cuántas personas tienen la enfermedad</strong> ahora? Mira el <strong>stock</strong> de casos acumulados.</li>
+</ul>
+<p>La metáfora clásica es la de una <strong>bañera</strong>: el grifo es la incidencia (casos nuevos que entran), el agua acumulada es la prevalencia y el desagüe son las salidas (curación o muerte). Si el grifo sigue igual y el desagüe se cierra (por ejemplo, porque un tratamiento evita la muerte sin curar), la bañera se llena.</p>
+<h2 id="las-formulas">Las fórmulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Fórmula (texto plano)</th>
+<th>Unidades</th>
+<th>Rango</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Incidencia acumulada</strong> (riesgo, proporción de incidencia)</td>
+<td>casos nuevos en el periodo / personas en riesgo al inicio del periodo</td>
+<td>Proporción, siempre con el periodo («a 5 años»)</td>
+<td>0 a 1</td>
+</tr>
+<tr>
+<td><strong>Tasa de incidencia</strong> (densidad de incidencia)</td>
+<td>casos nuevos / suma de personas-tiempo en riesgo</td>
+<td>Casos por persona-año (o por 100.000 personas-año)</td>
+<td>0 a infinito</td>
+</tr>
+<tr>
+<td><strong>Prevalencia puntual</strong></td>
+<td>casos existentes en un momento / población total en ese momento</td>
+<td>Proporción</td>
+<td>0 a 1</td>
+</tr>
+<tr>
+<td><strong>Prevalencia de periodo</strong></td>
+<td>casos existentes en algún momento del periodo / población media del periodo</td>
+<td>Proporción</td>
+<td>0 a 1</td>
+</tr>
+<tr>
+<td><strong>Tasa de ataque</strong></td>
+<td>casos / personas expuestas durante un brote</td>
+<td>Proporción (es una incidencia acumulada)</td>
+<td>0 a 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Detalles importantes:</p>
+<ul>
+<li>El denominador de la incidencia es la <strong>población en riesgo</strong>: no incluye a quien ya tiene la enfermedad ni a quien no puede tenerla (por ejemplo, mujeres histerectomizadas para el cáncer de útero, o personas inmunes en el caso del sarampión).</li>
+<li>Las <strong>personas-tiempo</strong> suman el tiempo que cada persona estuvo en observación y en riesgo. Permiten usar cohortes donde la gente entra y sale (pérdidas de seguimiento, muertes, llegada tarde).</li>
+<li>La <strong>tasa de ataque</strong> se usa en la <a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">investigación de brotes</a>; la «tasa de ataque secundaria» cuenta los casos entre los contactos de un caso.</li>
+</ul>
+<h2 id="ejemplo-numerico-resuelto-ejemplo-inventado">Ejemplo numérico resuelto (ejemplo inventado)</h2>
+<p>Se sigue durante 2 años a 1.000 personas de 50 años sin diabetes en un centro de salud.</p>
+<ul>
+<li>En el <strong>primer año</strong> aparecen 20 casos nuevos de <a href="../../enfermedades/diabetes-tipo-2/">diabetes tipo 2</a>, a mitad de año de media.</li>
+<li>En el <strong>segundo año</strong> aparecen 30 casos nuevos más, también a mitad de año de media.</li>
+<li>Nadie se pierde de seguimiento ni muere.</li>
+</ul>
+<p><strong>1. Incidencia acumulada a 2 años</strong></p>
+<p>IA = (20 + 30) / 1.000 = 50 / 1.000 = <strong>0,05 = 5 % en 2 años</strong>.</p>
+<p><strong>2. Tasa de incidencia</strong></p>
+<p>Personas-año: las 950 que no enfermaron aportan 2 años cada una = 1.900. Las 20 del primer año aportan 0,5 años = 10. Las 30 del segundo año aportan 1,5 años = 45. Total = 1.955 personas-año.</p>
+<p>TI = 50 / 1.955 = <strong>0,0256 casos por persona-año ≈ 25,6 por 1.000 personas-año</strong>.</p>
+<p><strong>3. Prevalencia</strong></p>
+<p>Al inicio del estudio, en la misma población de referencia había otras 120 personas de 50 años ya diagnosticadas (de un total de 1.120). Prevalencia puntual inicial = 120 / 1.120 = <strong>10,7 %</strong>. Al final, si nadie ha muerto ni se ha curado, hay 170 casos en 1.120 personas: <strong>15,2 %</strong>.</p>
+<p>Interpretación del ejemplo: cada año enferma algo más del 2,5 % de las personas sanas; como la diabetes no se cura y no hubo muertes, la prevalencia sube.</p>
+<h2 id="la-relacion-entre-ambas-p-i-d">La relación entre ambas: P ≈ I × D</h2>
+<p>Cuando la población está en <strong>situación estable</strong> (incidencia y duración constantes) y la enfermedad es <strong>poco frecuente</strong>, se cumple aproximadamente:</p>
+<p><strong>Prevalencia ≈ tasa de incidencia × duración media de la enfermedad</strong></p>
+<p>La forma exacta es P / (1 − P) = I × D, que se aproxima a P ≈ I × D cuando P es menor del 10 % aproximadamente.</p>
+<p><strong>Ejemplo (inventado):</strong> si la tasa de incidencia de una enfermedad crónica es de 2 por 1.000 personas-año y la duración media es de 15 años, P ≈ 0,002 × 15 = 0,03 = <strong>3 %</strong>.</p>
+<p>Consecuencias:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Incidencia</th>
+<th>Duración</th>
+<th>Prevalencia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Enfermedad aguda y breve (gripe, gastroenteritis)</td>
+<td>Alta</td>
+<td>Muy corta</td>
+<td>Baja, salvo en plena onda epidémica</td>
+</tr>
+<tr>
+<td>Enfermedad crónica que no se cura (diabetes, VIH tratado)</td>
+<td>Moderada</td>
+<td>Muy larga</td>
+<td>Alta</td>
+</tr>
+<tr>
+<td>Un tratamiento que <strong>prolonga la vida sin curar</strong></td>
+<td>Igual</td>
+<td>Aumenta</td>
+<td><strong>Sube</strong></td>
+</tr>
+<tr>
+<td>Un tratamiento que <strong>cura deprisa</strong></td>
+<td>Igual</td>
+<td>Disminuye</td>
+<td>Baja</td>
+</tr>
+<tr>
+<td>Una enfermedad muy letal (rabia, ébola)</td>
+<td>La que sea</td>
+<td>Muy corta</td>
+<td>Muy baja</td>
+</tr>
+<tr>
+<td>Una <strong>prevención eficaz</strong></td>
+<td>Baja</td>
+<td>Igual</td>
+<td>Baja (con retraso)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="ejemplos-reales">Ejemplos reales</h2>
+<p><strong>VIH: la prevalencia sube mientras la incidencia baja.</strong> Según ONUSIDA (<em>Global AIDS Update 2025</em>), en 2024 vivían con el <a href="../../enfermedades/vih-y-sida/">VIH</a> <strong>40,8 millones</strong> de personas y hubo <strong>1,3 millones</strong> de infecciones nuevas, un 40 % menos que en 2010. La prevalencia no baja porque el tratamiento antirretroviral ha convertido una infección mortal en una enfermedad crónica: la duración aumenta. Es una buena noticia, no un fracaso.</p>
+<p><strong>Diabetes: mucha prevalencia oculta.</strong> El <strong>Atlas de la Diabetes de la FID (11.ª ed., 2025)</strong> estima <strong>589 millones</strong> de adultos de 20 a 79 años con diabetes en 2024, el <strong>11,1 %</strong>, de los que unos <strong>252 millones no lo saben</strong>. Muchas prevalencias se miden con <a href="../estudios-transversales/">estudios transversales</a> que incluyen análisis, porque con los diagnósticos registrados se pierde la parte oculta.</p>
+<p><strong>Brotes: la tasa de ataque.</strong> En la investigación clásica de un brote alimentario se calcula la tasa de ataque entre quienes comieron y no comieron cada plato. Así, comparando incidencias, se obtiene un <a href="../riesgo-relativo/">riesgo relativo</a> que señala el alimento sospechoso. La <a href="../../vigilancia-y-control/la-curva-epidemica/">curva epidémica</a> muestra cómo se reparte esa incidencia en el tiempo.</p>
+<p><strong>Vigilancia en España.</strong> La Red Nacional de Vigilancia Epidemiológica (<a href="../../guias-y-recursos/centro-nacional-de-epidemiologia-y-renave/">RENAVE</a>) publica las <a href="../../vigilancia-y-control/enfermedades-de-declaracion-obligatoria/">enfermedades de declaración obligatoria</a> como <strong>tasas de incidencia por 100.000 habitantes</strong> y año, y las <a href="../../enfermedades/gripe/">redes de gripe</a> dan tasas semanales por 100.000. Son incidencias <strong>notificadas</strong>: dependen de que la gente consulte, se haga la prueba y el caso se declare.</p>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Para qué sirve sobre todo</th>
+<th>Diseño que la mide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Incidencia acumulada</td>
+<td>Riesgo individual en un plazo; comparar grupos (RR)</td>
+<td><a href="../estudios-de-cohortes/">Cohortes</a>, ensayos</td>
+</tr>
+<tr>
+<td>Tasa de incidencia</td>
+<td>Velocidad de aparición con seguimientos desiguales</td>
+<td>Cohortes, registros, vigilancia</td>
+</tr>
+<tr>
+<td>Prevalencia</td>
+<td>Carga de enfermedad, planificar camas, fármacos, consultas</td>
+<td>Transversales, encuestas de salud</td>
+</tr>
+<tr>
+<td>Tasa de ataque</td>
+<td>Investigar brotes</td>
+<td>Estudio de cohortes retrospectivo del brote</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cuidado con la interpretación:</strong> la incidencia es la medida adecuada para estudiar <strong>causas</strong>. La prevalencia mezcla la probabilidad de enfermar con la duración: un factor que alarga la supervivencia (por ejemplo, un buen tratamiento) aparecerá «asociado» a la enfermedad en un estudio de prevalencia aunque no la cause. Es el <strong>sesgo de prevalencia-incidencia</strong> o sesgo de Neyman, uno de los <a href="../sesgos-en-epidemiologia/">sesgos</a> clásicos.</p>
+<h2 id="errores-frecuentes-de-interpretacion-tambien-en-prensa">Errores frecuentes de interpretación (también en prensa)</h2>
+<ul>
+<li><strong>«La incidencia es del 5 %».</strong> ¿En cuánto tiempo? Un 5 % en un año y un 5 % en toda la vida son mundos distintos.</li>
+<li><strong>Usar «incidencia» y «prevalencia» como sinónimos.</strong> «La prevalencia de COVID-19 ha bajado a 50 casos por 100.000» suele ser en realidad una incidencia acumulada de 14 días.</li>
+<li><strong>Leer la subida de la prevalencia como un fracaso.</strong> Puede reflejar más supervivencia o más diagnóstico.</li>
+<li><strong>Olvidar el efecto del cribado.</strong> Buscar más casos (cribados, pruebas más sensibles) aumenta la incidencia <strong>registrada</strong> sin que aumente la enfermedad real; a veces es <a href="../sobrediagnostico/">sobrediagnóstico</a>.</li>
+<li><strong>Denominadores equivocados.</strong> Calcular la incidencia de cáncer de próstata sobre toda la población, incluidas las mujeres, o la de sarampión incluyendo a los vacunados como «en riesgo» igual que los no vacunados.</li>
+<li><strong>Contar episodios como si fueran personas.</strong> Diez gripes en una misma persona no son diez personas enfermas.</li>
+</ul>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<ul>
+<li>Con la incidencia en expuestos y no expuestos se calculan el <a href="../riesgo-relativo/">riesgo relativo</a>, el <a href="../riesgo-atribuible-y-fraccion-atribuible/">riesgo atribuible</a> y el <a href="../numero-necesario-a-tratar/">NNT</a>.</li>
+<li>La <a href="../tasas-de-mortalidad-y-letalidad/">tasa de mortalidad</a> es una tasa de incidencia de muerte; la letalidad es la proporción de casos que mueren.</li>
+<li>La prevalencia de la enfermedad condiciona los <a href="../valores-predictivos-y-teorema-de-bayes/">valores predictivos</a> de una prueba: un positivo en una población de baja prevalencia es a menudo un falso positivo.</li>
+<li>La prevalencia por la gravedad se usa para calcular los años vividos con discapacidad de los <a href="../anos-de-vida-ajustados-por-discapacidad/">AVAD</a>.</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. Aparece un fármaco que reduce la mortalidad de una enfermedad crónica pero no la cura. ¿Qué pasa con la incidencia y la prevalencia?</strong>
+La incidencia no cambia; la prevalencia aumenta, porque aumenta la duración.</p>
+<p><strong>2. ¿Qué diseño permite calcular directamente la incidencia?</strong>
+El estudio de cohortes (y el ensayo clínico). El estudio transversal mide prevalencia; el de casos y controles no permite calcular ninguna de las dos directamente.</p>
+<p><strong>3. En un banquete con 80 asistentes, 30 enferman. ¿Cómo se llama 30/80 = 37,5 %?</strong>
+Tasa de ataque, que es una incidencia acumulada en el periodo del brote.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Rothman KJ, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6.ª ed. Nueva York: Oxford University Press; 2014.</li>
+<li>Centers for Disease Control and Prevention. <em>Principles of Epidemiology in Public Health Practice</em>. 3.ª ed. Lección 3: Measures of Risk. Atlanta: CDC; 2012.</li>
+<li>ONUSIDA. <a href="https://www.unaids.org/en/UNAIDS-global-AIDS-update-2025" rel="noopener">AIDS, crisis and the power to transform: UNAIDS Global AIDS Update 2025</a>. Ginebra: ONUSIDA; 2025.</li>
+<li>International Diabetes Federation. <a href="https://diabetesatlas.org/" rel="noopener">IDF Diabetes Atlas, 11th edition</a>. Bruselas: FID; 2025.</li>
+<li>Centro Nacional de Epidemiología, ISCIII. <a href="https://www.isciii.es/" rel="noopener">Resultados de la vigilancia epidemiológica de las enfermedades transmisibles. Informes anuales RENAVE</a>. Madrid: ISCIII; 2024-2025.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">Tasas de mortalidad y letalidad</a></li><li><a href="../../conceptos-y-metodos/estudios-transversales/">Estudios transversales</a></li><li><a href="../../conceptos-y-metodos/estudios-de-cohortes/">Estudios de cohortes</a></li><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">Tasas de mortalidad y letalidad</a></li><li><a href="../../conceptos-y-metodos/estandarizacion-de-tasas/">Estandarización de tasas</a></li><li><a href="../../conceptos-y-metodos/anos-de-vida-ajustados-por-discapacidad/">Años de vida ajustados por discapacidad (AVAD)</a></li><li><a href="../../conceptos-y-metodos/esperanza-de-vida/">Esperanza de vida</a></li><li><a href="../../conceptos-y-metodos/exceso-de-mortalidad/">Exceso de mortalidad</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

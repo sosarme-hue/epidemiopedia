@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mortality and case fatality rates · Epidemiopedia</title>
+<meta name="description" content="Mortality measures how many people die in a population; case fatality measures what proportion of people with a disease die of it. Types of rate, formulas, a worked example, why case fatality during an ongoing epidemic misleads, and how to read mortality figures.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/mortality-and-case-fatality-rates/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/mortality-and-case-fatality-rates/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">
+<meta property="og:title" content="Mortality and case fatality rates · Epidemiopedia"><meta property="og:description" content="Mortality measures how many people die in a population; case fatality measures what proportion of people with a disease die of it. Types of rate, formulas, a worked example, why case fatality during an ongoing epidemic misleads, and how to read mortality figures."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/mortality-and-case-fatality-rates/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-tasas-de-mortalidad-y-letal.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/mortality-and-case-fatality-rates/#page", "url": "https://epidemiopedia.com/en/methods/mortality-and-case-fatality-rates/", "name": "Mortality and case fatality rates", "description": "Mortality measures how many people die in a population; case fatality measures what proportion of people with a disease die of it. Types of rate, formulas, a worked example, why case fatality during an ongoing epidemic misleads, and how to read mortality figures.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Mortality and case fatality rates", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-tasas-de-mortalidad-y-letal.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Mortality and case fatality rates</h1><p class="lead">Mortality measures how many people die in a population; case fatality measures what proportion of people with a disease die of it. Types of rate, formulas, a worked example, why case fatality during an ongoing epidemic misleads, and how to read mortality figures.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-tasas-de-mortalidad-y-letal.jpg" alt="London Bill of Mortality from August 1665" width="1200" height="1608" loading="lazy" decoding="async"><figcaption>Mortality rates allow populations of different sizes to be compared. <span class="credit">Image: Unknown · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Bills_of_Mortality_August_15_-22,_1665_Wellcome_L0043360.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-they-are">What they are</a></li><li><a href="#the-formulas">The formulas</a></li><li><a href="#worked-example-invented-example">Worked example (invented example)</a></li><li><a href="#real-figures-spain-and-the-world">Real figures: Spain and the world</a></li><li><a href="#case-fatality-in-epidemics-why-it-misleads">Case fatality in epidemics: why it misleads</a></li><li><a href="#how-to-interpret-them">How to interpret them</a></li><li><a href="#common-errors-of-interpretation-including-in-the-press">Common errors of interpretation (including in the press)</a></li><li><a href="#relation-to-other-measures">Relation to other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> The <strong>mortality rate</strong> measures how often death occurs in a <strong>whole population</strong> over a period; <strong>case fatality</strong> measures the proportion of <strong>people with a disease</strong> who die of it.</li>
+<li><strong>How it is calculated:</strong> Mortality = deaths / mid-period population (per 1,000 or 100,000 per year); case fatality = deaths from the disease / cases of that disease × 100.</li>
+<li><strong>How to interpret it:</strong> Mortality depends on how many people fall ill and how many of them die; case fatality reflects the severity of the disease.</li>
+<li><strong>Common mistakes:</strong> Confusing the two, comparing crude rates between populations with different age structures, and calculating case fatality during an ongoing epidemic without allowing for undetected cases and deaths that have not yet happened.</li>
+</ul></aside>
+<h2 id="what-they-are">What they are</h2>
+<p>Deaths are the oldest, most complete and most reliable health data there are. Since the London bills of mortality analysed by <a href="../../people/john-graunt/">John Graunt</a> (1662) and the civil registration organised by <a href="../../people/william-farr/">William Farr</a> in England, counting deaths and their causes has been the foundation of public health. In Spain they are collected by the National Statistics Institute (<strong>INE</strong>) from the medical death certificate and statistical bulletin; in England and Wales, by the ONS. They feed the <a href="../../surveillance/cancer-and-mortality-registries/">mortality registries</a>.</p>
+<p>Two ideas that must not be mixed up:</p>
+<ul>
+<li><strong>Mortality:</strong> what proportion of the <strong>population</strong> dies (of one cause or all causes) over a period? The denominator is the whole population.</li>
+<li><strong>Case fatality:</strong> what proportion of <strong>people with the disease</strong> die of it? The denominator is the cases.</li>
+</ul>
+<p>A disease can be highly lethal yet cause little mortality (<a href="../../diseases/rabies/">rabies</a>: almost every symptomatic case dies, but there are very few cases in Europe) or have low case fatality yet cause high mortality (<a href="../../diseases/influenza/">influenza</a>: low case fatality, but millions of cases every winter).</p>
+<h2 id="the-formulas">The formulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Formula (plain text)</th>
+<th>Usual multiplier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Crude death rate</strong></td>
+<td>all deaths in year / mid-year population</td>
+<td>× 1,000</td>
+</tr>
+<tr>
+<td><strong>Cause-specific mortality rate</strong></td>
+<td>deaths from the cause / mid-year population</td>
+<td>× 100,000</td>
+</tr>
+<tr>
+<td><strong>Age- (and sex-) specific rate</strong></td>
+<td>deaths in that age group / population of that group</td>
+<td>× 100,000</td>
+</tr>
+<tr>
+<td><strong>Proportional mortality</strong></td>
+<td>deaths from the cause / all deaths</td>
+<td>× 100 (%)</td>
+</tr>
+<tr>
+<td><strong>Infant mortality rate</strong></td>
+<td>deaths under 1 year / live births in the year</td>
+<td>× 1,000 live births</td>
+</tr>
+<tr>
+<td><strong>Neonatal mortality</strong></td>
+<td>deaths in the first 28 days / live births</td>
+<td>× 1,000 live births</td>
+</tr>
+<tr>
+<td><strong>Maternal mortality ratio</strong></td>
+<td>maternal deaths / live births</td>
+<td>× 100,000 live births</td>
+</tr>
+<tr>
+<td><strong>Case fatality</strong> (case fatality rate, CFR)</td>
+<td>deaths from the disease / cases of the disease (over a period)</td>
+<td>× 100 (%)</td>
+</tr>
+<tr>
+<td><strong>Infection fatality ratio</strong> (IFR)</td>
+<td>deaths / <strong>all</strong> infections (including asymptomatic)</td>
+<td>× 100 (%)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Points to note:</p>
+<ul>
+<li>The mid-year (1 July) population approximates the person-years lived by the population, so mortality is strictly a <strong>rate</strong> (an <a href="../../methods/incidence-and-prevalence/">incidence</a> of death).</li>
+<li>Case fatality, although called a "rate", is a <strong>proportion</strong>: there is no time in the denominator. Many epidemiologists therefore prefer "case fatality ratio" or "case fatality proportion".</li>
+<li>Infant and maternal mortality use <strong>live births</strong>, not the population, as the denominator: technically they are ratios.</li>
+<li><strong>Proportional mortality</strong> says nothing about risk: 26% of deaths being from cancer does not mean that 26% of the population dies of cancer each year.</li>
+</ul>
+<p>A useful relationship, approximate for acute diseases: <strong>cause-specific mortality ≈ incidence × case fatality</strong>.</p>
+<h2 id="worked-example-invented-example">Worked example (invented example)</h2>
+<p>A province has 500,000 inhabitants on 1 July. During the year:</p>
+<ul>
+<li>5,000 people die of all causes; 1,300 of them from cancer.</li>
+<li>2,000 cases of a severe pneumonia are notified, of whom 150 die.</li>
+<li>3,500 babies are born alive; 9 die before their first birthday.</li>
+</ul>
+<ol>
+<li>Crude death rate = 5,000 / 500,000 × 1,000 = <strong>10 per 1,000 population per year</strong>.</li>
+<li>Cancer mortality = 1,300 / 500,000 × 100,000 = <strong>260 per 100,000</strong>.</li>
+<li>Proportional mortality from cancer = 1,300 / 5,000 × 100 = <strong>26%</strong>.</li>
+<li>Case fatality of the pneumonia = 150 / 2,000 × 100 = <strong>7.5%</strong>.</li>
+<li>Pneumonia mortality = 150 / 500,000 × 100,000 = <strong>30 per 100,000</strong>. Check the relationship: incidence (2,000 / 500,000 = 400 per 100,000) × case fatality (0.075) = 30 per 100,000.</li>
+<li>Infant mortality = 9 / 3,500 × 1,000 = <strong>2.6 per 1,000 live births</strong>.</li>
+</ol>
+<h2 id="real-figures-spain-and-the-world">Real figures: Spain and the world</h2>
+<p>According to <strong>INE's deaths by cause statistics</strong>, in <strong>2024</strong> <strong>cancers</strong> (rate <strong>236.4 per 100,000</strong>) were ahead of <strong>circulatory diseases</strong> (<strong>231.8 per 100,000</strong>) as the leading cause of death; in the final data, cancers accounted for <strong>26.5%</strong> of deaths and circulatory diseases <strong>26.1%</strong>. In <strong>2025</strong> (provisional data published in June 2026), cancers reached <strong>26.3%</strong> and circulatory diseases fell to <strong>25.7%</strong>; lung cancer was the cancer causing most deaths (<strong>23,479</strong>).</p>
+<p>In 2025, <strong>444,945 people</strong> died in Spain (provisional vital statistics). With a population of about 49 million, the crude rate is around <strong>9 per 1,000</strong>. That is higher than in many poor, young countries, and not because Spaniards die more at each age: it is the effect of an older population. To compare, rates must be <a href="../../methods/standardisation-of-rates/">age-standardised</a>. The same applies to the UK, whose crude death rate is also inflated by an ageing population.</p>
+<p>Worldwide, the <strong>GBD 2023</strong> study (<em>Lancet</em>, 2025) again places ischaemic heart disease and stroke as the leading age-standardised causes of death; COVID-19, top of the list in 2021, fell to 20th place in 2023.</p>
+<h2 id="case-fatality-in-epidemics-why-it-misleads">Case fatality in epidemics: why it misleads</h2>
+<p>Case fatality looks simple, but during an ongoing epidemic it is almost always <strong>poorly estimated</strong>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What happens</th>
+<th>Effect on "crude" case fatality</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Under-detection of mild cases</strong></td>
+<td>Only severe or hospitalised cases are diagnosed</td>
+<td><strong>Overestimates</strong> it</td>
+</tr>
+<tr>
+<td><strong>Delay between case and death</strong></td>
+<td>Some recent cases will die later</td>
+<td><strong>Underestimates</strong> it early on</td>
+</tr>
+<tr>
+<td><strong>Unattributed deaths</strong></td>
+<td>Deaths without a diagnostic test</td>
+<td>Underestimates it</td>
+</tr>
+<tr>
+<td><strong>Different age of cases</strong></td>
+<td>An older population has higher case fatality</td>
+<td>Makes countries and waves non-comparable</td>
+</tr>
+<tr>
+<td><strong>Changes in testing</strong></td>
+<td>More tests = more mild cases in the denominator</td>
+<td>Lowers case fatality without any change in the virus</td>
+</tr>
+</tbody>
+</table></div>
+<p>A real example: in the first wave of <a href="../../diseases/covid-19/">COVID-19</a> in Spain, case fatality calculated from confirmed cases exceeded 10% at times, because only severe cases were being tested. The <strong>ENE-COVID</strong> seroprevalence study made it possible to estimate all infections: the <strong>infection fatality risk</strong> was <strong>0.8%</strong> using confirmed deaths and <strong>1.1%</strong> using excess deaths, with a huge age gradient (11.6% to 16.4% in men aged 80 or over; Pastor-Barriuso et al., <em>BMJ</em>, 2020). That is why <a href="../../methods/excess-mortality/">excess mortality</a> is often the best measure of an epidemic's real impact.</p>
+<p>Other reference values: <a href="../../diseases/ebola-virus-disease/">Ebola virus disease</a> has an average case fatality of around <strong>50%</strong>, ranging from 25% to 90% depending on the outbreak, according to WHO; symptomatic rabies is almost always fatal. In the <a href="../../outbreaks/ebola-in-west-africa-2014-2016/">West African Ebola epidemic</a>, case fatality was estimated using only closed cases (those who had died or recovered).</p>
+<p class="disclaim alarm"><strong>Important:</strong> case fatality depends on <strong>access to care</strong>. The same disease kills more where there are no hospitals, oxygen or intensive care.</p>
+<h2 id="how-to-interpret-them">How to interpret them</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Appropriate measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How heavy is this cause of death in the country?</td>
+<td>Cause-specific rate (and standardised rate)</td>
+</tr>
+<tr>
+<td>How important is it relative to all deaths?</td>
+<td>Proportional mortality</td>
+</tr>
+<tr>
+<td>How serious is the disease for those who have it?</td>
+<td>Case fatality (better, infection fatality)</td>
+</tr>
+<tr>
+<td>Are more people dying than expected this winter?</td>
+<td><a href="../../methods/excess-mortality/">Excess mortality</a></td>
+</tr>
+<tr>
+<td>Are people living longer than before?</td>
+<td><a href="../../methods/life-expectancy/">Life expectancy</a>, calculated from age-specific rates</td>
+</tr>
+<tr>
+<td>What is the level of health development?</td>
+<td>Infant and maternal mortality</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-errors-of-interpretation-including-in-the-press">Common errors of interpretation (including in the press)</h2>
+<ul>
+<li><strong>"Disease X has a mortality of 2%"</strong>, when case fatality is meant. A 2% mortality would mean one in 50 inhabitants dying.</li>
+<li><strong>Comparing crude rates</strong> of regions or countries with different age pyramids: in Spain, Asturias and Galicia have higher crude rates than younger regions, mainly because of age.</li>
+<li><strong>Reading proportional mortality as risk:</strong> if cardiovascular deaths fall, the percentage of deaths from cancer rises even if the risk of dying of cancer does not change.</li>
+<li><strong>Comparing case fatality</strong> between countries in a pandemic without considering testing and the age of cases.</li>
+<li><strong>Forgetting the quality of certification:</strong> death certificates contain errors; the "underlying cause" depends on how they are completed and coded (ICD-10).</li>
+</ul>
+<h2 id="relation-to-other-measures">Relation to other measures</h2>
+<p>Mortality is an <a href="../../methods/incidence-and-prevalence/">incidence</a> rate of death. Age-specific rates build the <a href="../../methods/life-expectancy/">life table</a>; deaths and the age at which they occur give the years of life lost that form part of <a href="../../methods/disability-adjusted-life-years/">DALYs</a>; a standard population gives <a href="../../methods/standardisation-of-rates/">standardised</a> rates, also available in the <a href="../../calculators/standardised-rate-calculator/">standardised rates calculator</a>. Patient survival analysis uses the <a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio</a>.</p>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. A disease has an incidence of 50 per 100,000 and a case fatality of 20%. What is its approximate mortality?</strong>
+50 × 0.20 = 10 per 100,000.</p>
+<p><strong>2. Why does case fatality calculated from confirmed cases early in an epidemic usually overestimate severity?</strong>
+Because mostly severe cases are detected; mild and asymptomatic cases do not enter the denominator.</p>
+<p><strong>3. What denominator does the infant mortality rate use?</strong>
+Live births in the same year, not the total population.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2024.htm" rel="noopener">Deaths according to cause of death. 2024</a>. Madrid: INE; 2025.</li>
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/en/pEDCM2025.htm" rel="noopener">Deaths according to cause of death. 2025 (provisional data)</a>. Madrid: INE; 2026.</li>
+<li>GBD 2023 Causes of Death Collaborators. Global burden of 292 causes of death in 204 countries and territories, 1990–2023. <em>Lancet</em>. 2025;406(10513).</li>
+<li>Pastor-Barriuso R, Pérez-Gómez B, Hernán MA, et al. Infection fatality risk for SARS-CoV-2 in community dwelling population of Spain: nationwide seroepidemiological study. <em>BMJ</em>. 2020;371:m4509.</li>
+<li>World Health Organization. <a href="https://www.who.int/news-room/fact-sheets/detail/ebola-virus-disease" rel="noopener">Ebola virus disease. Fact sheet</a>. Geneva: WHO.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6th ed. New York: Oxford University Press; 2014.</li>
+<li>World Health Organization. <a href="https://www.who.int/data/gho/publications/world-health-statistics" rel="noopener">World health statistics 2025: monitoring health for the SDGs</a>. Geneva: WHO; 2025.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/incidence-and-prevalence/">Incidence and prevalence</a></li><li><a href="../../../en/methods/standardisation-of-rates/">Standardisation of rates</a></li><li><a href="../../../en/methods/excess-mortality/">Excess mortality</a></li><li><a href="../../../en/methods/life-expectancy/">Life expectancy</a></li><li><a href="../../../en/surveillance/cancer-and-mortality-registries/">Cancer and mortality registries</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/incidence-and-prevalence/">Incidence and prevalence</a></li><li><a href="../../../en/methods/standardisation-of-rates/">Standardisation of rates</a></li><li><a href="../../../en/methods/disability-adjusted-life-years/">Disability-adjusted life years (DALYs)</a></li><li><a href="../../../en/methods/life-expectancy/">Life expectancy</a></li><li><a href="../../../en/methods/excess-mortality/">Excess mortality</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

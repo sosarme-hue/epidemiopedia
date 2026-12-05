@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confounding and effect modification · Epidemiopedia</title>
+<meta name="description" content="Confounding is a mixing of effects that must be removed; effect modification is a real difference between groups that must be described. Definitions, worked examples with Mantel-Haenszel, Simpson&#x27;s paradox and the classic case of asbestos and smoking.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/confounding-and-effect-modification/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/confounding-and-effect-modification/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/">
+<meta property="og:title" content="Confounding and effect modification · Epidemiopedia"><meta property="og:description" content="Confounding is a mixing of effects that must be removed; effect modification is a real difference between groups that must be described. Definitions, worked examples with Mantel-Haenszel, Simpson&#x27;s paradox and the classic case of asbestos and smoking."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/confounding-and-effect-modification/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-confusion-y-modificacion-de.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/confounding-and-effect-modification/#page", "url": "https://epidemiopedia.com/en/methods/confounding-and-effect-modification/", "name": "Confounding and effect modification", "description": "Confounding is a mixing of effects that must be removed; effect modification is a real difference between groups that must be described. Definitions, worked examples with Mantel-Haenszel, Simpson's paradox and the classic case of asbestos and smoking.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Confounding and effect modification", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-confusion-y-modificacion-de.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Confounding and effect modification</h1><p class="lead">Confounding is a mixing of effects that must be removed; effect modification is a real difference between groups that must be described. Definitions, worked examples with Mantel-Haenszel, Simpson&#x27;s paradox and the classic case of asbestos and smoking.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-confusion-y-modificacion-de.jpg" alt="Cup of coffee and cigarettes" width="1200" height="900" loading="lazy" decoding="async"><figcaption>A confounder opens an alternative path between exposure and outcome. <span class="credit">Image: Alexey Novitsky from Kharkov, Ukraine · <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Coffee_and_Cigarettes_(3558159791).jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-confounding-is">What confounding is</a></li><li><a href="#worked-example-of-confounding-invented-example">Worked example of confounding (invented example)</a></li><li><a href="#simpson-s-paradox-a-real-case">Simpson's paradox: a real case</a></li><li><a href="#how-confounding-is-controlled">How confounding is controlled</a></li><li><a href="#what-effect-modification-is">What effect modification is</a></li><li><a href="#how-to-tell-them-apart">How to tell them apart</a></li><li><a href="#common-mistakes-including-in-the-media">Common mistakes, including in the media</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> <strong>Confounding</strong> is the distortion of an association by a third variable related to both exposure and outcome. <strong>Effect modification</strong> (interaction) means that the real size of an association changes according to another variable, such as age or sex.</li>
+<li><strong>How it is calculated:</strong> The crude measure is compared with stratum-specific measures and with the adjusted measure (Mantel-Haenszel, regression). If the strata are similar to each other but different from the crude, there is confounding; if they differ from one another, there is effect modification.</li>
+<li><strong>How it is interpreted:</strong> Confounding is <strong>controlled</strong> and the adjusted measure is reported; effect modification is <strong>described</strong> and stratum-specific measures are reported.</li>
+<li><strong>Common mistakes:</strong> Adjusting for an intermediate variable or a collider; believing that adjustment removes all confounding; giving a single average measure when the effect varies widely between groups.</li>
+</ul></aside>
+<h2 id="what-confounding-is">What confounding is</h2>
+<p>A <strong>confounder</strong> (confounding factor) is a factor that mixes its effect with that of the exposure under study, so that the observed association does not reflect the causal effect. Classically it must meet three conditions:</p>
+<ol>
+<li>Be <strong>associated with the exposure</strong> in the study population.</li>
+<li>Be a <strong>cause (or a marker of a cause) of the outcome</strong>, including among the unexposed.</li>
+<li><strong>Not be an intermediate step</strong> on the causal pathway between exposure and outcome.</li>
+</ol>
+<p>The textbook example: coffee drinkers have more lung cancer. Not because coffee causes it, but because in many populations heavier coffee drinkers also smoke more. <a href="../../diseases/smoking/">Smoking</a> is associated with coffee and causes lung cancer: it is a confounder. Modern causal epidemiology represents this with <strong>causal diagrams (DAGs)</strong>: confounding is an open "back-door path" between exposure and outcome that has to be blocked.</p>
+<p>Confounding can <strong>create</strong> an association that does not exist, <strong>hide</strong> a real one, <strong>exaggerate</strong> it or even <strong>reverse its direction</strong>. It is the main reason why <a href="../../methods/correlation-is-not-causation/">correlation is not causation</a>.</p>
+<h2 id="worked-example-of-confounding-invented-example">Worked example of confounding (invented example)</h2>
+<p>A cohort of 10,000 people is followed for ten years to study coffee and lung cancer.</p>
+<p><strong>Crude table</strong> (ignoring smoking):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cases</th>
+<th>Total</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coffee drinkers</td>
+<td>82</td>
+<td>5,000</td>
+<td>1.64%</td>
+</tr>
+<tr>
+<td>Non-drinkers</td>
+<td>28</td>
+<td>5,000</td>
+<td>0.56%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Crude RR = 0.0164 / 0.0056 = <strong>2.93</strong>.</p>
+<p><strong>Stratified by smoking:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stratum</th>
+<th>Coffee: cases/total</th>
+<th>No coffee: cases/total</th>
+<th>RR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Smokers</td>
+<td>80/4,000 (2%)</td>
+<td>20/1,000 (2%)</td>
+<td><strong>1.0</strong></td>
+</tr>
+<tr>
+<td>Non-smokers</td>
+<td>2/1,000 (0.2%)</td>
+<td>8/4,000 (0.2%)</td>
+<td><strong>1.0</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Within each stratum coffee does not change the risk. The crude association arose because 80% of coffee drinkers smoked, compared with 20% of non-drinkers.</p>
+<p><strong>Mantel-Haenszel adjusted RR:</strong></p>
+<p>RR(MH) = Σ [a × N0 / T] / Σ [c × N1 / T]</p>
+<p>where, in each stratum, a = exposed cases, c = unexposed cases, N1 = total exposed, N0 = total unexposed and T = stratum total.</p>
+<ul>
+<li>Smokers: a × N0 / T = 80 × 1,000 / 5,000 = 16; c × N1 / T = 20 × 4,000 / 5,000 = 16.</li>
+<li>Non-smokers: 2 × 4,000 / 5,000 = 1.6; 8 × 1,000 / 5,000 = 1.6.</li>
+<li>RR(MH) = (16 + 1.6) / (16 + 1.6) = <strong>1.0</strong>.</li>
+</ul>
+<p>A widely used rule of thumb: if the adjusted measure differs from the crude by more than 10%, the variable is a relevant confounder. You can work through each stratum with the <a href="../../calculators/2-2-table-calculator/">2×2 table calculator</a>.</p>
+<h2 id="simpson-s-paradox-a-real-case">Simpson's paradox: a real case</h2>
+<p>Extreme confounding can reverse an association. In 1986 Charig and colleagues compared two techniques for removing kidney stones in the <em>BMJ</em>:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stone size</th>
+<th>Open surgery (A)</th>
+<th>Percutaneous nephrolithotomy (B)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Small</td>
+<td>81/87 (93%)</td>
+<td>234/270 (87%)</td>
+</tr>
+<tr>
+<td>Large</td>
+<td>192/263 (73%)</td>
+<td>55/80 (69%)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>273/350 (<strong>78%</strong>)</td>
+<td>289/350 (<strong>83%</strong>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Technique A was more successful for small <strong>and</strong> large stones, yet less successful overall. Why? Because A was used mostly for large, more difficult stones. Stone size is the confounder (here, <strong>confounding by indication</strong>, very common in studies of treatments using routine clinical data).</p>
+<h2 id="how-confounding-is-controlled">How confounding is controlled</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Method</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td><strong>Randomisation</strong></td>
+<td>Balances known and unknown confounders; the great strength of the <a href="../../methods/randomised-controlled-trials/">randomised controlled trial</a></td>
+</tr>
+<tr>
+<td>Design</td>
+<td><strong>Restriction</strong></td>
+<td>Studying only non-smokers, for example; limits generalisability</td>
+</tr>
+<tr>
+<td>Design</td>
+<td><strong>Matching</strong></td>
+<td>Common in <a href="../../methods/case-control-studies/">case-control studies</a>; requires a matched analysis</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td><strong>Stratification</strong> and Mantel-Haenszel</td>
+<td>Transparent, useful with few variables</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td><strong><a href="../../methods/standardisation-of-rates/">Standardisation</a></strong></td>
+<td>Classic way to compare rates in populations with different age structures</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td><strong>Multivariable regression</strong></td>
+<td>Adjusts for many variables at once</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td><strong>Propensity scores</strong>, inverse probability weighting</td>
+<td>Useful in studies of treatments using health records</td>
+</tr>
+<tr>
+<td>Analysis</td>
+<td><strong>Instrumental variables</strong>, Mendelian randomisation</td>
+<td>Attempt to deal with unmeasured confounding too, under strong assumptions</td>
+</tr>
+</tbody>
+</table></div>
+<p class="disclaim alarm"><strong>Important</strong>: adjustment only corrects confounding <strong>by variables that were measured, and measured well</strong>. There is almost always <strong>residual confounding</strong> (poorly measured variables, such as "smoker yes/no" instead of pack-years) and confounding by unmeasured factors. Moreover, adjusting for a variable on the causal pathway (a <strong>mediator</strong>) or for a common effect of exposure and outcome (a <strong>collider</strong>) can <strong>introduce</strong> bias rather than remove it.</p>
+<h2 id="what-effect-modification-is">What effect modification is</h2>
+<p><strong>Effect modification</strong> is present when the effect of an exposure genuinely differs according to the values of a third variable. It is not an error to be removed but <strong>valuable information</strong>: it tells us whom an exposure harms most, or whom an intervention benefits most.</p>
+<p>It depends on the scale:</p>
+<ul>
+<li><strong>Multiplicative scale:</strong> compares the stratum-specific relative risks.</li>
+<li><strong>Additive scale:</strong> compares risk differences. For public health this is the most relevant, because it shows <strong>how many cases</strong> would be prevented by acting in each group (see <a href="../../methods/attributable-risk-and-attributable-fraction/">attributable risk</a>).</li>
+</ul>
+<h3 id="a-classic-case-asbestos-and-smoking">A classic case: asbestos and smoking</h3>
+<p>In the cohort of insulation workers studied by Hammond, Selikoff and Seidman (published in 1979), lung cancer mortality compared with non-smokers without asbestos exposure was approximately:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Approximate RR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Neither asbestos nor smoking</td>
+<td>1 (reference)</td>
+</tr>
+<tr>
+<td>Asbestos only</td>
+<td>~5</td>
+</tr>
+<tr>
+<td>Smoking only</td>
+<td>~11</td>
+</tr>
+<tr>
+<td>Asbestos and smoking</td>
+<td>~53</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the effects simply <strong>added up</strong> (additive scale), we would expect 1 + 4 + 10 ≈ 15. The observed ~53 is closer to the product (5 × 11 ≈ 55): there is strong <strong>interaction on the additive scale</strong> (synergy), though little on the multiplicative scale. The relative excess risk due to interaction (RERI) = RR11 − RR10 − RR01 + 1 ≈ 53 − 5 − 11 + 1 = <strong>38</strong>. The practical consequence: stopping smoking prevents far more cancers in people exposed to asbestos, a central argument in <a href="../../prevention/occupational-health/">occupational health</a>.</p>
+<h3 id="worked-example-of-effect-modification-invented-example">Worked example of effect modification (invented example)</h3>
+<p>A vaccine is evaluated by age. In people under 65, the risk of hospital admission is 2% in the unvaccinated and 0.4% in the vaccinated (RR = 0.2; efficacy 80%). In those over 65, 6% versus 3% (RR = 0.5; efficacy 50%). Age <strong>modifies</strong> relative efficacy; a single overall RR would hide the fact that the vaccine protects older people less. On the additive scale, however, it prevents 1.6 admissions per 100 younger people vaccinated and 3 per 100 older people: in absolute terms, older people benefit more. This is what is seen with the <a href="../../vaccines/flu-vaccine/">influenza vaccine</a> and in <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine efficacy and effectiveness</a>.</p>
+<h2 id="how-to-tell-them-apart">How to tell them apart</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Confounding</th>
+<th>Effect modification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>Bias: a mixing of effects</td>
+<td>A real biological or social phenomenon</td>
+</tr>
+<tr>
+<td>Stratum-specific measures</td>
+<td>Similar to each other, different from the crude</td>
+<td>Different from each other</td>
+</tr>
+<tr>
+<td>What to do</td>
+<td>Control it and report the adjusted measure</td>
+<td>Describe it and report each stratum's measure</td>
+</tr>
+<tr>
+<td>Scale-dependent</td>
+<td>No</td>
+<td>Yes (additive or multiplicative)</td>
+</tr>
+<tr>
+<td>Can both occur together?</td>
+<td>Yes: one variable can be both a confounder and a modifier</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>A difference between strata may be due to <strong>chance</strong>, especially when subgroups are small. That is why tests for interaction should be <strong>planned in advance</strong>, and post hoc subgroup analyses interpreted with great caution.</p>
+<h2 id="common-mistakes-including-in-the-media">Common mistakes, including in the media</h2>
+<ul>
+<li>"<strong>The results were adjusted for age and sex, so the link is causal</strong>": confounding by smoking, income or physical activity may remain.</li>
+<li>"<strong>It works in women but not in men</strong>", based on a small subgroup: it may be chance.</li>
+<li>Presenting only relative risks by group and forgetting absolute risk: <strong>a relative risk without the absolute risk tells you nothing</strong>.</li>
+<li>Mixing up confounding and <a href="../../methods/bias-in-epidemiology/">selection bias</a>: both threaten internal validity, but they are prevented differently.</li>
+</ul>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<p>Confounding affects every measure of association: <a href="../../methods/relative-risk/">relative risk</a>, <a href="../../methods/odds-ratio/">odds ratio</a> or <a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio</a>. In <a href="../../methods/ecological-studies/">ecological studies</a> it is particularly hard to control. The <a href="../../methods/causation-and-the-bradford-hill-criteria/">Bradford Hill criteria</a> are applied once confounding has reasonably been ruled out.</p>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. The crude RR is 2.5; the age-stratified RRs are 1.1 and 1.2. What is going on?</strong> Answer: age is a <strong>confounder</strong>; report the adjusted RR (~1.15).</p>
+<p><strong>2. The RR is 1.2 in non-smokers and 4.0 in smokers, and the crude RR is 2.3. What should be reported?</strong> Answer: there is <strong>effect modification</strong> by smoking; report both RRs separately, not an average.</p>
+<p><strong>3. Which design method also controls for unknown confounders?</strong> Answer: <strong>randomisation</strong>.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (online revision 2024).</li>
+<li>Cashin AG, Hansford HJ, Hernán MA, et al. Transparent reporting of observational studies emulating a target trial: the TARGET statement. <em>JAMA</em>. 2025;334(12):1084-1093 (also published in <em>BMJ</em>. 2025;390:e087179).</li>
+<li>Higgins JPT, Morgan RL, Rooney AA, et al. A tool to assess risk of bias in non-randomized follow-up studies of exposure effects (ROBINS-E). <em>Environ Int</em>. 2024;186:108602.</li>
+<li>Lash TL, VanderWeele TJ, Haneuse S, Rothman KJ. <em>Modern Epidemiology</em>. 4th ed. Philadelphia: Wolters Kluwer; 2021.</li>
+<li>Charig CR, Webb DR, Payne SR, Wickham JE. Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy. <em>BMJ</em>. 1986;292:879-882.</li>
+<li>Hammond EC, Selikoff IJ, Seidman H. Asbestos exposure, cigarette smoking and death rates. <em>Ann N Y Acad Sci</em>. 1979;330:473-490.</li>
+<li>Mantel N, Haenszel W. Statistical aspects of the analysis of data from retrospective studies of disease. <em>J Natl Cancer Inst</em>. 1959;22:719-748.</li>
+<li>Knol MJ, VanderWeele TJ. Recommendations for presenting analyses of effect modification and interaction. <em>Int J Epidemiol</em>. 2012;41(2):514-520.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/bias-in-epidemiology/">Bias in epidemiology</a></li><li><a href="../../../en/methods/correlation-is-not-causation/">Correlation is not causation</a></li><li><a href="../../../en/methods/standardisation-of-rates/">Standardisation of rates</a></li><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/randomised-controlled-trials/">Randomised controlled trials</a></li><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/bias-in-epidemiology/">Bias in epidemiology</a></li><li><a href="../../../en/methods/internal-and-external-validity/">Internal and external validity</a></li><li><a href="../../../en/methods/correlation-is-not-causation/">Correlation is not causation</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/the-epidemiological-triad/">The epidemiological triad</a></li><li><a href="../../../en/methods/determinants-of-health/">Determinants of health</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

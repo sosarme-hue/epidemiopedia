@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Odds ratio · Epidemiopedia</title>
+<meta name="description" content="The measure of association of case-control studies and logistic regression. What odds are, how the odds ratio is calculated with the 2×2 table, the real example of Doll and Hill in 1950, when it resembles the relative risk and when it misleads.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/odds-ratio/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/odds-ratio/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/odds-ratio/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/odds-ratio/">
+<meta property="og:title" content="Odds ratio · Epidemiopedia"><meta property="og:description" content="The measure of association of case-control studies and logistic regression. What odds are, how the odds ratio is calculated with the 2×2 table, the real example of Doll and Hill in 1950, when it resembles the relative risk and when it misleads."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/odds-ratio/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-odds-ratio.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/odds-ratio/#page", "url": "https://epidemiopedia.com/en/methods/odds-ratio/", "name": "Odds ratio", "description": "The measure of association of case-control studies and logistic regression. What odds are, how the odds ratio is calculated with the 2×2 table, the real example of Doll and Hill in 1950, when it resembles the relative risk and when it misleads.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Odds ratio", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-odds-ratio.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/odds-ratio/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Odds ratio</h1><p class="lead">The measure of association of case-control studies and logistic regression. What odds are, how the odds ratio is calculated with the 2×2 table, the real example of Doll and Hill in 1950, when it resembles the relative risk and when it misleads.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-odds-ratio.jpg" alt="Diagram showing how an odds ratio is calculated" width="1200" height="630" loading="lazy" decoding="async"><figcaption>The odds ratio compares the odds of exposure between cases and controls. <span class="credit">Image: Julia.record · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Odds_Ratio-1.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-odds-are">What odds are</a></li><li><a href="#what-the-odds-ratio-is">What the odds ratio is</a></li><li><a href="#a-real-worked-example-doll-and-hill-1950">A real worked example: Doll and Hill, 1950</a></li><li><a href="#when-it-resembles-the-relative-risk-and-when-it-does-not">When it resembles the relative risk and when it does not</a></li><li><a href="#how-to-interpret-it">How to interpret it</a></li><li><a href="#where-the-odds-ratio-appears">Where the odds ratio appears</a></li><li><a href="#common-interpretation-mistakes">Common interpretation mistakes</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> The strength of the association between an exposure and a disease, comparing the <em>odds</em> (the ratio between the probability that something happens and the probability that it does not) in two groups.</li>
+<li><strong>How it is calculated:</strong> OR = (a × d) / (b × c) in a 2×2 table. It is the measure proper to case-control studies and the natural output of logistic regression.</li>
+<li><strong>How to interpret it:</strong> OR = 1, no association; OR &gt; 1, the exposure is more common among cases (risk factor); OR &lt; 1, less common (protective factor). If the disease is rare, the OR approximates the relative risk.</li>
+<li><strong>Common mistakes:</strong> Reading an OR as if it were a relative risk when the outcome is common (it exaggerates the effect) and confusing odds with probability.</li>
+</ul></aside>
+<h2 id="what-odds-are">What odds are</h2>
+<p>The <strong>odds</strong> of an event are the ratio between the <strong>probability that it happens</strong> and the <strong>probability that it does not</strong>: odds = p / (1 − p). It is the language of betting: if a horse has a 20% probability of winning, its odds are 0.20 / 0.80 = 0.25, that is, "1 to 4".</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Probability (p)</th>
+<th>Odds = p / (1 − p)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1%</td>
+<td>0.0101</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>0.111</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>0.25</td>
+</tr>
+<tr>
+<td>50%</td>
+<td>1</td>
+</tr>
+<tr>
+<td>80%</td>
+<td>4</td>
+</tr>
+</tbody>
+</table></div>
+<p>When the probability is small, <strong>odds and probability are almost the same</strong>; when it is large, they diverge sharply. Almost everything you need to know about the odds ratio follows from this.</p>
+<h2 id="what-the-odds-ratio-is">What the odds ratio is</h2>
+<p>The <strong>odds ratio (OR)</strong> is the ratio of two odds. In a <a href="../../methods/case-control-studies/">case-control study</a>, the <strong>odds of exposure</strong> are compared between cases (people with the disease) and controls (people without it). Thanks to a mathematical property, that OR is identical to the ratio of the <strong>odds of disease</strong> between exposed and unexposed people, which is what we want to know. So although incidence and <a href="../../methods/relative-risk/">relative risk</a> cannot be calculated in a case-control study, the OR can be estimated.</p>
+<h3 id="formula">Formula</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cases</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exposed</strong></td>
+<td>a</td>
+<td>b</td>
+</tr>
+<tr>
+<td><strong>Unexposed</strong></td>
+<td>c</td>
+<td>d</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Odds of exposure among cases = a / c</li>
+<li>Odds of exposure among controls = b / d</li>
+<li><strong>OR = (a/c) / (b/d) = (a × d) / (b × c)</strong> (the "cross-product")</li>
+</ul>
+<h3 id="95-confidence-interval-woolf-s-method">95% confidence interval (Woolf's method)</h3>
+<ul>
+<li>SE[ln(OR)] = square root of (1/a + 1/b + 1/c + 1/d)</li>
+<li>95% CI = exp[ln(OR) ± 1.96 × SE]</li>
+</ul>
+<h2 id="a-real-worked-example-doll-and-hill-1950">A real worked example: Doll and Hill, 1950</h2>
+<p>In 1950, <a href="../../people/richard-doll-and-austin-bradford-hill/">Richard Doll and Austin Bradford Hill</a> published in the <em>BMJ</em> a case-control study in London hospitals. Among <strong>649 men with lung cancer</strong>, only <strong>2</strong> were non-smokers; among <strong>649 male controls</strong> with other diseases, matched for age, <strong>27</strong> were non-smokers.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cases (lung cancer)</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Smokers</strong></td>
+<td>647</td>
+<td>622</td>
+</tr>
+<tr>
+<td><strong>Non-smokers</strong></td>
+<td>2</td>
+<td>27</td>
+</tr>
+</tbody>
+</table></div>
+<p>Step by step (our own calculation with the published data):</p>
+<ol>
+<li><strong>Odds of smoking among cases</strong> = 647 / 2 = 323.5.</li>
+<li><strong>Odds of smoking among controls</strong> = 622 / 27 = 23.0.</li>
+<li><strong>OR</strong> = 323.5 / 23.0 = (647 × 27) / (622 × 2) = 17,469 / 1,244 = <strong>14.0</strong>.</li>
+<li><strong>95% CI</strong>: 1/647 + 1/622 + 1/2 + 1/27 = 0.0015 + 0.0016 + 0.5000 + 0.0370 = 0.5402; square root = 0.735; 1.96 × 0.735 = 1.44. Since ln(14.0) = 2.64, the interval runs from exp(1.20) = <strong>3.3</strong> to exp(4.08) = <strong>59</strong>.</li>
+</ol>
+<p>The interval is very wide because <strong>there were only 2 non-smoking cases</strong>: the smallest cell dominates precision. Even so, the lower limit (3.3) indicates a strong association. The British Doctors cohort study that the same authors began in 1951 later confirmed the finding. More context in <a href="../../diseases/smoking/">smoking</a>.</p>
+<h2 id="when-it-resembles-the-relative-risk-and-when-it-does-not">When it resembles the relative risk and when it does not</h2>
+<h3 id="worked-example-invented">Worked example (invented)</h3>
+<p>Two imaginary cohorts of 1,000 exposed and 1,000 unexposed people:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Cases among exposed</th>
+<th>Cases among unexposed</th>
+<th>RR</th>
+<th>OR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rare disease</td>
+<td>20 (2%)</td>
+<td>10 (1%)</td>
+<td>2.0</td>
+<td>(20 × 990) / (980 × 10) = <strong>2.02</strong></td>
+</tr>
+<tr>
+<td>Common disease</td>
+<td>400 (40%)</td>
+<td>200 (20%)</td>
+<td>2.0</td>
+<td>(400 × 800) / (600 × 200) = <strong>2.67</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>With a rare outcome (below 10%, as a rule of thumb), OR ≈ RR. With a common outcome, the OR <strong>moves further from 1 than the RR</strong> and exaggerates the impression of effect. If the risk among the unexposed (P0) is known, the RR can be approximated with Zhang and Yu's formula: <strong>RR ≈ OR / (1 − P0 + P0 × OR)</strong>. In the second example: 2.67 / (1 − 0.2 + 0.2 × 2.67) = 2.67 / 1.334 = <strong>2.0</strong>.</p>
+<p>Moreover, if controls in a case-control study are selected by <strong>incidence density sampling</strong> (from people at risk at the time each case occurs), the OR directly estimates the <strong>rate ratio</strong>, even if the disease is not rare.</p>
+<h2 id="how-to-interpret-it">How to interpret it</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>OR value</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OR = 1</td>
+<td>No association</td>
+</tr>
+<tr>
+<td>OR &gt; 1</td>
+<td>The exposure is associated with higher odds of disease</td>
+</tr>
+<tr>
+<td>OR &lt; 1</td>
+<td>The exposure is associated with lower odds (possible protective effect)</td>
+</tr>
+<tr>
+<td>95% CI includes 1</td>
+<td>Compatible with no association</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="where-the-odds-ratio-appears">Where the odds ratio appears</h2>
+<ul>
+<li><strong>Case-control studies</strong>, especially in <a href="../../surveillance/investigating-an-outbreak-step-by-step/">outbreak investigation</a>: what the ill and healthy guests at a banquet ate is compared. Case-control studies helped link denatured rapeseed oil to the <a href="../../outbreaks/toxic-oil-syndrome-1981/">toxic oil syndrome of 1981</a> in Spain.</li>
+<li><strong>Logistic regression:</strong> the exponential of each coefficient is an OR <strong>adjusted</strong> for the other variables, the usual tool for controlling <a href="../../methods/confounding-and-effect-modification/">confounding</a>.</li>
+<li><strong>Matched case-control studies:</strong> the OR is calculated from the discordant pairs: OR = pairs in which only the case is exposed / pairs in which only the control is exposed.</li>
+<li><strong>Test-negative design for vaccines:</strong> people with symptoms who test positive are compared with those who test negative; <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine effectiveness</a> is (1 − OR) × 100. European networks use this method every season for influenza and COVID-19.</li>
+<li><strong>Meta-analyses</strong> of binary outcomes, where the OR has convenient mathematical properties (see <a href="../../methods/systematic-reviews-and-meta-analyses/">systematic reviews and meta-analysis</a>).</li>
+</ul>
+<h2 id="common-interpretation-mistakes">Common interpretation mistakes</h2>
+<ol>
+<li><strong>"OR = 3: three times the risk."</strong> Only roughly true if the disease is rare. With common outcomes, the OR overestimates the RR.</li>
+<li><strong>Confusing odds with probability.</strong> Odds of 1 equal a probability of 50%, not 100%.</li>
+<li><strong>Forgetting the biases specific to case-control studies</strong>: selection of controls and recall by cases (see <a href="../../methods/bias-in-epidemiology/">bias in epidemiology</a>). A very precise OR can still be biased.</li>
+<li><strong>Comparing ORs adjusted for different variables</strong> across studies as if they measured the same thing: the OR changes when variables are added to the model even without confounding (it is "non-collapsible").</li>
+<li><strong>Ignoring the confidence interval</strong>, especially when a cell has very few cases, as in the 1950 example. The <a href="../../calculators/confidence-interval-calculator/">confidence interval calculator</a> helps to see this.</li>
+</ol>
+<p>The <a href="../../guidelines/strobe/">STROBE</a> guideline recommends presenting unadjusted and adjusted estimates, stating which variables were adjusted for and, where relevant, also giving absolute risks.</p>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. In a case-control study, 40 of 100 cases and 20 of 100 controls were exposed. Calculate the OR.</strong>
+OR = (40 × 80) / (60 × 20) = 3,200 / 1,200 = <strong>2.67</strong>.</p>
+<p><strong>2. Why is the OR calculated in a case-control study rather than the RR?</strong>
+Because the proportion of cases is set by the researcher; incidence is unknown, but the exposure OR equals the disease OR and, if the disease is rare, it approximates the RR.</p>
+<p><strong>3. A trial with an outcome occurring in 30% of the control group gives OR = 0.5. Does the drug halve the risk?</strong>
+No: with a common outcome the OR exaggerates the effect. Using Zhang and Yu's formula, RR ≈ 0.5 / (1 − 0.3 + 0.3 × 0.5) = 0.5 / 0.85 ≈ <strong>0.59</strong>, a relative reduction of about 41%.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag Y. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Rothman KJ, Greenland S, Lash TL, et al. <em>Modern Epidemiology</em>. 4th ed. Philadelphia: Wolters Kluwer; 2021.</li>
+<li>Doll R, Hill AB. Smoking and carcinoma of the lung: preliminary report. <em>BMJ</em>. 1950;2:739-748.</li>
+<li>Zhang J, Yu KF. What's the relative risk? A method of correcting the odds ratio in cohort studies of common outcomes. <em>JAMA</em>. 1998;280:1690-1691.</li>
+<li>Von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. <em>Lancet</em>. 2007;370:1453-1457.</li>
+<li>European Centre for Disease Prevention and Control. <em>Field Epidemiology Manual</em> (FEM Wiki). Stockholm: ECDC.</li>
+</ol>
+<p><em>Sources reviewed and updated in December 2026.</em></p><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/case-control-studies/">Case-control studies</a></li><li><a href="../../../en/methods/confounding-and-effect-modification/">Confounding and effect modification</a></li><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/people/richard-doll-and-austin-bradford-hill/">Richard Doll and Austin Bradford Hill</a></li><li><a href="../../../en/vaccines/vaccine-efficacy-and-effectiveness/">Vaccine efficacy and effectiveness</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/relative-risk/">Relative risk</a></li><li><a href="../../../en/methods/hazard-ratio-and-survival-analysis/">Hazard ratio and survival analysis</a></li><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/number-needed-to-treat/">Number needed to treat (NNT)</a></li><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

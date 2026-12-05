@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de intervalos de confianza · Epidemiopedia</title>
+<meta name="description" content="Calcula el intervalo de confianza al 95 % de una media, una proporción, un riesgo relativo o una odds ratio. Fórmulas, ejemplos resueltos paso a paso y cómo interpretar (y cómo no) el resultado.">
+<link rel="canonical" href="https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/confidence-interval-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/">
+<meta property="og:title" content="Calculadora de intervalos de confianza · Epidemiopedia"><meta property="og:description" content="Calcula el intervalo de confianza al 95 % de una media, una proporción, un riesgo relativo o una odds ratio. Fórmulas, ejemplos resueltos paso a paso y cómo interpretar (y cómo no) el resultado."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-intervalos-d.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/#page", "url": "https://epidemiopedia.com/calculadoras/calculadora-de-intervalos-de-confianza/", "name": "Calculadora de intervalos de confianza", "description": "Calcula el intervalo de confianza al 95 % de una media, una proporción, un riesgo relativo o una odds ratio. Fórmulas, ejemplos resueltos paso a paso y cómo interpretar (y cómo no) el resultado.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Calculadora de intervalos de confianza", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-intervalos-d.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/calculators/confidence-interval-calculator/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../calculadoras/">Calculadoras</a></nav><span class="eyebrow">Calculadoras</span><h1>Calculadora de intervalos de confianza</h1><p class="lead">Calcula el intervalo de confianza al 95 % de una media, una proporción, un riesgo relativo o una odds ratio. Fórmulas, ejemplos resueltos paso a paso y cómo interpretar (y cómo no) el resultado.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/calcul-calculadora-de-intervalos-d.jpg" alt="Distribución normal con la regla 68-95-99,7" width="1107" height="599" loading="lazy" decoding="async"><figcaption>Un intervalo de confianza muestra la precisión de una estimación, no solo si es «significativa». <span class="credit">Imagen: Holschrk · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Empirical_Rule_Normal_Distribution.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve">Para qué sirve</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#datos-que-necesitas">Datos que necesitas</a></li><li><a href="#ejemplos-resueltos">Ejemplos resueltos</a></li><li><a href="#como-leer-el-resultado">Cómo leer el resultado</a></li><li><a href="#limitaciones">Limitaciones</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Para qué sirve:</strong> Para expresar la <strong>precisión</strong> de una estimación (una prevalencia, una media, un riesgo relativo) con un rango de valores compatibles con los datos.</li>
+<li><strong>Qué datos necesitas:</strong> Según el caso, el número de casos y el tamaño de la muestra, o la media y la desviación típica, o las cuatro casillas de una tabla 2×2.</li>
+<li><strong>Cómo leer el resultado:</strong> Un intervalo estrecho indica una estimación precisa; uno ancho, mucha incertidumbre. Si el IC 95 % de un RR o una OR incluye el 1, los datos son compatibles con que no haya asociación.</li>
+<li><strong>Cuidado con:</strong> El intervalo mide solo el <strong>error aleatorio</strong>. No corrige los <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgos</a> ni la <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión</a>.</li>
+</ul></aside>
+<div class="calc" data-calc="8" data-lang="es"></div><script src="../../assets/calc.js?v=1" defer></script><h2 id="para-que-sirve">Para qué sirve</h2>
+<p>Cualquier cifra calculada en una muestra (el 15 % de prevalencia de una encuesta, el RR de 3 de un <a href="../../conceptos-y-metodos/estudios-de-cohortes/">estudio de cohortes</a>) habría salido algo distinta con otra muestra. El <strong>intervalo de confianza (IC)</strong> recoge esa variabilidad. Las guías de publicación como <a href="../../guias-y-recursos/strobe/">STROBE</a> y <a href="../../guias-y-recursos/consort/">CONSORT</a> piden dar siempre la estimación con su IC, no solo un valor p. La teoría está en <a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">intervalos de confianza y valor p</a>; aquí, el cálculo.</p>
+<h2 id="formulas">Fórmulas</h2>
+<p>Para un IC 95 %, z = 1,96 (para el 90 %, 1,645; para el 99 %, 2,576).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Qué estimas</th>
+<th>Error estándar (EE)</th>
+<th>IC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Media</td>
+<td>EE = s / √n</td>
+<td>media ± t · EE (con n grande, t ≈ 1,96)</td>
+</tr>
+<tr>
+<td>Proporción (Wald)</td>
+<td>EE = √[p(1 − p) / n]</td>
+<td>p ± 1,96 · EE</td>
+</tr>
+<tr>
+<td>Proporción (Wilson)</td>
+<td>—</td>
+<td>[p + z²/2n ± z · √(p(1 − p)/n + z²/4n²)] / (1 + z²/n)</td>
+</tr>
+<tr>
+<td>Riesgo relativo</td>
+<td>EE(ln RR) = √[1/a − 1/(a+b) + 1/c − 1/(c+d)]</td>
+<td>exp(ln RR ± 1,96 · EE)</td>
+</tr>
+<tr>
+<td>Odds ratio</td>
+<td>EE(ln OR) = √(1/a + 1/b + 1/c + 1/d)</td>
+<td>exp(ln OR ± 1,96 · EE)</td>
+</tr>
+</tbody>
+</table></div>
+<p>En la tabla 2×2, a y b son expuestos con y sin el evento, y c y d, no expuestos con y sin el evento (como en la <a href="../calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>). El RR y la OR se calculan en <strong>escala logarítmica</strong> porque su distribución es asimétrica; por eso su IC no es simétrico alrededor de la estimación.</p>
+<h2 id="datos-que-necesitas">Datos que necesitas</h2>
+<ul>
+<li><strong>Media:</strong> media, desviación típica (s) y tamaño de la muestra (n).</li>
+<li><strong>Proporción:</strong> número de casos (x) y tamaño de la muestra (n).</li>
+<li><strong>RR u OR:</strong> las cuatro casillas a, b, c y d.</li>
+</ul>
+<h2 id="ejemplos-resueltos">Ejemplos resueltos</h2>
+<p><strong>Ejemplo 1: prevalencia</strong> (datos inventados). En una encuesta, 30 de 200 personas tienen hipertensión no diagnosticada.</p>
+<ol>
+<li>p = 30/200 = 0,15.</li>
+<li>EE = √(0,15 · 0,85 / 200) = √0,000638 = 0,0252.</li>
+<li>IC 95 % (Wald) = 0,15 ± 1,96 · 0,0252 = 0,15 ± 0,049 → <strong>10,1 % a 19,9 %</strong>.</li>
+<li>Con el método de Wilson: <strong>10,7 % a 20,6 %</strong>.</li>
+</ol>
+<p><strong>Ejemplo 2: proporción pequeña.</strong> 2 casos en 40 personas (5 %). Wald da −1,8 % a 11,8 %: un límite inferior <strong>negativo</strong>, imposible. Wilson da <strong>1,4 % a 16,5 %</strong>. Por eso, con proporciones cercanas a 0 o a 1 o con muestras pequeñas, la calculadora usa Wilson o un método exacto (Clopper-Pearson).</p>
+<p><strong>Ejemplo 3: riesgo relativo</strong> (cohorte inventada). De 100 expuestos, 30 enferman (a = 30, b = 70); de 150 no expuestos, 15 enferman (c = 15, d = 135).</p>
+<ol>
+<li>Riesgo en expuestos = 30/100 = 0,30; en no expuestos = 15/150 = 0,10. <strong>RR = 3,0</strong>.</li>
+<li>ln RR = ln 3 = 1,099.</li>
+<li>EE = √(1/30 − 1/100 + 1/15 − 1/150) = √0,0833 = 0,289.</li>
+<li>ln RR ± 1,96 · 0,289 = 1,099 ± 0,566 → 0,533 a 1,665.</li>
+<li>Exponenciando: <strong>IC 95 % 1,70 a 5,28</strong>. No incluye el 1, aunque es ancho.</li>
+</ol>
+<p>Con los mismos datos, la <a href="../../conceptos-y-metodos/odds-ratio/">odds ratio</a> es (30 · 135)/(70 · 15) = 3,86, con IC 95 % 1,95 a 7,64: más alejada del 1 que el RR porque el evento no es raro.</p>
+<h2 id="como-leer-el-resultado">Cómo leer el resultado</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Resultado</th>
+<th>Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IC estrecho</td>
+<td>Estimación precisa (muestra grande)</td>
+</tr>
+<tr>
+<td>IC ancho</td>
+<td>Estimación imprecisa: hacen falta más datos</td>
+</tr>
+<tr>
+<td>IC del RR o la OR que no incluye el 1</td>
+<td>Asociación estadísticamente significativa al nivel elegido</td>
+</tr>
+<tr>
+<td>IC del RR o la OR que incluye el 1</td>
+<td>Los datos son compatibles tanto con ausencia de efecto como con efectos de cierta magnitud</td>
+</tr>
+<tr>
+<td>IC de una diferencia que incluye el 0</td>
+<td>Lo mismo para diferencias de medias o de riesgos</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mira siempre <strong>los dos extremos</strong>. Un RR de 1,05 con IC 1,01 a 1,09 es «significativo» pero clínicamente pequeño; un RR de 2,0 con IC 0,9 a 4,5 no es significativo, pero no descarta un efecto importante. La <a href="../calculadora-de-nnt/">diferencia de riesgos y el NNT</a> completan la lectura en escala absoluta.</p>
+<p><strong>Cuidado con la interpretación</strong>: un IC 95 % <strong>no</strong> significa que haya un 95 % de probabilidad de que el valor verdadero esté dentro de <em>este</em> intervalo concreto. Significa que, si se repitiera el estudio muchas veces, el 95 % de los intervalos calculados así contendría el valor verdadero. Y que dos intervalos se solapen no prueba que no haya diferencia entre los grupos.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li><strong>Solo error aleatorio</strong>: un estudio grande y sesgado da un intervalo estrecho alrededor de un valor equivocado. Ver <a href="../../conceptos-y-metodos/validez-interna-y-externa/">validez interna y externa</a>.</li>
+<li><strong>Aproximaciones</strong>: las fórmulas normales fallan con muestras pequeñas o con casillas con cero; entonces se usan métodos exactos o se suma 0,5 a cada casilla, con cautela.</li>
+<li><strong>El tamaño muestral se decide antes</strong>: si quieres un intervalo de una anchura concreta, usa la <a href="../calculadora-de-tamano-muestral/">calculadora de tamaño muestral</a>.</li>
+</ul>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Altman DG, Machin D, Bryant TN, Gardner MJ, eds. <em>Statistics with Confidence</em>. 2.ª ed. BMJ Books; 2000.</li>
+<li>Newcombe RG. Two-sided confidence intervals for the single proportion: comparison of seven methods. <em>Stat Med</em>. 1998;17(8):857-872.</li>
+<li>Brown LD, Cai TT, DasGupta A. Interval estimation for a binomial proportion. <em>Stat Sci</em>. 2001;16(2):101-133.</li>
+<li>Greenland S, Senn SJ, Rothman KJ, et al. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. <em>Eur J Epidemiol</em>. 2016;31(4):337-350.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Elsevier; 2024.</li>
+<li>Higgins JPT, Thomas J, Chandler J, et al., eds. <a href="https://training.cochrane.org/handbook" rel="noopener"><em>Cochrane Handbook for Systematic Reviews of Interventions</em>, versión 6.5</a>. Cochrane; 2024.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li></ul></div><div class="box"><h4>En esta sección: Calculadoras</h4><ul><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">Calculadora de tasas estandarizadas</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li><li><a href="../../calculadoras/calculadora-de-nnt/">Calculadora de NNT</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

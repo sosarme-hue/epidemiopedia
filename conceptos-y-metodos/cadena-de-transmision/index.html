@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cadena de transmisión · Epidemiopedia</title>
+<meta name="description" content="Los seis eslabones que necesita una infección para pasar de una persona (o un animal, o el agua) a otra: agente, reservorio, puerta de salida, mecanismo de transmisión, puerta de entrada y huésped susceptible. Cómo se calcula la tasa de ataque secundaria y dónde conviene cortar la cadena.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/cadena-de-transmision/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/cadena-de-transmision/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/chain-of-infection/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/cadena-de-transmision/">
+<meta property="og:title" content="Cadena de transmisión · Epidemiopedia"><meta property="og:description" content="Los seis eslabones que necesita una infección para pasar de una persona (o un animal, o el agua) a otra: agente, reservorio, puerta de salida, mecanismo de transmisión, puerta de entrada y huésped susceptible. Cómo se calcula la tasa de ataque secundaria y dónde conviene cortar la cadena."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/cadena-de-transmision/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-cadena-de-transmision.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/cadena-de-transmision/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/cadena-de-transmision/", "name": "Cadena de transmisión", "description": "Los seis eslabones que necesita una infección para pasar de una persona (o un animal, o el agua) a otra: agente, reservorio, puerta de salida, mecanismo de transmisión, puerta de entrada y huésped susceptible. Cómo se calcula la tasa de ataque secundaria y dónde conviene cortar la cadena.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Cadena de transmisión", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-cadena-de-transmision.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/chain-of-infection/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Cadena de transmisión</h1><p class="lead">Los seis eslabones que necesita una infección para pasar de una persona (o un animal, o el agua) a otra: agente, reservorio, puerta de salida, mecanismo de transmisión, puerta de entrada y huésped susceptible. Cómo se calcula la tasa de ataque secundaria y dónde conviene cortar la cadena.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-cadena-de-transmision.jpg" alt="Fotografía de un estornudo con las gotículas expulsadas" width="1200" height="802" loading="lazy" decoding="async"><figcaption>Romper cualquiera de los eslabones basta para detener la transmisión. <span class="credit">Imagen: James Gathany · Dominio público · <a href="https://commons.wikimedia.org/wiki/File:Sneeze.JPG" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-la-cadena-de-transmision">Qué es la cadena de transmisión</a></li><li><a href="#los-seis-eslabones">Los seis eslabones</a></li><li><a href="#de-la-cadena-al-numero-reproductivo">De la cadena al número reproductivo</a></li><li><a href="#la-tasa-de-ataque-secundaria">La tasa de ataque secundaria</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</a></li><li><a href="#relacion-con-otras-medidas-y-conceptos">Relación con otras medidas y conceptos</a></li><li><a href="#un-ejemplo-real-la-cadena-del-colera">Un ejemplo real: la cadena del cólera</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> No es una cifra, sino un modelo para ordenar lo que necesita una infección para propagarse: un <strong>agente</strong>, un <strong>reservorio</strong>, una <strong>puerta de salida</strong>, un <strong>mecanismo de transmisión</strong>, una <strong>puerta de entrada</strong> y un <strong>huésped susceptible</strong>.</li>
+<li><strong>Cómo se calcula:</strong> Su medida práctica es la <strong>tasa de ataque secundaria</strong> (TAS = casos secundarios / contactos susceptibles × 100) y, a escala poblacional, el número reproductivo, que resume probabilidad de contagio, número de contactos y duración de la infecciosidad.</li>
+<li><strong>Cómo se interpreta:</strong> Cada eslabón es un punto de intervención: tratar el reservorio, controlar la salida (mascarilla, aislamiento), cortar el mecanismo (agua potable, control de vectores, higiene de manos), proteger la entrada y hacer inmune al huésped (vacunas).</li>
+<li><strong>Errores frecuentes:</strong> Pensar que solo contagia quien tiene síntomas, confundir «gotas» con «aerosoles» como si fueran categorías estancas y olvidar que hay reservorios animales o ambientales que no se pueden «aislar».</li>
+</ul></aside>
+<h2 id="que-es-la-cadena-de-transmision">Qué es la cadena de transmisión</h2>
+<p>La <strong>cadena de transmisión</strong> (o cadena epidemiológica, <em>chain of infection</em> en inglés) describe la secuencia de condiciones que tienen que darse para que un microorganismo pase de su hábitat natural a una persona y cause infección. Es la versión dinámica de la <a href="../la-triada-epidemiologica/">tríada epidemiológica</a> (agente, huésped, ambiente): la tríada dice <em>quién</em> interviene; la cadena dice <em>por dónde</em> viaja el agente.</p>
+<p>La idea clave para salud pública es sencilla: <strong>la transmisión exige que todos los eslabones estén presentes</strong>. Basta con romper uno para detenerla. Por eso, ante cualquier enfermedad transmisible, la <a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">investigación de un brote</a> acaba siempre preguntando lo mismo: ¿cuál es el reservorio?, ¿cómo sale?, ¿cómo viaja?, ¿cómo entra?, ¿quién es susceptible?</p>
+<h2 id="los-seis-eslabones">Los seis eslabones</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Eslabón</th>
+<th>Qué es</th>
+<th>Ejemplos</th>
+<th>Cómo se rompe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Agente</strong></td>
+<td>El microorganismo (virus, bacteria, hongo, parásito, prion), con su infectividad, patogenicidad y virulencia</td>
+<td>Virus del sarampión, <em>Vibrio cholerae</em>, <em>Plasmodium</em></td>
+<td>Antimicrobianos, desinfección, esterilización</td>
+</tr>
+<tr>
+<td><strong>2. Reservorio</strong></td>
+<td>Donde el agente vive y se multiplica de forma habitual</td>
+<td>Personas (sarampión, VIH), animales (rabia, gripe aviar), ambiente (<em>Legionella</em> en torres de refrigeración)</td>
+<td>Tratar casos, controlar animales, limpiar instalaciones</td>
+</tr>
+<tr>
+<td><strong>3. Puerta de salida</strong></td>
+<td>Por dónde abandona el reservorio</td>
+<td>Vía respiratoria, heces, sangre, secreciones genitales, piel, placenta</td>
+<td>Higiene respiratoria, mascarilla del caso, aislamiento, gestión de excretas</td>
+</tr>
+<tr>
+<td><strong>4. Mecanismo de transmisión</strong></td>
+<td>Cómo llega a un nuevo huésped</td>
+<td>Contacto, vía aérea, vehículo común (agua, alimentos), vectores, vertical</td>
+<td>Agua segura, higiene de manos, ventilación, control de mosquitos</td>
+</tr>
+<tr>
+<td><strong>5. Puerta de entrada</strong></td>
+<td>Por dónde entra en el nuevo huésped</td>
+<td>Mucosas respiratorias, digestiva, piel lesionada, picadura, vía parenteral</td>
+<td>Equipos de protección, preservativo, material de inyección estéril, repelentes</td>
+</tr>
+<tr>
+<td><strong>6. Huésped susceptible</strong></td>
+<td>Persona sin inmunidad suficiente</td>
+<td>Lactantes no vacunados, inmunodeprimidos, personas mayores</td>
+<td>Vacunación, profilaxis, tratamiento de la causa de inmunodepresión</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="el-reservorio-no-siempre-es-el-enfermo">El reservorio no siempre es «el enfermo»</h3>
+<p>Una persona puede transmitir una infección sin estar enferma. En la <a href="../historia-natural-de-la-enfermedad/">historia natural de la enfermedad</a> se distinguen varias situaciones:</p>
+<ul>
+<li><strong>Infección asintomática</strong>: muy frecuente en la poliomielitis (la gran mayoría de las infecciones no dan parálisis) o en la hepatitis A en niños pequeños.</li>
+<li><strong>Fase de incubación contagiosa</strong>: en el sarampión se contagia unos cuatro días antes de que salga el exantema.</li>
+<li><strong>Portadores crónicos</strong>: el caso histórico es el de <a href="../../brotes-y-pandemias/mary-mallon-maria-tifoidea/">Mary Mallon, «María Tifoidea»</a>, cocinera que transmitió <em>Salmonella</em> Typhi durante años sin síntomas.</li>
+</ul>
+<p>Cuando el reservorio es animal hablamos de <strong>zoonosis</strong>, y el enfoque de Una sola salud es imprescindible. Cuando es ambiental (agua, suelo), el control pasa por ingeniería y legislación: la <a href="../../enfermedades/legionelosis/">legionelosis</a> no se transmite de persona a persona, de modo que aislar a los enfermos no sirve; lo que sirve es limpiar y desinfectar torres de refrigeración y redes de agua caliente.</p>
+<h3 id="los-mecanismos-de-transmision">Los mecanismos de transmisión</h3>
+<ul>
+<li><strong>Contacto directo</strong>: piel con piel, relaciones sexuales, mordeduras.</li>
+<li><strong>Contacto indirecto</strong>: a través de objetos contaminados (fómites) o de manos del personal sanitario, el mecanismo clave en las infecciones relacionadas con la asistencia sanitaria. Fue lo que intuyó Semmelweis en la <a href="../../brotes-y-pandemias/la-fiebre-puerperal-en-viena/">fiebre puerperal de Viena</a>.</li>
+<li><strong>Por el aire</strong>: partículas respiratorias de todos los tamaños. La clásica división entre «gotas» (grandes, caen a menos de un metro) y «aerosoles» (pequeños, quedan suspendidos) es una simplificación. En abril de 2024 la OMS publicó una terminología consensuada que habla de <strong>partículas respiratorias infecciosas</strong> y de <strong>transmisión por el aire</strong>, que incluye la inhalación a corta y larga distancia; la distancia y la ventilación modulan el riesgo, pero no hay un corte nítido.</li>
+<li><strong>Vehículo común</strong>: agua o alimentos contaminados que exponen a muchas personas a la vez. Es el mecanismo del <a href="../../brotes-y-pandemias/el-colera-de-broad-street-1854/">cólera de Broad Street</a> que investigó <a href="../../personajes/john-snow/">John Snow</a>.</li>
+<li><strong>Vectores</strong>: mosquitos, garrapatas, flebótomos. El vector puede ser mecánico (transporta el agente) o biológico (el agente se multiplica o se desarrolla en él, como <em>Plasmodium</em> en el mosquito <em>Anopheles</em> en la malaria).</li>
+<li><strong>Vertical</strong>: de madre a hijo durante el embarazo, el parto o la lactancia (VIH, sífilis, hepatitis B).</li>
+</ul>
+<h2 id="de-la-cadena-al-numero-reproductivo">De la cadena al número reproductivo</h2>
+<p>La cadena explica <em>cómo</em> se transmite; el <a href="../numero-reproductivo-basico-y-efectivo/">número reproductivo básico (R0)</a> dice <em>cuánto</em>. Una forma útil de verlo (Anderson y May) es:</p>
+<p><code>R0 = p × c × D</code></p>
+<p>donde <strong>p</strong> es la probabilidad de transmisión por contacto, <strong>c</strong> el número de contactos por unidad de tiempo y <strong>D</strong> la duración del periodo infeccioso. Cada término corresponde a eslabones de la cadena y a intervenciones concretas:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Término</th>
+<th>Eslabones implicados</th>
+<th>Intervenciones que lo reducen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p (probabilidad por contacto)</td>
+<td>Salida, mecanismo, entrada, huésped</td>
+<td>Mascarilla, preservativo, higiene de manos, ventilación, vacuna</td>
+</tr>
+<tr>
+<td>c (contactos)</td>
+<td>Mecanismo</td>
+<td><a href="../../vigilancia-y-control/medidas-no-farmacologicas/">Medidas no farmacológicas</a>, aislamiento y cuarentena</td>
+</tr>
+<tr>
+<td>D (duración infecciosa)</td>
+<td>Reservorio</td>
+<td>Diagnóstico precoz y tratamiento (tuberculosis, sífilis, VIH)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ejemplo (inventado).</strong> Una infección respiratoria tiene una probabilidad de transmisión por contacto de 0,05; cada persona infectada tiene 10 contactos de riesgo al día y es contagiosa durante 5 días.</p>
+<ol>
+<li>R0 = 0,05 × 10 × 5 = <strong>2,5</strong>.</li>
+<li>Si se reducen los contactos a la mitad (c = 5): R = 0,05 × 5 × 5 = 1,25.</li>
+<li>Si además el diagnóstico precoz y el aislamiento acortan la fase contagiosa a 3 días: R = 0,05 × 5 × 3 = <strong>0,75</strong>, por debajo de 1: la cadena se agota.</li>
+</ol>
+<p>Ninguna medida por sí sola bastaba; <strong>combinar intervenciones sobre varios eslabones</strong> es lo que hace que R baje de 1.</p>
+<h2 id="la-tasa-de-ataque-secundaria">La tasa de ataque secundaria</h2>
+<p>La medida empírica más directa de la fuerza de un eslabón es la <strong>tasa de ataque secundaria (TAS)</strong>: la proporción de contactos susceptibles de un caso primario que enferman dentro del periodo de incubación.</p>
+<p><code>TAS = casos secundarios / contactos susceptibles × 100</code></p>
+<p><strong>Ejemplo (inventado).</strong> Un niño con sarampión acude a una guardería y convive en casa con otras personas. En total, el <a href="../../vigilancia-y-control/estudio-de-contactos/">estudio de contactos</a> identifica 50 contactos; 10 tienen dos dosis de vacuna documentadas o antecedente de la enfermedad y se consideran inmunes. En las tres semanas siguientes aparecen 34 casos entre los no inmunes y 1 en un vacunado.</p>
+<ol>
+<li>Contactos susceptibles = 50 − 10 = 40.</li>
+<li>Casos secundarios entre susceptibles = 34.</li>
+<li>TAS en susceptibles = 34 / 40 × 100 = <strong>85 %</strong>.</li>
+<li>TAS en vacunados = 1 / 10 = 10 %.</li>
+</ol>
+<p>Comparar ambas tasas permite estimar la protección de la vacuna en ese brote (véase <a href="../../vacunas/eficacia-y-efectividad-vacunal/">eficacia y efectividad vacunal</a>): 1 − (10 / 85) ≈ 0,88, un 88 %. Con solo 10 vacunados, el intervalo de confianza sería muy amplio: es un ejemplo didáctico, no una estimación real.</p>
+<p>Para que la TAS sea válida hay que saber <strong>cuándo</strong> se infectó cada persona: el <a href="../periodo-de-incubacion-e-intervalo-serial/">periodo de incubación y el intervalo serial</a> ayudan a separar los casos secundarios de los coprimarios (infectados a la vez por la misma fuente) y de los terciarios.</p>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Qué sugiere sobre la cadena</th>
+<th>Implicación práctica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Muchos casos en pocas horas, misma comida o mismo agua</td>
+<td>Vehículo común, fuente puntual</td>
+<td>Buscar el alimento o el agua; la <a href="../../vigilancia-y-control/la-curva-epidemica/">curva epidémica</a> será de pico único</td>
+</tr>
+<tr>
+<td>Casos que aparecen en «oleadas» separadas por el intervalo serial</td>
+<td>Transmisión de persona a persona (propagada)</td>
+<td>Aislamiento, estudio de contactos, vacunación</td>
+</tr>
+<tr>
+<td>TAS alta en hogares y baja en el trabajo</td>
+<td>Importancia del contacto estrecho y prolongado</td>
+<td>Medidas centradas en convivientes</td>
+</tr>
+<tr>
+<td>Casos sin vínculo entre sí y sin viaje</td>
+<td>Reservorio ambiental, animal o transmisión no detectada</td>
+<td>Investigación ambiental; vigilancia genómica</td>
+</tr>
+<tr>
+<td>Casos en vacunados con TAS mucho menor que en no vacunados</td>
+<td>El huésped protegido rompe el eslabón</td>
+<td>La vacuna funciona; reforzar coberturas</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</h2>
+<p><strong>Cuidado con la interpretación</strong>: «Solo contagia quien tiene síntomas» es falso para muchas infecciones (gripe, COVID-19, polio, hepatitis B, VIH). Las estrategias basadas solo en detectar síntomas, como el control de temperatura en aeropuertos, rompen pocos eslabones.</p>
+<ul>
+<li><strong>Tratar «gotas» y «aerosoles» como compartimentos estancos.</strong> Durante la pandemia de COVID-19 esta dicotomía retrasó el reconocimiento de la transmisión por el aire a distancia en interiores mal ventilados.</li>
+<li><strong>Olvidar el eslabón del huésped.</strong> La vacunación no actúa sobre el agente ni sobre el ambiente, sino que convierte al susceptible en no susceptible; si una fracción suficiente de la población lo es, aparece la <a href="../inmunidad-de-grupo/">inmunidad de grupo</a>. Cuando ese eslabón se debilita, la cadena se recompone: en enero de 2026 la OMS retiró a España el estatus de país libre de transmisión endémica de <a href="../../enfermedades/sarampion/">sarampión</a>, con una cobertura de segunda dosis de triple vírica del 93,8 % en 2024, por debajo del 95 % recomendado (Ministerio de Sanidad, 2026).</li>
+<li><strong>En prensa:</strong> titulares como «el virus se transmite por las superficies» o «no se transmite al aire libre» convierten probabilidades en absolutos. Lo honesto es hablar de mecanismos <strong>más</strong> o <strong>menos</strong> importantes.</li>
+</ul>
+<h2 id="relacion-con-otras-medidas-y-conceptos">Relación con otras medidas y conceptos</h2>
+<ul>
+<li><strong>Tasa de ataque (primaria)</strong>: casos / población expuesta en un brote de fuente común.</li>
+<li><strong>Número reproductivo</strong>: resume la eficacia de toda la cadena en una cifra.</li>
+<li><strong>Periodo de incubación y de transmisibilidad</strong>: fijan la duración de la cuarentena de los contactos y del aislamiento de los casos.</li>
+<li><strong>Modelos matemáticos</strong>: los <a href="../modelos-epidemiologicos/">modelos epidemiológicos tipo SIR</a> formalizan la cadena como paso entre compartimentos.</li>
+</ul>
+<h2 id="un-ejemplo-real-la-cadena-del-colera">Un ejemplo real: la cadena del cólera</h2>
+<p>En 1854, John Snow identificó en el Soho de Londres el <strong>vehículo</strong> (el agua de la bomba de Broad Street) antes de que nadie conociera el <strong>agente</strong> (<em>Vibrio cholerae</em>, descrito por Pacini ese mismo año y aislado por Koch en 1883). Romper un solo eslabón, el agua, bastaba para controlar la epidemia aunque no se conociera el resto de la cadena. Hoy el <a href="../../enfermedades/colera/">cólera</a> sigue causando brotes donde falla ese eslabón: el saneamiento y el agua potable, más que los antibióticos, son la intervención decisiva.</p>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. En un brote de legionelosis asociado a una torre de refrigeración, ¿qué medida es inútil?</strong> El aislamiento respiratorio de los enfermos: el reservorio es ambiental y no hay transmisión de persona a persona. Lo eficaz es actuar sobre la torre.</p>
+<p><strong>2. De 60 contactos domiciliarios de casos de tos ferina, 20 son inmunes y 8 de los 40 restantes enferman. ¿Cuál es la TAS?</strong> 8 / 40 = 20 %. Se calcula sobre los susceptibles, no sobre todos los contactos (8/60 = 13 % infraestimaría el riesgo).</p>
+<p><strong>3. ¿Sobre qué eslabón actúa la vacunación?</strong> Sobre el huésped susceptible. Si además reduce la infección y no solo la enfermedad, disminuye también la salida del agente y genera protección indirecta.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Centers for Disease Control and Prevention. <em>Principles of Epidemiology in Public Health Practice</em>. 3.ª ed. Lección 1: cadena de infección. Atlanta: CDC; 2012.</li>
+<li>World Health Organization. Global technical consultation report on proposed terminology for pathogens that transmit through the air. Ginebra: OMS; abril de 2024.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Heymann DL, ed. <em>Control of Communicable Diseases Manual</em>. 21.ª ed. Washington: American Public Health Association; 2022.</li>
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford: Oxford University Press; 1991.</li>
+<li>Ministerio de Sanidad. <a href="https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2026/270126-sanidad-eliminacion-sarampion.aspx" rel="noopener">Sanidad reforzará la estrategia nacional para recuperar la eliminación del sarampión</a>. Nota de prensa, 27 de enero de 2026.</li>
+<li>Porta M, ed. <em>A Dictionary of Epidemiology</em>. 6.ª ed. Nueva York: Oxford University Press; 2014.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li><a href="../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">Número reproductivo básico (R0) y efectivo</a></li><li><a href="../../conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial/">Periodo de incubación e intervalo serial</a></li><li><a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">Investigación de un brote paso a paso</a></li><li><a href="../../vigilancia-y-control/estudio-de-contactos/">Estudio de contactos</a></li><li><a href="../../prevencion-y-salud-publica/higiene-de-manos/">Higiene de manos</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">Número reproductivo básico (R0) y efectivo</a></li><li><a href="../../conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial/">Periodo de incubación e intervalo serial</a></li><li><a href="../../conceptos-y-metodos/modelos-epidemiologicos/">Modelos epidemiológicos (SIR)</a></li><li><a href="../../conceptos-y-metodos/inmunidad-de-grupo/">Inmunidad de grupo</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

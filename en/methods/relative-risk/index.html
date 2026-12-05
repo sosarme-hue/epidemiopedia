@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Relative risk · Epidemiopedia</title>
+<meta name="description" content="How many times more (or less) common a disease is among exposed people than among unexposed people. Formula with the 2×2 table, a worked example with its confidence interval, how to interpret it and why a relative risk without the absolute risk tells you nothing.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/relative-risk/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/relative-risk/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/riesgo-relativo/">
+<meta property="og:title" content="Relative risk · Epidemiopedia"><meta property="og:description" content="How many times more (or less) common a disease is among exposed people than among unexposed people. Formula with the 2×2 table, a worked example with its confidence interval, how to interpret it and why a relative risk without the absolute risk tells you nothing."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/relative-risk/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-riesgo-relativo.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/relative-risk/#page", "url": "https://epidemiopedia.com/en/methods/relative-risk/", "name": "Relative risk", "description": "How many times more (or less) common a disease is among exposed people than among unexposed people. Formula with the 2×2 table, a worked example with its confidence interval, how to interpret it and why a relative risk without the absolute risk tells you nothing.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Relative risk", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-riesgo-relativo.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/riesgo-relativo/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Relative risk</h1><p class="lead">How many times more (or less) common a disease is among exposed people than among unexposed people. Formula with the 2×2 table, a worked example with its confidence interval, how to interpret it and why a relative risk without the absolute risk tells you nothing.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-riesgo-relativo.jpg" alt="Chart of smoking and lung cancer mortality in the United States" width="1200" height="838" loading="lazy" decoding="async"><figcaption>Relative risk compares the incidence of disease in two groups. <span class="credit">Image: Our World in Data · <a href="https://creativecommons.org/licenses/by/4.0" rel="license noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Smoking-and-lung-cancer-mortality-US-only_3048.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-relative-risk-is">What relative risk is</a></li><li><a href="#how-it-is-calculated">How it is calculated</a></li><li><a href="#how-to-interpret-it">How to interpret it</a></li><li><a href="#real-examples">Real examples</a></li><li><a href="#common-interpretation-mistakes">Common interpretation mistakes</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> The strength of the association between an exposure (smoking, a vaccine, a drug) and an outcome: how many times higher (or lower) the risk of disease is among exposed people than among unexposed people.</li>
+<li><strong>How it is calculated:</strong> RR = incidence in the exposed / incidence in the unexposed = [a/(a+b)] / [c/(c+d)], from a 2×2 table of a cohort study or a clinical trial.</li>
+<li><strong>How to interpret it:</strong> RR = 1, no association; RR &gt; 1, the exposure is associated with higher risk; RR &lt; 1, with lower risk (protective effect). Always with its confidence interval.</li>
+<li><strong>Common mistakes:</strong> Giving it without the absolute risk, saying "300% higher" when the RR is 3 (it is 200% higher), calculating it in a case-control study, or taking it as proof of causation.</li>
+</ul></aside>
+<h2 id="what-relative-risk-is">What relative risk is</h2>
+<p><strong>Relative risk (RR)</strong>, also called the <strong>risk ratio</strong>, is the ratio between the <strong>cumulative incidence</strong> (the risk) of an outcome in the exposed group and in the unexposed group over the same follow-up period. It answers the question: <strong>how many times more likely is disease if one is exposed?</strong></p>
+<p>It is the natural measure of association in <a href="../../methods/cohort-studies/">cohort studies</a> and <a href="../../methods/randomised-controlled-trials/">randomised controlled trials</a>, which start with healthy people, know who is exposed and count new cases (the <a href="../../methods/incidence-and-prevalence/">incidence</a>). When two incidence <strong>rates</strong> (cases per person-time) are divided, it is strictly called a <strong>rate ratio</strong>; in practice both are often called relative risk.</p>
+<h2 id="how-it-is-calculated">How it is calculated</h2>
+<h3 id="the-2-2-table">The 2×2 table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Ill</th>
+<th>Healthy</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exposed</strong></td>
+<td>a</td>
+<td>b</td>
+<td>a + b</td>
+</tr>
+<tr>
+<td><strong>Unexposed</strong></td>
+<td>c</td>
+<td>d</td>
+<td>c + d</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Risk in the exposed (Ie) = a / (a + b)</li>
+<li>Risk in the unexposed (Io) = c / (c + d)</li>
+<li><strong>RR = Ie / Io = [a/(a+b)] / [c/(c+d)]</strong></li>
+<li><strong>Risk difference (attributable risk)</strong> = Ie − Io</li>
+<li><strong>Number needed to harm (or treat)</strong> = 1 / |Ie − Io|</li>
+</ul>
+<h3 id="worked-example-invented">Worked example (invented)</h3>
+<p>A cohort follows <strong>1,000 workers exposed</strong> to a solvent and <strong>2,000 unexposed</strong> workers for 10 years. The disease develops in 30 exposed and 20 unexposed workers.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Ill</th>
+<th>Healthy</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exposed</strong></td>
+<td>30</td>
+<td>970</td>
+<td>1,000</td>
+</tr>
+<tr>
+<td><strong>Unexposed</strong></td>
+<td>20</td>
+<td>1,980</td>
+<td>2,000</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>Risk in the exposed</strong> = 30 / 1,000 = 0.03 (<strong>3%</strong>).</li>
+<li><strong>Risk in the unexposed</strong> = 20 / 2,000 = 0.01 (<strong>1%</strong>).</li>
+<li><strong>RR</strong> = 0.03 / 0.01 = <strong>3</strong>. Exposed workers have <strong>three times the risk</strong>.</li>
+<li><strong>Risk difference</strong> = 0.03 − 0.01 = 0.02: <strong>20 extra cases per 1,000 exposed</strong> over 10 years (see <a href="../../methods/attributable-risk-and-attributable-fraction/">attributable risk</a>).</li>
+<li><strong>Number needed to harm</strong> = 1 / 0.02 = <strong>50</strong>: for every 50 people exposed for 10 years, one additional case appears.</li>
+</ol>
+<h3 id="95-confidence-interval">95% confidence interval</h3>
+<p>It is calculated on the logarithmic scale:</p>
+<ul>
+<li>SE[ln(RR)] = square root of [1/a − 1/(a+b) + 1/c − 1/(c+d)]</li>
+<li>95% CI = exp[ln(RR) ± 1.96 × SE]</li>
+</ul>
+<p>With the example data: 1/30 − 1/1,000 + 1/20 − 1/2,000 = 0.0333 − 0.0010 + 0.0500 − 0.0005 = 0.0818. The square root is 0.286 and 1.96 × 0.286 = 0.561. Since ln(3) = 1.099, the interval runs from exp(0.538) = <strong>1.71</strong> to exp(1.659) = <strong>5.26</strong>.</p>
+<p><strong>RR = 3 (95% CI 1.71-5.26)</strong>. As the interval does not include 1, the association is statistically significant at the 5% level. More in <a href="../../methods/confidence-intervals-and-p-values/">confidence intervals and p-values</a>; you can do these calculations with the <a href="../../calculators/2-2-table-calculator/">2×2 table calculator</a>.</p>
+<h2 id="how-to-interpret-it">How to interpret it</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>RR value</th>
+<th>Interpretation</th>
+<th>How to read it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR = 1</td>
+<td>No association</td>
+<td>The risk is the same in both groups</td>
+</tr>
+<tr>
+<td>RR &gt; 1</td>
+<td>Positive association (risk factor)</td>
+<td>RR = 1.5: 50% higher risk</td>
+</tr>
+<tr>
+<td>RR = 2</td>
+<td>The risk doubles</td>
+<td>100% higher risk</td>
+</tr>
+<tr>
+<td>RR &lt; 1</td>
+<td>Negative association (protective factor)</td>
+<td>RR = 0.7: 30% lower risk</td>
+</tr>
+<tr>
+<td>95% CI includes 1</td>
+<td>Compatible with no effect</td>
+<td>Chance cannot be ruled out</td>
+</tr>
+</tbody>
+</table></div>
+<p>When the RR is below 1, <strong>1 − RR</strong> is the <strong>relative risk reduction</strong>. For vaccines, the same formula gives <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine efficacy</a>: if the risk is 0.1% in vaccinated people and 1% in unvaccinated people, RR = 0.1 and efficacy is 1 − 0.1 = <strong>90%</strong>.</p>
+<h3 id="relative-risk-and-absolute-risk">Relative risk and absolute risk</h3>
+<p class="disclaim alarm"><strong>Important</strong>: a relative risk on its own does not tell you how much the real probability of disease changes. An RR of 2 may mean going from 1 to 2 cases per million (irrelevant for an individual) or from 10% to 20% (huge). Decisions also need the <strong>absolute risk</strong> and the risk difference, or the <a href="../../methods/number-needed-to-treat/">number needed to treat</a>.</p>
+<h2 id="real-examples">Real examples</h2>
+<h3 id="tobacco-and-lung-cancer">Tobacco and lung cancer</h3>
+<p>The British Doctors Study, begun in 1951 by <a href="../../people/richard-doll-and-austin-bradford-hill/">Richard Doll and Austin Bradford Hill</a>, followed some 34,000 male doctors for 50 years. It showed that lung cancer mortality rose with the number of cigarettes smoked and was many times higher in smokers than in non-smokers, and that habitual smokers died on average about <strong>10 years earlier</strong> (Doll et al., <em>BMJ</em>, 2004). Such a high RR, with a dose-response gradient, is one of the arguments of the <a href="../../methods/causation-and-the-bradford-hill-criteria/">Bradford Hill criteria</a> for inferring causation. See also <a href="../../diseases/smoking/">smoking</a> and cancer.</p>
+<h3 id="hormone-therapy-and-breast-cancer-relative-risk-in-the-press">Hormone therapy and breast cancer: relative risk in the press</h3>
+<p>In 2002, the Women's Health Initiative trial reported that oestrogen plus progestogen therapy increased the risk of invasive breast cancer by <strong>26%</strong> (hazard ratio 1.26, a measure closely related to the RR). In absolute terms, there were <strong>38 versus 30 cases per 10,000 women per year</strong>: 8 extra cases for every 10,000 women treated for a year. Both figures are true, but headlines with "26%" and headlines with "8 in 10,000" give very different impressions. That is why <a href="../../surveillance/risk-communication/">risk communication</a> recommends always giving both.</p>
+<h3 id="processed-meat">Processed meat</h3>
+<p>In 2015, the International Agency for Research on Cancer (IARC) estimated that each 50 g of processed meat a day increases the risk of colorectal cancer by <strong>18%</strong> (RR 1.18). Illustrative calculation: if the baseline lifetime risk were 5%, it would rise to just under 6% (5 × 1.18 = 5.9%). The relative message is correct, but the absolute one is what allows an individual decision to be weighed up.</p>
+<h2 id="common-interpretation-mistakes">Common interpretation mistakes</h2>
+<ol>
+<li><strong>Giving the RR without the baseline risk.</strong> This is the most common error in press releases and advertising. Always ask: "50% more than what?". See <a href="../../faq/what-does-it-mean-when-a-risk-doubles/">what does it mean when a risk doubles?</a>.</li>
+<li><strong>Confusing the RR with the percentage increase.</strong> RR = 3 means a <strong>200% increase</strong> in risk (three times the risk), not 300%.</li>
+<li><strong>Calculating it in a case-control study.</strong> In that design the researcher decides how many cases and controls to include, so incidence cannot be calculated: the correct measure is the <a href="../../methods/odds-ratio/">odds ratio</a>, which approximates the RR only when the disease is rare.</li>
+<li><strong>Taking it as proof of causation.</strong> A strong association may be due to <a href="../../methods/confounding-and-effect-modification/">confounding</a> or <a href="../../methods/bias-in-epidemiology/">bias</a>. <a href="../../methods/correlation-is-not-causation/">Correlation is not causation</a>.</li>
+<li><strong>Confusing it with the hazard ratio.</strong> The <a href="../../methods/hazard-ratio-and-survival-analysis/">hazard ratio</a> compares the instantaneous speed at which events occur; it resembles the RR when the outcome is rare, but it is not the same thing.</li>
+<li><strong>Comparing RRs from studies with different follow-up.</strong> A 1-year risk and a 10-year risk are not comparable.</li>
+</ol>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. In a trial, mortality is 4% with placebo and 3% with the drug. Calculate the RR, the relative risk reduction, the absolute risk reduction and the NNT.</strong>
+RR = 3/4 = <strong>0.75</strong>; relative reduction = 1 − 0.75 = <strong>25%</strong>; absolute reduction = 4% − 3% = <strong>1 percentage point</strong>; NNT = 1 / 0.01 = <strong>100</strong>.</p>
+<p><strong>2. Why can't a relative risk be calculated in a case-control study?</strong>
+Because the numbers of cases and controls are set by the researcher and do not reflect incidence in the population; the odds ratio is calculated instead.</p>
+<p><strong>3. A cohort study gives RR = 1.4 (95% CI 0.9-2.2). What do you conclude?</strong>
+That the result is compatible both with increased risk and with no effect (the interval includes 1); it is not statistically significant and more data are needed.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag Y. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (with revised online versions).</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Rothman KJ, Greenland S, Lash TL, et al. <em>Modern Epidemiology</em>. 4th ed. Philadelphia: Wolters Kluwer; 2021.</li>
+<li>Doll R, Peto R, Boreham J, Sutherland I. Mortality in relation to smoking: 50 years' observations on male British doctors. <em>BMJ</em>. 2004;328:1519.</li>
+<li>Writing Group for the Women's Health Initiative Investigators. Risks and benefits of estrogen plus progestin in healthy postmenopausal women. <em>JAMA</em>. 2002;288:321-333.</li>
+<li>Bouvard V, Loomis D, Guyton KZ, et al. Carcinogenicity of consumption of red and processed meat. <em>Lancet Oncol</em>. 2015;16:1599-1600.</li>
+<li>Centers for Disease Control and Prevention. <em>Principles of Epidemiology in Public Health Practice</em>. 3rd ed. Atlanta: CDC; 2012. Lesson 3: measures of risk.</li>
+</ol>
+<p><em>Sources reviewed and updated in December 2026.</em></p><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/number-needed-to-treat/">Number needed to treat (NNT)</a></li><li><a href="../../../en/methods/cohort-studies/">Cohort studies</a></li><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/diseases/smoking/">Smoking</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/hazard-ratio-and-survival-analysis/">Hazard ratio and survival analysis</a></li><li><a href="../../../en/methods/attributable-risk-and-attributable-fraction/">Attributable risk and attributable fraction</a></li><li><a href="../../../en/methods/number-needed-to-treat/">Number needed to treat (NNT)</a></li><li><a href="../../../en/methods/confidence-intervals-and-p-values/">Confidence intervals and p-values</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

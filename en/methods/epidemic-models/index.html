@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Epidemic models (SIR) · Epidemiopedia</title>
+<meta name="description" content="How mathematics is used to describe and project an epidemic: the SIR model and its variants (SEIR, SIS, SIRS), its equations in plain language, a step-by-step worked example, what a model can and cannot tell us, and why projections are not prophecies.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/epidemic-models/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/modelos-epidemiologicos/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/epidemic-models/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/modelos-epidemiologicos/">
+<meta property="og:title" content="Epidemic models (SIR) · Epidemiopedia"><meta property="og:description" content="How mathematics is used to describe and project an epidemic: the SIR model and its variants (SEIR, SIS, SIRS), its equations in plain language, a step-by-step worked example, what a model can and cannot tell us, and why projections are not prophecies."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/epidemic-models/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-modelos-epidemiologicos.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/epidemic-models/#page", "url": "https://epidemiopedia.com/en/methods/epidemic-models/", "name": "Epidemic models (SIR)", "description": "How mathematics is used to describe and project an epidemic: the SIR model and its variants (SEIR, SIS, SIRS), its equations in plain language, a step-by-step worked example, what a model can and cannot tell us, and why projections are not prophecies.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Epidemic models (SIR)", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-modelos-epidemiologicos.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/modelos-epidemiologicos/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Epidemic models (SIR)</h1><p class="lead">How mathematics is used to describe and project an epidemic: the SIR model and its variants (SEIR, SIS, SIRS), its equations in plain language, a step-by-step worked example, what a model can and cannot tell us, and why projections are not prophecies.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-modelos-epidemiologicos.jpg" alt="Susceptible, infected and recovered curves from an SIR model" width="1000" height="600" loading="lazy" decoding="async"><figcaption>In the SIR model the infected curve rises, peaks and falls as susceptible people run out. <span class="credit">Image: Merikanto · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="license noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Simple_python_sir_model_result_1.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-an-epidemic-model-is">What an epidemic model is</a></li><li><a href="#a-little-history">A little history</a></li><li><a href="#the-sir-model">The SIR model</a></li><li><a href="#model-variants">Model variants</a></li><li><a href="#how-to-interpret-a-model">How to interpret a model</a></li><li><a href="#common-mistakes-in-interpretation">Common mistakes in interpretation</a></li><li><a href="#relationship-with-other-measures">Relationship with other measures</a></li><li><a href="#real-examples">Real examples</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> An SIR model divides the population into <strong>susceptible (S)</strong>, <strong>infected (I)</strong> and <strong>recovered or removed (R)</strong> people and describes how they move from one group to another. It helps us understand the shape of an epidemic, estimate parameters such as R0 and compare intervention scenarios.</li>
+<li><strong>How it is calculated:</strong> With two parameters: the transmission rate <strong>β</strong> and the recovery rate <strong>γ</strong> (1/duration of infectiousness). The ratio <strong>R0 = β/γ</strong> decides whether an epidemic occurs (R0 &gt; 1) or not.</li>
+<li><strong>How it is interpreted:</strong> The peak arrives when the proportion of susceptible people falls to <strong>1/R0</strong>; the epidemic slows because susceptible people run out, but it keeps producing cases after the peak ("overshoot").</li>
+<li><strong>Common mistakes:</strong> Taking a projection as a prediction, forgetting that parameters change with behaviour and vaccines, and ignoring uncertainty (the bands, not the central line, are the message).</li>
+</ul></aside>
+<h2 id="what-an-epidemic-model-is">What an epidemic model is</h2>
+<p>A <strong>model</strong> is a deliberate simplification of reality that lets us reason with numbers. In infectious disease epidemiology the most widely used are <strong>compartmental models</strong>, which group the population by their status with respect to the infection and use equations to describe movement between states. They are the mathematical translation of the <a href="../../methods/chain-of-infection/">chain of infection</a>: a susceptible person is infected through contact with an infected person, spends some time transmitting, and then recovers (or dies).</p>
+<p>Models have three main uses:</p>
+<ol>
+<li><strong>Explaining</strong>: why epidemics rise, peak and fall; why <a href="../../diseases/measles/">measles</a> came back every two or three years before the vaccine.</li>
+<li><strong>Estimating</strong>: deriving the <a href="../../methods/basic-and-effective-reproduction-number/">basic and effective reproduction number</a>, the <a href="../../methods/herd-immunity/">herd immunity</a> threshold or the effect of an intervention from surveillance data.</li>
+<li><strong>Projecting scenarios</strong>: "if we do nothing", "if we close schools", "if we vaccinate 70%". They are not predictions of what will happen but answers to "what would happen if…?".</li>
+</ol>
+<h2 id="a-little-history">A little history</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Author</th>
+<th>Contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1760</td>
+<td>Daniel Bernoulli</td>
+<td>First mathematical model of a disease: estimated how much smallpox inoculation would increase life expectancy</td>
+</tr>
+<tr>
+<td>1911</td>
+<td>Ronald Ross</td>
+<td>Malaria model: showed that it is not necessary to eliminate every mosquito to interrupt transmission</td>
+</tr>
+<tr>
+<td>1927</td>
+<td>Kermack and McKendrick</td>
+<td>Formulated the SIR model and the threshold theorem</td>
+</tr>
+<tr>
+<td>1991</td>
+<td>Anderson and May</td>
+<td><em>Infectious Diseases of Humans</em>, the modern reference work</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>Many groups</td>
+<td>Models of the <a href="../../outbreaks/the-covid-19-pandemic/">COVID-19 pandemic</a> that guided policy decisions in real time</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-sir-model">The SIR model</h2>
+<h3 id="the-compartments">The compartments</h3>
+<ul>
+<li><strong>S (susceptible)</strong>: people who can be infected.</li>
+<li><strong>I (infected and infectious)</strong>: people who can transmit.</li>
+<li><strong>R (recovered or removed)</strong>: people who no longer transmit and cannot be reinfected (immune or deceased).</li>
+</ul>
+<p>The total population is N = S + I + R, assumed to be constant (no births or deaths from other causes during the period studied).</p>
+<h3 id="the-equations-in-plain-language">The equations in plain language</h3>
+<p>Each day:</p>
+<ul>
+<li><strong>New infections</strong> = β × S × I / N</li>
+<li><strong>New recoveries</strong> = γ × I</li>
+</ul>
+<p>Therefore:</p>
+<ul>
+<li>Change in S = − β × S × I / N</li>
+<li>Change in I = + β × S × I / N − γ × I</li>
+<li>Change in R = + γ × I</li>
+</ul>
+<p><strong>β</strong> (beta) is the effective contact rate: the average number of contacts per day that would transmit the infection if the other person were susceptible. <strong>γ</strong> (gamma) is the proportion of infected people who recover each day; its inverse, <strong>1/γ</strong>, is the mean duration of the infectious period.</p>
+<h3 id="three-rules-that-follow">Three rules that follow</h3>
+<ol>
+<li><strong>Epidemic threshold.</strong> At the start almost everyone is susceptible (S ≈ N). Infections increase only if β &gt; γ, that is, if <strong>R0 = β/γ &gt; 1</strong>. This is Kermack and McKendrick's "threshold theorem".</li>
+<li><strong>Timing of the peak.</strong> Infections stop increasing when the susceptible fraction falls below <strong>1/R0</strong>. At that point the effective reproduction number is Rt = R0 × S/N = 1.</li>
+<li><strong>Final size.</strong> Without interventions, the proportion of the population eventually infected (z) satisfies <code>z = 1 − e^(−R0 × z)</code>. For R0 = 2, z ≈ 80%; for R0 = 3, z ≈ 94%. This final size <strong>exceeds</strong> the herd immunity threshold (50% and 67%, respectively): the epidemic keeps generating cases after the peak. This is known as <strong>overshoot</strong>.</li>
+</ol>
+<h3 id="step-by-step-worked-example">Step-by-step worked example</h3>
+<p><strong>Example (invented).</strong> A closed population of N = 10,000 people receives 10 imported cases of an infection with β = 0.3 effective contacts per day and an infectious period of 10 days (γ = 0.1).</p>
+<p><strong>Step 1. R0.</strong> R0 = β/γ = 0.3 / 0.1 = <strong>3</strong>. There will be an epidemic.</p>
+<p><strong>Step 2. Day one.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Calculation</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>New infections</td>
+<td>0.3 × 9,990 × 10 / 10,000</td>
+<td>≈ 3</td>
+</tr>
+<tr>
+<td>Recoveries</td>
+<td>0.1 × 10</td>
+<td>1</td>
+</tr>
+<tr>
+<td>S on day 1</td>
+<td>9,990 − 3</td>
+<td>9,987</td>
+</tr>
+<tr>
+<td>I on day 1</td>
+<td>10 + 3 − 1</td>
+<td>12</td>
+</tr>
+<tr>
+<td>R on day 1</td>
+<td>0 + 1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Repeating this calculation day by day (as a computer does, or the <a href="../../calculators/sir-epidemic-simulator/">SIR epidemic simulator</a>) draws the complete curve.</p>
+<p><strong>Step 3. Early growth.</strong> While S ≈ N, infections grow at a rate r = β − γ = 0.2 per day. The <strong>doubling time</strong> is ln 2 / r = 0.693 / 0.2 ≈ <strong>3.5 days</strong>.</p>
+<p><strong>Step 4. Peak.</strong> It arrives when S/N = 1/3, that is, when about 3,333 susceptible people remain. Peak prevalence of infection is approximated by <code>1 − 1/R0 − ln(R0)/R0</code> = 1 − 0.333 − 0.366 ≈ <strong>30%</strong>: about 3,000 infectious people at once.</p>
+<p><strong>Step 5. Final size.</strong> z = 1 − e^(−3z) ≈ 0.94: about <strong>9,400 people</strong> infected in the end, compared with the 6,667 that would have sufficed to reach herd immunity (threshold 1 − 1/3 = 67%).</p>
+<p><strong>Step 6. Scenario with intervention.</strong> If <a href="../../surveillance/non-pharmaceutical-interventions/">non-pharmaceutical interventions</a> cut β by 40% (to 0.18), R falls to 1.8: the peak is lower and later ("flattening the curve") and the final size falls to ≈ 73%. If, in addition, 50% of the population had been vaccinated beforehand with a fully protective vaccine, effective R = 1.8 × 0.5 = 0.9 &lt; 1: there is no epidemic.</p>
+<h2 id="model-variants">Model variants</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Compartments</th>
+<th>For which infections</th>
+<th>What it adds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SIR</strong></td>
+<td>S → I → R</td>
+<td>Measles, rubella, chickenpox (lasting immunity)</td>
+<td>The basic skeleton</td>
+</tr>
+<tr>
+<td><strong>SEIR</strong></td>
+<td>S → E → I → R</td>
+<td>COVID-19, influenza, Ebola</td>
+<td>A latent period (E, exposed) in which the person is infected but not yet infectious; slows the epidemic</td>
+</tr>
+<tr>
+<td><strong>SIS</strong></td>
+<td>S → I → S</td>
+<td>Gonorrhoea, many bacterial infections</td>
+<td>No immunity after infection: the disease can become endemic</td>
+</tr>
+<tr>
+<td><strong>SIRS</strong></td>
+<td>S → I → R → S</td>
+<td>Seasonal influenza, seasonal coronaviruses, RSV</td>
+<td>Immunity that wanes over time: recurrent waves</td>
+</tr>
+<tr>
+<td><strong>Vector-borne (Ross-Macdonald)</strong></td>
+<td>Humans and mosquitoes</td>
+<td><a href="../../diseases/malaria/">Malaria</a>, <a href="../../diseases/dengue/">dengue</a></td>
+<td>Two coupled populations</td>
+</tr>
+</tbody>
+</table></div>
+<p>Beyond the choice of compartments, models differ in their architecture:</p>
+<ul>
+<li><strong>Deterministic</strong> (like the classic SIR): the same parameters always give the same result. Useful for large populations.</li>
+<li><strong>Stochastic</strong>: include chance; essential when cases are few, because an outbreak can die out by chance even when R0 &gt; 1.</li>
+<li><strong>Age- or contact-structured</strong>: use contact matrices (for example those from the European POLYMOD study of 2008) because children mix more with each other.</li>
+<li><strong>Agent-based</strong>: simulate individuals one by one; detailed, but with many assumptions.</li>
+<li><strong>Metapopulation and network models</strong>: several cities linked by travel, or sexual networks in the case of <a href="../../diseases/hiv-and-aids/">HIV</a> or <a href="../../diseases/mpox/">mpox</a>.</li>
+</ul>
+<h2 id="how-to-interpret-a-model">How to interpret a model</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>What the model says</th>
+<th>How to read it properly</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"If nothing is done, there will be X deaths"</td>
+<td>It is a counterfactual scenario. If action is taken and it does not happen, the model was <strong>not</strong> wrong: it was useful</td>
+</tr>
+<tr>
+<td>A central curve with bands</td>
+<td>The bands (credible intervals) matter as much as the central line</td>
+</tr>
+<tr>
+<td>R0 = 3</td>
+<td>A property of the pathogen <strong>in a given population at a given time</strong>, not a biological constant</td>
+</tr>
+<tr>
+<td>"The peak will come in three weeks"</td>
+<td>Very sensitive to changes in β; beyond 2-4 weeks, unreliable</td>
+</tr>
+<tr>
+<td>Several models disagree</td>
+<td>Normal. <strong>Ensembles</strong> (combinations of models) usually forecast better than any single model</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="common-mistakes-in-interpretation">Common mistakes in interpretation</h2>
+<p class="disclaim alarm"><strong>Important</strong>: a model is only as good as its assumptions and its data. "All models are wrong, but some are useful", as the phrase attributed to the statistician George Box goes.</p>
+<ul>
+<li><strong>Confusing projection with prediction.</strong> Imperial College London's Report 9 (16 March 2020) estimated that, with no measures at all, COVID-19 could cause around 510,000 deaths in Great Britain. The measures taken, partly in response to that report, meant this was never tested. That does not make it a "failed prediction". In the UK, modelling advice reached government through the SPI-M-O group, which reported to SAGE.</li>
+<li><strong>Assuming homogeneous mixing.</strong> The basic SIR assumes anyone can infect anyone. Reality is structured by households, ages and networks; heterogeneity can reduce both the final size and the immunity threshold.</li>
+<li><strong>Forgetting behaviour.</strong> When people see cases rising, they change what they do; β is not fixed.</li>
+<li><strong>Fitting to biased data.</strong> Confirmed cases depend on how much testing is done; hence the preference for hospital admissions, deaths, <a href="../../methods/excess-mortality/">excess mortality</a> or <a href="../../surveillance/wastewater-surveillance/">wastewater surveillance</a>.</li>
+</ul>
+<h2 id="relationship-with-other-measures">Relationship with other measures</h2>
+<ul>
+<li><strong><a href="../../methods/incubation-period-and-serial-interval/">Incubation period and serial interval</a></strong>: needed to convert the growth rate r into R (with a longer serial interval, the same r implies a larger R).</li>
+<li><strong><a href="../../surveillance/the-epidemic-curve/">Epidemic curve</a></strong>: the data the model tries to reproduce.</li>
+</ul>
+<h2 id="real-examples">Real examples</h2>
+<ul>
+<li><strong>Malaria, 1911.</strong> Ross showed with his model that reducing mosquitoes below a threshold was enough to interrupt transmission, an idea that underpins vector control.</li>
+<li><strong>COVID-19 in Europe, 2020.</strong> Flaxman and colleagues (<em>Nature</em>, 2020) used a semi-mechanistic model to estimate that the non-pharmaceutical interventions of spring 2020 averted around 3.1 million deaths in 11 European countries up to 4 May. The figure depends on the model and has been debated.</li>
+<li><strong>Real-time forecasting.</strong> Since November 2023 the ECDC has coordinated <strong>RespiCast</strong>, a European respiratory disease forecasting hub that combines models from different teams into an <em>ensemble</em> with 1- to 4-week horizons, and <strong>RespiCompass</strong>, for longer-term scenarios, which in the 2024-2025 season modelled the burden of COVID-19 and <a href="../../diseases/influenza/">influenza</a> in people aged 65 and over. Its predecessor, the European COVID-19 Forecast Hub, showed that the ensemble outperformed most individual models (Sherratt et al., <em>eLife</em>, 2023).</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. In an SIR model with β = 0.4/day and an infectious period of 5 days, what is R0?</strong> γ = 1/5 = 0.2; R0 = 0.4 / 0.2 = 2.</p>
+<p><strong>2. When does an SIR epidemic peak without interventions?</strong> When the susceptible fraction is 1/R0 (Rt = 1). For R0 = 2, when half the population remains susceptible.</p>
+<p><strong>3. Which model would you choose for an infection that confers no immunity, such as gonorrhoea?</strong> An SIS model, in which recovered people become susceptible again; it tends towards an endemic equilibrium.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Kermack WO, McKendrick AG. A contribution to the mathematical theory of epidemics. <em>Proc R Soc Lond A</em>. 1927;115(772):700-721.</li>
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford: Oxford University Press; 1991.</li>
+<li>Vynnycky E, White RG. <em>An Introduction to Infectious Disease Modelling</em>. Oxford: Oxford University Press; 2010.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Ferguson NM, Laydon D, Nedjati-Gilani G, et al. Report 9: Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand. London: Imperial College COVID-19 Response Team; 16 March 2020.</li>
+<li>Flaxman S, Mishra S, Gandy A, et al. Estimating the effects of non-pharmaceutical interventions on COVID-19 in Europe. <em>Nature</em>. 2020;584:257-261.</li>
+<li>Sherratt K, Gruson H, et al. <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10238088/" rel="noopener">Predictive performance of multi-model ensemble forecasts of COVID-19 across European nations</a>. <em>eLife</em>. 2023;12:e81916.</li>
+<li>European Centre for Disease Prevention and Control. <a href="https://ecdc.europa.eu/en/publications-data/european-respiratory-diseases-forecasting-hub-respicast" rel="noopener">The European Respiratory Diseases Forecasting Hub (RespiCast)</a>. Stockholm: ECDC; launched November 2023.</li>
+<li>European Centre for Disease Prevention and Control. <a href="https://respicompass.ecdc.europa.eu/background" rel="noopener">RespiCompass: European Respiratory Diseases Scenario Modelling Hub, 2024-2025 scenario round</a>. Stockholm: ECDC; 2024.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/basic-and-effective-reproduction-number/">Basic and effective reproduction number</a></li><li><a href="../../../en/methods/herd-immunity/">Herd immunity</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/methods/chain-of-infection/">Chain of infection</a></li><li><a href="../../../en/surveillance/non-pharmaceutical-interventions/">Non-pharmaceutical interventions</a></li><li><a href="../../../en/outbreaks/the-covid-19-pandemic/">The COVID-19 pandemic</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/basic-and-effective-reproduction-number/">Basic and effective reproduction number</a></li><li><a href="../../../en/methods/incubation-period-and-serial-interval/">Incubation period and serial interval</a></li><li><a href="../../../en/methods/chain-of-infection/">Chain of infection</a></li><li><a href="../../../en/methods/herd-immunity/">Herd immunity</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/the-epidemiological-triad/">The epidemiological triad</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

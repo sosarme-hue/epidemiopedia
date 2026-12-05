@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sensitivity and specificity · Epidemiopedia</title>
+<meta name="description" content="Sensitivity is a test&#x27;s ability to detect people who have the disease; specificity, its ability to rule it out in people who do not. Formulas, a worked 2×2 table, likelihood ratios, the ROC curve, tests in series and in parallel, and why they are not enough to know what a positive result means.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/sensitivity-and-specificity/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/sensitivity-and-specificity/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/sensibilidad-y-especificidad/">
+<meta property="og:title" content="Sensitivity and specificity · Epidemiopedia"><meta property="og:description" content="Sensitivity is a test&#x27;s ability to detect people who have the disease; specificity, its ability to rule it out in people who do not. Formulas, a worked 2×2 table, likelihood ratios, the ROC curve, tests in series and in parallel, and why they are not enough to know what a positive result means."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/sensitivity-and-specificity/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-sensibilidad-y-especificida.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/sensitivity-and-specificity/#page", "url": "https://epidemiopedia.com/en/methods/sensitivity-and-specificity/", "name": "Sensitivity and specificity", "description": "Sensitivity is a test's ability to detect people who have the disease; specificity, its ability to rule it out in people who do not. Formulas, a worked 2×2 table, likelihood ratios, the ROC curve, tests in series and in parallel, and why they are not enough to know what a positive result means.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Sensitivity and specificity", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-sensibilidad-y-especificida.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/sensibilidad-y-especificidad/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Sensitivity and specificity</h1><p class="lead">Sensitivity is a test&#x27;s ability to detect people who have the disease; specificity, its ability to rule it out in people who do not. Formulas, a worked 2×2 table, likelihood ratios, the ROC curve, tests in series and in parallel, and why they are not enough to know what a positive result means.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-sensibilidad-y-especificida.jpg" alt="Malaria rapid diagnostic test at a health centre" width="1200" height="799" loading="lazy" decoding="async"><figcaption>Every diagnostic or screening test is sometimes wrong; sensitivity and specificity measure how often and in which direction. <span class="credit">Image: USAID · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Malaria_rapid_diagnostic_test_3.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-they-are">What they are</a></li><li><a href="#worked-numerical-example-invented-example">Worked numerical example (invented example)</a></li><li><a href="#how-they-are-interpreted">How they are interpreted</a></li><li><a href="#the-cut-off-and-the-roc-curve">The cut-off and the ROC curve</a></li><li><a href="#tests-in-series-and-in-parallel">Tests in series and in parallel</a></li><li><a href="#real-examples">Real examples</a></li><li><a href="#common-mistakes-including-in-the-media">Common mistakes, including in the media</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it measures:</strong> <strong>Sensitivity</strong> is the proportion of people <strong>with</strong> the disease who test positive; <strong>specificity</strong>, the proportion of people <strong>without</strong> the disease who test negative.</li>
+<li><strong>How it is calculated:</strong> With a 2×2 table against a reference standard: sensitivity = TP / (TP + FN); specificity = TN / (TN + FP).</li>
+<li><strong>How it is interpreted:</strong> A highly sensitive test, if negative, helps to <strong>rule out</strong>; a highly specific one, if positive, helps to <strong>rule in</strong>. To know what a result means for a particular person you need the <a href="../../methods/predictive-values-and-bayes-theorem/">predictive values</a>, which depend on prevalence.</li>
+<li><strong>Common mistakes:</strong> Mixing up sensitivity with positive predictive value ("the test is 99% reliable, so my positive is 99% certain"); believing they are fixed properties of a test in any population; forgetting that they depend on the cut-off.</li>
+</ul></aside>
+<h2 id="what-they-are">What they are</h2>
+<p>No diagnostic or <a href="../../methods/principles-of-screening/">screening</a> test is perfect. When it is compared with a <strong>reference standard</strong> (the "gold standard", such as biopsy or culture), each person falls into one of four cells:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Disease present</th>
+<th>Disease absent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Test positive</strong></td>
+<td>True positives (TP)</td>
+<td>False positives (FP)</td>
+</tr>
+<tr>
+<td><strong>Test negative</strong></td>
+<td>False negatives (FN)</td>
+<td>True negatives (TN)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Sensitivity</strong> = TP / (TP + FN): of those who have the disease, how many does it detect? Its complement is the <strong>false negative rate</strong>.</li>
+<li><strong>Specificity</strong> = TN / (TN + FP): of those who do not have it, how many does it classify correctly? Its complement is the <strong>false positive rate</strong>.</li>
+</ul>
+<p>The terms were introduced in 1947 by the biostatistician Jacob Yerushalmy while studying disagreements between radiologists reading chest X-rays for <a href="../../diseases/tuberculosis/">tuberculosis</a> screening. Today they are the common language for describing any test: a PCR, an antigen test, a mammogram or a case definition in <a href="../../surveillance/public-health-surveillance/">epidemiological surveillance</a>.</p>
+<h2 id="worked-numerical-example-invented-example">Worked numerical example (invented example)</h2>
+<p>A test with <strong>90% sensitivity</strong> and <strong>95% specificity</strong> is applied to 1,000 people with a prevalence of 10%.</p>
+<ol>
+<li>People with the disease: 1,000 × 0.10 = <strong>100</strong>; without: <strong>900</strong>.</li>
+<li>TP = 100 × 0.90 = <strong>90</strong>; FN = 100 − 90 = <strong>10</strong>.</li>
+<li>TN = 900 × 0.95 = <strong>855</strong>; FP = 900 − 855 = <strong>45</strong>.</li>
+</ol>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Diseased</th>
+<th>Healthy</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive</td>
+<td>90</td>
+<td>45</td>
+<td>135</td>
+</tr>
+<tr>
+<td>Negative</td>
+<td>10</td>
+<td>855</td>
+<td>865</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>100</td>
+<td>900</td>
+<td>1,000</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sensitivity = 90 / 100 = <strong>90%</strong>. Specificity = 855 / 900 = <strong>95%</strong>.</li>
+<li>Positive predictive value (PPV) = 90 / 135 = <strong>66.7%</strong>: one in three positives is a false positive.</li>
+<li>Negative predictive value (NPV) = 855 / 865 = <strong>98.8%</strong>.</li>
+</ul>
+<p><strong>Same test, prevalence 1%</strong> (10,000 people: 100 with the disease and 9,900 without): TP = 90, FN = 10, TN = 9,405, FP = 495. PPV = 90 / 585 = <strong>15.4%</strong>. Sensitivity and specificity have not changed, but now <strong>more than eight in ten positives are false</strong>. This is why <strong>a positive test in a low-prevalence population is often a false positive</strong>, and why <a href="../../faq/does-a-positive-screening-test-mean-i-have-the-disease/">a positive screening result does not mean you have the disease</a>. You can repeat the calculation with the <a href="../../calculators/sensitivity-specificity-and-predictive-value-calculator/">sensitivity, specificity and predictive values calculator</a>.</p>
+<h2 id="how-they-are-interpreted">How they are interpreted</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Formula</th>
+<th>Question it answers</th>
+<th>Depends on prevalence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sensitivity</td>
+<td>TP / (TP + FN)</td>
+<td>If I have the disease, will it detect it?</td>
+<td>In principle no*</td>
+</tr>
+<tr>
+<td>Specificity</td>
+<td>TN / (TN + FP)</td>
+<td>If I do not, will it be negative?</td>
+<td>In principle no*</td>
+</tr>
+<tr>
+<td>PPV</td>
+<td>TP / (TP + FP)</td>
+<td>If I tested positive, do I have it?</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>NPV</td>
+<td>TN / (TN + FN)</td>
+<td>If I tested negative, am I clear?</td>
+<td><strong>Yes</strong></td>
+</tr>
+<tr>
+<td>LR+ (positive likelihood ratio)</td>
+<td>Sensitivity / (1 − specificity)</td>
+<td>How much does a positive raise the probability of disease?</td>
+<td>No</td>
+</tr>
+<tr>
+<td>LR−</td>
+<td>(1 − sensitivity) / specificity</td>
+<td>How much does a negative lower it?</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>* They can vary with the disease <strong>spectrum</strong>: a test detects severe cases better than mild ones, so its sensitivity will be higher in hospital than in primary care.</p>
+<p>In the example: LR+ = 0.90 / 0.05 = <strong>18</strong>; LR− = 0.10 / 0.95 = <strong>0.11</strong>. An LR+ above 10 or an LR− below 0.1 changes the probability of disease substantially. <strong>Youden's index</strong> (sensitivity + specificity − 1 = 0.85) summarises performance in a single number.</p>
+<p>Two handy mnemonics: <strong>SnNout</strong> (with a highly <strong>s</strong>e<strong>n</strong>sitive test, a <strong>n</strong>egative rules <strong>out</strong>) and <strong>SpPin</strong> (with a highly <strong>sp</strong>ecific test, a <strong>p</strong>ositive rules <strong>in</strong>). They are approximations: the result also depends on the pre-test probability.</p>
+<h2 id="the-cut-off-and-the-roc-curve">The cut-off and the ROC curve</h2>
+<p>Many tests give a continuous value (glucose, PSA, an antibody level). Choosing where to set the "positive" threshold gains sensitivity at the cost of specificity, or vice versa:</p>
+<ul>
+<li><strong>Low threshold:</strong> detects almost all cases (high sensitivity), with more false positives.</li>
+<li><strong>High threshold:</strong> few false positives (high specificity), but cases are missed.</li>
+</ul>
+<p>The <strong>ROC curve</strong> plots sensitivity against (1 − specificity) for every possible threshold. The <strong>area under the curve</strong> (AUC) ranges from 0.5 (no better than tossing a coin) to 1 (a perfect test). Choosing the threshold is not only a statistical decision: it depends on what costs more, a false negative (missing a cancer or an <a href="../../diseases/hiv-and-aids/">HIV infection</a>) or a false positive (anxiety, invasive tests, <a href="../../methods/overdiagnosis/">overdiagnosis</a>).</p>
+<h2 id="tests-in-series-and-in-parallel">Tests in series and in parallel</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>How</th>
+<th>Effect</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>In series</strong></td>
+<td>The second test is done only if the first is positive; positive if both are</td>
+<td>Raises specificity, lowers sensitivity</td>
+<td>HIV screening with a confirmatory test; <a href="../../prevention/bowel-cancer-screening/">bowel cancer screening</a> with a faecal immunochemical test followed by colonoscopy</td>
+</tr>
+<tr>
+<td><strong>In parallel</strong></td>
+<td>Both are done; positive if either is</td>
+<td>Raises sensitivity, lowers specificity</td>
+<td>Emergency settings, when no case can be missed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Example</strong> (invented, assuming independent tests): test A with sensitivity 0.90 and specificity 0.95; test B with 0.80 and 0.90.</p>
+<ul>
+<li>In series: sensitivity = 0.90 × 0.80 = <strong>0.72</strong>; specificity = 1 − (0.05 × 0.10) = <strong>0.995</strong>.</li>
+<li>In parallel: sensitivity = 1 − (0.10 × 0.20) = <strong>0.98</strong>; specificity = 0.95 × 0.90 = <strong>0.855</strong>.</li>
+</ul>
+<h2 id="real-examples">Real examples</h2>
+<ul>
+<li><strong>Rapid SARS-CoV-2 antigen tests.</strong> The Cochrane review by Dinnes and colleagues (2022) estimated an average sensitivity of around 73% in people with symptoms, and considerably lower in people without symptoms, with specificity above 99%. That is why a negative result in a symptomatic person at the height of a <a href="../../diseases/covid-19/">COVID-19</a> wave did not rule out infection, whereas a positive was very reliable.</li>
+<li><strong>Tuberculosis.</strong> WHO regularly reviews the accuracy of rapid molecular tests; its consolidated diagnostic guidance was updated in 2024 and again in 2025, and recommends rapid molecular tests as the initial test instead of sputum smear microscopy, because of their higher sensitivity.</li>
+<li><strong>Population screening.</strong> In <a href="../../prevention/breast-cancer-screening/">breast screening</a> and <a href="../../prevention/newborn-screening/">newborn screening</a>, low prevalence means that most initial positives are false and need confirmatory tests.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong>: a diagnostic accuracy study can overestimate sensitivity if only people who tested positive are checked with the reference standard (<strong>verification bias</strong>) or if severe cases are compared with very healthy people (<strong>spectrum bias</strong>). The <a href="../../guidelines/stard/">STARD</a> guideline sets out how to report such studies, and the QUADAS-2 tool how to assess their risk of <a href="../../methods/bias-in-epidemiology/">bias</a>.</p>
+<h2 id="common-mistakes-including-in-the-media">Common mistakes, including in the media</h2>
+<ul>
+<li>"<strong>The test is 99% reliable</strong>": sensitivity, specificity or PPV? They are not the same.</li>
+<li>Applying to the general population a sensitivity obtained in hospital inpatients.</li>
+<li>Thinking that repeating the same test corrects a false positive: if the error is systematic (cross-reaction), it will recur.</li>
+<li>Forgetting the confidence interval: a 95% sensitivity calculated from 20 patients is very imprecise (see <a href="../../methods/confidence-intervals-and-p-values/">confidence intervals</a>).</li>
+</ul>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. Of 200 people with the disease, 180 test positive; of 800 without it, 40 test positive. Calculate sensitivity and specificity.</strong> Answer: sensitivity 180 / 200 = <strong>90%</strong>; specificity 760 / 800 = <strong>95%</strong>.</p>
+<p><strong>2. Which measure changes if the same test is used in a population with lower prevalence?</strong> Answer: the <strong>predictive values</strong> (PPV falls and NPV rises).</p>
+<p><strong>3. For screening in which no case should be missed, is sensitivity or specificity prioritised?</strong> Answer: <strong>sensitivity</strong>, with positives then confirmed by a more specific test.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>World Health Organization. WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Geneva: WHO; 2025.</li>
+<li>World Health Organization. WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Rapid diagnostics for tuberculosis detection. 3rd ed. Geneva: WHO; 2024.</li>
+<li>Deeks JJ, Bossuyt PM, Leeflang MM, Takwoingi Y (eds). <em>Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy</em>. Version 2.0. Cochrane; 2023.</li>
+<li>Dinnes J, Sharma P, Berhane S, et al. Rapid, point-of-care antigen tests for diagnosis of SARS-CoV-2 infection. <em>Cochrane Database Syst Rev</em>. 2022;7:CD013705.</li>
+<li>Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. <em>BMJ</em>. 2015;351:h5527.</li>
+<li>Whiting PF, Rutjes AWS, Westwood ME, et al. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. <em>Ann Intern Med</em>. 2011;155(8):529-536.</li>
+<li>Yerushalmy J. Statistical problems in assessing methods of medical diagnosis, with special reference to X-ray techniques. <em>Public Health Rep</em>. 1947;62(40):1432-1449.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/predictive-values-and-bayes-theorem/">Predictive values and Bayes&#x27; theorem</a></li><li><a href="../../../en/methods/principles-of-screening/">Principles of screening</a></li><li><a href="../../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/">Sensitivity, specificity and predictive value calculator</a></li><li><a href="../../../en/faq/does-a-positive-screening-test-mean-i-have-the-disease/">Does a positive screening test mean I have the disease?</a></li><li><a href="../../../en/guidelines/stard/">STARD</a></li><li><a href="../../../en/methods/overdiagnosis/">Overdiagnosis</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/predictive-values-and-bayes-theorem/">Predictive values and Bayes&#x27; theorem</a></li><li><a href="../../../en/methods/principles-of-screening/">Principles of screening</a></li><li><a href="../../../en/methods/overdiagnosis/">Overdiagnosis</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li><a href="../../../en/methods/causation-and-the-bradford-hill-criteria/">Causation and the Bradford Hill criteria</a></li><li><a href="../../../en/methods/the-epidemiological-triad/">The epidemiological triad</a></li><li><a href="../../../en/methods/determinants-of-health/">Determinants of health</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

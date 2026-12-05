@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Case-control studies · Epidemiopedia</title>
+<meta name="description" content="The design that starts from people with a disease and compares them with people without it to look for earlier exposures. How controls are chosen, calculating the odds ratio with an example, recall and selection bias, variants (nested, test-negative) and studies that changed public health.">
+<link rel="canonical" href="https://epidemiopedia.com/en/methods/case-control-studies/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/estudios-de-casos-y-controles/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/case-control-studies/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/estudios-de-casos-y-controles/">
+<meta property="og:title" content="Case-control studies · Epidemiopedia"><meta property="og:description" content="The design that starts from people with a disease and compares them with people without it to look for earlier exposures. How controls are chosen, calculating the odds ratio with an example, recall and selection bias, variants (nested, test-negative) and studies that changed public health."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/methods/case-control-studies/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-estudios-de-casos-y-control.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/methods/case-control-studies/#page", "url": "https://epidemiopedia.com/en/methods/case-control-studies/", "name": "Case-control studies", "description": "The design that starts from people with a disease and compares them with people without it to look for earlier exposures. How controls are chosen, calculating the odds ratio with an example, recall and selection bias, variants (nested, test-negative) and studies that changed public health.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Case-control studies", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-estudios-de-casos-y-control.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../conceptos-y-metodos/estudios-de-casos-y-controles/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/methods/">Methods</a></nav><span class="eyebrow">Methods</span><h1>Case-control studies</h1><p class="lead">The design that starts from people with a disease and compares them with people without it to look for earlier exposures. How controls are chosen, calculating the odds ratio with an example, recall and selection bias, variants (nested, test-negative) and studies that changed public health.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/concep-estudios-de-casos-y-control.jpg" alt="Hospital staff filing medical records" width="1200" height="1776" loading="lazy" decoding="async"><figcaption>A case-control study starts from the disease and looks back in search of exposures. <span class="credit">Image: Department of Defense. American Forces Information Service. Defense Visual… · Public domain · <a href="https://commons.wikimedia.org/wiki/File:A_hospital_corpsman_and_a_civilian_employee_file_medical_records_at_the_naval_hospital_-_DPLA_-_9020bad22ce0544eb2608a9d141da5df.jpeg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is">What it is</a></li><li><a href="#how-it-is-done-step-by-step">How it is done, step by step</a></li><li><a href="#the-odds-ratio-with-an-example">The odds ratio, with an example</a></li><li><a href="#variants-of-the-design">Variants of the design</a></li><li><a href="#typical-biases">Typical biases</a></li><li><a href="#studies-that-changed-public-health">Studies that changed public health</a></li><li><a href="#strengths-and-limitations">Strengths and limitations</a></li><li><a href="#typical-exam-questions">Typical exam questions</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is:</strong> An observational study that selects people <strong>with</strong> the disease (cases) and people <strong>without</strong> it (controls) from the same source population, and compares how often they were previously <strong>exposed</strong> to a possible risk factor.</li>
+<li><strong>How it is calculated:</strong> The measure of association is the <strong>exposure odds ratio (OR)</strong>: OR = (a × d) / (b × c). It does not allow incidence or absolute risk to be calculated without outside information.</li>
+<li><strong>How it is interpreted:</strong> An OR of 4.5 means the odds of having been exposed are 4.5 times higher among cases; if the disease is rare (or controls are sampled appropriately), it approximates the relative risk.</li>
+<li><strong>Common mistakes:</strong> Controls that do not represent the population the cases came from, recall bias, overmatching and reading the OR as a relative risk when the disease is common.</li>
+</ul></aside>
+<h2 id="what-it-is">What it is</h2>
+<p>If a disease is rare or takes decades to appear, following thousands of healthy people for years (a <a href="../../methods/cohort-studies/">cohort study</a>) is slow and expensive. The case-control study turns the reasoning around: it <strong>starts from the people who are ill</strong> and looks back for what distinguishes them from those who did not fall ill. With a few hundred participants and in a few months it can provide an answer.</p>
+<p>The key concept, made clear by modern epidemiology (Rothman, Greenland and Lash; Vandenbroucke and Pearce, 2012), is that a case-control study <strong>is an efficient way of studying a cohort</strong>: the cases are all (or a sample of) those who fall ill in a source population, and the controls are a <strong>sample of that same population</strong> that allows us to estimate how exposure is distributed within it. Controls do not need to be "healthy" in a strict sense, but rather <strong>people who would have been included as cases had they fallen ill</strong>.</p>
+<h2 id="how-it-is-done-step-by-step">How it is done, step by step</h2>
+<ol>
+<li><strong>Define a case</strong> with clear criteria (confirmed diagnosis, period, area). Prefer <strong>incident</strong> (new) cases to prevalent ones, so as not to mix up causes of disease with causes of survival.</li>
+<li><strong>Identify the source population</strong> of the cases (residents of an area, patients who would attend a given hospital).</li>
+<li><strong>Select controls</strong> from that population, independently of their exposure. Sources: the general population (population registers, GP lists), neighbours, friends, hospital patients admitted for causes unrelated to the exposure.</li>
+<li><strong>Measure exposure</strong> in the same way in cases and controls (standardised interview with the interviewer unaware of case status, medical records, registers, biomarkers).</li>
+<li><strong>Analyse</strong>: crude OR, OR adjusted by logistic regression (conditional if there is matching) and its <a href="../../methods/confidence-intervals-and-p-values/">confidence interval</a>.</li>
+</ol>
+<h2 id="the-odds-ratio-with-an-example">The odds ratio, with an example</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cases</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exposed</td>
+<td>a</td>
+<td>b</td>
+</tr>
+<tr>
+<td>Unexposed</td>
+<td>c</td>
+<td>d</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Odds of exposure in cases: a / c; in controls: b / d.</li>
+<li><strong><a href="../../methods/odds-ratio/">OR</a> = (a / c) / (b / d) = (a × d) / (b × c)</strong></li>
+<li><strong>SE(ln OR) = √(1/a + 1/b + 1/c + 1/d)</strong>; 95% CI = exp(ln OR ± 1.96 × SE)</li>
+</ul>
+<p><strong>Example (invented data).</strong> A study includes 200 people with bladder cancer and 400 controls from the same area. 120 cases and 100 controls have worked with industrial dyes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cases</th>
+<th>Controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exposed to dyes</td>
+<td>120</td>
+<td>100</td>
+</tr>
+<tr>
+<td>Unexposed</td>
+<td>80</td>
+<td>300</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>200</td>
+<td>400</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>OR</strong> = (120 × 300) / (100 × 80) = 36,000 / 8,000 = <strong>4.5</strong>.</li>
+<li><strong>SE(ln OR)</strong> = √(1/120 + 1/100 + 1/80 + 1/300) = √(0.00833 + 0.01 + 0.0125 + 0.00333) = √0.03417 = <strong>0.185</strong>.</li>
+<li>ln 4.5 = 1.504; 1.96 × 0.185 = 0.362 → log limits 1.142 and 1.866.</li>
+<li><strong>95% CI</strong> = exp(1.142) to exp(1.866) = <strong>3.13 to 6.46</strong>.</li>
+<li>Because bladder cancer is rare, the OR approximates the relative risk: exposed people would have about 4.5 times the risk.</li>
+<li>Bonus: using Miettinen's formula, the <a href="../../methods/attributable-risk-and-attributable-fraction/">population attributable fraction</a> would be 0.60 × (4.5 − 1) / 4.5 = <strong>47%</strong> (60% of cases were exposed).</li>
+</ol>
+<p>You can reproduce the table with the <a href="../../calculators/2-2-table-calculator/">2×2 table calculator</a>.</p>
+<h3 id="when-does-the-or-equal-the-relative-risk">When does the OR equal the relative risk?</h3>
+<ul>
+<li>If controls are sampled <strong>at the end of follow-up</strong> from those who did not fall ill, the OR resembles the RR only if the disease is <strong>rare</strong> (roughly under 10%): this is Cornfield's "rare disease assumption" (1951).</li>
+<li>If controls are sampled <strong>at the time each case occurs</strong> from those still at risk (incidence density sampling), the OR estimates the <strong>rate ratio</strong> without the disease needing to be rare.</li>
+<li>In the <strong>case-cohort</strong> design, where controls are a sample of the whole cohort at baseline, the OR estimates the <strong>risk ratio</strong>.</li>
+</ul>
+<h2 id="variants-of-the-design">Variants of the design</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Variant</th>
+<th>How it works</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Population-based</strong></td>
+<td>Controls from the general population of the area</td>
+<td>Cancer studies; the standard</td>
+</tr>
+<tr>
+<td><strong>Hospital-based</strong></td>
+<td>Controls admitted for other reasons</td>
+<td>Cheaper; risk of Berkson's bias</td>
+</tr>
+<tr>
+<td><strong>Nested in a cohort</strong></td>
+<td>Cases and controls come from a cohort with stored samples</td>
+<td>Expensive biomarkers</td>
+</tr>
+<tr>
+<td><strong>Case-cohort</strong></td>
+<td>A random subcohort as the comparison group</td>
+<td>Several outcomes with the same subcohort</td>
+</tr>
+<tr>
+<td><strong>Test-negative</strong></td>
+<td>People with symptoms who are tested: positives are cases, negatives are controls</td>
+<td>Effectiveness of <a href="../../vaccines/flu-vaccine/">flu vaccine</a> and COVID-19 vaccines</td>
+</tr>
+<tr>
+<td><strong>Case-crossover</strong></td>
+<td>Each case is their own control in another period</td>
+<td>Acute triggers (air pollution, alcohol and injuries)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>test-negative</strong> design is now the basis for the annual estimate of influenza <a href="../../vaccines/vaccine-efficacy-and-effectiveness/">vaccine effectiveness</a> in Europe: the VEBIS multicentre studies, coordinated by ECDC, publish interim estimates using this method in <em>Eurosurveillance</em> each season (for example, those for the 2024/25 season, published in February 2025). The UK Health Security Agency (UKHSA) uses the same design for its own seasonal estimates.</p>
+<h2 id="typical-biases">Typical biases</h2>
+<ul>
+<li><strong>Control selection bias:</strong> if controls do not reflect the exposure of the source population, the OR is distorted.</li>
+<li><strong>Berkson's bias:</strong> with hospital controls, if the exposure also causes the controls' admissions (for example, smoking and controls with bronchitis), the OR is underestimated.</li>
+<li><strong>Recall bias:</strong> people who have fallen ill remember and search for their past exposures more (mothers of children with malformations recall medicines taken in pregnancy better).</li>
+<li><strong>Interviewer bias:</strong> if the interviewer knows who is a case, they may probe more insistently.</li>
+<li><strong>Overmatching:</strong> matching on a variable linked to exposure that is not a <a href="../../methods/confounding-and-effect-modification/">confounder</a> reduces efficiency or biases towards 1.</li>
+<li><strong>Prevalent cases:</strong> they mix survival factors with risk factors.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important</strong></p>
+<p>When the disease is <strong>common</strong> and controls are chosen from non-cases at the end, the OR <strong>overstates</strong> the relative risk: with a risk of 40% versus 20%, the RR is 2.0 but the OR is 2.67. In the media, an OR of 2.67 is often wrongly reported as "almost three times the risk". And, as with any observational design, a high OR does not prove causation (see <a href="../../methods/bias-in-epidemiology/">bias in epidemiology</a>).</p>
+<h2 id="studies-that-changed-public-health">Studies that changed public health</h2>
+<ul>
+<li><strong>Tobacco and lung cancer (1950).</strong> Richard Doll and Austin Bradford Hill in the <em>BMJ</em>, and Ernst Wynder and Evarts Graham in <em>JAMA</em>, published case-control studies in the same year showing a strong association between smoking and lung cancer. They paved the way for the British doctors cohort (see <a href="../../people/richard-doll-and-austin-bradford-hill/">Richard Doll and Austin Bradford Hill</a> and <a href="../../diseases/smoking/">smoking</a>).</li>
+<li><strong>Diethylstilbestrol (1971).</strong> Herbst and colleagues compared 8 young women with clear-cell adenocarcinoma of the vagina with 32 controls: 7 of the 8 mothers of cases had taken diethylstilbestrol during pregnancy, compared with none of the controls' mothers. With just 40 people, a transplacental carcinogen was identified.</li>
+<li><strong>Toxic oil syndrome (1981).</strong> The epidemiological investigation in Spain used case-control studies to link the disease to the consumption of denatured rapeseed oil sold loose, after initial infectious hypotheses (see <a href="../../outbreaks/toxic-oil-syndrome-1981/">toxic oil syndrome</a>).</li>
+<li><strong>Outbreak investigation.</strong> When the whole exposed cohort cannot be identified (a community outbreak of <a href="../../diseases/listeriosis/">listeriosis</a> or <a href="../../diseases/salmonellosis/">salmonellosis</a>), what the cases ate is compared with what community controls ate (see <a href="../../surveillance/investigating-an-outbreak-step-by-step/">investigating an outbreak step by step</a>).</li>
+</ul>
+<h2 id="strengths-and-limitations">Strengths and limitations</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Strengths</th>
+<th>Limitations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quick and cheap</td>
+<td>Does not measure incidence or absolute risk</td>
+</tr>
+<tr>
+<td>Ideal for <strong>rare diseases</strong> and long latency</td>
+<td>Inefficient for rare exposures</td>
+</tr>
+<tr>
+<td>Studies <strong>many exposures</strong> at once</td>
+<td>Vulnerable to selection and recall bias</td>
+</tr>
+<tr>
+<td>Useful in outbreaks, with results in days</td>
+<td>Temporal sequence may be uncertain</td>
+</tr>
+</tbody>
+</table></div>
+<p>For reporting, the <a href="../../guidelines/strobe/">STROBE</a> guideline is used; it requires a description of how cases and controls were chosen, the ratio of controls to cases and the matching criteria.</p>
+<h2 id="typical-exam-questions">Typical exam questions</h2>
+<p><strong>1. Which measure of association is calculated in a case-control study, and why not the relative risk?</strong>
+The odds ratio, because the numbers of cases and controls are fixed by the investigator and incidence among exposed and unexposed people is unknown.</p>
+<p><strong>2. In a study, 40 of 100 cases and 20 of 100 controls were exposed. What is the OR?</strong>
+OR = (40 × 80) / (60 × 20) = 3,200 / 1,200 = <strong>2.67</strong>.</p>
+<p><strong>3. What is recall bias and how is it reduced?</strong>
+A difference in how cases and controls recall exposure. It is reduced by using data recorded before diagnosis, structured questionnaires, blinded interviewers and controls with another disease.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Doll R, Hill AB. Smoking and carcinoma of the lung: preliminary report. <em>BMJ</em>. 1950;2(4682):739-748.</li>
+<li>Wynder EL, Graham EA. Tobacco smoking as a possible etiologic factor in bronchiogenic carcinoma. <em>JAMA</em>. 1950;143(4):329-336.</li>
+<li>Herbst AL, Ulfelder H, Poskanzer DC. Adenocarcinoma of the vagina: association of maternal stilbestrol therapy with tumor appearance in young women. <em>N Engl J Med</em>. 1971;284(15):878-881.</li>
+<li>Cornfield J. A method of estimating comparative rates from clinical data. <em>J Natl Cancer Inst</em>. 1951;11(6):1269-1275.</li>
+<li>Vandenbroucke JP, Pearce N. Case-control studies: basic concepts. <em>Int J Epidemiol</em>. 2012;41(5):1480-1489.</li>
+<li>Jackson ML, Nelson JC. The test-negative design for estimating influenza vaccine effectiveness. <em>Vaccine</em>. 2013;31(17):2165-2168.</li>
+<li>Interim 2024/25 influenza vaccine effectiveness: eight European studies, September 2024 to January 2025. <em>Euro Surveill</em>. 2025;30(7).</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2025 (revised online version, 2024).</li>
+<li>Rothman KJ, Greenland S, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4th ed. Philadelphia: Wolters Kluwer; 2021.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/odds-ratio/">Odds ratio</a></li><li><a href="../../../en/methods/cohort-studies/">Cohort studies</a></li><li><a href="../../../en/methods/bias-in-epidemiology/">Bias in epidemiology</a></li><li><a href="../../../en/outbreaks/toxic-oil-syndrome-1981/">Toxic oil syndrome (1981)</a></li><li><a href="../../../en/vaccines/vaccine-efficacy-and-effectiveness/">Vaccine efficacy and effectiveness</a></li><li><a href="../../../en/surveillance/investigating-an-outbreak-step-by-step/">Investigating an outbreak step by step</a></li></ul></div><div class="box"><h4>In this section: Methods</h4><ul><li><a href="../../../en/methods/cohort-studies/">Cohort studies</a></li><li><a href="../../../en/methods/cross-sectional-studies/">Cross-sectional studies</a></li><li><a href="../../../en/methods/ecological-studies/">Ecological studies</a></li><li><a href="../../../en/methods/randomised-controlled-trials/">Randomised controlled trials</a></li><li><a href="../../../en/methods/systematic-reviews-and-meta-analyses/">Systematic reviews and meta-analyses</a></li><li><a href="../../../en/methods/evidence-hierarchy-and-grade/">Evidence hierarchy and GRADE</a></li><li><a href="../../../en/methods/what-is-epidemiology/">What is epidemiology</a></li><li><a href="../../../en/methods/natural-history-of-disease/">Natural history of disease</a></li><li class="all"><a href="../../../en/methods/"><b>See all 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

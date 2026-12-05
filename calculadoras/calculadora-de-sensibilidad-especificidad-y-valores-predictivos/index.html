@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de sensibilidad, especificidad y valores predictivos · Epidemiopedia</title>
+<meta name="description" content="Calcula sensibilidad, especificidad, valores predictivos positivo y negativo, cocientes de probabilidad y exactitud de una prueba, y comprueba cómo cambia el valor predictivo con la prevalencia. Fórmulas, ejemplo resuelto y trampas.">
+<link rel="canonical" href="https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/sensitivity-specificity-and-predictive-value-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">
+<meta property="og:title" content="Calculadora de sensibilidad, especificidad y valores predictivos · Epidemiopedia"><meta property="og:description" content="Calcula sensibilidad, especificidad, valores predictivos positivo y negativo, cocientes de probabilidad y exactitud de una prueba, y comprueba cómo cambia el valor predictivo con la prevalencia. Fórmulas, ejemplo resuelto y trampas."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-sensibilidad.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/#page", "url": "https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/", "name": "Calculadora de sensibilidad, especificidad y valores predictivos", "description": "Calcula sensibilidad, especificidad, valores predictivos positivo y negativo, cocientes de probabilidad y exactitud de una prueba, y comprueba cómo cambia el valor predictivo con la prevalencia. Fórmulas, ejemplo resuelto y trampas.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Calculadora de sensibilidad, especificidad y valores predictivos", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-sensibilidad.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/calculators/sensitivity-specificity-and-predictive-value-calculator/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../calculadoras/">Calculadoras</a></nav><span class="eyebrow">Calculadoras</span><h1>Calculadora de sensibilidad, especificidad y valores predictivos</h1><p class="lead">Calcula sensibilidad, especificidad, valores predictivos positivo y negativo, cocientes de probabilidad y exactitud de una prueba, y comprueba cómo cambia el valor predictivo con la prevalencia. Fórmulas, ejemplo resuelto y trampas.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/calcul-calculadora-de-sensibilidad.jpg" alt="Prueba de diagnóstico rápido de malaria" width="1200" height="900" loading="lazy" decoding="async"><figcaption>El mismo test puede ser muy útil en una consulta especializada y engañoso en un cribado poblacional. <span class="credit">Imagen: Nicole Schiegg/USAID. · Dominio público · <a href="https://commons.wikimedia.org/wiki/File:Malaria_rapid_diagnostic_test.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve">Para qué sirve</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#que-datos-necesitas">Qué datos necesitas</a></li><li><a href="#ejemplo-resuelto">Ejemplo resuelto</a></li><li><a href="#como-leer-el-resultado">Cómo leer el resultado</a></li><li><a href="#limitaciones">Limitaciones</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Para qué sirve:</strong> Mide lo bien que una prueba distingue a quien tiene una enfermedad de quien no, y calcula la probabilidad de estar enfermo tras un resultado positivo o negativo.</li>
+<li><strong>Qué datos necesitas:</strong> Los cuatro recuentos de un estudio de validación (verdaderos y falsos positivos y negativos) o bien la sensibilidad, la especificidad y la prevalencia.</li>
+<li><strong>Cómo leer el resultado:</strong> Sensibilidad y especificidad son propiedades de la prueba; los valores predictivos dependen además de la prevalencia en tu población.</li>
+<li><strong>Cuidado con:</strong> <strong>Una prueba positiva en una población de baja prevalencia es a menudo un falso positivo.</strong></li>
+</ul></aside>
+<div class="calc" data-calc="2" data-lang="es"></div><script src="../../assets/calc.js?v=1" defer></script><h2 id="para-que-sirve">Para qué sirve</h2>
+<p>Antes de usar una prueba (un test rápido de antígenos, una mamografía, una prueba de sangre oculta en heces) hay que saber <strong>cuánto acierta</strong>. La calculadora resume un estudio de exactitud diagnóstica y, sobre todo, permite responder a la pregunta que importa a la persona: <strong>«me ha salido positivo, ¿qué probabilidad tengo de estar enferma?»</strong>. Es la base de los <a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">criterios de un buen cribado</a>.</p>
+<h2 id="formulas">Fórmulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermos</th>
+<th>Sanos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prueba positiva</strong></td>
+<td>VP (verdaderos positivos)</td>
+<td>FP (falsos positivos)</td>
+</tr>
+<tr>
+<td><strong>Prueba negativa</strong></td>
+<td>FN (falsos negativos)</td>
+<td>VN (verdaderos negativos)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Fórmula</th>
+<th>Qué responde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">Sensibilidad</a></td>
+<td>VP / (VP + FN)</td>
+<td>De los enfermos, ¿cuántos detecta?</td>
+</tr>
+<tr>
+<td>Especificidad</td>
+<td>VN / (VN + FP)</td>
+<td>De los sanos, ¿cuántos descarta?</td>
+</tr>
+<tr>
+<td><a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">Valor predictivo positivo</a> (VPP)</td>
+<td>VP / (VP + FP)</td>
+<td>Si sale positivo, ¿probabilidad de enfermedad?</td>
+</tr>
+<tr>
+<td>Valor predictivo negativo (VPN)</td>
+<td>VN / (VN + FN)</td>
+<td>Si sale negativo, ¿probabilidad de estar sano?</td>
+</tr>
+<tr>
+<td>Cociente de probabilidad positivo (CP+)</td>
+<td>Sensibilidad / (1 − especificidad)</td>
+<td>Cuánto aumenta un positivo las odds de enfermedad</td>
+</tr>
+<tr>
+<td>Cociente de probabilidad negativo (CP−)</td>
+<td>(1 − sensibilidad) / especificidad</td>
+<td>Cuánto las reduce un negativo</td>
+</tr>
+<tr>
+<td>Exactitud</td>
+<td>(VP + VN) / total</td>
+<td>Proporción de aciertos (engañosa)</td>
+</tr>
+<tr>
+<td>Índice de Youden</td>
+<td>Sensibilidad + especificidad − 1</td>
+<td>Resumen de 0 a 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si partes de sensibilidad (S), especificidad (E) y prevalencia (P):</p>
+<ul>
+<li>VPP = S × P / [S × P + (1 − E) × (1 − P)]</li>
+<li>VPN = E × (1 − P) / [E × (1 − P) + (1 − S) × P]</li>
+</ul>
+<p>Es el <strong>teorema de Bayes</strong>. En forma de odds: odds posprueba = odds preprueba × CP.</p>
+<h2 id="que-datos-necesitas">Qué datos necesitas</h2>
+<ul>
+<li>O bien los <strong>cuatro recuentos</strong> de un estudio que comparó la prueba con un patrón de referencia en las mismas personas.</li>
+<li>O bien la <strong>sensibilidad y la especificidad</strong> publicadas (de ficha técnica, de una revisión Cochrane o de la OMS) y la <strong>prevalencia</strong> o probabilidad previa de tu población.</li>
+</ul>
+<h2 id="ejemplo-resuelto">Ejemplo resuelto</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Una prueba con sensibilidad del 90 % y especificidad del 95 % se aplica a 10.000 personas.</p>
+<p><strong>Escenario A: cribado poblacional, prevalencia del 1 %.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enfermos (100)</th>
+<th>Sanos (9.900)</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positivo</td>
+<td>90</td>
+<td>495</td>
+<td>585</td>
+</tr>
+<tr>
+<td>Negativo</td>
+<td>10</td>
+<td>9.405</td>
+<td>9.415</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>VP = 0,90 × 100 = 90; FN = 10. VN = 0,95 × 9.900 = 9.405; FP = 495.</li>
+<li><strong>VPP = 90 / 585 = 15,4 %</strong>: de cada 100 positivos, solo unos 15 están enfermos.</li>
+<li><strong>VPN = 9.405 / 9.415 = 99,9 %</strong>.</li>
+<li>CP+ = 0,90 / 0,05 = <strong>18</strong>; CP− = 0,10 / 0,95 = <strong>0,11</strong>.</li>
+<li>Comprobación con odds: 1/99 × 18 = 0,18 → probabilidad 0,18 / 1,18 = 15,4 %.</li>
+</ol>
+<p><strong>Escenario B: consulta con síntomas, prevalencia del 20 %.</strong> Con la misma prueba: 1.800 VP, 400 FP, 200 FN y 7.600 VN. <strong>VPP = 1.800 / 2.200 = 81,8 %</strong>; VPN = 97,4 %.</p>
+<p>La prueba no ha cambiado; ha cambiado la población.</p>
+<h2 id="como-leer-el-resultado">Cómo leer el resultado</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Cociente de probabilidad</th>
+<th>Efecto sobre la probabilidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CP+ &gt; 10 o CP− &lt; 0,1</td>
+<td>Grande: suele cambiar la decisión</td>
+</tr>
+<tr>
+<td>CP+ 5-10 o CP− 0,1-0,2</td>
+<td>Moderado</td>
+</tr>
+<tr>
+<td>CP+ 2-5 o CP− 0,2-0,5</td>
+<td>Pequeño</td>
+</tr>
+<tr>
+<td>Cercano a 1</td>
+<td>La prueba apenas aporta</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Una prueba <strong>muy sensible</strong>, si sale negativa, ayuda a descartar.</li>
+<li>Una prueba <strong>muy específica</strong>, si sale positiva, ayuda a confirmar.</li>
+</ul>
+<p><strong>Cuidado con la interpretación.</strong> Una exactitud del 95 % parece excelente, pero en el escenario A se consigue casi solo acertando con los sanos. Mira siempre el VPP en la prevalencia real. Es la razón por la que en los cribados un positivo exige confirmación, como se explica en <a href="../../preguntas-frecuentes/un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad/">¿un positivo en un cribado significa que tengo la enfermedad?</a>, y por la que cribar poblaciones de muy bajo riesgo genera muchos falsos positivos y <a href="../../conceptos-y-metodos/sobrediagnostico/">sobrediagnóstico</a>.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li><strong>Incertidumbre:</strong> con 100 enfermos, una sensibilidad del 90 % tiene un IC 95 % aproximado de 83 % a 94 % (método de Wilson). Pide siempre los <a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">intervalos de confianza</a>.</li>
+<li><strong>Espectro:</strong> una prueba validada en enfermos graves y sanos jóvenes rinde peor en la práctica real (sesgo de espectro); revisa la población del estudio con QUADAS-2 y STARD.</li>
+<li><strong>Patrón de referencia imperfecto:</strong> si el patrón falla, todas las cifras se distorsionan (ver <a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgos en epidemiología</a>).</li>
+<li><strong>Umbral:</strong> en pruebas cuantitativas, cambiar el punto de corte cambia sensibilidad y especificidad en direcciones opuestas.</li>
+<li><strong>Pruebas en serie:</strong> aplicar dos pruebas seguidas no es independiente y la fórmula simple puede sobrestimar el VPP final.</li>
+</ul>
+<p>En la práctica, el cribado del <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-mama/">cáncer de mama</a> o del <a href="../../prevencion-y-salud-publica/cribado-de-cancer-colorrectal/">cáncer colorrectal</a> ilustra bien estos números. Para el análisis de un estudio clásico de exposición y enfermedad, usa la <a href="../calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>US Preventive Services Task Force. Screening for breast cancer: US Preventive Services Task Force recommendation statement. <em>JAMA</em>. 2024;331(22):1918-1930.</li>
+<li>World Health Organization. <em>WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Rapid diagnostics for tuberculosis detection</em>. 3.ª ed. Ginebra: OMS; 2024.</li>
+<li>Deeks JJ, Bossuyt PM, Leeflang MM, Takwoingi Y (eds.). <em>Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy</em>. Versión 2.0. Cochrane; 2023.</li>
+<li>Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. <em>BMJ</em>. 2015;351:h5527.</li>
+<li>Whiting PF, Rutjes AWS, Westwood ME, et al. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. <em>Ann Intern Med</em>. 2011;155(8):529-536.</li>
+<li>Casscells W, Schoenberger A, Graboys TB. Interpretation by physicians of clinical laboratory results. <em>N Engl J Med</em>. 1978;299(18):999-1001.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/sensibilidad-y-especificidad/">Sensibilidad y especificidad</a></li><li><a href="../../conceptos-y-metodos/valores-predictivos-y-teorema-de-bayes/">Valores predictivos y teorema de Bayes</a></li><li><a href="../../conceptos-y-metodos/criterios-de-un-buen-cribado/">Criterios de un buen cribado</a></li><li><a href="../../conceptos-y-metodos/sobrediagnostico/">Sobrediagnóstico</a></li><li><a href="../../preguntas-frecuentes/un-positivo-en-un-cribado-significa-que-tengo-la-enfermedad/">¿Un positivo en un cribado significa que tengo la enfermedad?</a></li></ul></div><div class="box"><h4>En esta sección: Calculadoras</h4><ul><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">Calculadora de tasas estandarizadas</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li><li><a href="../../calculadoras/calculadora-de-nnt/">Calculadora de NNT</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../calculadoras/calculadora-de-intervalos-de-confianza/">Calculadora de intervalos de confianza</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de tasas estandarizadas · Epidemiopedia</title>
+<meta name="description" content="Ajusta por edad la mortalidad o la incidencia de dos poblaciones para compararlas de forma justa. Método directo (tasa estandarizada) e indirecto (razón de mortalidad estandarizada, RME), con fórmulas, ejemplo resuelto e intervalo de confianza.">
+<link rel="canonical" href="https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/standardised-rate-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/">
+<meta property="og:title" content="Calculadora de tasas estandarizadas · Epidemiopedia"><meta property="og:description" content="Ajusta por edad la mortalidad o la incidencia de dos poblaciones para compararlas de forma justa. Método directo (tasa estandarizada) e indirecto (razón de mortalidad estandarizada, RME), con fórmulas, ejemplo resuelto e intervalo de confianza."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-tasas-estand.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/#page", "url": "https://epidemiopedia.com/calculadoras/calculadora-de-tasas-estandarizadas/", "name": "Calculadora de tasas estandarizadas", "description": "Ajusta por edad la mortalidad o la incidencia de dos poblaciones para compararlas de forma justa. Método directo (tasa estandarizada) e indirecto (razón de mortalidad estandarizada, RME), con fórmulas, ejemplo resuelto e intervalo de confianza.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Calculadora de tasas estandarizadas", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-tasas-estand.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/calculators/standardised-rate-calculator/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../calculadoras/">Calculadoras</a></nav><span class="eyebrow">Calculadoras</span><h1>Calculadora de tasas estandarizadas</h1><p class="lead">Ajusta por edad la mortalidad o la incidencia de dos poblaciones para compararlas de forma justa. Método directo (tasa estandarizada) e indirecto (razón de mortalidad estandarizada, RME), con fórmulas, ejemplo resuelto e intervalo de confianza.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/calcul-calculadora-de-tasas-estand.jpg" alt="Pirámide de población de Toronto, 2021" width="1200" height="609" loading="lazy" decoding="async"><figcaption>Estandarizar permite comparar poblaciones como si tuvieran la misma estructura de edad. <span class="credit">Imagen: CaelemSG · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Toronto_Population_Pyramid,_2021.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve">Para qué sirve</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#que-datos-necesitas">Qué datos necesitas</a></li><li><a href="#ejemplo-resuelto">Ejemplo resuelto</a></li><li><a href="#como-leer-el-resultado">Cómo leer el resultado</a></li><li><a href="#limitaciones">Limitaciones</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Para qué sirve:</strong> Compara tasas de mortalidad o de incidencia entre poblaciones (países, comunidades, años) eliminando el efecto de que una esté más envejecida que otra.</li>
+<li><strong>Qué datos necesitas:</strong> Método directo: casos y población por grupos de edad de cada población y una población estándar. Método indirecto: población por edad del grupo estudiado, casos totales observados y tasas de referencia por edad.</li>
+<li><strong>Cómo leer el resultado:</strong> La tasa estandarizada es una cifra ficticia útil solo para comparar. Una RME de 1,20 indica un 20 % más de muertes de las esperadas por su edad.</li>
+<li><strong>Cuidado con:</strong> Comparar solo tasas estandarizadas con la <strong>misma</strong> población estándar, y no comparar varias RME entre sí.</li>
+</ul></aside>
+<div class="calc" data-calc="3" data-lang="es"></div><script src="../../assets/calc.js?v=1" defer></script><h2 id="para-que-sirve">Para qué sirve</h2>
+<p>La edad es el mayor determinante del riesgo de morir. Una comunidad envejecida tiene más muertes por habitante aunque a cada edad se viva igual o mejor. Comparar tasas brutas mezcla esa diferencia de edad con el efecto que nos interesa: es un problema de <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión</a>. La teoría completa está en la ficha de <a href="../../conceptos-y-metodos/estandarizacion-de-tasas/">estandarización de tasas</a>; aquí se explica cómo hacer el cálculo.</p>
+<h2 id="formulas">Fórmulas</h2>
+<p><strong>Método directo</strong> (poblaciones grandes, tasas por edad estables):</p>
+<ul>
+<li>Tasa específica de la edad i = casos_i / población_i</li>
+<li>Casos esperados en el estándar = suma de (tasa_i × población estándar_i)</li>
+<li>Tasa estandarizada directa (TED) = casos esperados / población estándar total</li>
+<li>Razón de tasas estandarizadas = TED de A / TED de B</li>
+</ul>
+<p><strong>Método indirecto</strong> (poblaciones pequeñas o pocos casos por grupo):</p>
+<ul>
+<li>Casos esperados (E) = suma de (tasa de referencia_i × población estudiada_i)</li>
+<li><strong>Razón de mortalidad (o incidencia) estandarizada, RME = observados (O) / esperados (E)</strong></li>
+<li>IC 95 % aproximado de Byar: límite inferior = O × [1 − 1/(9O) − 1,96/(3√O)]³ / E; límite superior = (O+1) × [1 − 1/(9(O+1)) + 1,96/(3√(O+1))]³ / E</li>
+</ul>
+<p>Poblaciones estándar habituales: la <strong>europea de 2013</strong> (Eurostat) y la <strong>mundial de la OMS</strong> (2001), frecuente en comparaciones internacionales; el GBD usa un estándar propio.</p>
+<h2 id="que-datos-necesitas">Qué datos necesitas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Directo</th>
+<th>Indirecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Población por grupo de edad de cada población estudiada</td>
+<td>Sí</td>
+<td>Sí</td>
+</tr>
+<tr>
+<td>Casos o muertes por grupo de edad</td>
+<td>Sí</td>
+<td>No (basta el total)</td>
+</tr>
+<tr>
+<td>Población estándar por edad</td>
+<td>Sí</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Tasas de referencia por edad</td>
+<td>No</td>
+<td>Sí</td>
+</tr>
+</tbody>
+</table></div>
+<p>Usa los mismos grupos de edad en todas las fuentes y en las mismas unidades.</p>
+<h2 id="ejemplo-resuelto">Ejemplo resuelto</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Dos regiones de 100.000 habitantes cada una. La región B está más envejecida.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Edad</th>
+<th>Población A</th>
+<th>Muertes A</th>
+<th>Tasa A (‰)</th>
+<th>Población B</th>
+<th>Muertes B</th>
+<th>Tasa B (‰)</th>
+<th>Estándar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-44</td>
+<td>70.000</td>
+<td>35</td>
+<td>0,5</td>
+<td>40.000</td>
+<td>16</td>
+<td>0,4</td>
+<td>60.000</td>
+</tr>
+<tr>
+<td>45-64</td>
+<td>20.000</td>
+<td>100</td>
+<td>5</td>
+<td>30.000</td>
+<td>120</td>
+<td>4</td>
+<td>25.000</td>
+</tr>
+<tr>
+<td>65 y más</td>
+<td>10.000</td>
+<td>400</td>
+<td>40</td>
+<td>30.000</td>
+<td>1.050</td>
+<td>35</td>
+<td>15.000</td>
+</tr>
+<tr>
+<td>Total</td>
+<td>100.000</td>
+<td>535</td>
+<td><strong>5,35</strong></td>
+<td>100.000</td>
+<td>1.186</td>
+<td><strong>11,86</strong></td>
+<td>100.000</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>Tasas brutas: B (11,86 ‰) parece más del doble de mala que A (5,35 ‰).</li>
+<li>Muertes esperadas en el estándar con las tasas de A: 0,5 × 60 + 5 × 25 + 40 × 15 = 30 + 125 + 600 = 755 → <strong>TED A = 7,55 ‰</strong>.</li>
+<li>Con las tasas de B: 0,4 × 60 + 4 × 25 + 35 × 15 = 24 + 100 + 525 = 649 → <strong>TED B = 6,49 ‰</strong>.</li>
+<li>Razón de tasas estandarizadas B/A = 6,49 / 7,55 = <strong>0,86</strong>: a igualdad de edad, B tiene un 14 % menos de mortalidad. La diferencia bruta se debía a la edad.</li>
+</ol>
+<p><strong>Método indirecto (ejemplo).</strong> Un municipio C tiene 2.000 habitantes de 0-44 años, 1.000 de 45-64 y 1.000 de 65 y más, y 50 muertes. Con las tasas de A como referencia: E = 2 × 0,5 + 1 × 5 + 1 × 40 = 1 + 5 + 40 = 46. <strong>RME = 50 / 46 = 1,09</strong> (IC 95 % de Byar: 0,81 a 1,43). Hay un 9 % más de muertes de las esperadas, pero el intervalo es compatible con ningún exceso.</p>
+<h2 id="como-leer-el-resultado">Cómo leer el resultado</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Resultado</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TED de A mayor que TED de B</td>
+<td>A tiene más mortalidad a igualdad de estructura de edad</td>
+</tr>
+<tr>
+<td>Razón de tasas o RME = 1</td>
+<td>Igual a la referencia</td>
+</tr>
+<tr>
+<td>RME &gt; 1</td>
+<td>Más casos de los esperados por la edad</td>
+</tr>
+<tr>
+<td>RME &lt; 1</td>
+<td>Menos de los esperados</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cuidado con la interpretación.</strong> El valor absoluto de una TED depende del estándar elegido: una tasa estandarizada a la población europea no puede compararse con otra estandarizada a la mundial. Y dos RME de municipios distintos no se comparan entre sí, porque cada una se pondera con su propia estructura de edad.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li>La estandarización <strong>resume</strong>; si las razones de tasas por edad van en sentidos opuestos (modificación del efecto), el resumen oculta información y conviene mostrar las tasas específicas.</li>
+<li>Con pocos casos por grupo de edad las tasas directas son inestables: usa el método indirecto o agrupa edades.</li>
+<li>Ajusta solo por las variables incluidas (edad, sexo); no por nivel socioeconómico ni otras <a href="../../prevencion-y-salud-publica/desigualdades-sociales-en-salud/">desigualdades</a>.</li>
+<li>La calidad depende de los numeradores (certificados de defunción, <a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">registros de cáncer y de mortalidad</a>) y de los padrones.</li>
+</ul>
+<p>El INE publica cada año la estadística de defunciones según la causa de muerte (la de 2024, en 2025), con datos por edad que permiten estandarizar y comparar comunidades autónomas. Relacionado: <a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">tasas de mortalidad y letalidad</a>, <a href="../../conceptos-y-metodos/transicion-epidemiologica-y-demografica/">transición demográfica</a>, <a href="../../conceptos-y-metodos/exceso-de-mortalidad/">exceso de mortalidad</a> y <a href="../../conceptos-y-metodos/anos-de-vida-ajustados-por-discapacidad/">AVAD</a>. Para comparar dos grupos con una tabla simple, usa la <a href="../calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Instituto Nacional de Estadística. <a href="https://ine.es/dyngs/Prensa/pEDCM2024.htm" rel="noopener">Estadística de defunciones según la causa de muerte. Año 2024</a>. Madrid: INE; 2025.</li>
+<li>GBD 2023 Disease and Injury and Risk Factor Collaborators. Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, 1990–2023. <em>Lancet</em>. 2025;406(10513).</li>
+<li>Eurostat. <em>Revision of the European Standard Population. Report of Eurostat's task force</em>. Luxemburgo: Oficina de Publicaciones de la Unión Europea; 2013.</li>
+<li>Ahmad OB, Boschi-Pinto C, Lopez AD, et al. <em>Age standardization of rates: a new WHO standard</em>. GPE Discussion Paper Series n.º 31. Ginebra: OMS; 2001.</li>
+<li>Breslow NE, Day NE. <em>Statistical Methods in Cancer Research. Volume II: The Design and Analysis of Cohort Studies</em>. IARC Scientific Publications n.º 82. Lyon: IARC; 1987.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/estandarizacion-de-tasas/">Estandarización de tasas</a></li><li><a href="../../conceptos-y-metodos/tasas-de-mortalidad-y-letalidad/">Tasas de mortalidad y letalidad</a></li><li><a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">Confusión y modificación del efecto</a></li><li><a href="../../conceptos-y-metodos/transicion-epidemiologica-y-demografica/">Transición epidemiológica y demográfica</a></li><li><a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">Registros de cáncer y de mortalidad</a></li></ul></div><div class="box"><h4>En esta sección: Calculadoras</h4><ul><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li><li><a href="../../calculadoras/calculadora-de-nnt/">Calculadora de NNT</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../calculadoras/calculadora-de-intervalos-de-confianza/">Calculadora de intervalos de confianza</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

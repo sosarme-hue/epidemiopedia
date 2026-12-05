@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de tabla 2×2 · Epidemiopedia</title>
+<meta name="description" content="Introduce los cuatro números de una tabla de contingencia y obtén riesgo relativo, odds ratio, diferencia de riesgos, NNT, fracción atribuible y chi cuadrado, con sus intervalos de confianza. Fórmulas, ejemplo resuelto y cuándo usar cada medida.">
+<link rel="canonical" href="https://epidemiopedia.com/calculadoras/calculadora-de-tabla-2-2/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-tabla-2-2/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/2-2-table-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-tabla-2-2/">
+<meta property="og:title" content="Calculadora de tabla 2×2 · Epidemiopedia"><meta property="og:description" content="Introduce los cuatro números de una tabla de contingencia y obtén riesgo relativo, odds ratio, diferencia de riesgos, NNT, fracción atribuible y chi cuadrado, con sus intervalos de confianza. Fórmulas, ejemplo resuelto y cuándo usar cada medida."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/calculadoras/calculadora-de-tabla-2-2/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-tabla-2-2.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/calculadoras/calculadora-de-tabla-2-2/#page", "url": "https://epidemiopedia.com/calculadoras/calculadora-de-tabla-2-2/", "name": "Calculadora de tabla 2×2", "description": "Introduce los cuatro números de una tabla de contingencia y obtén riesgo relativo, odds ratio, diferencia de riesgos, NNT, fracción atribuible y chi cuadrado, con sus intervalos de confianza. Fórmulas, ejemplo resuelto y cuándo usar cada medida.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Calculadora de tabla 2×2", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-tabla-2-2.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/calculators/2-2-table-calculator/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../calculadoras/">Calculadoras</a></nav><span class="eyebrow">Calculadoras</span><h1>Calculadora de tabla 2×2</h1><p class="lead">Introduce los cuatro números de una tabla de contingencia y obtén riesgo relativo, odds ratio, diferencia de riesgos, NNT, fracción atribuible y chi cuadrado, con sus intervalos de confianza. Fórmulas, ejemplo resuelto y cuándo usar cada medida.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/calcul-calculadora-de-tabla-2-2.jpg" alt="Calculadora científica" width="1200" height="1706" loading="lazy" decoding="async"><figcaption>La tabla 2×2 cruza la exposición con el desenlace y es la base de casi todas las medidas de asociación. <span class="credit">Imagen: Matti Blume · <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Sharp_Scientific_Calculator.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve">Para qué sirve</a></li><li><a href="#como-se-organiza-la-tabla">Cómo se organiza la tabla</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#que-datos-necesitas">Qué datos necesitas</a></li><li><a href="#ejemplo-resuelto">Ejemplo resuelto</a></li><li><a href="#como-leer-el-resultado">Cómo leer el resultado</a></li><li><a href="#limitaciones">Limitaciones</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Para qué sirve:</strong> Calcula de una vez las medidas de asociación entre una exposición (fumar, una vacuna, un alimento) y un desenlace (enfermar, morir) a partir de una tabla de cuatro casillas.</li>
+<li><strong>Qué datos necesitas:</strong> Los recuentos a, b, c y d: expuestos con y sin el desenlace, y no expuestos con y sin el desenlace.</li>
+<li><strong>Cómo leer el resultado:</strong> RR u OR de 1 significa ausencia de asociación; por encima de 1, la exposición se asocia a más riesgo; por debajo, a menos. Mira siempre el <strong>intervalo de confianza</strong> y el <strong>riesgo absoluto</strong>.</li>
+<li><strong>Cuidado con:</strong> En un estudio de casos y controles solo es válida la odds ratio; y una asociación no prueba causalidad.</li>
+</ul></aside>
+<div class="calc" data-calc="1" data-lang="es"></div><script src="../../assets/calc.js?v=1" defer></script><h2 id="para-que-sirve">Para qué sirve</h2>
+<p>La tabla 2×2 es la herramienta más usada de la epidemiología. Con ella se analiza un <a href="../../conceptos-y-metodos/estudios-de-cohortes/">estudio de cohortes</a>, un <a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">ensayo clínico</a>, un <a href="../../conceptos-y-metodos/estudios-de-casos-y-controles/">estudio de casos y controles</a> o la encuesta de un brote alimentario en una boda (la tabla de tasas de ataque de la <a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">investigación de un brote</a>).</p>
+<h2 id="como-se-organiza-la-tabla">Cómo se organiza la tabla</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Con desenlace</th>
+<th>Sin desenlace</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Expuestos</strong></td>
+<td>a</td>
+<td>b</td>
+<td>a + b</td>
+</tr>
+<tr>
+<td><strong>No expuestos</strong></td>
+<td>c</td>
+<td>d</td>
+<td>c + d</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>a + c</td>
+<td>b + d</td>
+<td>N</td>
+</tr>
+</tbody>
+</table></div>
+<p>Convención: <strong>exposición en filas, desenlace en columnas</strong>, y los expuestos arriba. Si inviertes filas o columnas, el RR y la OR se invierten (salen 1/RR y 1/OR).</p>
+<h2 id="formulas">Fórmulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Fórmula</th>
+<th>Diseño en el que vale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riesgo en expuestos (Re)</td>
+<td>a / (a + b)</td>
+<td>Cohortes, ensayos, brotes</td>
+</tr>
+<tr>
+<td>Riesgo en no expuestos (Rne)</td>
+<td>c / (c + d)</td>
+<td>Cohortes, ensayos, brotes</td>
+</tr>
+<tr>
+<td><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a> (RR)</td>
+<td>Re / Rne</td>
+<td>Cohortes, ensayos</td>
+</tr>
+<tr>
+<td>Diferencia de riesgos (DR)</td>
+<td>Re − Rne</td>
+<td>Cohortes, ensayos</td>
+</tr>
+<tr>
+<td><a href="../calculadora-de-nnt/">NNT o NNH</a></td>
+<td>1 / |DR|</td>
+<td>Cohortes, ensayos</td>
+</tr>
+<tr>
+<td><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a> (OR)</td>
+<td>(a × d) / (b × c)</td>
+<td>Todos, también casos y controles</td>
+</tr>
+<tr>
+<td><a href="../../conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">Fracción atribuible</a> en expuestos</td>
+<td>(RR − 1) / RR</td>
+<td>Si la asociación es causal</td>
+</tr>
+<tr>
+<td>Chi cuadrado</td>
+<td>N × (ad − bc)² / [(a+b)(c+d)(a+c)(b+d)]</td>
+<td>Contraste de independencia</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los intervalos de confianza al 95 % se calculan en escala logarítmica:</p>
+<ul>
+<li>Error estándar de ln(RR) = raíz de [1/a − 1/(a+b) + 1/c − 1/(c+d)]</li>
+<li>Error estándar de ln(OR) = raíz de (1/a + 1/b + 1/c + 1/d)</li>
+<li>IC 95 % = exp[ln(medida) ± 1,96 × error estándar]</li>
+</ul>
+<p>Si una casilla vale 0, muchas calculadoras suman 0,5 a cada casilla (corrección de Haldane); conviene decirlo al informar.</p>
+<h2 id="que-datos-necesitas">Qué datos necesitas</h2>
+<p>Solo cuatro <strong>recuentos de personas</strong> (no porcentajes ni tasas). Si el seguimiento fue distinto en cada persona y tienes personas-año, lo adecuado es una razón de tasas de <a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">incidencia</a>, no esta tabla.</p>
+<h2 id="ejemplo-resuelto">Ejemplo resuelto</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Una cohorte de 2.000 trabajadores: 1.000 expuestos a un disolvente y 1.000 no expuestos. En cinco años desarrollan una enfermedad hepática 30 expuestos y 10 no expuestos.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Enferman</th>
+<th>No enferman</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expuestos</td>
+<td>30</td>
+<td>970</td>
+<td>1.000</td>
+</tr>
+<tr>
+<td>No expuestos</td>
+<td>10</td>
+<td>990</td>
+<td>1.000</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>Re = 30 / 1.000 = 0,030 (3 %). Rne = 10 / 1.000 = 0,010 (1 %).</li>
+<li><strong>RR = 0,030 / 0,010 = 3,0.</strong> Error estándar de ln(RR) = raíz de (1/30 − 1/1.000 + 1/10 − 1/1.000) = 0,362. IC 95 %: exp(1,099 ± 0,710) = <strong>1,47 a 6,10</strong>.</li>
+<li><strong>DR = 0,030 − 0,010 = 0,020</strong> (2 puntos porcentuales en cinco años). <strong>NNH = 1 / 0,020 = 50</strong>: por cada 50 trabajadores expuestos durante cinco años aparece un caso más.</li>
+<li><strong>OR = (30 × 990) / (970 × 10) = 3,06</strong> (IC 95 % 1,49 a 6,30). Se parece al RR porque la enfermedad es poco frecuente.</li>
+<li>Fracción atribuible en expuestos = (3 − 1) / 3 = <strong>67 %</strong>: si la relación es causal, dos de cada tres casos entre los expuestos se deben al disolvente.</li>
+<li>Chi cuadrado = 10,2 (1 grado de libertad), p ≈ 0,001.</li>
+</ol>
+<h2 id="como-leer-el-resultado">Cómo leer el resultado</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Resultado</th>
+<th>Lectura</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RR u OR = 1</td>
+<td>No hay asociación</td>
+</tr>
+<tr>
+<td>RR u OR &gt; 1</td>
+<td>La exposición se asocia a más desenlace (factor de riesgo)</td>
+</tr>
+<tr>
+<td>RR u OR &lt; 1</td>
+<td>Se asocia a menos desenlace (factor protector)</td>
+</tr>
+<tr>
+<td><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">IC 95 %</a> que incluye el 1</td>
+<td>Los datos son compatibles con no tener efecto</td>
+</tr>
+<tr>
+<td>IC 95 % ancho</td>
+<td>Hay mucha imprecisión: pocos eventos</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cuidado con la interpretación.</strong> Un RR de 3 con un riesgo basal del 0,01 % supone 2 casos extra por cada 10.000 personas; con un riesgo basal del 10 %, son 2.000. Por eso la web insiste: <strong>un riesgo relativo sin el riesgo absoluto no informa</strong>. Informa siempre las dos cosas, como pide la guía CONSORT 2025 para los ensayos.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li><strong>Diseño:</strong> en un estudio de casos y controles el investigador fija cuántos casos y controles entran, así que los «riesgos» de las filas no existen y solo la OR es válida.</li>
+<li><strong>OR frente a RR:</strong> cuando el desenlace es frecuente (más del 10 %), la OR exagera el RR y no deben confundirse.</li>
+<li><strong>Confusión:</strong> la tabla cruda no ajusta por edad, sexo ni otros factores; una tercera variable puede crear o borrar la asociación (ver <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión y modificación del efecto</a>). Para ajustar: Mantel-Haenszel o regresión.</li>
+<li><strong>Sesgos:</strong> ninguna fórmula corrige un sesgo de selección o de información (<a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">sesgos en epidemiología</a>).</li>
+<li><strong>Causalidad:</strong> que el IC no incluya el 1 no prueba que la exposición cause el desenlace: <a href="../../conceptos-y-metodos/correlacion-no-es-causalidad/">correlación no es causalidad</a>, y para juzgarlo se usan los <a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">criterios de Bradford Hill</a>.</li>
+<li><strong>Muestras pequeñas:</strong> con casillas esperadas menores de 5, usa la prueba exacta de Fisher en lugar del chi cuadrado.</li>
+</ul>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (revisión en línea de 2024).</li>
+<li>Rothman KJ, Greenland S, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+<li>Centers for Disease Control and Prevention. <em>Principles of Epidemiology in Public Health Practice</em>. 3.ª ed. Atlanta: CDC; 2012. Lección 3: medidas de riesgo.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li><li><a href="../../conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">Riesgo atribuible y fracción atribuible</a></li><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../calculadoras/calculadora-de-nnt/">Calculadora de NNT</a></li><li><a href="../../conceptos-y-metodos/estudios-de-cohortes/">Estudios de cohortes</a></li></ul></div><div class="box"><h4>En esta sección: Calculadoras</h4><ul><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">Calculadora de tasas estandarizadas</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li><li><a href="../../calculadoras/calculadora-de-nnt/">Calculadora de NNT</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../calculadoras/calculadora-de-intervalos-de-confianza/">Calculadora de intervalos de confianza</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

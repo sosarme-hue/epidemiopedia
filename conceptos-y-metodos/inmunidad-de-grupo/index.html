@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inmunidad de grupo · Epidemiopedia</title>
+<meta name="description" content="Cuando una proporción suficiente de la población es inmune, la cadena de transmisión se rompe y quedan protegidos también quienes no pueden vacunarse. Cómo se calcula el umbral (1 − 1/R0), por qué el sarampión exige un 95 % con dos dosis y qué errores se repiten.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/inmunidad-de-grupo/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/inmunidad-de-grupo/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/herd-immunity/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/inmunidad-de-grupo/">
+<meta property="og:title" content="Inmunidad de grupo · Epidemiopedia"><meta property="og:description" content="Cuando una proporción suficiente de la población es inmune, la cadena de transmisión se rompe y quedan protegidos también quienes no pueden vacunarse. Cómo se calcula el umbral (1 − 1/R0), por qué el sarampión exige un 95 % con dos dosis y qué errores se repiten."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/inmunidad-de-grupo/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-inmunidad-de-grupo.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/inmunidad-de-grupo/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/inmunidad-de-grupo/", "name": "Inmunidad de grupo", "description": "Cuando una proporción suficiente de la población es inmune, la cadena de transmisión se rompe y quedan protegidos también quienes no pueden vacunarse. Cómo se calcula el umbral (1 − 1/R0), por qué el sarampión exige un 95 % con dos dosis y qué errores se repiten.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Inmunidad de grupo", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-inmunidad-de-grupo.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/herd-immunity/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Inmunidad de grupo</h1><p class="lead">Cuando una proporción suficiente de la población es inmune, la cadena de transmisión se rompe y quedan protegidos también quienes no pueden vacunarse. Cómo se calcula el umbral (1 − 1/R0), por qué el sarampión exige un 95 % con dos dosis y qué errores se repiten.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-inmunidad-de-grupo.jpg" alt="Centro de vacunación masiva" width="1200" height="800" loading="lazy" decoding="async"><figcaption>Cuantas más personas inmunes hay, menos caminos encuentra un agente infeccioso para propagarse. <span class="credit">Imagen: MDGovpics · <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Hagerstown_Mass_Vaccination_Site_-_51072351457.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-la-inmunidad-de-grupo">Qué es la inmunidad de grupo</a></li><li><a href="#la-formula">La fórmula</a></li><li><a href="#umbrales-orientativos-por-enfermedad">Umbrales orientativos por enfermedad</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#para-que-vacunas-funciona-y-para-cuales-no">Para qué vacunas funciona (y para cuáles no)</a></li><li><a href="#ejemplos-reales">Ejemplos reales</a></li><li><a href="#errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> La <strong>inmunidad de grupo</strong> (o colectiva, <em>herd immunity</em>) es la protección indirecta que reciben las personas susceptibles cuando a su alrededor hay suficientes inmunes como para que el agente no pueda seguir propagándose. El <strong>umbral de inmunidad de grupo</strong> es la proporción de inmunes a partir de la cual cada caso genera, de media, menos de un caso nuevo.</li>
+<li><strong>Cómo se calcula:</strong> Umbral = <strong>1 − 1/R0</strong>. La cobertura vacunal necesaria es ese umbral dividido por la efectividad de la vacuna: <strong>Vc = (1 − 1/R0) / E</strong>.</li>
+<li><strong>Cómo se interpreta:</strong> Cuanto más contagiosa es una infección, más alto es el umbral: en torno al 92-94 % de inmunes para el sarampión, frente a alrededor del 80-85 % para la difteria o la rubéola.</li>
+<li><strong>Errores frecuentes:</strong> Creer que basta con la media nacional (las bolsas de no vacunados rompen la protección), suponer que toda vacuna genera inmunidad de grupo (la del tétanos no) y pensar que se puede alcanzar «dejando correr» la infección sin un coste enorme en vidas.</li>
+</ul></aside>
+<h2 id="que-es-la-inmunidad-de-grupo">Qué es la inmunidad de grupo</h2>
+<p>Una infección que se transmite de persona a persona necesita encontrar <strong>huéspedes susceptibles</strong>, el último eslabón de la <a href="../cadena-de-transmision/">cadena de transmisión</a>. Si gran parte de la población es inmune, por vacunación o por infección previa, un caso tiene pocas oportunidades de contagiar a alguien y la cadena se interrumpe antes de llegar a quienes siguen siendo susceptibles.</p>
+<p>Esa protección indirecta beneficia sobre todo a quienes <strong>no pueden vacunarse o responden mal a la vacuna</strong>: lactantes demasiado pequeños para la <a href="../../vacunas/vacuna-triple-virica/">triple vírica</a>, personas con inmunodepresión grave, personas en tratamiento con quimioterapia o aquellas en las que la vacuna no funcionó. Por eso se dice que vacunarse es un acto individual con un beneficio colectivo, un buen ejemplo de la <a href="../../prevencion-y-salud-publica/paradoja-de-la-prevencion-de-rose/">paradoja de la prevención de Rose</a>: el beneficio es enorme para la población y casi invisible para cada persona.</p>
+<p>El término <em>herd immunity</em> apareció en la medicina veterinaria a comienzos del siglo XX y lo popularizaron en epidemiología humana <strong>Topley y Wilson</strong> en 1923, a partir de experimentos con ratones. En 1933, <strong>A. W. Hedrich</strong> estudió las epidemias de sarampión en Baltimore entre 1900 y 1931 y observó que se detenían cuando la proporción de niños inmunes alcanzaba cierto nivel, aunque quedaran muchos niños susceptibles.</p>
+<h2 id="la-formula">La fórmula</h2>
+<h3 id="del-numero-reproductivo-al-umbral">Del número reproductivo al umbral</h3>
+<p>El <a href="../numero-reproductivo-basico-y-efectivo/">número reproductivo básico (R0)</a> es el número medio de casos secundarios que produce un caso en una población totalmente susceptible. Si una proporción <strong>p</strong> de la población es inmune, el número reproductivo efectivo es:</p>
+<p><code>R = R0 × (1 − p)</code></p>
+<p>La epidemia no puede crecer si R &lt; 1. Despejando:</p>
+<p><code>Umbral de inmunidad de grupo (p*) = 1 − 1/R0</code></p>
+<h3 id="del-umbral-a-la-cobertura-vacunal">Del umbral a la cobertura vacunal</h3>
+<p>Ninguna vacuna protege al 100 %. Si su efectividad frente a la infección es <strong>E</strong>, la cobertura necesaria es:</p>
+<p><code>Vc = (1 − 1/R0) / E</code></p>
+<p>Si el resultado supera el 100 %, el objetivo es <strong>inalcanzable</strong> con esa vacuna y esa pauta: hacen falta dosis adicionales, vacunas mejores u otras medidas.</p>
+<h3 id="ejemplo-resuelto-paso-a-paso">Ejemplo resuelto paso a paso</h3>
+<p><strong>Ejemplo (inventado, con valores realistas).</strong> Una infección como el sarampión, con R0 = 15. La efectividad de la <a href="../../vacunas/eficacia-y-efectividad-vacunal/">vacuna</a> es del 93 % con una dosis y del 97 % con dos.</p>
+<ol>
+<li><strong>Umbral:</strong> p* = 1 − 1/15 = 1 − 0,067 = <strong>0,933</strong> → hace falta que el 93,3 % de la población sea inmune.</li>
+<li><strong>Con una dosis:</strong> Vc = 0,933 / 0,93 = <strong>1,003</strong> → más del 100 %. Con una sola dosis es imposible alcanzar el umbral, aunque se vacune a todo el mundo.</li>
+<li><strong>Con dos dosis:</strong> Vc = 0,933 / 0,97 = <strong>0,962</strong> → hace falta vacunar con dos dosis a algo más del 96 % de la población.</li>
+<li><strong>Comprobación:</strong> si se vacuna al 96 % con dos dosis, la proporción inmune es 0,96 × 0,97 = 0,931, y R = 15 × (1 − 0,931) ≈ <strong>1,03</strong>. Justo en el límite: cualquier bolsa de no vacunados permitirá brotes.</li>
+</ol>
+<p>Este cálculo explica por qué la OMS fija para el sarampión el objetivo de <strong>al menos un 95 % de cobertura con dos dosis</strong> en todos los distritos, no solo en la media nacional. Puedes repetirlo con otros valores en la <a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">calculadora de inmunidad de grupo</a>.</p>
+<p><strong>Segundo ejemplo (inventado): una bolsa de baja cobertura.</strong> Un país tiene un 95 % de cobertura media, pero en un colegio concreto solo está vacunado con dos dosis el 70 % del alumnado. Para el sarampión (R0 = 15, E = 0,97): proporción inmune = 0,70 × 0,97 = 0,679; R local = 15 × (1 − 0,679) ≈ <strong>4,8</strong>. Aunque la media nacional sea buena, en ese colegio cada caso puede generar casi cinco más.</p>
+<h2 id="umbrales-orientativos-por-enfermedad">Umbrales orientativos por enfermedad</h2>
+<p>Los valores de R0 dependen de la población (densidad, estructura de edades, patrones de contacto), así que la tabla es solo orientativa. Son los rangos citados habitualmente en la literatura clásica (Fine y cols., 2011, a partir de Anderson y May).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Infección</th>
+<th>Transmisión</th>
+<th>R0 orientativo</th>
+<th>Umbral (1 − 1/R0)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../enfermedades/sarampion/">Sarampión</a></td>
+<td>Aire</td>
+<td>12-18</td>
+<td>92-94 %</td>
+</tr>
+<tr>
+<td>Tos ferina</td>
+<td>Gotas respiratorias</td>
+<td>12-17</td>
+<td>92-94 %</td>
+</tr>
+<tr>
+<td>Difteria</td>
+<td>Gotas, contacto</td>
+<td>6-7</td>
+<td>≈ 83-86 %</td>
+</tr>
+<tr>
+<td>Rubéola</td>
+<td>Gotas</td>
+<td>6-7</td>
+<td>≈ 83-86 %</td>
+</tr>
+<tr>
+<td>Viruela</td>
+<td>Gotas, contacto</td>
+<td>5-7</td>
+<td>80-86 %</td>
+</tr>
+<tr>
+<td>Parotiditis</td>
+<td>Gotas</td>
+<td>4-7</td>
+<td>75-86 %</td>
+</tr>
+<tr>
+<td><a href="../../enfermedades/poliomielitis/">Poliomielitis</a></td>
+<td>Fecal-oral</td>
+<td>Muy variable (2-20)</td>
+<td>50-95 %</td>
+</tr>
+<tr>
+<td>Gripe estacional</td>
+<td>Gotas, aire</td>
+<td>Habitualmente bajo (en torno a 1,2-2)</td>
+<td>Bajo, pero la inmunidad se pierde y el virus cambia</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Situación</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proporción inmune por encima del umbral</td>
+<td>Pueden aparecer casos importados y pequeños brotes, pero se extinguen solos</td>
+</tr>
+<tr>
+<td>Proporción inmune algo por debajo del umbral</td>
+<td>Brotes cada vez mayores a medida que se acumulan susceptibles (las cohortes de no vacunados se suman año a año)</td>
+</tr>
+<tr>
+<td>Media alta con bolsas de baja cobertura</td>
+<td>Brotes localizados en comunidades, colegios o barrios concretos</td>
+</tr>
+<tr>
+<td>Vacuna que protege de la enfermedad pero poco de la infección</td>
+<td>Protección individual buena, efecto de grupo pequeño</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="para-que-vacunas-funciona-y-para-cuales-no">Para qué vacunas funciona (y para cuáles no)</h2>
+<p class="disclaim alarm"><strong>Importante</strong>: la inmunidad de grupo solo existe cuando la vacuna <strong>reduce la infección o la transmisión</strong>, no solo la enfermedad, y cuando la infección se transmite <strong>entre personas</strong>.</p>
+<ul>
+<li><strong>Sí hay efecto de grupo claro:</strong> sarampión, rubéola, parotiditis, varicela, <em>Haemophilus influenzae</em> tipo b, meningococo C y neumococo con vacunas conjugadas (que reducen la colonización nasofaríngea de los niños y, con ello, la enfermedad en personas mayores no vacunadas; véase <a href="../../vacunas/vacunas-frente-al-neumococo/">vacunas frente al neumococo</a>) y el VPH (la vacunación de chicas redujo las verrugas genitales también en chicos heterosexuales no vacunados; véase <a href="../../vacunas/vacuna-del-vph/">vacuna del VPH</a>).</li>
+<li><strong>Efecto de grupo limitado:</strong> tos ferina con vacunas acelulares, que previenen bien la enfermedad grave pero menos la infección y la transmisión; por eso la estrategia clave para proteger a los recién nacidos es <a href="../../vacunas/vacunacion-en-el-embarazo/">vacunar en el embarazo</a>.</li>
+<li><strong>Sin efecto de grupo:</strong> tétanos (la toxina se adquiere del ambiente, no de otras personas). Cada persona solo está protegida si se vacuna.</li>
+<li><strong>Matiz en la polio:</strong> la vacuna oral (atenuada) genera inmunidad intestinal y frena mejor la transmisión fecal-oral; la inactivada protege muy bien de la parálisis, pero menos de la excreción del virus.</li>
+</ul>
+<h2 id="ejemplos-reales">Ejemplos reales</h2>
+<h3 id="la-erradicacion-de-la-viruela">La erradicación de la viruela</h3>
+<p>La viruela no se erradicó alcanzando una cobertura del 100 %, sino combinando altas coberturas con <strong>vigilancia y contención</strong>: búsqueda activa de casos y vacunación en anillo de sus contactos. La campaña, dirigida por <a href="../../personajes/donald-a-henderson/">Donald A. Henderson</a>, terminó con el último caso natural en 1977 (véase <a href="../../brotes-y-pandemias/erradicacion-de-la-viruela/">erradicación de la viruela</a>).</p>
+<h3 id="el-regreso-del-sarampion">El regreso del sarampión</h3>
+<p>Según las estimaciones de la OMS y UNICEF publicadas en julio de 2025, en <strong>2024</strong> el <strong>84 %</strong> de los niños del mundo recibió la primera dosis de vacuna frente al sarampión y solo el <strong>76 %</strong> la segunda, muy lejos del 95 % necesario. La Región Europea de la OMS notificó en 2024 más de 127.000 casos, la cifra más alta en más de 25 años.</p>
+<p>En <strong>España</strong>, la cobertura de 2024 fue del <strong>97,3 %</strong> con la primera dosis de triple vírica y del <strong>93,8 %</strong> con la segunda (datos provisionales del Ministerio de Sanidad). En <strong>enero de 2026</strong> la comisión regional de verificación de la OMS retiró a España, junto con el Reino Unido, Austria y otros tres países, el estatus de eliminación del sarampión, a partir de los datos de 2024. El Ministerio anunció un refuerzo de la estrategia para recuperarlo, para lo que hacen falta al menos 36 meses sin transmisión endémica. En Inglaterra, la cobertura de segunda dosis a los cinco años fue del 83,7 % en 2024-2025 (UKHSA). Lo explica también la pregunta frecuente <a href="../../preguntas-frecuentes/por-que-vuelve-el-sarampion/">¿por qué vuelve el sarampión?</a>.</p>
+<h3 id="covid-19-un-umbral-que-se-movio">COVID-19: un umbral que se movió</h3>
+<p>Al principio de la pandemia se estimó un R0 de 2,5-3 y un umbral del 60-70 %. No se alcanzó una inmunidad de grupo estable porque <strong>aparecieron variantes más transmisibles</strong> (que subieron el R0), la protección frente a la infección <strong>disminuía en meses</strong> y las vacunas protegían mucho mejor de la enfermedad grave que del contagio. La <a href="../../enfermedades/covid-19/">COVID-19</a> se hizo endémica, con oleadas recurrentes.</p>
+<h2 id="errores-frecuentes-de-interpretacion">Errores frecuentes de interpretación</h2>
+<p><strong>Cuidado con la interpretación</strong>: el umbral 1 − 1/R0 sale de un modelo con <strong>mezcla homogénea</strong>, en el que cualquiera puede contagiar a cualquiera. En la realidad, los contactos se agrupan por edad, hogar, colegio y comunidad, y eso cambia el umbral real.</p>
+<ul>
+<li><strong>«Con la media nacional basta».</strong> Las bolsas de no vacunados, por <a href="../../vacunas/reticencia-vacunal/">reticencia vacunal</a> o por falta de acceso, sostienen brotes aunque la media sea alta.</li>
+<li><strong>«Lleguemos a la inmunidad de grupo dejando que se infecte la gente».</strong> En 2020 la Declaración de Great Barrington propuso proteger solo a los vulnerables y dejar circular el virus; la mayoría de la comunidad científica lo rechazó (Memorando John Snow, <em>The Lancet</em>, 2020) por su coste en muertes, la imposibilidad de aislar a los vulnerables y la duración limitada de la inmunidad.</li>
+<li><strong>Ignorar el sobrepaso.</strong> Una epidemia sin control no se detiene al alcanzar el umbral: sigue hasta infectar a muchas más personas (véase <a href="../modelos-epidemiologicos/">modelos epidemiológicos</a>).</li>
+<li><strong>«Si los demás se vacunan, yo no lo necesito».</strong> Si muchos razonan así, la cobertura cae por debajo del umbral y la protección desaparece para todos. Este y otros argumentos se tratan en <a href="../../vacunas/mitos-sobre-las-vacunas/">mitos sobre las vacunas</a>.</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. Si el R0 de una infección es 5, ¿cuál es el umbral de inmunidad de grupo?</strong> 1 − 1/5 = 0,80 → 80 %.</p>
+<p><strong>2. Con R0 = 5 y una vacuna con efectividad del 90 %, ¿qué cobertura hace falta?</strong> 0,80 / 0,90 = 0,89 → 89 %.</p>
+<p><strong>3. ¿Por qué la vacunación antitetánica no genera inmunidad de grupo?</strong> Porque el tétanos no se transmite de persona a persona: las esporas están en el ambiente. Rodear a una persona de vacunados no la protege.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Fine P, Eames K, Heymann DL. «Herd immunity»: a rough guide. <em>Clin Infect Dis</em>. 2011;52(7):911-916.</li>
+<li>Anderson RM, May RM. <em>Infectious Diseases of Humans: Dynamics and Control</em>. Oxford: Oxford University Press; 1991.</li>
+<li>Topley WWC, Wilson GS. The spread of bacterial infection. The problem of herd-immunity. <em>J Hyg (Lond)</em>. 1923;21(3):243-249.</li>
+<li>World Health Organization, UNICEF. <a href="https://www.who.int/news/item/15-07-2025-global-childhood-vaccination-coverage-holds-steady-yet-over-14-million-infants-remain-unvaccinated-who-unicef" rel="noopener">Global childhood vaccination coverage holds steady, yet over 14 million infants remain unvaccinated</a>. Nota de prensa, 15 de julio de 2025.</li>
+<li>Ministerio de Sanidad. <a href="https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/sanidad14/paginas/2026/270126-sanidad-eliminacion-sarampion.aspx" rel="noopener">Sanidad reforzará la estrategia nacional para recuperar la eliminación del sarampión</a>. Nota de prensa, 27 de enero de 2026.</li>
+<li>UK Health Security Agency. <a href="https://www.gov.uk/government/statistics/cover-of-vaccination-evaluated-rapidly-cover-programme-annual-reports/vaccination-coverage-statistics-for-children-aged-up-to-5-years-england-cover-programme-report-april-2024-to-march-2025" rel="noopener">Vaccination coverage statistics for children aged up to 5 years in England (COVER programme): April 2024 to March 2025</a>. Londres: UKHSA; 2025.</li>
+<li>Alwan NA, Burgess RA, Ashworth S, et al. Scientific consensus on the COVID-19 pandemic: we need to act now. <em>Lancet</em>. 2020;396(10260):e71-e72.</li>
+<li>Celentano DD, Szklo M. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">Número reproductivo básico (R0) y efectivo</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../vacunas/eficacia-y-efectividad-vacunal/">Eficacia y efectividad vacunal</a></li><li><a href="../../vacunas/vacuna-triple-virica/">Vacuna triple vírica</a></li><li><a href="../../vacunas/reticencia-vacunal/">Reticencia vacunal</a></li><li><a href="../../enfermedades/sarampion/">Sarampión</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/numero-reproductivo-basico-y-efectivo/">Número reproductivo básico (R0) y efectivo</a></li><li><a href="../../conceptos-y-metodos/periodo-de-incubacion-e-intervalo-serial/">Periodo de incubación e intervalo serial</a></li><li><a href="../../conceptos-y-metodos/cadena-de-transmision/">Cadena de transmisión</a></li><li><a href="../../conceptos-y-metodos/modelos-epidemiologicos/">Modelos epidemiológicos (SIR)</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estudios de cohortes · Epidemiopedia</title>
+<meta name="description" content="El diseño que sigue en el tiempo a personas expuestas y no expuestas para ver quién enferma. Tipos (prospectivas, históricas, abiertas), cálculo de incidencias y persona-tiempo, ventajas, sesgos típicos y las grandes cohortes, de Framingham a UK Biobank.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/estudios-de-cohortes/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/estudios-de-cohortes/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/cohort-studies/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/estudios-de-cohortes/">
+<meta property="og:title" content="Estudios de cohortes · Epidemiopedia"><meta property="og:description" content="El diseño que sigue en el tiempo a personas expuestas y no expuestas para ver quién enferma. Tipos (prospectivas, históricas, abiertas), cálculo de incidencias y persona-tiempo, ventajas, sesgos típicos y las grandes cohortes, de Framingham a UK Biobank."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/estudios-de-cohortes/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-estudios-de-cohortes.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/estudios-de-cohortes/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/estudios-de-cohortes/", "name": "Estudios de cohortes", "description": "El diseño que sigue en el tiempo a personas expuestas y no expuestas para ver quién enferma. Tipos (prospectivas, históricas, abiertas), cálculo de incidencias y persona-tiempo, ventajas, sesgos típicos y las grandes cohortes, de Framingham a UK Biobank.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Estudios de cohortes", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-estudios-de-cohortes.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/cohort-studies/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Estudios de cohortes</h1><p class="lead">El diseño que sigue en el tiempo a personas expuestas y no expuestas para ver quién enferma. Tipos (prospectivas, históricas, abiertas), cálculo de incidencias y persona-tiempo, ventajas, sesgos típicos y las grandes cohortes, de Framingham a UK Biobank.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-estudios-de-cohortes.jpg" alt="Médicos del estudio de Framingham sobre el corazón" width="1200" height="945" loading="lazy" decoding="async"><figcaption>Un estudio de cohortes parte de la exposición y sigue a las personas en el tiempo hasta que aparece la enfermedad. <span class="credit">Imagen: NIH History Office from Bethesda · Dominio público · <a href="https://commons.wikimedia.org/wiki/File:Framingham_Heart_Study_physicians_(26548315418).jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-un-estudio-de-cohortes">Qué es un estudio de cohortes</a></li><li><a href="#tipos-de-cohortes">Tipos de cohortes</a></li><li><a href="#medidas-y-formulas">Medidas y fórmulas</a></li><li><a href="#ventajas-y-limitaciones">Ventajas y limitaciones</a></li><li><a href="#sesgos-tipicos">Sesgos típicos</a></li><li><a href="#grandes-cohortes-de-la-historia">Grandes cohortes de la historia</a></li><li><a href="#como-se-publica">Cómo se publica</a></li><li><a href="#relacion-con-otros-disenos">Relación con otros diseños</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué es:</strong> Un estudio observacional que identifica a un grupo de personas <strong>sin la enfermedad</strong>, mide su <strong>exposición</strong> (tabaco, dieta, ocupación, vacunación) y lo <strong>sigue en el tiempo</strong> para comparar cuántos enferman entre expuestos y no expuestos.</li>
+<li><strong>Cómo se calcula:</strong> Permite medir directamente la incidencia: incidencia acumulada (casos / personas en riesgo) o tasa de incidencia (casos / persona-tiempo), y de ahí el riesgo relativo, la razón de tasas, el hazard ratio y el riesgo atribuible.</li>
+<li><strong>Cómo se interpreta:</strong> Es el diseño observacional más sólido para estudiar causas, porque asegura que la exposición precede a la enfermedad; aun así, la asociación puede deberse a confusión.</li>
+<li><strong>Errores frecuentes:</strong> Ignorar las pérdidas de seguimiento, el efecto del trabajador sano, el sesgo de tiempo inmortal y la causalidad inversa; tratar sus resultados como si fueran los de un ensayo aleatorizado.</li>
+</ul></aside>
+<h2 id="que-es-un-estudio-de-cohortes">Qué es un estudio de cohortes</h2>
+<p>La palabra viene de la <em>cohors</em> romana, la unidad de soldados que marchaba junta. En epidemiología, una <strong>cohorte</strong> es un grupo de personas que comparten una característica de partida y se observan a lo largo del tiempo. La lógica es la del experimento, pero sin asignar la exposición: el investigador <strong>no decide</strong> quién fuma o quién trabaja con amianto, solo lo registra.</p>
+<p>El esquema es siempre el mismo:</p>
+<ol>
+<li><strong>Definir la población</strong> de partida, libre del desenlace (por ejemplo, adultos sin cardiopatía).</li>
+<li><strong>Medir la exposición</strong> al inicio (y, si es posible, repetidamente).</li>
+<li><strong>Seguir</strong> a todos durante un tiempo definido.</li>
+<li><strong>Registrar los desenlaces</strong> de forma idéntica en expuestos y no expuestos.</li>
+<li><strong>Comparar la <a href="../incidencia-y-prevalencia/">incidencia</a></strong> entre grupos.</li>
+</ol>
+<p>A diferencia del <a href="../estudios-de-casos-y-controles/">estudio de casos y controles</a>, que parte de la enfermedad y mira hacia atrás, la cohorte va de la causa al efecto.</p>
+<h2 id="tipos-de-cohortes">Tipos de cohortes</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Cómo funciona</th>
+<th>Ejemplo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prospectiva (concurrente)</strong></td>
+<td>Se mide la exposición ahora y se sigue hacia el futuro</td>
+<td>Framingham, desde 1948</td>
+</tr>
+<tr>
+<td><strong>Retrospectiva (histórica)</strong></td>
+<td>Exposición y desenlace ya ocurrieron; se reconstruyen con registros</td>
+<td>Trabajadores de una fábrica según sus fichas laborales de los años 70</td>
+</tr>
+<tr>
+<td><strong>Ambispectiva</strong></td>
+<td>Mezcla datos históricos y seguimiento futuro</td>
+<td>Cohorte ocupacional que sigue activa</td>
+</tr>
+<tr>
+<td><strong>Cerrada (fija)</strong></td>
+<td>Nadie entra después del inicio</td>
+<td>Asistentes a un banquete en un brote</td>
+</tr>
+<tr>
+<td><strong>Abierta (dinámica)</strong></td>
+<td>Las personas entran y salen; se usa persona-tiempo</td>
+<td>Residentes de una región en un registro poblacional</td>
+</tr>
+<tr>
+<td><strong>De nacimiento</strong></td>
+<td>Personas nacidas en un periodo concreto</td>
+<td>Cohortes británicas de 1946, 1958 y 1970</td>
+</tr>
+</tbody>
+</table></div>
+<p>Una variante muy usada en la <a href="../../vigilancia-y-control/investigacion-de-un-brote-paso-a-paso/">investigación de un brote</a> es la <strong>cohorte retrospectiva de un evento</strong>: se entrevista a todos los asistentes a una comida y se calcula la tasa de ataque según el plato consumido.</p>
+<h2 id="medidas-y-formulas">Medidas y fórmulas</h2>
+<p>Con la tabla 2×2 (a: expuestos enfermos; b: expuestos sanos; c: no expuestos enfermos; d: no expuestos sanos):</p>
+<ul>
+<li>Incidencia acumulada en expuestos: <strong>IAe = a / (a + b)</strong>; en no expuestos: <strong>IAo = c / (c + d)</strong></li>
+<li><strong><a href="../riesgo-relativo/">Riesgo relativo</a>: RR = IAe / IAo</strong></li>
+<li><strong><a href="../riesgo-atribuible-y-fraccion-atribuible/">Riesgo atribuible</a>: RA = IAe − IAo</strong></li>
+<li>Con seguimientos desiguales: <strong>tasa de incidencia = casos / persona-tiempo</strong> y <strong>razón de tasas = tasa en expuestos / tasa en no expuestos</strong></li>
+<li>Con tiempo hasta el evento: curvas de Kaplan-Meier y modelo de Cox, que da el <strong><a href="../hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a></strong></li>
+</ul>
+<h3 id="ejemplo-resuelto-persona-tiempo">Ejemplo resuelto: persona-tiempo</h3>
+<p><strong>Ejemplo (datos inventados).</strong> Una cohorte abierta sigue a trabajadores expuestos y no expuestos a un disolvente. Cada persona contribuye con los años que permanece en el estudio sin enfermar.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Personas</th>
+<th>Persona-años</th>
+<th>Casos</th>
+<th>Tasa por 1.000 persona-años</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expuestos</td>
+<td>800</td>
+<td>5.000</td>
+<td>40</td>
+<td>40 / 5.000 × 1.000 = <strong>8,0</strong></td>
+</tr>
+<tr>
+<td>No expuestos</td>
+<td>1.200</td>
+<td>10.000</td>
+<td>20</td>
+<td>20 / 10.000 × 1.000 = <strong>2,0</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><strong>Razón de tasas</strong> = 8,0 / 2,0 = <strong>4,0</strong>.</li>
+<li><strong>Diferencia de tasas</strong> = 8,0 − 2,0 = <strong>6 casos por 1.000 persona-años</strong> atribuibles a la exposición.</li>
+<li>Si una persona entra en el estudio y se pierde a los 2 años, aporta 2 persona-años: no se «tira» su información, pero tampoco se supone que siguió sana.</li>
+</ol>
+<p>Las tablas de una cohorte cerrada pueden comprobarse con la <a href="../../calculadoras/calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>.</p>
+<h2 id="ventajas-y-limitaciones">Ventajas y limitaciones</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Ventajas</th>
+<th>Limitaciones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Asegura la <strong>secuencia temporal</strong> (exposición antes del desenlace)</td>
+<td>Cara y lenta para enfermedades de latencia larga</td>
+</tr>
+<tr>
+<td>Mide la <strong>incidencia</strong> directamente y permite calcular RR y RA</td>
+<td>Ineficiente para <strong>enfermedades raras</strong> (harían falta cohortes enormes)</td>
+</tr>
+<tr>
+<td>Estudia <strong>varios desenlaces</strong> de una misma exposición</td>
+<td><strong>Pérdidas de seguimiento</strong> que pueden sesgar</td>
+</tr>
+<tr>
+<td>Útil para <strong>exposiciones raras</strong> si se elige una cohorte expuesta (ocupacional)</td>
+<td>La exposición puede cambiar con el tiempo</td>
+</tr>
+<tr>
+<td>Menos sesgo de memoria: la exposición se mide antes del desenlace</td>
+<td>Sigue expuesta a <strong>confusión</strong>, porque la exposición no se asigna al azar</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sesgos-tipicos">Sesgos típicos</h2>
+<ul>
+<li><strong>Pérdidas de seguimiento diferenciales:</strong> si los expuestos que enferman abandonan más el estudio, el RR se infraestima.</li>
+<li><strong>Efecto del trabajador sano:</strong> los trabajadores tienen menor mortalidad que la población general porque para trabajar hay que estar razonablemente sano; comparar una cohorte laboral con la población general infraestima el riesgo.</li>
+<li><strong>Sesgo de información en el desenlace:</strong> si se vigila más a los expuestos, se les diagnostica más.</li>
+<li><strong>Sesgo de tiempo inmortal:</strong> clasificar como «expuesto» a quien recibió un fármaco a los 6 meses, contando como expuestos esos 6 meses en los que no podía morir (porque, si no, no habría llegado a recibirlo), crea un falso efecto protector.</li>
+<li><strong>Causalidad inversa:</strong> la enfermedad preclínica cambia la exposición (perder peso antes del diagnóstico de un cáncer hace parecer que la delgadez es de riesgo).</li>
+<li><strong>Confusión:</strong> el ejemplo clásico es el de los bebedores de café y el cáncer de pulmón, confundido por el tabaco (ver <a href="../confusion-y-modificacion-del-efecto/">confusión y modificación del efecto</a> y <a href="../sesgos-en-epidemiologia/">sesgos en epidemiología</a>).</li>
+</ul>
+<p><strong>Cuidado con la interpretación</strong></p>
+<p>Una cohorte enorme da intervalos de confianza estrechísimos, pero <strong>la precisión no elimina el sesgo</strong>. Las cohortes observacionales sugirieron durante años que la terapia hormonal de la menopausia protegía del infarto; el ensayo Women's Health Initiative (2002) no lo confirmó. Parte de la explicación fue que las mujeres que tomaban hormonas tenían mejor nivel socioeconómico y hábitos más sanos, y el momento de inicio del tratamiento. Por eso hoy se diseñan los análisis de cohortes <strong>emulando un ensayo diana</strong> (<em>target trial emulation</em>), con una declaración específica para publicarlos, TARGET (2025).</p>
+<h2 id="grandes-cohortes-de-la-historia">Grandes cohortes de la historia</h2>
+<ul>
+<li><strong>Médicos británicos (1951).</strong> <a href="../../personajes/richard-doll-y-austin-bradford-hill/">Richard Doll y Austin Bradford Hill</a> enviaron un cuestionario sobre tabaco a los médicos del Reino Unido y siguieron su mortalidad. El primer informe (<em>BMJ</em>, 1954) confirmó la relación del tabaco con el cáncer de pulmón; el seguimiento a 50 años (<em>BMJ</em>, 2004) mostró que los fumadores habituales morían unos 10 años antes y que dejarlo a los 30 años evitaba casi todo el exceso de riesgo (ver <a href="../../enfermedades/tabaquismo/">tabaquismo</a>).</li>
+<li><strong>Framingham (1948).</strong> Siguió a 5.209 adultos de Framingham (Massachusetts) y acuñó la expresión «factor de riesgo»: identificó la hipertensión, el colesterol y el tabaco como causas de <a href="../../enfermedades/enfermedad-cardiovascular/">enfermedad cardiovascular</a>. Sigue activa con los hijos y nietos de los participantes.</li>
+<li><strong>Nurses' Health Study (1976).</strong> Más de 120.000 enfermeras estadounidenses; aportó gran parte de lo que sabemos sobre anticonceptivos orales, dieta y cáncer.</li>
+<li><strong>UK Biobank (2006-2010).</strong> Unas 500.000 personas de 40 a 69 años con muestras biológicas, genotipado e imagen; es una de las bases de datos de salud más usadas del mundo.</li>
+<li><strong>En España</strong>, el <strong>Proyecto SUN</strong> (Seguimiento Universidad de Navarra, desde 1999) y la participación española en la cohorte europea <strong>EPIC</strong> han estudiado la dieta mediterránea, la obesidad y el cáncer.</li>
+</ul>
+<p>Las cohortes también se usan para estimar la <a href="../../vacunas/eficacia-y-efectividad-vacunal/">efectividad de las vacunas</a> a partir de registros de vacunación vinculados con datos de hospitalización.</p>
+<h2 id="como-se-publica">Cómo se publica</h2>
+<p>La guía <a href="../../guias-y-recursos/strobe/">STROBE</a> indica qué debe informar un estudio de cohortes: criterios de elegibilidad, fuentes y métodos de seguimiento, número de pérdidas y motivos, persona-tiempo, estimaciones crudas y ajustadas con sus intervalos de confianza, y qué variables de confusión se ajustaron y por qué. Para las cohortes que emulan un ensayo, la declaración TARGET (2025) añade la descripción del ensayo diana (elegibilidad, estrategias de tratamiento, inicio del seguimiento, contraste causal).</p>
+<h2 id="relacion-con-otros-disenos">Relación con otros diseños</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Diseño</th>
+<th>Parte de</th>
+<th>Mide</th>
+<th>Mejor para</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cohortes</td>
+<td>Exposición</td>
+<td>Incidencia, RR, RA</td>
+<td>Exposiciones raras, varios desenlaces</td>
+</tr>
+<tr>
+<td><a href="../estudios-de-casos-y-controles/">Casos y controles</a></td>
+<td>Enfermedad</td>
+<td><a href="../odds-ratio/">Odds ratio</a></td>
+<td>Enfermedades raras, latencia larga</td>
+</tr>
+<tr>
+<td><a href="../ensayos-clinicos-aleatorizados/">Ensayo aleatorizado</a></td>
+<td>Exposición asignada al azar</td>
+<td>RR, NNT</td>
+<td>Evaluar intervenciones</td>
+</tr>
+<tr>
+<td>Transversal</td>
+<td>Un momento</td>
+<td>Prevalencia</td>
+<td>Planificar servicios</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dentro de una cohorte se pueden anidar estudios de casos y controles (<em>nested case-control</em>) o diseños caso-cohorte, que ahorran costes al analizar muestras biológicas solo en una parte de los participantes. Su papel en el razonamiento causal se resume en los <a href="../causalidad-y-criterios-de-bradford-hill/">criterios de Bradford Hill</a>.</p>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. ¿Qué medida de asociación se calcula directamente en un estudio de cohortes?</strong>
+El riesgo relativo (o razón de tasas, o hazard ratio), porque se conoce la incidencia en expuestos y no expuestos.</p>
+<p><strong>2. ¿Por qué no es eficiente un estudio de cohortes para una enfermedad muy rara?</strong>
+Porque haría falta seguir a muchísimas personas durante mucho tiempo para reunir suficientes casos; para eso es preferible un estudio de casos y controles.</p>
+<p><strong>3. Una cohorte de trabajadores de una fábrica muestra una mortalidad inferior a la de la población general. ¿Qué sesgo puede explicarlo?</strong>
+El efecto del trabajador sano: la población activa está más sana que la general, que incluye a personas enfermas o con discapacidad.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Doll R, Hill AB. The mortality of doctors in relation to their smoking habits: a preliminary report. <em>BMJ</em>. 1954;1(4877):1451-1455.</li>
+<li>Doll R, Peto R, Boreham J, Sutherland I. Mortality in relation to smoking: 50 years' observations on male British doctors. <em>BMJ</em>. 2004;328(7455):1519.</li>
+<li>Dawber TR, Meadors GF, Moore FE. Epidemiological approaches to heart disease: the Framingham Study. <em>Am J Public Health</em>. 1951;41(3):279-286.</li>
+<li>Sudlow C, Gallacher J, Allen N, et al. UK Biobank: an open access resource for identifying the causes of a wide range of complex diseases of middle and old age. <em>PLoS Med</em>. 2015;12(3):e1001779.</li>
+<li>von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. <em>Lancet</em>. 2007;370(9596):1453-1457.</li>
+<li>Cashin AG, Hansford HJ, Hernán MA, et al. Transparent reporting of observational studies emulating a target trial: the TARGET statement. <em>BMJ</em>. 2025;390:e087179.</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2025 (versión en línea revisada, 2024).</li>
+<li>Rothman KJ, Greenland S, Lash TL, VanderWeele TJ, Haneuse S. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/estudios-de-casos-y-controles/">Estudios de casos y controles</a></li><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/incidencia-y-prevalencia/">Incidencia y prevalencia</a></li><li><a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">Sesgos en epidemiología</a></li><li><a href="../../personajes/richard-doll-y-austin-bradford-hill/">Richard Doll y Austin Bradford Hill</a></li><li><a href="../../guias-y-recursos/strobe/">STROBE</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/estudios-de-casos-y-controles/">Estudios de casos y controles</a></li><li><a href="../../conceptos-y-metodos/estudios-transversales/">Estudios transversales</a></li><li><a href="../../conceptos-y-metodos/estudios-ecologicos/">Estudios ecológicos</a></li><li><a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">Ensayos clínicos aleatorizados</a></li><li><a href="../../conceptos-y-metodos/revisiones-sistematicas-y-metaanalisis/">Revisiones sistemáticas y metaanálisis</a></li><li><a href="../../conceptos-y-metodos/piramide-de-la-evidencia-y-grade/">Pirámide de la evidencia y GRADE</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

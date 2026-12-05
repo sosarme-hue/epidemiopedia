@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sensitivity, specificity and predictive value calculator · Epidemiopedia</title>
+<meta name="description" content="Calculate a test&#x27;s sensitivity, specificity, positive and negative predictive values, likelihood ratios and accuracy, and see how the predictive value changes with prevalence. Formulas, a worked example and pitfalls.">
+<link rel="canonical" href="https://epidemiopedia.com/en/calculators/sensitivity-specificity-and-predictive-value-calculator/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/sensitivity-specificity-and-predictive-value-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">
+<meta property="og:title" content="Sensitivity, specificity and predictive value calculator · Epidemiopedia"><meta property="og:description" content="Calculate a test&#x27;s sensitivity, specificity, positive and negative predictive values, likelihood ratios and accuracy, and see how the predictive value changes with prevalence. Formulas, a worked example and pitfalls."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/en/calculators/sensitivity-specificity-and-predictive-value-calculator/"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-sensibilidad.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../../en/blog/feed.xml">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/en/calculators/sensitivity-specificity-and-predictive-value-calculator/#page", "url": "https://epidemiopedia.com/en/calculators/sensitivity-specificity-and-predictive-value-calculator/", "name": "Sensitivity, specificity and predictive value calculator", "description": "Calculate a test's sensitivity, specificity, positive and negative predictive values, likelihood ratios and accuracy, and see how the predictive value changes with prevalence. Formulas, a worked example and pitfalls.", "inLanguage": "en", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Sensitivity, specificity and predictive value calculator", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Family physician", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-sensibilidad.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../../en/" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Sections"><a class="mtop" href="../../../en/methods/">Methods</a><a class="mtop" href="../../../en/diseases/">Diseases</a><a class="mtop" href="../../../en/outbreaks/">Outbreaks</a><a class="mtop" href="../../../en/surveillance/">Surveillance</a><a class="mtop" href="../../../en/vaccines/">Vaccines</a><a class="mtop" href="../../../en/calculators/">Calculators</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explore</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Understand</p><ul><li><a href="../../../en/methods/">Methods</a></li><li><a href="../../../en/calculators/">Calculators</a></li><li><a href="../../../en/guidelines/">Resources</a></li><li><a href="../../../en/faq/">FAQ</a></li></ul></div><div class="mcol"><p class="mh">Diseases and outbreaks</p><ul><li><a href="../../../en/diseases/">Diseases</a></li><li><a href="../../../en/outbreaks/">Outbreaks</a></li><li><a href="../../../en/surveillance/">Surveillance</a></li><li><a href="../../../en/advances/">Advances</a></li></ul></div><div class="mcol"><p class="mh">Prevent and learn</p><ul><li><a href="../../../en/vaccines/">Vaccines</a></li><li><a href="../../../en/prevention/">Prevention</a></li><li><a href="../../../en/people/">People</a></li><li><a href="../../../en/blog/">Blog</a></li><li><a href="../../../en/exams/">Exams</a></li></ul></div></div><p class="mall"><a href="../../../en/topics/">All topics →</a></p></div></nav>
+  <a class="lang" href="../../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/" hreflang="es" lang="es" aria-label="Español" title="Español">ES</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../../en/">Home</a> › <a href="../../../en/calculators/">Calculators</a></nav><span class="eyebrow">Calculators</span><h1>Sensitivity, specificity and predictive value calculator</h1><p class="lead">Calculate a test&#x27;s sensitivity, specificity, positive and negative predictive values, likelihood ratios and accuracy, and see how the predictive value changes with prevalence. Formulas, a worked example and pitfalls.</p><p class="byline"><a href="../../../en/about/">Text: Alejandro Rosàs, specialist in Preventive Medicine and Public Health</a> · Updated: <time datetime="2026-12-05">5 December 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Educational information with sources. It does not replace advice from a health professional or the instructions of public health authorities. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call emergency services.</p><figure class="fig hero"><img src="../../../assets/img/calcul-calculadora-de-sensibilidad.jpg" alt="Malaria rapid diagnostic test" width="1200" height="900" loading="lazy" decoding="async"><figcaption>The same test can be very useful in a specialist clinic and misleading in population screening. <span class="credit">Image: Nicole Schiegg/USAID. · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Malaria_rapid_diagnostic_test.jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="In this article"><p class="toch">In this article</p><ol><li><a href="#what-it-is-for">What it is for</a></li><li><a href="#formulas">Formulas</a></li><li><a href="#what-you-need">What you need</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#sources">Sources</a></li></ol></nav><aside class="resumen"><p class="resh">In brief</p><ul>
+<li><strong>What it is for:</strong> It measures how well a test separates people who have a disease from those who do not, and calculates the probability of disease after a positive or negative result.</li>
+<li><strong>What you need:</strong> The four counts from a validation study (true and false positives and negatives), or the sensitivity, specificity and prevalence.</li>
+<li><strong>How to read the result:</strong> Sensitivity and specificity are properties of the test; predictive values also depend on the prevalence in your population.</li>
+<li><strong>Watch out for:</strong> <strong>A positive test in a low-prevalence population is often a false positive.</strong></li>
+</ul></aside>
+<div class="calc" data-calc="2" data-lang="en"></div><script src="../../../assets/calc.js?v=1" defer></script><h2 id="what-it-is-for">What it is for</h2>
+<p>Before using a test (a rapid antigen test, a mammogram, a faecal occult blood test) we need to know <strong>how often it is right</strong>. The calculator summarises a diagnostic accuracy study and, above all, answers the question that matters to the person: <strong>"my result is positive, so how likely is it that I have the disease?"</strong>. It underpins the <a href="../../methods/principles-of-screening/">criteria for good screening</a>.</p>
+<h2 id="formulas">Formulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Diseased</th>
+<th>Healthy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Test positive</strong></td>
+<td>TP (true positives)</td>
+<td>FP (false positives)</td>
+</tr>
+<tr>
+<td><strong>Test negative</strong></td>
+<td>FN (false negatives)</td>
+<td>TN (true negatives)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Formula</th>
+<th>What it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../methods/sensitivity-and-specificity/">Sensitivity</a></td>
+<td>TP / (TP + FN)</td>
+<td>Of the diseased, how many does it detect?</td>
+</tr>
+<tr>
+<td>Specificity</td>
+<td>TN / (TN + FP)</td>
+<td>Of the healthy, how many does it rule out?</td>
+</tr>
+<tr>
+<td><a href="../../methods/predictive-values-and-bayes-theorem/">Positive predictive value</a> (PPV)</td>
+<td>TP / (TP + FP)</td>
+<td>If positive, probability of disease?</td>
+</tr>
+<tr>
+<td>Negative predictive value (NPV)</td>
+<td>TN / (TN + FN)</td>
+<td>If negative, probability of being healthy?</td>
+</tr>
+<tr>
+<td>Positive likelihood ratio (LR+)</td>
+<td>Sensitivity / (1 − specificity)</td>
+<td>How much a positive raises the odds of disease</td>
+</tr>
+<tr>
+<td>Negative likelihood ratio (LR−)</td>
+<td>(1 − sensitivity) / specificity</td>
+<td>How much a negative lowers them</td>
+</tr>
+<tr>
+<td>Accuracy</td>
+<td>(TP + TN) / total</td>
+<td>Proportion correct (misleading)</td>
+</tr>
+<tr>
+<td>Youden index</td>
+<td>Sensitivity + specificity − 1</td>
+<td>Summary from 0 to 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you start from sensitivity (Se), specificity (Sp) and prevalence (P):</p>
+<ul>
+<li>PPV = Se × P / [Se × P + (1 − Sp) × (1 − P)]</li>
+<li>NPV = Sp × (1 − P) / [Sp × (1 − P) + (1 − Se) × P]</li>
+</ul>
+<p>This is <strong>Bayes' theorem</strong>. In odds form: post-test odds = pre-test odds × LR.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul>
+<li>Either the <strong>four counts</strong> from a study that compared the test with a reference standard in the same people.</li>
+<li>Or the published <strong>sensitivity and specificity</strong> (from the product information, a Cochrane review or WHO) and the <strong>prevalence</strong> or prior probability in your population.</li>
+</ul>
+<h2 id="worked-example">Worked example</h2>
+<p><strong>Example (invented data).</strong> A test with 90% sensitivity and 95% specificity is applied to 10,000 people.</p>
+<p><strong>Scenario A: population screening, prevalence 1%.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Diseased (100)</th>
+<th>Healthy (9,900)</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive</td>
+<td>90</td>
+<td>495</td>
+<td>585</td>
+</tr>
+<tr>
+<td>Negative</td>
+<td>10</td>
+<td>9,405</td>
+<td>9,415</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>TP = 0.90 × 100 = 90; FN = 10. TN = 0.95 × 9,900 = 9,405; FP = 495.</li>
+<li><strong>PPV = 90 / 585 = 15.4%</strong>: of every 100 positives, only about 15 have the disease.</li>
+<li><strong>NPV = 9,405 / 9,415 = 99.9%</strong>.</li>
+<li>LR+ = 0.90 / 0.05 = <strong>18</strong>; LR− = 0.10 / 0.95 = <strong>0.11</strong>.</li>
+<li>Check with odds: 1/99 × 18 = 0.18 → probability 0.18 / 1.18 = 15.4%.</li>
+</ol>
+<p><strong>Scenario B: symptomatic patients in clinic, prevalence 20%.</strong> With the same test: 1,800 TP, 400 FP, 200 FN and 7,600 TN. <strong>PPV = 1,800 / 2,200 = 81.8%</strong>; NPV = 97.4%.</p>
+<p>The test has not changed; the population has.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Likelihood ratio</th>
+<th>Effect on probability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LR+ &gt; 10 or LR− &lt; 0.1</td>
+<td>Large: often changes the decision</td>
+</tr>
+<tr>
+<td>LR+ 5-10 or LR− 0.1-0.2</td>
+<td>Moderate</td>
+</tr>
+<tr>
+<td>LR+ 2-5 or LR− 0.2-0.5</td>
+<td>Small</td>
+</tr>
+<tr>
+<td>Close to 1</td>
+<td>The test adds little</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A <strong>highly sensitive</strong> test, when negative, helps to rule out.</li>
+<li>A <strong>highly specific</strong> test, when positive, helps to rule in.</li>
+</ul>
+<p class="disclaim alarm"><strong>Important.</strong> An accuracy of 95% looks excellent, but in scenario A it is achieved almost entirely by getting the healthy right. Always look at the PPV at the real prevalence. That is why a positive screening result needs confirmation, as explained in <a href="../../faq/does-a-positive-screening-test-mean-i-have-the-disease/">does a positive screening test mean I have the disease?</a>, and why screening very low-risk populations produces many false positives and <a href="../../methods/overdiagnosis/">overdiagnosis</a>.</p>
+<h2 id="limitations">Limitations</h2>
+<ul>
+<li><strong>Uncertainty:</strong> with 100 diseased people, a sensitivity of 90% has an approximate 95% CI of 83% to 94% (Wilson method). Always ask for the <a href="../../methods/confidence-intervals-and-p-values/">confidence intervals</a>.</li>
+<li><strong>Spectrum:</strong> a test validated in very ill patients and young healthy volunteers performs worse in real practice (spectrum bias); check the study population with QUADAS-2 and STARD.</li>
+<li><strong>Imperfect reference standard:</strong> if the reference fails, every figure is distorted (see <a href="../../methods/bias-in-epidemiology/">bias in epidemiology</a>).</li>
+<li><strong>Threshold:</strong> for quantitative tests, moving the cut-off shifts sensitivity and specificity in opposite directions.</li>
+<li><strong>Tests in series:</strong> two tests in a row are not independent, and the simple formula may overestimate the final PPV.</li>
+</ul>
+<p>In practice, <a href="../../prevention/breast-cancer-screening/">breast cancer screening</a> and <a href="../../prevention/bowel-cancer-screening/">colorectal cancer screening</a> illustrate these numbers well. To analyse a classic exposure-disease study, use the <a href="../../calculators/2-2-table-calculator/">2×2 table calculator</a>.</p>
+<h2 id="sources">Sources</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7th ed. Philadelphia: Elsevier; 2024.</li>
+<li>US Preventive Services Task Force. Screening for breast cancer: US Preventive Services Task Force recommendation statement. <em>JAMA</em>. 2024;331(22):1918-1930.</li>
+<li>World Health Organization. <em>WHO consolidated guidelines on tuberculosis. Module 3: diagnosis. Rapid diagnostics for tuberculosis detection</em>. 3rd ed. Geneva: WHO; 2024.</li>
+<li>Deeks JJ, Bossuyt PM, Leeflang MM, Takwoingi Y (eds.). <em>Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy</em>. Version 2.0. Cochrane; 2023.</li>
+<li>Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. <em>BMJ</em>. 2015;351:h5527.</li>
+<li>Whiting PF, Rutjes AWS, Westwood ME, et al. QUADAS-2: a revised tool for the quality assessment of diagnostic accuracy studies. <em>Ann Intern Med</em>. 2011;155(8):529-536.</li>
+<li>Casscells W, Schoenberger A, Graboys TB. Interpretation by physicians of clinical laboratory results. <em>N Engl J Med</em>. 1978;299(18):999-1001.</li>
+</ol><p class="meta">Spotted a mistake? Write to <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Related reading</h4><ul><li><a href="../../../en/methods/sensitivity-and-specificity/">Sensitivity and specificity</a></li><li><a href="../../../en/methods/predictive-values-and-bayes-theorem/">Predictive values and Bayes&#x27; theorem</a></li><li><a href="../../../en/methods/principles-of-screening/">Principles of screening</a></li><li><a href="../../../en/methods/overdiagnosis/">Overdiagnosis</a></li><li><a href="../../../en/faq/does-a-positive-screening-test-mean-i-have-the-disease/">Does a positive screening test mean I have the disease?</a></li></ul></div><div class="box"><h4>In this section: Calculators</h4><ul><li><a href="../../../en/calculators/2-2-table-calculator/">2×2 table calculator</a></li><li><a href="../../../en/calculators/standardised-rate-calculator/">Standardised rate calculator</a></li><li><a href="../../../en/calculators/sample-size-calculator/">Sample size calculator</a></li><li><a href="../../../en/calculators/nnt-calculator/">NNT calculator</a></li><li><a href="../../../en/calculators/sir-epidemic-simulator/">SIR epidemic simulator</a></li><li><a href="../../../en/calculators/herd-immunity-threshold-calculator/">Herd immunity threshold calculator</a></li><li><a href="../../../en/calculators/confidence-interval-calculator/">Confidence interval calculator</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../../en/"><span class="sym" aria-hidden="true"><img src="../../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiology, surveillance, vaccines and public health. Educational information to help you understand health data and the decisions made with them. It does not provide diagnosis or individual medical advice.</p><div class="help">Fever after travel, contact with someone with a contagious disease or questions about your vaccines? Talk to your <b>family doctor</b> or your local <b>public health</b> service. For difficulty breathing, a stiff neck with fever or a rash that does not fade when pressed, call <b>emergency services</b> at once.</div></div>
+    <div><h2 class="fh">Sections</h2><a href="../../../en/methods/">Methods</a><a href="../../../en/diseases/">Diseases</a><a href="../../../en/outbreaks/">Outbreaks</a><a href="../../../en/surveillance/">Surveillance</a><a href="../../../en/vaccines/">Vaccines</a><a href="../../../en/prevention/">Prevention</a><a href="../../../en/calculators/">Calculators</a><a href="../../../en/guidelines/">Resources</a><a href="../../../en/advances/">Advances</a><a href="../../../en/people/">People</a><a href="../../../en/faq/">FAQ</a><a href="../../../en/blog/">Blog</a><a href="../../../en/exams/">Exams</a></div>
+    <div><h2 class="fh">Project</h2><a href="../../../en/about/">About</a><a href="../../../en/editorial-approach/">Editorial approach</a><a href="../../../en/sources/">Sources</a><a href="../../../en/legal-notice/">Legal notice</a><a href="../../../en/privacy/">Privacy</a><a href="../../../en/cookies/">Cookies</a></div>
+    <div><h2 class="fh">Sister sites</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Created by Alejandro Rosàs, a family physician with over 38 years in primary care and a specialist in Preventive Medicine and Public Health (licence 28574, Barcelona). <a style="display:inline" href="../../../en/about/">About</a></p><p style="margin:6px 0 0">Count well to protect everyone.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each</p>
+</div></footer>
+<script src="../../../assets/app.js?v=1" defer></script>
+<script src="../../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confusión y modificación del efecto · Epidemiopedia</title>
+<meta name="description" content="La confusión es una mezcla de efectos que hay que eliminar; la modificación del efecto es una diferencia real entre grupos que hay que describir. Definiciones, ejemplos numéricos con Mantel-Haenszel, la paradoja de Simpson y el caso del amianto y el tabaco.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/confounding-and-effect-modification/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/">
+<meta property="og:title" content="Confusión y modificación del efecto · Epidemiopedia"><meta property="og:description" content="La confusión es una mezcla de efectos que hay que eliminar; la modificación del efecto es una diferencia real entre grupos que hay que describir. Definiciones, ejemplos numéricos con Mantel-Haenszel, la paradoja de Simpson y el caso del amianto y el tabaco."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-confusion-y-modificacion-de.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/confusion-y-modificacion-del-efecto/", "name": "Confusión y modificación del efecto", "description": "La confusión es una mezcla de efectos que hay que eliminar; la modificación del efecto es una diferencia real entre grupos que hay que describir. Definiciones, ejemplos numéricos con Mantel-Haenszel, la paradoja de Simpson y el caso del amianto y el tabaco.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Confusión y modificación del efecto", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-confusion-y-modificacion-de.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/confounding-and-effect-modification/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Confusión y modificación del efecto</h1><p class="lead">La confusión es una mezcla de efectos que hay que eliminar; la modificación del efecto es una diferencia real entre grupos que hay que describir. Definiciones, ejemplos numéricos con Mantel-Haenszel, la paradoja de Simpson y el caso del amianto y el tabaco.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-confusion-y-modificacion-de.jpg" alt="Taza de café y cigarrillos" width="1200" height="900" loading="lazy" decoding="async"><figcaption>Una variable de confusión abre un camino alternativo entre la exposición y el efecto. <span class="credit">Imagen: Alexey Novitsky from Kharkov, Ukraine · <a href="https://creativecommons.org/licenses/by-sa/2.0" rel="license noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Coffee_and_Cigarettes_(3558159791).jpg" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#que-es-la-confusion">Qué es la confusión</a></li><li><a href="#ejemplo-numerico-de-confusion-ejemplo-inventado">Ejemplo numérico de confusión (ejemplo inventado)</a></li><li><a href="#la-paradoja-de-simpson-un-caso-real">La paradoja de Simpson: un caso real</a></li><li><a href="#como-se-controla-la-confusion">Cómo se controla la confusión</a></li><li><a href="#que-es-la-modificacion-del-efecto">Qué es la modificación del efecto</a></li><li><a href="#como-distinguirlas">Cómo distinguirlas</a></li><li><a href="#errores-frecuentes-tambien-en-prensa">Errores frecuentes, también en prensa</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> La <strong>confusión</strong> es la distorsión de una asociación por una tercera variable relacionada con la exposición y con el efecto. La <strong>modificación del efecto</strong> (interacción) es que la magnitud real de una asociación cambie según otra variable, como la edad o el sexo.</li>
+<li><strong>Cómo se calcula:</strong> Se compara la medida cruda con las medidas por estratos y con la medida ajustada (Mantel-Haenszel, regresión). Si las de los estratos son parecidas entre sí pero distintas de la cruda, hay confusión; si difieren entre estratos, hay modificación del efecto.</li>
+<li><strong>Cómo se interpreta:</strong> La confusión se <strong>controla</strong> y se informa la medida ajustada; la modificación del efecto se <strong>describe</strong> y se informan las medidas de cada estrato.</li>
+<li><strong>Errores frecuentes:</strong> Ajustar por una variable intermedia o por un colisionador; creer que ajustar elimina toda la confusión; dar una única medida promedio cuando el efecto cambia mucho entre grupos.</li>
+</ul></aside>
+<h2 id="que-es-la-confusion">Qué es la confusión</h2>
+<p>Una variable de <strong>confusión</strong> (o factor de confusión) es un factor que mezcla su efecto con el de la exposición estudiada y hace que la asociación observada no refleje el efecto causal. Clásicamente debe cumplir tres condiciones:</p>
+<ol>
+<li>Estar <strong>asociada con la exposición</strong> en la población de estudio.</li>
+<li>Ser <strong>causa (o marcador de una causa) del efecto</strong>, también entre los no expuestos.</li>
+<li><strong>No ser un paso intermedio</strong> en el camino causal entre exposición y efecto.</li>
+</ol>
+<p>El ejemplo de manual: los bebedores de café tienen más cáncer de pulmón. No porque el café lo cause, sino porque, en muchas poblaciones, quienes beben más café también fuman más. El <a href="../../enfermedades/tabaquismo/">tabaquismo</a> está asociado al café y causa cáncer de pulmón: es un factor de confusión. La epidemiología causal moderna lo representa con <strong>diagramas causales (DAG)</strong>: la confusión es un «camino por la puerta de atrás» abierto entre exposición y efecto que hay que bloquear.</p>
+<p>La confusión puede <strong>crear</strong> una asociación inexistente, <strong>ocultar</strong> una real, <strong>exagerarla</strong> o incluso <strong>invertir su sentido</strong>. Es la principal razón por la que <a href="../correlacion-no-es-causalidad/">correlación no es causalidad</a>.</p>
+<h2 id="ejemplo-numerico-de-confusion-ejemplo-inventado">Ejemplo numérico de confusión (ejemplo inventado)</h2>
+<p>Cohorte de 10.000 personas seguidas diez años. Se estudia el café y el cáncer de pulmón.</p>
+<p><strong>Tabla cruda</strong> (sin tener en cuenta el tabaco):</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Casos</th>
+<th>Total</th>
+<th>Riesgo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bebedores de café</td>
+<td>82</td>
+<td>5.000</td>
+<td>1,64 %</td>
+</tr>
+<tr>
+<td>No bebedores</td>
+<td>28</td>
+<td>5.000</td>
+<td>0,56 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>RR crudo = 0,0164 / 0,0056 = <strong>2,93</strong>.</p>
+<p><strong>Estratificada por tabaco:</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Estrato</th>
+<th>Café: casos/total</th>
+<th>Sin café: casos/total</th>
+<th>RR</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fumadores</td>
+<td>80/4.000 (2 %)</td>
+<td>20/1.000 (2 %)</td>
+<td><strong>1,0</strong></td>
+</tr>
+<tr>
+<td>No fumadores</td>
+<td>2/1.000 (0,2 %)</td>
+<td>8/4.000 (0,2 %)</td>
+<td><strong>1,0</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Dentro de cada estrato el café no cambia el riesgo. La asociación cruda se debía a que el 80 % de los bebedores de café fumaba, frente al 20 % de los no bebedores.</p>
+<p><strong>RR ajustado de Mantel-Haenszel:</strong></p>
+<p>RR(MH) = Σ [a × N0 / T] / Σ [c × N1 / T]</p>
+<p>donde, en cada estrato, a = casos expuestos, c = casos no expuestos, N1 = total de expuestos, N0 = total de no expuestos y T = total del estrato.</p>
+<ul>
+<li>Fumadores: a × N0 / T = 80 × 1.000 / 5.000 = 16; c × N1 / T = 20 × 4.000 / 5.000 = 16.</li>
+<li>No fumadores: 2 × 4.000 / 5.000 = 1,6; 8 × 1.000 / 5.000 = 1,6.</li>
+<li>RR(MH) = (16 + 1,6) / (16 + 1,6) = <strong>1,0</strong>.</li>
+</ul>
+<p>Una regla práctica muy usada: si la medida ajustada difiere de la cruda en más de un 10 %, la variable es un factor de confusión relevante. Puedes hacer los cálculos de cada estrato con la <a href="../../calculadoras/calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a>.</p>
+<h2 id="la-paradoja-de-simpson-un-caso-real">La paradoja de Simpson: un caso real</h2>
+<p>La confusión extrema puede invertir una asociación. En 1986, Charig y colaboradores compararon en el <em>BMJ</em> dos técnicas para extraer cálculos renales:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Tamaño del cálculo</th>
+<th>Cirugía abierta (A)</th>
+<th>Nefrolitotomía percutánea (B)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pequeños</td>
+<td>81/87 (93 %)</td>
+<td>234/270 (87 %)</td>
+</tr>
+<tr>
+<td>Grandes</td>
+<td>192/263 (73 %)</td>
+<td>55/80 (69 %)</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>273/350 (<strong>78 %</strong>)</td>
+<td>289/350 (<strong>83 %</strong>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>La técnica A tiene más éxito en cálculos pequeños <strong>y</strong> en grandes, pero menos en el total. ¿Por qué? Porque A se usaba sobre todo en cálculos grandes, más difíciles. El tamaño del cálculo es el factor de confusión (aquí, <strong>confusión por indicación</strong>, muy frecuente en estudios de tratamientos con datos de la práctica clínica).</p>
+<h2 id="como-se-controla-la-confusion">Cómo se controla la confusión</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Momento</th>
+<th>Método</th>
+<th>Comentario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diseño</td>
+<td><strong>Aleatorización</strong></td>
+<td>Reparte por igual los factores de confusión conocidos y desconocidos; es la gran ventaja del <a href="../ensayos-clinicos-aleatorizados/">ensayo clínico aleatorizado</a></td>
+</tr>
+<tr>
+<td>Diseño</td>
+<td><strong>Restricción</strong></td>
+<td>Estudiar solo no fumadores, por ejemplo; limita la generalización</td>
+</tr>
+<tr>
+<td>Diseño</td>
+<td><strong>Emparejamiento</strong></td>
+<td>Frecuente en <a href="../estudios-de-casos-y-controles/">casos y controles</a>; exige análisis emparejado</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td><strong>Estratificación</strong> y Mantel-Haenszel</td>
+<td>Transparente, útil con pocas variables</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td><strong><a href="../estandarizacion-de-tasas/">Estandarización</a></strong></td>
+<td>Clásica para comparar tasas con distinta estructura de edad</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td><strong>Regresión multivariable</strong></td>
+<td>Ajusta muchas variables a la vez</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td><strong>Puntuaciones de propensión</strong>, ponderación por probabilidad inversa</td>
+<td>Útiles en estudios de tratamientos con datos de registros</td>
+</tr>
+<tr>
+<td>Análisis</td>
+<td><strong>Variables instrumentales</strong>, aleatorización mendeliana</td>
+<td>Intentan controlar también la confusión no medida, con supuestos fuertes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cuidado con la interpretación</strong>: el ajuste solo corrige la confusión <strong>por las variables medidas, y medidas bien</strong>. Queda casi siempre <strong>confusión residual</strong> (variables mal medidas, como «fumador sí/no» en vez de paquetes-año) y confusión por factores no medidos. Además, ajustar por una variable que está en el camino causal (un <strong>mediador</strong>) o por un efecto común de exposición y desenlace (un <strong>colisionador</strong>) puede <strong>introducir</strong> un sesgo en lugar de quitarlo.</p>
+<h2 id="que-es-la-modificacion-del-efecto">Qué es la modificación del efecto</h2>
+<p>Hay <strong>modificación del efecto</strong> cuando el efecto de una exposición es realmente distinto según los valores de una tercera variable. No es un error que eliminar, sino <strong>información valiosa</strong>: dice a quién afecta más una exposición o a quién beneficia más una intervención.</p>
+<p>Depende de la escala:</p>
+<ul>
+<li><strong>Escala multiplicativa:</strong> se comparan los riesgos relativos de los estratos.</li>
+<li><strong>Escala aditiva:</strong> se comparan las diferencias de riesgos. Para la salud pública es la más relevante, porque indica <strong>cuántos casos</strong> se evitarían actuando en cada grupo (ver <a href="../riesgo-atribuible-y-fraccion-atribuible/">riesgo atribuible</a>).</li>
+</ul>
+<h3 id="un-caso-clasico-amianto-y-tabaco">Un caso clásico: amianto y tabaco</h3>
+<p>En la cohorte de trabajadores del aislamiento estudiada por Hammond, Selikoff y Seidman (publicada en 1979), la mortalidad por cáncer de pulmón, comparada con los no fumadores no expuestos, fue aproximadamente:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>RR aproximado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ni amianto ni tabaco</td>
+<td>1 (referencia)</td>
+</tr>
+<tr>
+<td>Solo amianto</td>
+<td>~5</td>
+</tr>
+<tr>
+<td>Solo tabaco</td>
+<td>~11</td>
+</tr>
+<tr>
+<td>Amianto y tabaco</td>
+<td>~53</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si los efectos se <strong>sumaran</strong> (escala aditiva), esperaríamos 1 + 4 + 10 ≈ 15. Lo observado (~53) se parece más al producto (5 × 11 ≈ 55): hay una fuerte <strong>interacción en escala aditiva</strong> (sinergia), aunque apenas la haya en escala multiplicativa. El exceso de riesgo debido a la interacción (RERI) = RR11 − RR10 − RR01 + 1 ≈ 53 − 5 − 11 + 1 = <strong>38</strong>. Consecuencia práctica: dejar de fumar evita muchos más cánceres en los expuestos al amianto, un argumento central de la <a href="../../prevencion-y-salud-publica/salud-laboral/">salud laboral</a>.</p>
+<h3 id="ejemplo-numerico-de-modificacion-del-efecto-ejemplo-inventado">Ejemplo numérico de modificación del efecto (ejemplo inventado)</h3>
+<p>Una vacuna se evalúa por edad. En menores de 65 años, riesgo de hospitalización 2 % en no vacunados y 0,4 % en vacunados (RR = 0,2; eficacia 80 %). En mayores de 65, 6 % frente a 3 % (RR = 0,5; eficacia 50 %). La edad <strong>modifica</strong> la eficacia relativa; dar un RR global ocultaría que la vacuna protege menos a los mayores. Sin embargo, en escala aditiva evita 1,6 hospitalizaciones por cada 100 vacunados jóvenes y 3 por cada 100 mayores: en términos absolutos beneficia más a los mayores. Es lo que se ve con la <a href="../../vacunas/vacuna-de-la-gripe/">vacuna de la gripe</a> y la <a href="../../vacunas/eficacia-y-efectividad-vacunal/">eficacia y efectividad vacunal</a>.</p>
+<h2 id="como-distinguirlas">Cómo distinguirlas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Confusión</th>
+<th>Modificación del efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qué es</td>
+<td>Sesgo: mezcla de efectos</td>
+<td>Fenómeno real de la biología o de la sociedad</td>
+</tr>
+<tr>
+<td>Medidas por estratos</td>
+<td>Parecidas entre sí, distintas de la cruda</td>
+<td>Distintas entre sí</td>
+</tr>
+<tr>
+<td>Qué hacer</td>
+<td>Controlarla y dar la medida ajustada</td>
+<td>Describirla y dar las medidas de cada estrato</td>
+</tr>
+<tr>
+<td>Depende de la escala</td>
+<td>No</td>
+<td>Sí (aditiva o multiplicativa)</td>
+</tr>
+<tr>
+<td>¿Puede darse a la vez?</td>
+<td>Sí: una variable puede ser confusora y modificadora</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Una diferencia entre estratos puede deberse al <strong>azar</strong>, sobre todo si los subgrupos son pequeños. Por eso las pruebas de interacción deben estar <strong>planificadas de antemano</strong> y los análisis de subgrupos post hoc se interpretan con mucha cautela.</p>
+<h2 id="errores-frecuentes-tambien-en-prensa">Errores frecuentes, también en prensa</h2>
+<ul>
+<li>«<strong>Los resultados se ajustaron por edad y sexo, así que la relación es causal</strong>»: puede quedar confusión por tabaco, renta o actividad física.</li>
+<li>«<strong>Funciona en mujeres pero no en hombres</strong>» a partir de un subgrupo pequeño: puede ser azar.</li>
+<li>Presentar solo RR por grupos y olvidar el riesgo absoluto: <strong>un riesgo relativo sin el riesgo absoluto no informa</strong>.</li>
+<li>Confundir confusión con <a href="../sesgos-en-epidemiologia/">sesgo de selección</a>: ambos afectan a la validez interna, pero se previenen de forma distinta.</li>
+</ul>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<p>La confusión afecta a cualquier medida de asociación: <a href="../riesgo-relativo/">riesgo relativo</a>, <a href="../odds-ratio/">odds ratio</a> o <a href="../hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a>. En los <a href="../estudios-ecologicos/">estudios ecológicos</a> es especialmente difícil de controlar. Los <a href="../causalidad-y-criterios-de-bradford-hill/">criterios de Bradford Hill</a> se aplican una vez razonablemente descartada.</p>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. El RR crudo es 2,5; los RR estratificados por edad son 1,1 y 1,2. ¿Qué ocurre?</strong> Respuesta: la edad es un <strong>factor de confusión</strong>; se informa el RR ajustado (~1,15).</p>
+<p><strong>2. El RR es 1,2 en no fumadores y 4,0 en fumadores, y el crudo es 2,3. ¿Qué se informa?</strong> Respuesta: hay <strong>modificación del efecto</strong> por el tabaco; se dan los dos RR por separado, no un promedio.</p>
+<p><strong>3. ¿Qué método de diseño controla también los factores de confusión desconocidos?</strong> Respuesta: la <strong>aleatorización</strong>.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Hernán MA, Robins JM. <em>Causal Inference: What If</em>. Boca Raton: Chapman &amp; Hall/CRC; 2020 (revisión en línea de 2024).</li>
+<li>Cashin AG, Hansford HJ, Hernán MA, et al. Transparent reporting of observational studies emulating a target trial: the TARGET statement. <em>JAMA</em>. 2025;334(12):1084-1093 (publicado también en <em>BMJ</em>. 2025;390:e087179).</li>
+<li>Higgins JPT, Morgan RL, Rooney AA, et al. A tool to assess risk of bias in non-randomized follow-up studies of exposure effects (ROBINS-E). <em>Environ Int</em>. 2024;186:108602.</li>
+<li>Lash TL, VanderWeele TJ, Haneuse S, Rothman KJ. <em>Modern Epidemiology</em>. 4.ª ed. Filadelfia: Wolters Kluwer; 2021.</li>
+<li>Charig CR, Webb DR, Payne SR, Wickham JE. Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy. <em>BMJ</em>. 1986;292:879-882.</li>
+<li>Hammond EC, Selikoff IJ, Seidman H. Asbestos exposure, cigarette smoking and death rates. <em>Ann N Y Acad Sci</em>. 1979;330:473-490.</li>
+<li>Mantel N, Haenszel W. Statistical aspects of the analysis of data from retrospective studies of disease. <em>J Natl Cancer Inst</em>. 1959;22:719-748.</li>
+<li>Knol MJ, VanderWeele TJ. Recommendations for presenting analyses of effect modification and interaction. <em>Int J Epidemiol</em>. 2012;41(2):514-520.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">Sesgos en epidemiología</a></li><li><a href="../../conceptos-y-metodos/correlacion-no-es-causalidad/">Correlación no es causalidad</a></li><li><a href="../../conceptos-y-metodos/estandarizacion-de-tasas/">Estandarización de tasas</a></li><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">Ensayos clínicos aleatorizados</a></li><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">Sesgos en epidemiología</a></li><li><a href="../../conceptos-y-metodos/validez-interna-y-externa/">Validez interna y externa</a></li><li><a href="../../conceptos-y-metodos/correlacion-no-es-causalidad/">Correlación no es causalidad</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li><a href="../../conceptos-y-metodos/la-triada-epidemiologica/">La tríada epidemiológica</a></li><li><a href="../../conceptos-y-metodos/determinantes-de-la-salud/">Determinantes de la salud</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

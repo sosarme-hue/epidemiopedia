@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calculadora de NNT · Epidemiopedia</title>
+<meta name="description" content="Calcula el número necesario a tratar (NNT) y el número necesario para dañar (NNH) a partir de los riesgos de dos grupos, con la reducción absoluta y relativa del riesgo y su intervalo de confianza. Fórmulas, ejemplo resuelto y trampas.">
+<link rel="canonical" href="https://epidemiopedia.com/calculadoras/calculadora-de-nnt/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/calculadoras/calculadora-de-nnt/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/calculators/nnt-calculator/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/calculadoras/calculadora-de-nnt/">
+<meta property="og:title" content="Calculadora de NNT · Epidemiopedia"><meta property="og:description" content="Calcula el número necesario a tratar (NNT) y el número necesario para dañar (NNH) a partir de los riesgos de dos grupos, con la reducción absoluta y relativa del riesgo y su intervalo de confianza. Fórmulas, ejemplo resuelto y trampas."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/calculadoras/calculadora-de-nnt/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/calcul-calculadora-de-nnt.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/calculadoras/calculadora-de-nnt/#page", "url": "https://epidemiopedia.com/calculadoras/calculadora-de-nnt/", "name": "Calculadora de NNT", "description": "Calcula el número necesario a tratar (NNT) y el número necesario para dañar (NNH) a partir de los riesgos de dos grupos, con la reducción absoluta y relativa del riesgo y su intervalo de confianza. Fórmulas, ejemplo resuelto y trampas.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Calculadora de NNT", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/calcul-calculadora-de-nnt.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/calculators/nnt-calculator/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../calculadoras/">Calculadoras</a></nav><span class="eyebrow">Calculadoras</span><h1>Calculadora de NNT</h1><p class="lead">Calcula el número necesario a tratar (NNT) y el número necesario para dañar (NNH) a partir de los riesgos de dos grupos, con la reducción absoluta y relativa del riesgo y su intervalo de confianza. Fórmulas, ejemplo resuelto y trampas.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/calcul-calculadora-de-nnt.jpg" alt="Pastillas de placebo y de medicamento en un plato" width="1200" height="903" loading="lazy" decoding="async"><figcaption>El NNT traduce el efecto de un tratamiento o una vacuna a personas concretas. <span class="credit">Imagen: epSos .de · <a href="https://creativecommons.org/licenses/by/2.0" rel="license noopener">CC BY 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Medicine_Drug_Pills_on_Plate.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve">Para qué sirve</a></li><li><a href="#formulas">Fórmulas</a></li><li><a href="#que-datos-necesitas">Qué datos necesitas</a></li><li><a href="#ejemplo-resuelto">Ejemplo resuelto</a></li><li><a href="#como-leer-el-resultado">Cómo leer el resultado</a></li><li><a href="#limitaciones">Limitaciones</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Para qué sirve:</strong> Traduce el resultado de un ensayo o de un programa preventivo a una cifra intuitiva: cuántas personas hay que tratar, vacunar o cribar durante un tiempo para evitar <strong>un</strong> evento.</li>
+<li><strong>Qué datos necesitas:</strong> El riesgo del desenlace en el grupo de control y en el grupo tratado (o los recuentos de cada grupo) y el tiempo de seguimiento.</li>
+<li><strong>Cómo leer el resultado:</strong> Cuanto más bajo el NNT, mayor beneficio absoluto. Siempre va unido a un <strong>periodo</strong>, una <strong>población</strong> y un <strong>desenlace</strong>.</li>
+<li><strong>Cuidado con:</strong> Comparar NNT de estudios con riesgos basales o seguimientos distintos; y olvidar el NNH de los efectos adversos.</li>
+</ul></aside>
+<div class="calc" data-calc="5" data-lang="es"></div><script src="../../assets/calc.js?v=1" defer></script><h2 id="para-que-sirve">Para qué sirve</h2>
+<p>Decir que un fármaco «reduce el riesgo un 25 %» suena igual de bien en una persona con riesgo alto que en una con riesgo bajísimo. El <a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">número necesario a tratar</a> obliga a mirar el <strong>beneficio absoluto</strong>, que es lo que de verdad cambia la vida de la gente. Es la aplicación directa de una idea central de esta web: <strong>un riesgo relativo sin el riesgo absoluto no informa</strong>. Sirve para tratamientos, para vacunas (número necesario a vacunar) y para cribados (número necesario a cribar).</p>
+<h2 id="formulas">Fórmulas</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Medida</th>
+<th>Fórmula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riesgo en el grupo control (RC)</td>
+<td>eventos control / total control</td>
+</tr>
+<tr>
+<td>Riesgo en el grupo tratado (RT)</td>
+<td>eventos tratados / total tratados</td>
+</tr>
+<tr>
+<td>Reducción absoluta del riesgo (RAR)</td>
+<td>RC − RT</td>
+</tr>
+<tr>
+<td><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a> (RR)</td>
+<td>RT / RC</td>
+</tr>
+<tr>
+<td>Reducción relativa del riesgo (RRR)</td>
+<td>(RC − RT) / RC = 1 − RR</td>
+</tr>
+<tr>
+<td><strong>NNT</strong></td>
+<td>1 / RAR (redondeado hacia arriba)</td>
+</tr>
+<tr>
+<td>Aumento absoluto del riesgo de un efecto adverso (AAR)</td>
+<td>RT adverso − RC adverso</td>
+</tr>
+<tr>
+<td><strong>NNH</strong> (número necesario para dañar)</td>
+<td>1 / AAR</td>
+</tr>
+<tr>
+<td>NNT a partir del RR y del riesgo basal</td>
+<td>1 / [RC × (1 − RR)]</td>
+</tr>
+</tbody>
+</table></div>
+<p>IC 95 % de la RAR = RAR ± 1,96 × raíz de [RC(1 − RC)/nC + RT(1 − RT)/nT]. El IC del NNT se obtiene invirtiendo los dos límites de la RAR (método de Altman).</p>
+<h2 id="que-datos-necesitas">Qué datos necesitas</h2>
+<ul>
+<li>El <strong>número de eventos y de participantes</strong> de cada grupo, o directamente sus riesgos.</li>
+<li>El <strong>tiempo de seguimiento</strong> en el que se midieron (un NNT a 1 año no equivale a uno a 5 años).</li>
+<li>Si quieres aplicar un ensayo a tu población, el <strong>riesgo basal</strong> de esa población: el RR suele ser bastante estable, pero el NNT cambia con el riesgo basal.</li>
+</ul>
+<h2 id="ejemplo-resuelto">Ejemplo resuelto</h2>
+<p><strong>Ejemplo (datos inventados).</strong> Un ensayo aleatoriza a 4.000 personas: 2.000 reciben un fármaco preventivo y 2.000 placebo durante 5 años. Sufren un ictus 200 personas en el grupo placebo (10 %) y 150 en el grupo tratado (7,5 %).</p>
+<ol>
+<li>RC = 200 / 2.000 = 0,100. RT = 150 / 2.000 = 0,075.</li>
+<li>RR = 0,075 / 0,100 = 0,75 → <strong>RRR = 25 %</strong>.</li>
+<li><strong>RAR = 0,100 − 0,075 = 0,025</strong> (2,5 puntos porcentuales).</li>
+<li><strong>NNT = 1 / 0,025 = 40</strong>: hay que tratar a 40 personas durante 5 años para evitar un ictus.</li>
+<li>Error estándar de la RAR = raíz de (0,1 × 0,9 / 2.000 + 0,075 × 0,925 / 2.000) = 0,0089. IC 95 % de la RAR: 0,025 ± 0,0175 = 0,0075 a 0,0425. <strong>IC 95 % del NNT: 24 a 134.</strong></li>
+<li>El fármaco causa una hemorragia digestiva en el 3 % de los tratados frente al 1 % con placebo: AAR = 0,02 → <strong>NNH = 50</strong>.</li>
+</ol>
+<p>Por cada 50 personas tratadas 5 años se evitan unos 1,25 ictus y se provoca 1 hemorragia: la decisión depende de la gravedad de cada desenlace y de las preferencias de cada persona.</p>
+<p><strong>El mismo fármaco en otra población (ejemplo).</strong> Si el riesgo basal a 5 años es del 1 % y el RR sigue siendo 0,75: RAR = 0,01 × 0,25 = 0,0025 → <strong>NNT = 400</strong>. Con el mismo NNH de 50, en esa población el daño supera al beneficio.</p>
+<h2 id="como-leer-el-resultado">Cómo leer el resultado</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>NNT</th>
+<th>Lectura orientativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Todos los tratados se benefician (casi nunca ocurre)</td>
+</tr>
+<tr>
+<td>2-10</td>
+<td>Beneficio absoluto grande (p. ej., tratamientos de infecciones agudas)</td>
+</tr>
+<tr>
+<td>10-100</td>
+<td>Habitual en prevención secundaria</td>
+</tr>
+<tr>
+<td>Cientos o miles</td>
+<td>Habitual en prevención primaria y vacunas de enfermedades poco frecuentes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un NNT alto no significa que una intervención sea inútil: en prevención poblacional, un pequeño beneficio individual aplicado a millones de personas evita muchos casos. Es la <a href="../../prevencion-y-salud-publica/paradoja-de-la-prevencion-de-rose/">paradoja de la prevención de Rose</a>.</p>
+<p><strong>Cuidado con la interpretación.</strong> Si el IC de la RAR incluye el 0, el IC del NNT va de un NNT de beneficio a un NNH pasando por el infinito; muchas publicaciones lo ocultan informando solo la cifra puntual. Y el NNT de un ensayo corto no se puede extrapolar sin más a otro plazo.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li>Depende del <strong>riesgo basal</strong>, del <strong>tiempo</strong> y del <strong>desenlace</strong>: no es una propiedad fija del fármaco.</li>
+<li>Debe salir de un <a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">ensayo clínico aleatorizado</a> o de un <a href="../../conceptos-y-metodos/revisiones-sistematicas-y-metaanalisis/">metaanálisis</a> de calidad; con datos observacionales la <a href="../../conceptos-y-metodos/confusion-y-modificacion-del-efecto/">confusión</a> puede inventar un beneficio.</li>
+<li>Combinar NNT de varios estudios directamente es incorrecto; se combinan las diferencias de riesgos o los RR y luego se calcula el NNT.</li>
+<li>Para datos de supervivencia con seguimientos variables hacen falta métodos específicos (<a href="../../conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">hazard ratio</a>).</li>
+</ul>
+<p>Si tienes los cuatro recuentos, la <a href="../calculadora-de-tabla-2-2/">calculadora de tabla 2×2</a> da a la vez RR, OR y NNT. La traducción de riesgos relativos que se leen en prensa se explica en <a href="../../preguntas-frecuentes/que-significa-que-un-riesgo-se-duplique/">¿qué significa que un riesgo se duplique?</a>, y la eficacia de las vacunas en <a href="../../vacunas/eficacia-y-efectividad-vacunal/">eficacia y efectividad vacunal</a>.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Laupacis A, Sackett DL, Roberts RS. An assessment of clinically useful measures of the consequences of treatment. <em>N Engl J Med</em>. 1988;318(26):1728-1733.</li>
+<li>Cook RJ, Sackett DL. The number needed to treat: a clinically useful measure of treatment effect. <em>BMJ</em>. 1995;310(6977):452-454.</li>
+<li>Altman DG. Confidence intervals for the number needed to treat. <em>BMJ</em>. 1998;317(7168):1309-1312.</li>
+<li>Higgins JPT, Thomas J, Chandler J, et al. (eds.). <em>Cochrane Handbook for Systematic Reviews of Interventions</em>. Versión 6.5. Cochrane; 2024. Capítulo 15.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Celentano DD, Szklo M, Farag YMK. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+</ol><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">Número necesario a tratar (NNT)</a></li><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">Ensayos clínicos aleatorizados</a></li><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../preguntas-frecuentes/que-significa-que-un-riesgo-se-duplique/">¿Qué significa que un riesgo se duplique?</a></li></ul></div><div class="box"><h4>En esta sección: Calculadoras</h4><ul><li><a href="../../calculadoras/calculadora-de-tabla-2-2/">Calculadora de tabla 2×2</a></li><li><a href="../../calculadoras/calculadora-de-sensibilidad-especificidad-y-valores-predictivos/">Calculadora de sensibilidad, especificidad y valores predictivos</a></li><li><a href="../../calculadoras/calculadora-de-tasas-estandarizadas/">Calculadora de tasas estandarizadas</a></li><li><a href="../../calculadoras/calculadora-de-tamano-muestral/">Calculadora de tamaño muestral</a></li><li><a href="../../calculadoras/simulador-sir-de-una-epidemia/">Simulador SIR de una epidemia</a></li><li><a href="../../calculadoras/calculadora-de-inmunidad-de-grupo/">Calculadora de inmunidad de grupo</a></li><li><a href="../../calculadoras/calculadora-de-intervalos-de-confianza/">Calculadora de intervalos de confianza</a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>

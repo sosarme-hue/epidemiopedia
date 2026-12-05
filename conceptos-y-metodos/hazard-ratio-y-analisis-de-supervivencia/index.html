@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hazard ratio y análisis de supervivencia · Epidemiopedia</title>
+<meta name="description" content="Cómo se analizan los datos de «tiempo hasta el evento»: censura, curvas de Kaplan-Meier, prueba log-rank, modelo de Cox y hazard ratio. Ejemplo resuelto paso a paso, cómo leer un HR, sus trampas y por qué la supervivencia a cinco años engaña con los cribados.">
+<link rel="canonical" href="https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">
+<link rel="alternate" hreflang="es" href="https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/"><link rel="alternate" hreflang="en" href="https://epidemiopedia.com/en/methods/hazard-ratio-and-survival-analysis/"><link rel="alternate" hreflang="x-default" href="https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/">
+<meta property="og:title" content="Hazard ratio y análisis de supervivencia · Epidemiopedia"><meta property="og:description" content="Cómo se analizan los datos de «tiempo hasta el evento»: censura, curvas de Kaplan-Meier, prueba log-rank, modelo de Cox y hazard ratio. Ejemplo resuelto paso a paso, cómo leer un HR, sus trampas y por qué la supervivencia a cinco años engaña con los cribados."><meta property="og:type" content="article"><meta property="og:site_name" content="Epidemiopedia"><meta property="og:url" content="https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://epidemiopedia.com/assets/img/concep-hazard-ratio-y-analisis-de-.jpg">
+<meta name="theme-color" content="#1b416a">
+<link rel="alternate" type="application/rss+xml" title="Epidemiopedia" href="../../blog/feed.xml">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/fonts.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://epidemiopedia.com/#org", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "logo": "https://epidemiopedia.com/assets/favicon.svg"}, {"@type": "WebSite", "@id": "https://epidemiopedia.com/#web", "name": "Epidemiopedia", "url": "https://epidemiopedia.com/", "inLanguage": ["es", "en"], "publisher": {"@id": "https://epidemiopedia.com/#org"}}, {"@type": "MedicalWebPage", "@id": "https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/#page", "url": "https://epidemiopedia.com/conceptos-y-metodos/hazard-ratio-y-analisis-de-supervivencia/", "name": "Hazard ratio y análisis de supervivencia", "description": "Cómo se analizan los datos de «tiempo hasta el evento»: censura, curvas de Kaplan-Meier, prueba log-rank, modelo de Cox y hazard ratio. Ejemplo resuelto paso a paso, cómo leer un HR, sus trampas y por qué la supervivencia a cinco años engaña con los cribados.", "inLanguage": "es", "isPartOf": {"@id": "https://epidemiopedia.com/#web"}, "dateModified": "2026-12-05", "headline": "Hazard ratio y análisis de supervivencia", "author": {"@type": "Person", "@id": "https://epidemiopedia.com/quien-esta-detras/#autor", "name": "Alejandro Rosàs", "url": "https://epidemiopedia.com/quien-esta-detras/", "jobTitle": "Médico de familia", "hasCredential": "Medicina Preventiva y Salud Pública"}, "datePublished": "2026-12-05", "image": "https://epidemiopedia.com/assets/img/concep-hazard-ratio-y-analisis-de-.jpg"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../" aria-label="Epidemiopedia"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav class="menu" id="menu" aria-label="Secciones"><a class="mtop" href="../../conceptos-y-metodos/">Métodos</a><a class="mtop" href="../../enfermedades/">Enfermedades</a><a class="mtop" href="../../brotes-y-pandemias/">Brotes</a><a class="mtop" href="../../vigilancia-y-control/">Vigilancia</a><a class="mtop" href="../../vacunas/">Vacunas</a><a class="mtop" href="../../calculadoras/">Calculadoras</a><button class="mbtn" type="button" aria-expanded="false" aria-controls="mega">Explorar</button><div class="mega" id="mega"><div class="mgrid"><div class="mcol"><p class="mh">Entender</p><ul><li><a href="../../conceptos-y-metodos/">Métodos</a></li><li><a href="../../calculadoras/">Calculadoras</a></li><li><a href="../../guias-y-recursos/">Recursos</a></li><li><a href="../../preguntas-frecuentes/">Preguntas</a></li></ul></div><div class="mcol"><p class="mh">Enfermedades y brotes</p><ul><li><a href="../../enfermedades/">Enfermedades</a></li><li><a href="../../brotes-y-pandemias/">Brotes</a></li><li><a href="../../vigilancia-y-control/">Vigilancia</a></li><li><a href="../../novedades/">Novedades</a></li></ul></div><div class="mcol"><p class="mh">Prevenir y aprender</p><ul><li><a href="../../vacunas/">Vacunas</a></li><li><a href="../../prevencion-y-salud-publica/">Prevención</a></li><li><a href="../../personajes/">Personajes</a></li><li><a href="../../blog/">Blog</a></li><li><a href="../../examenes/">Exámenes</a></li></ul></div></div><p class="mall"><a href="../../temas/">Todos los temas →</a></p></div></nav>
+  <a class="lang" href="../../en/methods/hazard-ratio-and-survival-analysis/" hreflang="en" lang="en" aria-label="English" title="English">EN</a>
+</div></header>
+
+<main id="main">
+<header class="phead wrap"><nav class="crumbs" aria-label="breadcrumb"><a href="../../">Inicio</a> › <a href="../../conceptos-y-metodos/">Métodos</a></nav><span class="eyebrow">Métodos</span><h1>Hazard ratio y análisis de supervivencia</h1><p class="lead">Cómo se analizan los datos de «tiempo hasta el evento»: censura, curvas de Kaplan-Meier, prueba log-rank, modelo de Cox y hazard ratio. Ejemplo resuelto paso a paso, cómo leer un HR, sus trampas y por qué la supervivencia a cinco años engaña con los cribados.</p><p class="byline"><a href="../../quien-esta-detras/">Texto: Alejandro Rosàs, especialista en Medicina Preventiva y Salud Pública</a> · Actualizado: <time datetime="2026-12-05">5 de diciembre de 2026</time></p></header>
+<div class="wrap article"><article class="prose"><p class="disclaim">Información educativa con fuentes. No sustituye la valoración de un profesional sanitario ni las indicaciones de las autoridades de salud pública. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas que no desaparecen al presionar, llama al 112.</p><figure class="fig hero"><img src="../../assets/img/concep-hazard-ratio-y-analisis-de-.jpg" alt="Curvas de supervivencia de Kaplan-Meier" width="1200" height="1015" loading="lazy" decoding="async"><figcaption>Las curvas de Kaplan-Meier muestran la proporción de personas libres del evento a lo largo del seguimiento. <span class="credit">Imagen: Volkdentoklin · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Kaplan-Meyer_plot.png" rel="noopener">Wikimedia Commons</a></span></figcaption></figure><nav class="toc" aria-label="En este artículo"><p class="toch">En este artículo</p><ol><li><a href="#para-que-sirve-el-analisis-de-supervivencia">Para qué sirve el análisis de supervivencia</a></li><li><a href="#la-curva-de-kaplan-meier">La curva de Kaplan-Meier</a></li><li><a href="#el-hazard-y-el-hazard-ratio">El hazard y el hazard ratio</a></li><li><a href="#como-se-interpreta">Cómo se interpreta</a></li><li><a href="#errores-frecuentes-y-trampas">Errores frecuentes y trampas</a></li><li><a href="#relacion-con-otras-medidas">Relación con otras medidas</a></li><li><a href="#preguntas-de-examen-tipicas">Preguntas de examen típicas</a></li><li><a href="#fuentes">Fuentes</a></li></ol></nav><aside class="resumen"><p class="resh">En resumen</p><ul>
+<li><strong>Qué mide:</strong> El análisis de supervivencia estudia <strong>cuánto tiempo</strong> pasa hasta un evento (muerte, recaída, infección), aprovechando la información de quienes no lo han sufrido al acabar el seguimiento. El <strong>hazard ratio (HR)</strong> compara la velocidad instantánea a la que ocurre el evento en dos grupos.</li>
+<li><strong>Cómo se calcula:</strong> La curva de <strong>Kaplan-Meier</strong> multiplica, en cada momento en que hay un evento, la proporción de supervivientes entre quienes seguían en riesgo. El HR se estima casi siempre con el <strong>modelo de regresión de Cox</strong>.</li>
+<li><strong>Cómo se interpreta:</strong> HR = 1, no hay diferencia; HR = 0,7, en cada momento el evento ocurre un 30 % más despacio en el grupo tratado; HR = 2, al doble de velocidad. Siempre con su intervalo de confianza y junto a las curvas.</li>
+<li><strong>Errores frecuentes:</strong> Leer el HR como un riesgo relativo acumulado, olvidar que supone riesgos proporcionales, ignorar la censura informativa y comparar supervivencias a cinco años entre poblaciones con y sin cribado.</li>
+</ul></aside>
+<h2 id="para-que-sirve-el-analisis-de-supervivencia">Para qué sirve el análisis de supervivencia</h2>
+<p>En muchos estudios no basta con saber <strong>si</strong> ocurre un evento: importa <strong>cuándo</strong>. Dos tratamientos pueden tener la misma mortalidad a los diez años, pero uno puede retrasar la muerte varios años. Además, en los <a href="../estudios-de-cohortes/">estudios de cohortes</a> y en los <a href="../ensayos-clinicos-aleatorizados/">ensayos clínicos</a> los participantes entran en momentos distintos, algunos abandonan y otros siguen vivos al final del estudio.</p>
+<p>Esos participantes de los que solo sabemos que <strong>seguían libres del evento hasta cierto momento</strong> están <strong>censurados</strong>. No se pueden descartar (se perdería información y se sesgaría el resultado) ni contar como si hubieran sobrevivido para siempre. El análisis de supervivencia resuelve el problema: cada persona aporta información mientras está en observación. Es heredero directo de la <a href="../esperanza-de-vida/">tabla de vida</a> de la demografía y del concepto de persona-tiempo que sostiene las tasas de <a href="../incidencia-y-prevalencia/">incidencia</a>.</p>
+<p class="disclaim alarm"><strong>Importante</strong>: los métodos suponen que la <strong>censura es no informativa</strong>, es decir, que quien sale del estudio tiene el mismo pronóstico que quien sigue. Si los pacientes abandonan porque empeoran, la supervivencia se sobrestima.</p>
+<h2 id="la-curva-de-kaplan-meier">La curva de Kaplan-Meier</h2>
+<p>Publicada por Edward Kaplan y Paul Meier en 1958, estima la probabilidad de seguir libre del evento a lo largo del tiempo. En cada momento en que ocurre al menos un evento:</p>
+<ul>
+<li><strong>S(t) = S(t anterior) × (1 − d / n)</strong>, donde <strong>d</strong> son los eventos en ese momento y <strong>n</strong> las personas que seguían en riesgo justo antes.</li>
+</ul>
+<p>Los censurados no cuentan como eventos, pero salen del grupo en riesgo a partir de su censura.</p>
+<h3 id="ejemplo-numerico-ejemplo-inventado">Ejemplo numérico (ejemplo inventado)</h3>
+<p>Diez pacientes seguidos en meses. Tiempos: 2, 3+, 4, 5, 5, 7+, 8, 9+, 10, 12+ (el signo + indica censura: el paciente seguía vivo cuando se perdió o terminó el estudio).</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Mes</th>
+<th>En riesgo (n)</th>
+<th>Eventos (d)</th>
+<th>Cálculo</th>
+<th>S(t)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>10</td>
+<td>1</td>
+<td>1 × 9/10</td>
+<td><strong>0,900</strong></td>
+</tr>
+<tr>
+<td>3</td>
+<td>—</td>
+<td>censura</td>
+<td>sale 1 del grupo en riesgo</td>
+<td>0,900</td>
+</tr>
+<tr>
+<td>4</td>
+<td>8</td>
+<td>1</td>
+<td>0,900 × 7/8</td>
+<td><strong>0,788</strong></td>
+</tr>
+<tr>
+<td>5</td>
+<td>7</td>
+<td>2</td>
+<td>0,788 × 5/7</td>
+<td><strong>0,563</strong></td>
+</tr>
+<tr>
+<td>7</td>
+<td>—</td>
+<td>censura</td>
+<td>sale 1</td>
+<td>0,563</td>
+</tr>
+<tr>
+<td>8</td>
+<td>4</td>
+<td>1</td>
+<td>0,563 × 3/4</td>
+<td><strong>0,422</strong></td>
+</tr>
+<tr>
+<td>9</td>
+<td>—</td>
+<td>censura</td>
+<td>sale 1</td>
+<td>0,422</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2</td>
+<td>1</td>
+<td>0,422 × 1/2</td>
+<td><strong>0,211</strong></td>
+</tr>
+<tr>
+<td>12</td>
+<td>—</td>
+<td>censura</td>
+<td>sale 1</td>
+<td>0,211</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lectura: la probabilidad estimada de seguir vivo a los 6 meses es del 56 %; la <strong>mediana de supervivencia</strong> (primer momento en que la curva baja del 50 %) es de <strong>8 meses</strong>. Si se hubieran descartado los censurados, o se hubieran contado como supervivientes, el resultado sería distinto y sesgado.</p>
+<p>Para comparar dos curvas se usa la <strong>prueba log-rank</strong>, que contrasta los eventos observados y esperados en cada momento si no hubiera diferencias entre grupos.</p>
+<h2 id="el-hazard-y-el-hazard-ratio">El hazard y el hazard ratio</h2>
+<p>El <strong>hazard</strong> (función de riesgo instantáneo) es la <strong>velocidad</strong> a la que ocurre el evento en un instante entre quienes todavía no lo han sufrido: algo así como una <a href="../incidencia-y-prevalencia/">tasa de incidencia</a> en un intervalo muy corto. El <strong>hazard ratio</strong> es el cociente de los hazards de dos grupos:</p>
+<ul>
+<li><strong>HR = hazard en el grupo A / hazard en el grupo B</strong></li>
+</ul>
+<p>En 1972, David Cox propuso el <strong>modelo de riesgos proporcionales</strong>, que estima el HR ajustando por otras variables (edad, sexo, gravedad) sin necesidad de especificar la forma de la curva de riesgo basal. Es, con mucho, el modelo más usado en investigación clínica y epidemiológica.</p>
+<h3 id="ejemplo-numerico-ejemplo-inventado_1">Ejemplo numérico (ejemplo inventado)</h3>
+<p>En un ensayo, el hazard de muerte es constante: <strong>0,02 al mes</strong> con el fármaco y <strong>0,04 al mes</strong> con placebo.</p>
+<ol>
+<li><strong>HR</strong> = 0,02 / 0,04 = <strong>0,5</strong>: en cada momento, los tratados mueren a la mitad de velocidad.</li>
+<li>Con hazard constante, la mediana de supervivencia es ln(2) / hazard: con placebo, 0,693 / 0,04 = <strong>17,3 meses</strong>; con el fármaco, 0,693 / 0,02 = <strong>34,7 meses</strong>.</li>
+<li><strong>Proporción de muertos a los 12 meses</strong> = 1 − exp(−hazard × 12): con placebo, 1 − exp(−0,48) = <strong>38 %</strong>; con el fármaco, 1 − exp(−0,24) = <strong>21 %</strong>.</li>
+<li>El <strong>riesgo relativo</strong> a 12 meses es 21 / 38 = <strong>0,56</strong>, no 0,5: el HR y el RR acumulado se parecen, pero no son iguales, y se separan más cuanto más frecuente es el evento.</li>
+</ol>
+<h2 id="como-se-interpreta">Cómo se interpreta</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Valor del HR</th>
+<th>Interpretación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HR = 1</td>
+<td>Misma velocidad de eventos en ambos grupos</td>
+</tr>
+<tr>
+<td>HR &lt; 1</td>
+<td>Los eventos ocurren más despacio en el grupo de interés (p. ej., HR 0,75: un 25 % menos de hazard)</td>
+</tr>
+<tr>
+<td>HR &gt; 1</td>
+<td>Los eventos ocurren más deprisa (p. ej., HR 1,26: un 26 % más de hazard)</td>
+</tr>
+<tr>
+<td>IC 95 % que incluye el 1</td>
+<td>Compatible con ausencia de diferencia</td>
+</tr>
+</tbody>
+</table></div>
+<p>El HR de 1,26 para el cáncer de mama invasivo en el ensayo Women's Health Initiative (2002) se estimó con un modelo de Cox; su traducción absoluta fueron 38 frente a 30 casos por 10.000 mujeres y año, el ejemplo clásico de que hay que acompañar las medidas relativas de las absolutas (ver <a href="../riesgo-relativo/">riesgo relativo</a>).</p>
+<p><strong>Cuidado con la interpretación</strong>: un HR resume en un único número todo el seguimiento <strong>solo si los riesgos son proporcionales</strong>, es decir, si el cociente se mantiene constante en el tiempo. Si las curvas se cruzan (por ejemplo, una cirugía con mortalidad inicial alta y beneficio posterior), el HR medio puede no representar a nadie.</p>
+<h2 id="errores-frecuentes-y-trampas">Errores frecuentes y trampas</h2>
+<ol>
+<li><strong>Leer el HR como un riesgo relativo acumulado.</strong> Un HR de 0,5 no significa que muera «la mitad» al final del estudio; el porcentaje acumulado depende de la duración y de la frecuencia del evento.</li>
+<li><strong>Decir que el tratamiento «duplica la supervivencia».</strong> Solo si el hazard es constante se duplica la mediana; en general no se puede deducir.</li>
+<li><strong>No comprobar los riesgos proporcionales</strong> (residuos de Schoenfeld, curvas log-log). Si no se cumplen, conviene mostrar HR por periodos o usar el <strong>tiempo medio de supervivencia restringido (RMST)</strong>, la superficie bajo la curva hasta un tiempo dado, que se expresa en meses ganados y es más fácil de explicar.</li>
+<li><strong>El HR está sometido a sesgo de selección incorporado.</strong> Con el tiempo, los más frágiles del grupo con peor pronóstico van muriendo y los supervivientes de ambos grupos dejan de ser comparables; por eso Miguel Hernán advirtió de los «peligros de los hazard ratios» y recomienda presentar curvas y riesgos absolutos.</li>
+<li><strong>Sesgo de tiempo inmortal.</strong> En estudios observacionales, clasificar como «tratado» desde el inicio a quien empezó el tratamiento meses después atribuye a ese grupo un tiempo en que, por definición, no podía morir, y crea beneficios ficticios (ver <a href="../sesgos-en-epidemiologia/">sesgos en epidemiología</a>).</li>
+<li><strong>Riesgos competitivos.</strong> Si se estudia la muerte por cáncer en personas mayores, la muerte por otras causas impide observar el evento; tratarla como censura sobrestima el riesgo. Hay métodos específicos (incidencia acumulada, modelo de Fine y Gray).</li>
+<li><strong>Supervivencia a cinco años y cribados.</strong> Un <a href="../criterios-de-un-buen-cribado/">cribado</a> adelanta el diagnóstico (<strong>sesgo de adelanto diagnóstico</strong>) y detecta tumores lentos o que nunca darían síntomas (<a href="../sobrediagnostico/">sobrediagnóstico</a>). La supervivencia a cinco años aumenta aunque nadie viva más. Para evaluar un cribado, como el <a href="../../prevencion-y-salud-publica/cribado-de-cancer-de-mama/">de cáncer de mama</a>, hay que mirar la <strong>mortalidad</strong> por esa causa en la población, no la supervivencia de los diagnosticados.</li>
+</ol>
+<h2 id="relacion-con-otras-medidas">Relación con otras medidas</h2>
+<ul>
+<li>Los <a href="../../vigilancia-y-control/registros-de-cancer-y-de-mortalidad/">registros de cáncer</a> publican la <strong>supervivencia neta</strong> de cada tumor, que corrige por la mortalidad esperada de la población general; es la base de las comparaciones internacionales sobre <a href="../../enfermedades/cancer/">cáncer</a>.</li>
+<li>A partir de las curvas se pueden calcular diferencias de riesgo a un tiempo dado y el <a href="../numero-necesario-a-tratar/">número necesario a tratar</a> a ese plazo.</li>
+<li>La guía <a href="../../guias-y-recursos/consort/">CONSORT</a>, actualizada en 2025, pide que los ensayos informen, para cada desenlace, del tamaño del efecto con su precisión y, en desenlaces binarios, tanto de medidas relativas como absolutas.</li>
+<li>Los HR, como cualquier asociación observacional, pueden reflejar <a href="../confusion-y-modificacion-del-efecto/">confusión</a>; el modelo de Cox ajusta por las variables medidas, no por las desconocidas.</li>
+</ul>
+<h2 id="preguntas-de-examen-tipicas">Preguntas de examen típicas</h2>
+<p><strong>1. ¿Qué es un dato censurado y por qué no se puede eliminar del análisis?</strong>
+Una persona de la que solo se sabe que no había tenido el evento hasta su último contacto. Eliminarla desperdicia información y sesga la estimación, porque se pierden sobre todo personas con seguimientos largos sin eventos.</p>
+<p><strong>2. Un ensayo da HR = 0,80 (IC 95 %: 0,68-0,94) para la mortalidad. ¿Cómo lo interpretas?</strong>
+En cada momento del seguimiento, el hazard de muerte es un 20 % menor con el tratamiento; el intervalo no incluye el 1, así que la diferencia es estadísticamente significativa. Para valorar su importancia práctica hacen falta los riesgos absolutos.</p>
+<p><strong>3. Tras implantar un cribado, la supervivencia a cinco años de un cáncer sube del 60 % al 80 %, pero la mortalidad por ese cáncer no cambia. ¿Qué ha pasado?</strong>
+Probablemente, sesgo de adelanto diagnóstico y sobrediagnóstico: se diagnostica antes y se detectan tumores indolentes, sin que se eviten muertes.</p>
+<h2 id="fuentes">Fuentes</h2>
+<ol class="refs">
+<li>Celentano DD, Szklo M, Farag Y. <em>Gordis Epidemiology</em>. 7.ª ed. Filadelfia: Elsevier; 2024.</li>
+<li>Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. <em>BMJ</em>. 2025;389:e081123.</li>
+<li>Kaplan EL, Meier P. Nonparametric estimation from incomplete observations. <em>J Am Stat Assoc</em>. 1958;53:457-481.</li>
+<li>Cox DR. Regression models and life-tables. <em>J R Stat Soc Series B</em>. 1972;34:187-220.</li>
+<li>Hernán MA. The hazards of hazard ratios. <em>Epidemiology</em>. 2010;21:13-15.</li>
+<li>Royston P, Parmar MK. Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome. <em>BMC Med Res Methodol</em>. 2013;13:152.</li>
+<li>Suissa S. Immortal time bias in pharmaco-epidemiology. <em>Am J Epidemiol</em>. 2008;167:492-499.</li>
+<li>Fine JP, Gray RJ. A proportional hazards model for the subdistribution of a competing risk. <em>J Am Stat Assoc</em>. 1999;94:496-509.</li>
+<li>Writing Group for the Women's Health Initiative Investigators. Risks and benefits of estrogen plus progestin in healthy postmenopausal women. <em>JAMA</em>. 2002;288:321-333.</li>
+</ol>
+<p><em>Fuentes revisadas y actualizadas en diciembre de 2026.</em></p><p class="meta">¿Has visto un error? Escríbenos a <a href="mailto:partenopides@gmail.com">partenopides@gmail.com</a></p></article>
+<aside class="aside"><div class="box"><h4>Lecturas relacionadas</h4><ul><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/estudios-de-cohortes/">Estudios de cohortes</a></li><li><a href="../../conceptos-y-metodos/ensayos-clinicos-aleatorizados/">Ensayos clínicos aleatorizados</a></li><li><a href="../../conceptos-y-metodos/sesgos-en-epidemiologia/">Sesgos en epidemiología</a></li><li><a href="../../guias-y-recursos/consort/">CONSORT</a></li><li><a href="../../enfermedades/cancer/">Cáncer</a></li></ul></div><div class="box"><h4>En esta sección: Métodos</h4><ul><li><a href="../../conceptos-y-metodos/riesgo-relativo/">Riesgo relativo</a></li><li><a href="../../conceptos-y-metodos/odds-ratio/">Odds ratio</a></li><li><a href="../../conceptos-y-metodos/riesgo-atribuible-y-fraccion-atribuible/">Riesgo atribuible y fracción atribuible</a></li><li><a href="../../conceptos-y-metodos/numero-necesario-a-tratar/">Número necesario a tratar (NNT)</a></li><li><a href="../../conceptos-y-metodos/intervalos-de-confianza-y-valor-p/">Intervalos de confianza y valor p</a></li><li><a href="../../conceptos-y-metodos/que-es-la-epidemiologia/">Qué es la epidemiología</a></li><li><a href="../../conceptos-y-metodos/historia-natural-de-la-enfermedad/">Historia natural de la enfermedad</a></li><li><a href="../../conceptos-y-metodos/causalidad-y-criterios-de-bradford-hill/">Causalidad y criterios de Bradford Hill</a></li><li class="all"><a href="../../conceptos-y-metodos/"><b>Ver las 38 →</b></a></li></ul></div></aside></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="../../"><span class="sym" aria-hidden="true"><img src="../../assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>Epidemiopedia</a><p style="margin-top:10px">Epidemiología, vigilancia, vacunas y salud pública. Información educativa para entender los datos de salud y las decisiones que se toman con ellos. No ofrece diagnóstico ni consejo médico individual.</p><div class="help">¿Fiebre tras un viaje, contacto con un caso de una enfermedad contagiosa o dudas sobre tus vacunas? Habla con tu <b>médico de familia</b> o con el servicio de <b>salud pública</b> de tu comunidad. Ante dificultad para respirar, rigidez de nuca con fiebre o manchas en la piel que no desaparecen al presionar, llama al <b>112</b>.</div></div>
+    <div><h2 class="fh">Secciones</h2><a href="../../conceptos-y-metodos/">Métodos</a><a href="../../enfermedades/">Enfermedades</a><a href="../../brotes-y-pandemias/">Brotes</a><a href="../../vigilancia-y-control/">Vigilancia</a><a href="../../vacunas/">Vacunas</a><a href="../../prevencion-y-salud-publica/">Prevención</a><a href="../../calculadoras/">Calculadoras</a><a href="../../guias-y-recursos/">Recursos</a><a href="../../novedades/">Novedades</a><a href="../../personajes/">Personajes</a><a href="../../preguntas-frecuentes/">Preguntas</a><a href="../../blog/">Blog</a><a href="../../examenes/">Exámenes</a></div>
+    <div><h2 class="fh">Proyecto</h2><a href="../../quien-esta-detras/">Quién está detrás</a><a href="../../enfoque-editorial/">Enfoque editorial</a><a href="../../fuentes/">Fuentes</a><a href="../../aviso-legal/">Aviso legal</a><a href="../../privacidad/">Privacidad</a><a href="../../cookies/">Cookies</a></div>
+    <div><h2 class="fh">Red de webs</h2><a href="https://medpedia.net" rel="noopener">Medpedia</a><a href="https://medicapedia.org" rel="noopener">Medicapedia</a><a href="https://farmacos.ai" rel="noopener">Farmacos.ai</a><a href="https://microbiolopedia.com" rel="noopener">Microbiolopedia</a><a href="https://rheumatopedia.com" rel="noopener">Rheumatopedia</a><a href="https://gastroenteropedia.com" rel="noopener">Gastroenteropedia</a><a href="https://oncolopedia.com" rel="noopener">Oncolopedia</a><a href="https://hormonapedia.com" rel="noopener">Hormonapedia</a><a href="https://uronephropedia.com" rel="noopener">Uronephropedia</a><a href="https://pulmonopedia.com" rel="noopener">Pulmonopedia</a><a href="https://cardiolopedia.com" rel="noopener">Cardiolopedia</a><a href="https://neurolopedia.com" rel="noopener">Neurolopedia</a><a href="https://geneticapedia.com" rel="noopener">Geneticapedia</a><a href="https://psycholopedia.com" rel="noopener">Psycholopedia</a><a href="https://enfermeria.si" rel="noopener">Enfermeria.si</a><a href="https://enciclopedias.si" rel="noopener">Enciclopedias.si</a></div>
+  </div>
+  <p style="margin:22px 0 0">Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria, especialista en Medicina Preventiva y Salud Pública (col. 28574, Barcelona). <a style="display:inline" href="../../quien-esta-detras/">Quién está detrás</a></p><p style="margin:6px 0 0">Contar bien para proteger a todos.</p><p style="margin:6px 0 0">© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una</p>
+</div></footer>
+<script src="../../assets/app.js?v=1" defer></script>
+<script src="../../assets/buscar.js?v=1" defer></script>
+</body>
+</html>
