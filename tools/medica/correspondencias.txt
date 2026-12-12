@@ -1,0 +1,123 @@
+enfermedades/gripe gripe
+enfermedades/covid-19 covid-19 covid-persistente
+enfermedades/virus-respiratorio-sincitial bronquiolitis
+enfermedades/tuberculosis tuberculosis
+enfermedades/tos-ferina tos-ferina
+enfermedades/enfermedad-meningococica meningococcemia meningitis
+enfermedades/enfermedad-neumococica infeccion-neumococal
+enfermedades/legionelosis legionelosis
+enfermedades/varicela-y-herpes-zoster varicela herpes-zoster
+enfermedades/difteria difteria
+enfermedades/vih-y-sida sida infeccion-por-el-virus-de-la-inmunodeficiencia-humana
+enfermedades/hepatitis-b hepatitis-b
+enfermedades/hepatitis-c hepatitis-c
+enfermedades/sifilis sifilis
+enfermedades/gonorrea-y-clamidia gonorrea infeccion-por-clamidia
+enfermedades/virus-del-papiloma-humano virus-del-papiloma-humano
+enfermedades/mpox viruela-simica
+enfermedades/colera colera
+enfermedades/salmonelosis salmonelosis
+enfermedades/listeriosis listeriosis
+enfermedades/campilobacteriosis campilobacteriosis
+enfermedades/hepatitis-a hepatitis-a
+enfermedades/poliomielitis poliomielitis
+enfermedades/fiebre-tifoidea fiebre-tifoidea
+enfermedades/malaria malaria
+enfermedades/dengue dengue
+enfermedades/zika fiebre-del-zika
+enfermedades/chikungunya chikungunya
+enfermedades/fiebre-amarilla fiebre-amarilla
+enfermedades/virus-del-nilo-occidental fiebre-del-nilo-occidental
+enfermedades/enfermedad-de-lyme enfermedad-de-lyme
+enfermedades/leishmaniasis leishmaniasis
+enfermedades/enfermedad-de-chagas enfermedad-de-chagas
+enfermedades/rabia rabia
+enfermedades/gripe-aviar gripe-aviaria
+enfermedades/enfermedad-por-el-virus-del-ebola ebola
+enfermedades/fiebre-hemorragica-de-crimea-congo fiebre-hemorragica-de-crimea-congo
+enfermedades/enfermedad-cardiovascular enfermedad-cardiovascular
+enfermedades/cancer cancer
+enfermedades/diabetes-tipo-2 diabetes-mellitus-tipo-2
+enfermedades/obesidad obesidad
+enfermedades/hipertension-arterial hipertension-arterial
+enfermedades/epoc enfermedad-pulmonar-obstructiva-cronica
+enfermedades/demencia demencia
+enfermedades/depresion-y-salud-mental depresion trastorno-mental
+enfermedades/tabaquismo tabaquismo
+enfermedades/alcohol abuso-del-alcohol
+enfermedades/calor-extremo-y-salud insolacion
+enfermedades/cardiopatia-isquemica cardiopatia-isquemica
+enfermedades/ictus accidente-cerebrovascular
+enfermedades/insuficiencia-cardiaca insuficiencia-cardiaca-aguda-descompensada
+enfermedades/fibrilacion-auricular fibrilacion-auricular
+enfermedades/hipercolesterolemia hipercolesterolemia
+enfermedades/enfermedad-renal-cronica enfermedad-renal-cronica
+enfermedades/diabetes-tipo-1 diabetes-mellitus-tipo-1
+enfermedades/higado-graso esteatosis-hepatica
+enfermedades/cirrosis-hepatica cirrosis-hepatica
+enfermedades/cancer-de-pulmon cancer-de-pulmon
+enfermedades/cancer-de-mama cancer-de-mama
+enfermedades/cancer-colorrectal cancer-colorrectal
+enfermedades/cancer-de-prostata cancer-de-prostata
+enfermedades/cancer-de-estomago cancer-de-estomago
+enfermedades/cancer-de-higado cancer-hepatico hepatocarcinoma
+enfermedades/leucemias-y-linfomas leucemia linfoma
+enfermedades/melanoma-y-cancer-de-piel melanoma cancer-de-piel
+enfermedades/asma asma
+enfermedades/alergias-y-rinitis-alergica rinitis-alergica alergia
+enfermedades/trastornos-de-ansiedad trastorno-de-ansiedad
+enfermedades/esquizofrenia esquizofrenia
+enfermedades/trastorno-bipolar trastorno-bipolar
+enfermedades/trastorno-del-espectro-autista trastorno-del-espectro-autista
+enfermedades/tdah trastorno-por-deficit-de-atencion-con-hiperactividad
+enfermedades/drogas-y-sobredosis-por-opioides sobredosis-de-opioides abuso-de-opioides
+enfermedades/epilepsia epilepsia
+enfermedades/migrana migrana
+enfermedades/enfermedad-de-parkinson enfermedad-de-parkinson
+enfermedades/esclerosis-multiple esclerosis-multiple
+enfermedades/artrosis artrosis
+enfermedades/dolor-lumbar lumbalgia
+enfermedades/osteoporosis-y-fractura-de-cadera osteoporosis fractura-de-cadera
+enfermedades/artritis-reumatoide artritis-reumatoide
+enfermedades/perdida-de-audicion perdida-de-audicion
+enfermedades/ceguera-y-discapacidad-visual ceguera
+enfermedades/caries-y-enfermedad-periodontal caries enfermedad-periodontal
+enfermedades/enfermedad-inflamatoria-intestinal enfermedad-inflamatoria-intestinal
+enfermedades/enfermedad-celiaca celiaquia
+enfermedades/neumonia neumonia
+enfermedades/infeccion-urinaria infeccion-urinaria
+enfermedades/gastroenteritis-aguda-y-rotavirus gastroenteritis rotaviral-gastroenteritis
+enfermedades/sepsis choque-septico
+enfermedades/parotiditis parotiditis
+enfermedades/rubeola rubeola
+enfermedades/tetanos tetanos
+enfermedades/brucelosis brucelosis
+enfermedades/hepatitis-e hepatitis-e
+enfermedades/toxoplasmosis toxoplasmosis
+enfermedades/sarna sarna
+enfermedades/helmintiasis-transmitidas-por-el-suelo helmintiasis
+enfermedades/mortalidad-materna muerte-materna
+enfermedades/prematuridad-y-bajo-peso-al-nacer parto-pretermino
+enfermedades/desnutricion-infantil desnutricion desnutricion-proteico-calorica
+enfermedades/anemia-ferropenica anemia-ferropenica
+enfermedades/muerte-subita-del-lactante sindrome-de-muerte-subita-del-lactante
+enfermedades/ahogamientos ahogamiento
+brotes-y-pandemias/plaga-de-justiniano peste
+brotes-y-pandemias/la-peste-negra peste-negra peste
+brotes-y-pandemias/viruela-en-america viruela
+brotes-y-pandemias/fiebre-amarilla-en-barcelona-1821 fiebre-amarilla
+brotes-y-pandemias/el-colera-de-broad-street-1854 colera
+brotes-y-pandemias/la-fiebre-puerperal-en-viena infeccion-puerperal
+brotes-y-pandemias/gripe-de-1918 gripe
+brotes-y-pandemias/mary-mallon-maria-tifoidea fiebre-tifoidea
+brotes-y-pandemias/polio-en-el-siglo-xx poliomielitis
+brotes-y-pandemias/erradicacion-de-la-viruela viruela
+brotes-y-pandemias/la-epidemia-de-vih sida
+brotes-y-pandemias/encefalopatia-espongiforme-bovina encefalopatia-espongiforme-bovina
+brotes-y-pandemias/sars-2003 sindrome-respiratorio-agudo-severo
+brotes-y-pandemias/gripe-a-h1n1-2009 gripe-porcina
+brotes-y-pandemias/ebola-en-africa-occidental-2014-2016 ebola
+brotes-y-pandemias/zika-y-microcefalia-2015-2016 fiebre-del-zika microcefalia
+brotes-y-pandemias/pandemia-de-covid-19 covid-19
+brotes-y-pandemias/mpox-2022 viruela-simica
+brotes-y-pandemias/brote-de-e-coli-en-alemania-2011 sindrome-uremico-hemolitico
