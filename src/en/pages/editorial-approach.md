@@ -35,4 +35,4 @@ Epidemiopedia receives no funding from the pharmaceutical industry or from manuf
 
 ## Corrections
 
-If you spot a mistake or an out-of-date figure, write to [partenopides@gmail.com](mailto:partenopides@gmail.com). We correct it as soon as possible and update the article's date.
+If you spot a mistake or an out-of-date figure, write to [info@medpedia.net](mailto:info@medpedia.net). We correct it as soon as possible and update the article's date.

@@ -23,4 +23,4 @@ Epidemiopedia is an educational encyclopedia. **It does not provide diagnosis, t
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

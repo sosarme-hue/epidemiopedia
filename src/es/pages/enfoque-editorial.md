@@ -35,4 +35,4 @@ Epidemiopedia no recibe financiación de la industria farmacéutica ni de fabric
 
 ## Correcciones
 
-Si ves un error o un dato desactualizado, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com). Corregimos lo antes posible y actualizamos la fecha de la ficha.
+Si ves un error o un dato desactualizado, escríbenos a [info@medpedia.net](mailto:info@medpedia.net). Corregimos lo antes posible y actualizamos la fecha de la ficha.
